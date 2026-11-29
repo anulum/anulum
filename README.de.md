@@ -78,7 +78,7 @@ sie sind Betriebssignale, keine Bewertung wissenschaftlicher Qualität.
   </tr>
   <tr>
     <td width="50%" valign="top"><strong><a href="https://github.com/anulum/rigor-foundry">Rigor Foundry</a></strong> · <sub><strong>Jetzt nutzbar</strong></sub><br><sub>Evidenzgebundenes Repository-Inventar, Auditkandidaten, Review-Bindung und Sanierungsplanung.</sub><br><sub><a href="https://anulum.github.io/rigor-foundry/">Dokumentation</a></sub><br><a href="https://pypi.org/project/rigor-foundry/"><img alt="PyPI" src="https://img.shields.io/pypi/v/rigor-foundry?style=flat-square"></a> <a href="https://github.com/anulum/rigor-foundry/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/anulum/rigor-foundry/actions/workflows/ci.yml/badge.svg?branch=main"></a></td>
-    <td width="50%" valign="top"><strong>Remanentia</strong> · <sub><strong>Jetzt nutzbar</strong></sub><br><sub>Auditierbares Gedächtnis für KI-Agenten und Wissenssysteme: hybrides Retrieval, Graphen, Konsolidierung, CLI, MCP und API.</sub><br><sub><a href="https://github.com/anulum/remanentia#readme">Dokumentation</a></sub><br><a href="https://pypi.org/project/remanentia/"><img alt="PyPI" src="https://img.shields.io/pypi/v/remanentia?style=flat-square"></a> <a href="https://github.com/anulum/remanentia/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/anulum/remanentia/actions/workflows/ci.yml/badge.svg?branch=main"></a></td>
+    <td width="50%" valign="top"><strong>Remanentia</strong> · <sub><strong>Jetzt nutzbar</strong></sub><br><sub>Auditierbares Gedächtnis für KI-Agenten und Wissenssysteme: hybrides Retrieval, Graphen, Konsolidierung, CLI, MCP und API.</sub><br><sub><a href="https://pypi.org/project/remanentia/">Dokumentation</a></sub><br><a href="https://pypi.org/project/remanentia/"><img alt="PyPI" src="https://img.shields.io/pypi/v/remanentia?style=flat-square"></a></td>
   </tr>
   <tr>
     <td width="50%" valign="top"><strong><a href="https://github.com/anulum/sc-neurocore">SC-NeuroCore</a></strong> · <sub><strong>Aktive Forschung</strong></sub><br><sub>Stochastisches und neuromorphes Framework: Python-Modelle, Rust-SIMD-Pfade, Verilog-RTL, HDC/VSA, Compiler-Oberflächen und Hardwarenachweise.</sub><br><sub><a href="https://anulum.github.io/sc-neurocore/">Dokumentation</a> · <a href="https://github.com/anulum/sc-neurocore/blob/4bbc27b808eef0677848c1e484f40bd41e8ce83d/VALIDATION.md">Validierung</a> · <a href="https://github.com/anulum/sc-neurocore/blob/4bbc27b808eef0677848c1e484f40bd41e8ce83d/docs/hardware/SYNTHESIS_RESULTS.md">Syntheseergebnisse</a> · <a href="https://github.com/anulum/sc-neurocore/blob/4bbc27b808eef0677848c1e484f40bd41e8ce83d/docs/safety/TRACEABILITY_MATRIX.md">Rückverfolgbarkeitsmatrix</a></sub><br><a href="https://pypi.org/project/sc-neurocore/"><img alt="PyPI" src="https://img.shields.io/pypi/v/sc-neurocore?style=flat-square"></a> <a href="https://github.com/anulum/sc-neurocore/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/anulum/sc-neurocore/actions/workflows/ci.yml/badge.svg?branch=main"></a></td>
@@ -138,7 +138,10 @@ sie sind Betriebssignale, keine Bewertung wissenschaftlicher Qualität.
 | Zeitraum | Öffentlich belegter Meilenstein |
 |---|---|
 | ab 1996 | Selbst veröffentlichter Horizont der Konzeptentwicklung im breiteren Forschungsprogramm |
-| 1998 | Beginn der selbst eingetragenen Gründerrolle bei ANULUM CH&LI im öffentlichen ORCID-Datensatz |
+| 1998 | Beginn der selbständigen Ingenieurarbeit |
+| 1999–2010 | FORTIS STUDIO, der erste Rechtsträger (selbständig) |
+| 2010 | ANULUM; seither arbeitet und veröffentlicht der Gründer als „anulum fortis“ |
+| 2019 | ANULUM CH&LI (Schweiz und Liechtenstein) |
 | 2018 | Öffentliches GitHub-Konto eingerichtet |
 | 2025 | Öffentliche SCPN-Vorschauen, Framework-Indizes und technische Berichte auf Zenodo hinterlegt |
 | 2026 | Ausbau des öffentlichen Software- und Forschungsportfolios in KI-Sicherung, Agenteninfrastruktur, neuromorphem Rechnen, Plasmaregelung und Quantensimulation |
