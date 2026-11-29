@@ -10,6 +10,14 @@ Prehľad osobného profilu GitHub
 
 <p align="center">
   <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/protoscience-logo-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/protoscience-logo-light.svg">
+    <img src="assets/protoscience-logo-light.svg" width="520" alt="PROTOSCIENCE">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/profile-header-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/profile-header-light.svg">
     <img src="assets/profile-header-dark.svg" width="1200" alt="Miroslav Šotek: dôkazy, výpočty, riadenie">
@@ -103,9 +111,10 @@ vedeckej kvality.
 
 <table>
   <tr>
-    <td width="33%"><strong>Reaktorové portfólio</strong><br><sub>Konsolidácia spoločných jadier a riadenej pravdy zariadení v 26 verejných reaktorových repozitároch.</sub></td>
-    <td width="33%"><strong>Spoľahlivosť agentov</strong><br><sub>Spojenie koordinácie, pamäte, overovania odpovedí, kontroly akcií a dôkazov o repozitároch bez zotretia hraníc vlastníctva.</sub></td>
-    <td width="33%"><strong>Od výskumu k hardvéru</strong><br><sub>Vedecké modely prevedené cez natívnu akceleráciu, formálne kontroly, RTL, hardvérové behy a kontrolovateľné balíky výsledkov.</sub></td>
+    <td width="25%"><strong>Reaktorové portfólio</strong><br><sub>Konsolidácia spoločných jadier a riadenej pravdy zariadení v 26 verejných reaktorových repozitároch.</sub></td>
+    <td width="25%"><strong>Spoľahlivosť agentov</strong><br><sub>Spojenie koordinácie, pamäte, overovania odpovedí, kontroly akcií a dôkazov o repozitároch bez zotretia hraníc vlastníctva.</sub></td>
+    <td width="25%"><strong>Od výskumu k hardvéru</strong><br><sub>Vedecké modely prevedené cez natívnu akceleráciu, formálne kontroly, RTL, hardvérové behy a kontrolovateľné balíky výsledkov.</sub></td>
+    <td width="25%"><strong>Otvorený návrh čipov</strong><br><sub>AI agenti, ktorí navrhujú a overujú čipy pod kontrolami, ktoré nemôžu meniť. SC-NeuroCore 4.2.0 prekladá podporované rovnice neurónov do bitovo presného SystemVerilogu; študijné layouty sa routujú na otvorenom procese IHP SG13G2.</sub></td>
   </tr>
 </table>
 
@@ -642,8 +651,8 @@ Vítam technicky podloženú spoluprácu v spoľahlivej infraštruktúre AI,
 multiagentových systémoch, neuromorfných výpočtoch, vedeckom softvéri,
 formálnom overovaní, kvantovej simulácii, fyzike plazmy a riadení.
 
-Spolupráce prijímam selektívne. Verejný GitHub profil je aktuálne označený ako
-hireable; nejde o záruku okamžitej kapacity.
+Spolupráce prijímam selektívne; vítam otázky k výskumu, pilotným projektom
+a licenciám.
 
 Užitočná prvá správa obsahuje problém, obmedzenia, relevantné predchádzajúce
 práce a dôkazy, ktoré by predstavovali úspech. Kontaktujte ma cez

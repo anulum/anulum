@@ -10,6 +10,14 @@ Personal GitHub profile overview
 
 <p align="center">
   <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/protoscience-logo-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/protoscience-logo-light.svg">
+    <img src="assets/protoscience-logo-light.svg" width="520" alt="PROTOSCIENCE">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/profile-header-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/profile-header-light.svg">
     <img src="assets/profile-header-dark.svg" width="1200" alt="Miroslav Šotek: evidence, computation, control">
@@ -108,9 +116,10 @@ scores.
 
 <table>
   <tr>
-    <td width="33%"><strong>Reactor portfolio</strong><br><sub>Consolidating shared kernels and governed device truth across 26 public reactor repositories.</sub></td>
-    <td width="33%"><strong>Agentic assurance</strong><br><sub>Joining coordination, memory, response assurance, action review, and repository evidence without collapsing ownership boundaries.</sub></td>
-    <td width="33%"><strong>Research to hardware</strong><br><sub>Carrying scientific models through native acceleration, formal checks, RTL, hardware runs, and inspectable result packs.</sub></td>
+    <td width="25%"><strong>Reactor portfolio</strong><br><sub>Consolidating shared kernels and governed device truth across 26 public reactor repositories.</sub></td>
+    <td width="25%"><strong>Agentic assurance</strong><br><sub>Joining coordination, memory, response assurance, action review, and repository evidence without collapsing ownership boundaries.</sub></td>
+    <td width="25%"><strong>Research to hardware</strong><br><sub>Carrying scientific models through native acceleration, formal checks, RTL, hardware runs, and inspectable result packs.</sub></td>
+    <td width="25%"><strong>Open chip design</strong><br><sub>AI agents that design and verify chips under checks they cannot alter. SC-NeuroCore 4.2.0 lowers supported neuron equations to bit-exact SystemVerilog; study layouts route on the open IHP SG13G2 process.</sub></td>
   </tr>
 </table>
 
@@ -649,8 +658,8 @@ I welcome technically grounded collaboration in reliable AI infrastructure,
 multi-agent systems, neuromorphic computing, scientific software, formal
 verification, quantum simulation, plasma physics, and control.
 
-Engagements are taken selectively. The public GitHub profile currently marks
-the account as hireable; this is not a guarantee of immediate capacity.
+Engagements are taken selectively; research, pilot and licensing enquiries
+are welcome.
 
 A useful first message includes the problem, constraints, relevant prior art,
 and what evidence would count as success. Contact me through

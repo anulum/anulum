@@ -10,6 +10,14 @@ GitHub 个人资料概览
 
 <p align="center">
   <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/protoscience-logo-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/protoscience-logo-light.svg">
+    <img src="assets/protoscience-logo-light.svg" width="520" alt="PROTOSCIENCE">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/profile-header-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/profile-header-light.svg">
     <img src="assets/profile-header-dark.svg" width="1200" alt="Miroslav Šotek: 证据、计算与控制">
@@ -98,6 +106,7 @@ Shell、Docker 和 Linux。
 - 在 26 个公开 Reactor 仓库中整合共享内核和受治理的设备事实。
 - 在清晰所有权边界下连接协调、记忆、响应保障、动作审查和仓库证据。
 - 将科学模型推进到原生加速、形式化检查、RTL 和可检查结果包。
+- 开放芯片设计：AI 代理在其无法修改的检查下设计和验证芯片。SC-NeuroCore 4.2.0 将支持的神经元方程转换为位精确的 SystemVerilog；研究版图已在开放的 IHP SG13G2 工艺上完成布线。
 
 <!-- profile-feeds:releases:start -->
 ### 最新发布
@@ -580,8 +589,7 @@ Fusion Equilibrium Challenge 是 2026 年 10 月 14 日创建的公开复现软�
 欢迎在神经形态系统、可靠人工智能基础设施、科学计算、形式化验证和控制
 领域开展有技术依据的合作。
 
-合作会选择性接受。公开 GitHub 资料当前标记为 hireable，但这并不保证
-立即可用的工作容量。
+合作会选择性接受；欢迎研究、试点和许可方面的咨询。
 
 有效的首次联系应包括问题、约束、相关前期工作，以及何种证据可以视为
 成功。请通过 [protoscience@anulum.li](mailto:protoscience@anulum.li) 或

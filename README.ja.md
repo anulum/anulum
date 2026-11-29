@@ -10,6 +10,14 @@ GitHub 個人プロフィール概要
 
 <p align="center">
   <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/protoscience-logo-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/protoscience-logo-light.svg">
+    <img src="assets/protoscience-logo-light.svg" width="520" alt="PROTOSCIENCE">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/profile-header-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/profile-header-light.svg">
     <img src="assets/profile-header-dark.svg" width="1200" alt="Miroslav Šotek: エビデンス、計算、制御">
@@ -98,6 +106,7 @@ HTML/CSS、Shell、Docker、Linux。
 - 26 の公開 Reactor リポジトリにおける共有カーネルと管理された装置情報。
 - 所有権境界を保った協調、メモリ、応答保証、アクション審査、リポジトリエビデンス。
 - 科学モデルからネイティブ高速化、形式検査、RTL、確認可能な結果パックまでの経路。
+- 変更できない検査の下で AI エージェントがチップを設計・検証するオープンなチップ設計。SC-NeuroCore 4.2.0 は対応するニューロン方程式をビット精度の SystemVerilog に変換し、研究用レイアウトはオープンな IHP SG13G2 プロセスで配線済み。
 
 <!-- profile-feeds:releases:start -->
 ### 最新リリース
@@ -582,8 +591,8 @@ Fusion Equilibrium Challenge はグループ一覧作成後の 2026 年 10 月 1
 ニューロモーフィックシステム、信頼できる AI インフラストラクチャ、
 科学技術計算、形式検証、制御に関する技術的根拠のある協力を歓迎します。
 
-協力案件は選択的に受けています。公開 GitHub プロフィールは現在 hireable
-ですが、即時対応可能であることを保証するものではありません。
+協力案件は選択的に受けています。研究、パイロット、ライセンスに関する
+お問い合わせを歓迎します。
 
 最初の連絡には、課題、制約、関連する先行研究、成功を示すエビデンスを
 含めてください。[protoscience@anulum.li](mailto:protoscience@anulum.li)

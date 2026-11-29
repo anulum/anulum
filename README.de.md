@@ -10,6 +10,14 @@ Persönliche GitHub-Profilübersicht
 
 <p align="center">
   <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/protoscience-logo-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/protoscience-logo-light.svg">
+    <img src="assets/protoscience-logo-light.svg" width="520" alt="PROTOSCIENCE">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/profile-header-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/profile-header-light.svg">
     <img src="assets/profile-header-dark.svg" width="1200" alt="Miroslav Šotek: Evidenz, Berechnung, Regelung">
@@ -103,9 +111,10 @@ sie sind Betriebssignale, keine Bewertung wissenschaftlicher Qualität.
 
 <table>
   <tr>
-    <td width="33%"><strong>Reaktorportfolio</strong><br><sub>Konsolidierung gemeinsamer Kerne und kontrollierter Gerätedaten in 26 öffentlichen Reaktor-Repositories.</sub></td>
-    <td width="33%"><strong>Agentensicherung</strong><br><sub>Verbindung von Koordination, Gedächtnis, Antwortsicherung, Aktionsprüfung und Repository-Evidenz ohne Auflösung der Eigentumsgrenzen.</sub></td>
-    <td width="33%"><strong>Von der Forschung zur Hardware</strong><br><sub>Wissenschaftliche Modelle bis zu nativer Beschleunigung, formalen Prüfungen, RTL, Hardwareläufen und prüfbaren Ergebnispaketen.</sub></td>
+    <td width="25%"><strong>Reaktorportfolio</strong><br><sub>Konsolidierung gemeinsamer Kerne und kontrollierter Gerätedaten in 26 öffentlichen Reaktor-Repositories.</sub></td>
+    <td width="25%"><strong>Agentensicherung</strong><br><sub>Verbindung von Koordination, Gedächtnis, Antwortsicherung, Aktionsprüfung und Repository-Evidenz ohne Auflösung der Eigentumsgrenzen.</sub></td>
+    <td width="25%"><strong>Von der Forschung zur Hardware</strong><br><sub>Wissenschaftliche Modelle bis zu nativer Beschleunigung, formalen Prüfungen, RTL, Hardwareläufen und prüfbaren Ergebnispaketen.</sub></td>
+    <td width="25%"><strong>Offenes Chipdesign</strong><br><sub>KI-Agenten, die Chips unter Prüfungen entwerfen und verifizieren, die sie nicht verändern können. SC-NeuroCore 4.2.0 übersetzt unterstützte Neuronengleichungen in bitgenaues SystemVerilog; Studienlayouts werden auf dem offenen Prozess IHP SG13G2 geroutet.</sub></td>
   </tr>
 </table>
 
@@ -649,8 +658,8 @@ KI-Infrastruktur, Multi-Agenten-Systemen, neuromorphem Rechnen,
 wissenschaftlicher Software, formaler Verifikation, Quantensimulation,
 Plasmaphysik und Regelung.
 
-Aufträge werden selektiv angenommen. Das öffentliche GitHub-Profil ist derzeit
-als hireable markiert; dies garantiert keine sofortige Kapazität.
+Aufträge werden selektiv angenommen; Anfragen zu Forschung, Pilotprojekten und
+Lizenzen sind willkommen.
 
 Eine hilfreiche erste Nachricht enthält Problem, Randbedingungen, relevante
 Vorarbeiten und die Evidenz, die als Erfolg gelten würde. Kontakt über
