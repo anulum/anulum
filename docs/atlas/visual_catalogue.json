@@ -1,0 +1,336 @@
+{
+  "version": "0.19.1+phwr.1+computing.1+kernels.1+control.1+spo.1+fusion.1+qpu-workflow.1+mif-workflow.1+timing-workflow.1+emt-workflow.1+transpile-workflow.1+mitigation-workflow.1+qc-contracts-workflow.1",
+  "state": "Private integrated visual candidate; presentation and publication reviews pending",
+  "source_snapshot_date": "2026-10-13",
+  "illustrations": [
+    {
+      "id": "fusion-fields-profiles-and-3d-models",
+      "project": "SCPN-FUSION-CORE",
+      "title": "Fusion fields, profiles, diagnostics and 3D models",
+      "description": "Equilibrium forward problems, radial transport, synthetic/inverse diagnostics and distinct geometric-surface/reduced-force outputs, with case evidence and consumer ownership kept explicit.",
+      "representation": "design",
+      "representation_label": "Source-supported solver and 3D-representation architecture",
+      "asset": "visuals/fusion-fields-profiles-and-3d-models.svg",
+      "asset_sha256": "7d03ca48c945e0b40c315957273affc5d33979fa19576101da40b3fc5f8bdd35",
+      "downloads": [],
+      "source_version": "Repository source capture 2026-10-18T03:42:40.675813+00:00",
+      "author": "Concepts and code: Miroslav Šotek. Illustration prepared by Arcane Sapience.",
+      "licence": "AGPL-3.0-or-later; commercial statement retained. Repository-native SVG.",
+      "limits": [
+        "An executed equilibrium, transport, diagnostic or 3D model",
+        "A new convergence/parity result, qualified measured source or complete reactor design",
+        "A physical actuator connection, machine protection or facility safety approval"
+      ],
+      "profile": "{\n  \"source_capture\": \"2026-10-18T03:42:40.675813+00:00\",\n  \"representation\": \"Source-supported workflow diagram; no solver/transport/diagnostic/3D/export/backend execution\"\n}",
+      "review": {
+        "summary": "Documentation and selected source contracts inspected; source-owner content, scientific, consumer and publication review pending. No physics or geometry execution performed.",
+        "scope": "Fusion solver lanes, diagnostics and geometric/reduced-physics representations",
+        "fingerprint": "0b5cce0250e2d234dab9fa3cbcbaac90e2f79d44ead9fe774e9bf855e24dd896",
+        "independent": false
+      }
+    },
+    {
+      "id": "spo-phase-models-and-semantic-review",
+      "project": "SCPN-PHASE-ORCHESTRATOR",
+      "title": "Phase models, proposals and semantic review",
+      "description": "Domain binding, separately integrated signal extractors, seeded phase/amplitude simulation, model-only policy feedback, audit records and the distinct producer-to-CONTROL semantic-review path.",
+      "representation": "design",
+      "representation_label": "Source-supported phase-model and semantic-review architecture",
+      "asset": "visuals/spo-phase-models-and-semantic-review.svg",
+      "asset_sha256": "577976cd730135bf3f1cb2eefc6110360ef312013eb304d8bcec571d41e54bd2",
+      "downloads": [],
+      "source_version": "Repository source capture 2026-10-18T02:36:01.372344+00:00",
+      "author": "Concepts and code: Miroslav Šotek. Illustration prepared by Arcane Sapience.",
+      "licence": "AGPL-3.0-or-later; commercial statement retained. Repository-native SVG.",
+      "limits": [
+        "An executed phase model, extractor, supervisor or replay",
+        "Qualified physical observation, current backend validation or domain evidence",
+        "A physical actuator connection, machine protection or facility safety approval"
+      ],
+      "profile": "{\n  \"source_capture\": \"2026-10-18T02:36:01.372344+00:00\",\n  \"representation\": \"Source-supported workflow diagram; no phase-model/extractor/supervisor/replay/hardware execution\"\n}",
+      "review": {
+        "summary": "Documentation and selected source contracts inspected; source-owner content, domain evidence and publication review pending. No model or scientific execution performed.",
+        "scope": "SPO seeded model, signal-extraction and semantic-review boundaries",
+        "fingerprint": "b4754bd7de6e8a02e9871770477b63f33a72bd565223220dded18a70450ccbb3",
+        "independent": false
+      }
+    },
+    {
+      "id": "control-logic-runtime-and-evidence",
+      "project": "SCPN-CONTROL",
+      "title": "Control logic, execution and evidence",
+      "description": "Petri-net compilation, configured controller artefacts, observation-to-action ticks, a separately bound stateful neuron mode and distinct runtime/proof/host/semantic-review contracts.",
+      "representation": "design",
+      "representation_label": "Source-supported controller workflow architecture",
+      "asset": "visuals/control-logic-runtime-and-evidence.svg",
+      "asset_sha256": "7783644760259e527816264feb23056aa2845646724d701815d6f453aece8ed2",
+      "downloads": [],
+      "source_version": "Repository source capture 2026-10-18T01:37:59.965155+00:00",
+      "author": "Concepts and code: Miroslav Šotek. Illustration prepared by Arcane Sapience.",
+      "licence": "AGPL-3.0-or-later; commercial statement retained. Repository-native SVG.",
+      "limits": [
+        "An executed controller, neuron or plant simulation",
+        "Fresh formal proof, live host qualification or installed-profile adoption",
+        "A physical actuator connection, machine protection or facility safety approval"
+      ],
+      "profile": "{\n  \"source_capture\": \"2026-10-18T01:37:59.965155+00:00\",\n  \"representation\": \"Source-supported workflow diagram; no compiler/controller/proof/neuron/host/plant execution\"\n}",
+      "review": {
+        "summary": "Documentation and selected source contracts inspected; source-owner content, installed-profile adoption and publication review pending. No controller or scientific execution performed.",
+        "scope": "CONTROL compiler, execution modes and evidence boundaries",
+        "fingerprint": "0db11b61a23b7010954cda6e32ca65b050c65d3165f457f1e2994be642ec87b1",
+        "independent": false
+      }
+    },
+    {
+      "id": "kernels-geometry-and-cad-workflows",
+      "project": "SCPN-REACTOR-KERNELS",
+      "title": "Reactor Kernels geometry and CAD workflows",
+      "description": "Declared bodies, closed triangle meshes, precision-aware STL/GLB, optional native-unit STEP and tetrahedral meshes, with device-family and consumer responsibilities kept explicit.",
+      "representation": "design",
+      "representation_label": "Source-supported geometry and CAD architecture",
+      "asset": "visuals/kernels-geometry-and-cad-workflows.svg",
+      "asset_sha256": "68402abf4538747e1a50eec93637a9218af17498f6756272f66779124e9e82f4",
+      "downloads": [],
+      "source_version": "Repository source capture 2026-10-18T00:36:33.580466+00:00",
+      "author": "Concepts and code: Miroslav Šotek. Illustration prepared by Arcane Sapience.",
+      "licence": "AGPL-3.0-or-later; commercial statement retained. Repository-native SVG.",
+      "limits": [
+        "A generated device geometry, simulation or engineering result",
+        "Fresh numerical/parity/CAD validation or accepted consumer adoption",
+        "Real material properties, reactor performance, control or machine protection"
+      ],
+      "profile": "{\n  \"source_capture\": \"2026-10-18T00:36:33.580466+00:00\",\n  \"representation\": \"Source-supported workflow diagram; no kernel, CAD backend or solver executed\"\n}",
+      "review": {
+        "summary": "Canonical source contracts and selected implementation bodies inspected; source-owner content and publication review pending. No geometry or numerical execution performed for this illustration.",
+        "scope": "Reactor Kernels representation, export and ownership explanation",
+        "fingerprint": "004e52b64e4dee02fdc4e63e79a1b77533f289e898e442273ea6b64c9b99d78b",
+        "independent": false
+      }
+    },
+    {
+      "id": "repo_header",
+      "project": "SCPN-TOKAMAK-CORE",
+      "title": "Tokamak device concept",
+      "description": "device-section concept artwork",
+      "representation": "concept",
+      "representation_label": "Concept artwork",
+      "asset": "visuals/repo_header.png",
+      "asset_sha256": "a860d137da5461888eed4af8d5f43921464d5974b7e7b4cf9b209ee6a1bcf1ea",
+      "downloads": [],
+      "source_version": "Reactor cards in gallery v0.2; original illustration unchanged",
+      "author": "Miroslav Šotek, attributed by repository generator and REUSE metadata; not a newly verified generation run.",
+      "licence": "AGPL-3.0-or-later; commercial statement retained; rights authority REUSE.toml and NOTICE.md",
+      "limits": [
+        "Materialised G1/G2 device geometry or CAD export",
+        "Equilibrium/solver or measured diagnostic result",
+        "Any real machine or engineering/fabrication acceptance",
+        "Embedded historic coverage/type-gate text is not a fresh gate result"
+      ],
+      "profile": "{\n  \"drawing_R0\": 5.0,\n  \"drawing_a\": 2.2,\n  \"kappa\": 1.8,\n  \"delta\": 0.45,\n  \"boundary_samples\": 400,\n  \"glow\": \"exp(-rho*1.6), graphical field, not equilibrium or measured field\"\n}",
+      "review": {
+        "summary": "Source-owner review covers the exact four-card correction in gallery v0.2; this original image and its profile are unchanged.",
+        "scope": "Exact four-card negative-predicate source-content correction accepted for private gallery v0.2 only",
+        "fingerprint": "c96ba482b0c8b2717e43b34839dbf77a5b9607cad576d4b8a0cc784a6d6c202c",
+        "independent": false
+      }
+    },
+    {
+      "id": "repo_header_registry_split",
+      "project": "SCPN-TOKAMAK-CORE",
+      "title": "Conventional and spherical concepts",
+      "description": "two identifier/regime concept artwork",
+      "representation": "concept",
+      "representation_label": "Concept artwork",
+      "asset": "visuals/repo_header_registry_split.png",
+      "asset_sha256": "ac4e87e12e43349f4dfb2d8c20c79e1402a3e00e4f41815549efb67b0aeb0dfa",
+      "downloads": [],
+      "source_version": "Reactor cards in gallery v0.2; original illustration unchanged",
+      "author": "Miroslav Šotek, attributed by repository generator and REUSE metadata; not a newly verified generation run.",
+      "licence": "AGPL-3.0-or-later; commercial statement retained; rights authority REUSE.toml and NOTICE.md",
+      "limits": [
+        "Materialised G1/G2 device geometry or CAD export",
+        "Equilibrium/solver or measured diagnostic result",
+        "Any real machine or engineering/fabrication acceptance",
+        "Embedded historic coverage/type-gate text is not a fresh gate result"
+      ],
+      "profile": "{\n  \"conventional_drawing\": {\n    \"R0\": 2.6,\n    \"a\": 0.8,\n    \"kappa\": 1.7,\n    \"delta\": 0.4,\n    \"axis_offset\": 0.35\n  },\n  \"spherical_drawing\": {\n    \"R0\": 1.15,\n    \"a\": 0.75,\n    \"kappa\": 2.4,\n    \"delta\": 0.5,\n    \"axis_offset\": 6.3\n  }\n}",
+      "review": {
+        "summary": "Source-owner review covers the exact four-card correction in gallery v0.2; this original image and its profile are unchanged.",
+        "scope": "Exact four-card negative-predicate source-content correction accepted for private gallery v0.2 only",
+        "fingerprint": "c96ba482b0c8b2717e43b34839dbf77a5b9607cad576d4b8a0cc784a6d6c202c",
+        "independent": false
+      }
+    },
+    {
+      "id": "repo_header_diagnostics",
+      "project": "SCPN-TOKAMAK-CORE",
+      "title": "Synthetic diagnostic illustration",
+      "description": "synthetic editorial diagnostic trace artwork",
+      "representation": "concept",
+      "representation_label": "Concept artwork",
+      "asset": "visuals/repo_header_diagnostics.png",
+      "asset_sha256": "7b92b0b4f277fb015bd841c33649f19faecc11139d7b03b13732884f0451e7a2",
+      "downloads": [],
+      "source_version": "Reactor cards in gallery v0.2; original illustration unchanged",
+      "author": "Miroslav Šotek, attributed by repository generator and REUSE metadata; not a newly verified generation run.",
+      "licence": "AGPL-3.0-or-later; commercial statement retained; rights authority REUSE.toml and NOTICE.md",
+      "limits": [
+        "Materialised G1/G2 device geometry or CAD export",
+        "Equilibrium/solver or measured diagnostic result",
+        "Any real machine or engineering/fabrication acceptance",
+        "Embedded historic coverage/type-gate text is not a fresh gate result"
+      ],
+      "profile": "{\n  \"seed\": 1986,\n  \"drawing_time_range\": [\n    0,\n    10\n  ],\n  \"samples\": 1200,\n  \"channels\": [\n    \"magnetic_probe\",\n    \"flux_loop\",\n    \"interferometer\",\n    \"bolometer\",\n    \"soft_xray\"\n  ]\n}",
+      "review": {
+        "summary": "Source-owner review covers the exact four-card correction in gallery v0.2; this original image and its profile are unchanged.",
+        "scope": "Exact four-card negative-predicate source-content correction accepted for private gallery v0.2 only",
+        "fingerprint": "c96ba482b0c8b2717e43b34839dbf77a5b9607cad576d4b8a0cc784a6d6c202c",
+        "independent": false
+      }
+    },
+    {
+      "id": "neurocore-supported-workflows",
+      "project": "SC-NEUROCORE",
+      "title": "NeuroCore supported workflows and hardware evidence",
+      "description": "Base stochastic and equation-defined workflows, package and execution boundaries, and selected RTL with distinct evidence stages.",
+      "representation": "design",
+      "representation_label": "Source-supported software architecture",
+      "asset": "visuals/neurocore-supported-workflows.svg",
+      "asset_sha256": "f876e28efaa7904297b09e9f22d4c3f2c94b4d25ee5b0349f6fe0d9f8464a796",
+      "downloads": [],
+      "source_version": "Repository source capture 2026-10-15T20:45:20.185924+00:00",
+      "author": "Concepts and code: Miroslav Šotek. Illustration prepared by Arcane Sapience.",
+      "licence": "AGPL-3.0-or-later; commercial statement retained. Repository-native SVG.",
+      "limits": [
+        "Whole-catalogue fidelity or backend feature parity",
+        "Synthesis, timing, power or measured device acceptance",
+        "New example execution or installed-package qualification"
+      ],
+      "profile": "{\n  \"source_capture\": \"2026-10-15T20:45:20.185924+00:00\",\n  \"representation\": \"Dated source-supported software architecture; no experiment performed\"\n}",
+      "review": {
+        "summary": "Direct repository source inspection; source-owner content and publication review pending. No new execution performed for this illustration.",
+        "scope": "SC-NEUROCORE workflow and interface explanation",
+        "fingerprint": "065465ffb3d96bf6db9f9edabc097fbbe4a3671560a300c82410a1ed0c130d4c",
+        "independent": false
+      }
+    },
+    {
+      "id": "neuro-lif",
+      "project": "SC-NEUROCORE",
+      "title": "How the stochastic LIF neuron updates",
+      "description": "Canonical RTL design: membrane feedback, runtime leak and input, reset/refractory/threshold priority, refractory counter and spike output.",
+      "representation": "design",
+      "representation_label": "RTL design illustration; not a measured device or simulation trace",
+      "asset": "visuals/SC_NEUROCORE_LIF_RTL_DESIGN_v0.2.svg",
+      "asset_sha256": "c61076aa16d740ade1254d5dc5eecaa30a603324a1377d2ad9b8e67fd84155e4",
+      "downloads": [
+        {
+          "label": "Download PNG",
+          "path": "visuals/SC_NEUROCORE_LIF_RTL_DESIGN_v0.2.png"
+        },
+        {
+          "label": "Original scope snapshot",
+          "path": "visuals/neuro-lif_original_scope.json"
+        }
+      ],
+      "source_version": "Neuro design v0.2",
+      "author": "Miroslav Šotek",
+      "licence": "AGPL-3.0-or-later",
+      "limits": [
+        "No new execution, physical hardware/timing or cross-backend model equivalence",
+        "Distinct private candidate not adopted by this figure",
+        "Supplier selected refractory2 proof is not the default refractory0 scope"
+      ],
+      "profile": "{\n  \"DATA_WIDTH\": 16,\n  \"FRACTION\": 8,\n  \"V_REST\": 0,\n  \"V_RESET\": 0,\n  \"V_THRESHOLD\": 256,\n  \"REFRACTORY_PERIOD\": 0\n}",
+      "review": {
+        "summary": "The source owner closed both label/type corrections for the exact Neuro design v0.2.",
+        "scope": "Two exact constant/state and signal-type source-content corrections accepted for the pinned private Neuro figure v0.2 only.",
+        "fingerprint": "2f05a488ed6a2a9e64c5b784acef7021b0640350f3319d00fd11ada8d7b1eb4b",
+        "independent": false
+      }
+    },
+    {
+      "id": "quantum-local-neural-bridge",
+      "project": "SCPN-QUANTUM-CONTROL",
+      "title": "Quantum Control local neural bridge",
+      "description": "Spike history becomes rotation inputs for local statevector processing, then thresholded binary spikes and scaled currents; stable contracts and execution routes remain separate.",
+      "representation": "design",
+      "representation_label": "Source-supported software architecture",
+      "asset": "visuals/quantum-local-neural-bridge.svg",
+      "asset_sha256": "72dc048c375afccca2b5882bfd8704c2d4ae8d163333ed9e980c2624cb59b0be",
+      "downloads": [],
+      "source_version": "Repository source capture 2026-10-15T20:45:20.185924+00:00",
+      "author": "Concepts and code: Miroslav Šotek. Illustration prepared by Arcane Sapience.",
+      "licence": "AGPL-3.0-or-later; commercial statement retained. Repository-native SVG.",
+      "limits": [
+        "QPU submission, calibration or hardware-gradient execution",
+        "Neural/quantum dynamical equivalence or quantum advantage",
+        "New experiment, provider execution or promoted differentiation"
+      ],
+      "profile": "{\n  \"source_capture\": \"2026-10-15T20:45:20.185924+00:00\",\n  \"representation\": \"Dated source-supported software architecture; no experiment performed\"\n}",
+      "review": {
+        "summary": "Direct repository source inspection; source-owner content and publication review pending. No new execution performed for this illustration.",
+        "scope": "SCPN-QUANTUM-CONTROL workflow and interface explanation",
+        "fingerprint": "065465ffb3d96bf6db9f9edabc097fbbe4a3671560a300c82410a1ed0c130d4c",
+        "independent": false
+      }
+    },
+    {
+      "id": "mif-kinematics-trigger-and-evidence",
+      "project": "SCPN-MIF-CORE",
+      "title": "MIF: kinematics, trigger decisions and evidence",
+      "description": "Typed merge decisions, separate stateless permit and stateful non-actuating diagnostic, local RTL admission, FUSION model actuation and distinct timing evidence.",
+      "representation": "design",
+      "representation_label": "Source-supported MIF decision and software-chain architecture",
+      "asset": "visuals/mif-kinematics-trigger-and-evidence.svg",
+      "asset_sha256": "43c5ddf7f61b53e454b90be77c8601311cb9e0184d731c9897a54dea71818df9",
+      "downloads": [],
+      "source_version": "Selected committed source capture 2026-10-18T13:03:55.198854+00:00",
+      "author": "Concepts and code: Miroslav Šotek. Illustration prepared by Arcane Sapience.",
+      "licence": "AGPL-3.0-or-later; commercial statement retained. Repository-native SVG.",
+      "limits": [
+        "An executed merge-trigger, full-chain, RTL or physics run",
+        "Fresh scientific, formal, replay, compatibility or timing qualification",
+        "Physical actuation, post-route FPGA timing, calibrated HIL or facility safety acceptance"
+      ],
+      "profile": "{\n  \"source_capture\": \"2026-10-18T13:03:55.198854+00:00\",\n  \"representation\": \"Source-supported architecture; no model, control, RTL, formal or hardware execution\"\n}",
+      "review": {
+        "summary": "Selected source/documents inspected; source-owner content, scientific, consumer and publication review pending. No domain execution performed.",
+        "scope": "MIF model decisions, neural execution modes, causal software admission and evidence classes",
+        "fingerprint": "997ee675b49fc22b99898230c0fca0811cc7a4a1cd61970bdaf3e61ef1e418c7",
+        "independent": false
+      }
+    },
+    {
+      "id": "timing-events-to-qualified-measurements",
+      "project": "LOOP-TIMING-WITNESS",
+      "title": "Timing witness: events, intervals and measurement evidence",
+      "description": "Original fabric ticks, visible FIFO loss, source-bound run records, scoped latency/jitter/tracking and separately qualified power windows.",
+      "representation": "design",
+      "representation_label": "Source-supported timing and measurement architecture",
+      "asset": "visuals/timing-events-to-qualified-measurements.svg",
+      "asset_sha256": "eb4c211d5042eefc34acbe79f5120f4672c7a9ea45061af2f68654be442fd63d",
+      "downloads": [],
+      "source_version": "Selected source reading 2026-10-18T14:50:15.082871+00:00; unchanged architecture retains its original capture date",
+      "author": "Concepts and code: Miroslav Šotek. Illustration prepared by Arcane Sapience.",
+      "licence": "AGPL-3.0-or-later; commercial statement retained. Repository-native SVG.",
+      "limits": [
+        "A measured board clock, processor latency, power/energy or physical safe-state result",
+        "Completed neural workflow, numerical/encoder qualification or whole-run acceptance",
+        "Fresh RTL/native/model/proof execution or confirmed equipment/partner acquisition"
+      ],
+      "profile": "{\n  \"source_capture\": \"2026-10-18T14:50:15.082871+00:00\",\n  \"representation\": \"Source-supported architecture; fabric document includes uncommitted descriptions; no instrument execution\"\n}",
+      "review": {
+        "summary": "Selected source inspected; source-owner content, scientific, consumer and publication review pending. No domain execution performed.",
+        "scope": "Event capture, buffering, interpretation, power windows and physical measurement boundaries",
+        "fingerprint": "21e533cd46055dea25f997560d4b0cc89532d6bf6176ce7cb476c288664f2f88",
+        "independent": false
+      }
+    }
+  ],
+  "source_reviews_independent": false,
+  "project_nodes_added": false,
+  "new_scientific_or_model_execution": false,
+  "updated_at_utc": "2026-10-20T11:16:20.988166+00:00",
+  "public_projection_updated_at_utc": "2026-10-20T21:19:24.360861+00:00"
+}

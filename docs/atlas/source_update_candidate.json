@@ -1,0 +1,1745 @@
+{
+  "format": "atlas-source-update-candidate/0.1",
+  "state": "Private annex, not a replacement or new capability/release/publication verdict",
+  "source_document": "master_map_data_v0.9.json",
+  "source_sha256": "50fa46c3768d898838c89cb8423272127228b50b4439b1f518ab2d2e4390d15e",
+  "source_date": "2026-10-13",
+  "baseline_nodes": 196,
+  "source_rows": 82,
+  "matched_rows": 41,
+  "projects": [
+    {
+      "project_id": "ATLAS-REACTORUM",
+      "record": {
+        "name": "ATLAS-REACTORUM",
+        "family": "evidence_library",
+        "kind": "tool",
+        "function": "Evidence-bounded atlas and research library of reactor technology",
+        "owning_groups": [
+          "SCPN-REACTOR-SYSTEMS"
+        ],
+        "primary_group": "SCPN-REACTOR-SYSTEMS",
+        "status": "under development",
+        "status_source": {
+          "where": "public repository without a package release",
+          "date": "2026-10-12"
+        },
+        "version": {
+          "value": null,
+          "source": null
+        },
+        "maturity": {
+          "value": null,
+          "source": null
+        },
+        "declared_evidence_maturity": {
+          "value": null,
+          "source": null
+        },
+        "device": null,
+        "packages": [],
+        "licence": "AGPL-3.0-or-later",
+        "commercial_licence_available": true,
+        "listed_by": "SCPN-REACTOR-SYSTEMS"
+      },
+      "repository_visibility_reported": "public",
+      "source_reported_public_url": "https://github.com/anulum/atlas-reactorum",
+      "source_record_date": "2026-10-13",
+      "state": "Private source-update candidate; content and outward review pending"
+    },
+    {
+      "project_id": "SCPN-BEAM-TARGET-CORE",
+      "record": {
+        "name": "SCPN-BEAM-TARGET-CORE",
+        "family": "fusion_device",
+        "kind": "component",
+        "function": "Device-level description of the beam target family",
+        "owning_groups": [
+          "SCPN-REACTOR-SYSTEMS"
+        ],
+        "primary_group": "SCPN-REACTOR-SYSTEMS",
+        "status": "under development",
+        "status_source": {
+          "where": "public repository without a package release",
+          "date": "2026-10-12"
+        },
+        "version": {
+          "value": null,
+          "source": null
+        },
+        "maturity": {
+          "value": null,
+          "source": null
+        },
+        "declared_evidence_maturity": {
+          "value": "computational_prototype",
+          "source": "reactor-domain.json"
+        },
+        "device": {
+          "device_family": "beam_target",
+          "confinement_family": "beam_target",
+          "configurations": [
+            "beam_target",
+            "colliding_beam"
+          ],
+          "implemented_capabilities": 5
+        },
+        "packages": [],
+        "licence": "AGPL-3.0-or-later",
+        "commercial_licence_available": true,
+        "listed_by": "SCPN-REACTOR-SYSTEMS"
+      },
+      "repository_visibility_reported": "public",
+      "source_reported_public_url": "https://github.com/anulum/scpn-beam-target-core",
+      "source_record_date": "2026-10-13",
+      "state": "Private source-update candidate; content and outward review pending"
+    },
+    {
+      "project_id": "SCPN-DENSE-PLASMA-FOCUS-CORE",
+      "record": {
+        "name": "SCPN-DENSE-PLASMA-FOCUS-CORE",
+        "family": "fusion_device",
+        "kind": "component",
+        "function": "Device-level description of the dense plasma focus family",
+        "owning_groups": [
+          "SCPN-REACTOR-SYSTEMS"
+        ],
+        "primary_group": "SCPN-REACTOR-SYSTEMS",
+        "status": "under development",
+        "status_source": {
+          "where": "public repository without a package release",
+          "date": "2026-10-12"
+        },
+        "version": {
+          "value": null,
+          "source": null
+        },
+        "maturity": {
+          "value": null,
+          "source": null
+        },
+        "declared_evidence_maturity": {
+          "value": "computational_prototype",
+          "source": "reactor-domain.json"
+        },
+        "device": {
+          "device_family": "dense_plasma_focus",
+          "confinement_family": "self_magnetic",
+          "configurations": [
+            "dense_plasma_focus"
+          ],
+          "implemented_capabilities": 5
+        },
+        "packages": [],
+        "licence": "AGPL-3.0-or-later",
+        "commercial_licence_available": true,
+        "listed_by": "SCPN-REACTOR-SYSTEMS"
+      },
+      "repository_visibility_reported": "public",
+      "source_reported_public_url": "https://github.com/anulum/scpn-dense-plasma-focus-core",
+      "source_record_date": "2026-10-13",
+      "state": "Private source-update candidate; content and outward review pending"
+    },
+    {
+      "project_id": "SCPN-FRC-CORE",
+      "record": {
+        "name": "SCPN-FRC-CORE",
+        "family": "fusion_device",
+        "kind": "component",
+        "function": "Device-level description of the field reversed configuration family",
+        "owning_groups": [
+          "SCPN-REACTOR-SYSTEMS"
+        ],
+        "primary_group": "SCPN-REACTOR-SYSTEMS",
+        "status": "under development",
+        "status_source": {
+          "where": "public repository without a package release",
+          "date": "2026-10-12"
+        },
+        "version": {
+          "value": null,
+          "source": null
+        },
+        "maturity": {
+          "value": null,
+          "source": null
+        },
+        "declared_evidence_maturity": {
+          "value": "computational_prototype",
+          "source": "reactor-domain.json"
+        },
+        "device": {
+          "device_family": "field_reversed_configuration",
+          "confinement_family": "magnetic_closed",
+          "configurations": [
+            "field_reversed_configuration"
+          ],
+          "implemented_capabilities": 5
+        },
+        "packages": [],
+        "licence": "AGPL-3.0-or-later",
+        "commercial_licence_available": true,
+        "listed_by": "SCPN-REACTOR-SYSTEMS"
+      },
+      "repository_visibility_reported": "public",
+      "source_reported_public_url": "https://github.com/anulum/scpn-frc-core",
+      "source_record_date": "2026-10-13",
+      "state": "Private source-update candidate; content and outward review pending"
+    },
+    {
+      "project_id": "SCPN-FUSION-CORE",
+      "record": {
+        "name": "SCPN-FUSION-CORE",
+        "family": "solver_library",
+        "kind": "package",
+        "function": "SCPN Fusion Core - Advanced Plasma Physics & Control Suite",
+        "owning_groups": [
+          "SCPN-REACTOR-SYSTEMS"
+        ],
+        "primary_group": "SCPN-REACTOR-SYSTEMS",
+        "status": "released",
+        "status_source": {
+          "where": "index entry scpn-fusion 4.0.0 with release tags",
+          "date": "2026-10-12"
+        },
+        "version": {
+          "value": "4.0.0",
+          "source": "index entry scpn-fusion"
+        },
+        "maturity": {
+          "value": "beta",
+          "source": "pyproject.toml classifier"
+        },
+        "declared_evidence_maturity": {
+          "value": null,
+          "source": null
+        },
+        "device": null,
+        "packages": [
+          {
+            "index": "PyPI scpn-fusion",
+            "published": true
+          }
+        ],
+        "licence": "AGPL-3.0-or-later",
+        "commercial_licence_available": true,
+        "listed_by": "SCPN-REACTOR-SYSTEMS"
+      },
+      "repository_visibility_reported": "public",
+      "source_reported_public_url": "https://github.com/anulum/scpn-fusion-core",
+      "source_record_date": "2026-10-13",
+      "state": "Private source-update candidate; content and outward review pending"
+    },
+    {
+      "project_id": "SCPN-FUSION-FISSION-HYBRID-CORE",
+      "record": {
+        "name": "SCPN-FUSION-FISSION-HYBRID-CORE",
+        "family": "fusion_device",
+        "kind": "component",
+        "function": "Device-level description of the fusion fission hybrid family",
+        "owning_groups": [
+          "SCPN-REACTOR-SYSTEMS"
+        ],
+        "primary_group": "SCPN-REACTOR-SYSTEMS",
+        "status": "under development",
+        "status_source": {
+          "where": "public repository without a package release",
+          "date": "2026-10-12"
+        },
+        "version": {
+          "value": null,
+          "source": null
+        },
+        "maturity": {
+          "value": null,
+          "source": null
+        },
+        "declared_evidence_maturity": {
+          "value": "computational_prototype",
+          "source": "reactor-domain.json"
+        },
+        "device": {
+          "device_family": "fusion_fission_hybrid",
+          "confinement_family": "hybrid",
+          "configurations": [
+            "fusion_fission_hybrid"
+          ],
+          "implemented_capabilities": 5
+        },
+        "packages": [],
+        "licence": "AGPL-3.0-or-later",
+        "commercial_licence_available": true,
+        "listed_by": "SCPN-REACTOR-SYSTEMS"
+      },
+      "repository_visibility_reported": "public",
+      "source_reported_public_url": "https://github.com/anulum/scpn-fusion-fission-hybrid-core",
+      "source_record_date": "2026-10-13",
+      "state": "Private source-update candidate; content and outward review pending"
+    },
+    {
+      "project_id": "SCPN-ICF-BEAM-CORE",
+      "record": {
+        "name": "SCPN-ICF-BEAM-CORE",
+        "family": "fusion_device",
+        "kind": "component",
+        "function": "Device-level description of the beam icf family",
+        "owning_groups": [
+          "SCPN-REACTOR-SYSTEMS"
+        ],
+        "primary_group": "SCPN-REACTOR-SYSTEMS",
+        "status": "under development",
+        "status_source": {
+          "where": "public repository without a package release",
+          "date": "2026-10-12"
+        },
+        "version": {
+          "value": null,
+          "source": null
+        },
+        "maturity": {
+          "value": null,
+          "source": null
+        },
+        "declared_evidence_maturity": {
+          "value": "computational_prototype",
+          "source": "reactor-domain.json"
+        },
+        "device": {
+          "device_family": "beam_icf",
+          "confinement_family": "inertial",
+          "configurations": [
+            "ion_beam_icf",
+            "pulsed_electron_beam_icf"
+          ],
+          "implemented_capabilities": 5
+        },
+        "packages": [],
+        "licence": "AGPL-3.0-or-later",
+        "commercial_licence_available": true,
+        "listed_by": "SCPN-REACTOR-SYSTEMS"
+      },
+      "repository_visibility_reported": "public",
+      "source_reported_public_url": "https://github.com/anulum/scpn-icf-beam-core",
+      "source_record_date": "2026-10-13",
+      "state": "Private source-update candidate; content and outward review pending"
+    },
+    {
+      "project_id": "SCPN-ICF-IMPACT-CORE",
+      "record": {
+        "name": "SCPN-ICF-IMPACT-CORE",
+        "family": "fusion_device",
+        "kind": "component",
+        "function": "Device-level description of the impact icf family",
+        "owning_groups": [
+          "SCPN-REACTOR-SYSTEMS"
+        ],
+        "primary_group": "SCPN-REACTOR-SYSTEMS",
+        "status": "under development",
+        "status_source": {
+          "where": "public repository without a package release",
+          "date": "2026-10-12"
+        },
+        "version": {
+          "value": null,
+          "source": null
+        },
+        "maturity": {
+          "value": null,
+          "source": null
+        },
+        "declared_evidence_maturity": {
+          "value": "computational_prototype",
+          "source": "reactor-domain.json"
+        },
+        "device": {
+          "device_family": "impact_icf",
+          "confinement_family": "inertial",
+          "configurations": [
+            "projectile_or_impact_icf"
+          ],
+          "implemented_capabilities": 5
+        },
+        "packages": [],
+        "licence": "AGPL-3.0-or-later",
+        "commercial_licence_available": true,
+        "listed_by": "SCPN-REACTOR-SYSTEMS"
+      },
+      "repository_visibility_reported": "public",
+      "source_reported_public_url": "https://github.com/anulum/scpn-icf-impact-core",
+      "source_record_date": "2026-10-13",
+      "state": "Private source-update candidate; content and outward review pending"
+    },
+    {
+      "project_id": "SCPN-ICF-LASER-CORE",
+      "record": {
+        "name": "SCPN-ICF-LASER-CORE",
+        "family": "fusion_device",
+        "kind": "component",
+        "function": "Device-level description of the laser icf family",
+        "owning_groups": [
+          "SCPN-REACTOR-SYSTEMS"
+        ],
+        "primary_group": "SCPN-REACTOR-SYSTEMS",
+        "status": "under development",
+        "status_source": {
+          "where": "public repository without a package release",
+          "date": "2026-10-12"
+        },
+        "version": {
+          "value": null,
+          "source": null
+        },
+        "maturity": {
+          "value": null,
+          "source": null
+        },
+        "declared_evidence_maturity": {
+          "value": "computational_prototype",
+          "source": "reactor-domain.json"
+        },
+        "device": {
+          "device_family": "laser_icf",
+          "confinement_family": "inertial",
+          "configurations": [
+            "laser_icf_direct_drive",
+            "laser_icf_fast_or_shock_ignition",
+            "laser_icf_indirect_drive"
+          ],
+          "implemented_capabilities": 5
+        },
+        "packages": [],
+        "licence": "AGPL-3.0-or-later",
+        "commercial_licence_available": true,
+        "listed_by": "SCPN-REACTOR-SYSTEMS"
+      },
+      "repository_visibility_reported": "public",
+      "source_reported_public_url": "https://github.com/anulum/scpn-icf-laser-core",
+      "source_record_date": "2026-10-13",
+      "state": "Private source-update candidate; content and outward review pending"
+    },
+    {
+      "project_id": "SCPN-IEC-CORE",
+      "record": {
+        "name": "SCPN-IEC-CORE",
+        "family": "fusion_device",
+        "kind": "component",
+        "function": "Device-level description of the iec family",
+        "owning_groups": [
+          "SCPN-REACTOR-SYSTEMS"
+        ],
+        "primary_group": "SCPN-REACTOR-SYSTEMS",
+        "status": "under development",
+        "status_source": {
+          "where": "public repository without a package release",
+          "date": "2026-10-12"
+        },
+        "version": {
+          "value": null,
+          "source": null
+        },
+        "maturity": {
+          "value": null,
+          "source": null
+        },
+        "declared_evidence_maturity": {
+          "value": "computational_prototype",
+          "source": "reactor-domain.json"
+        },
+        "device": {
+          "device_family": "iec",
+          "confinement_family": "electrostatic",
+          "configurations": [
+            "gridded_iec",
+            "polywell"
+          ],
+          "implemented_capabilities": 3
+        },
+        "packages": [],
+        "licence": "AGPL-3.0-or-later",
+        "commercial_licence_available": true,
+        "listed_by": "SCPN-REACTOR-SYSTEMS"
+      },
+      "repository_visibility_reported": "public",
+      "source_reported_public_url": "https://github.com/anulum/scpn-iec-core",
+      "source_record_date": "2026-10-13",
+      "state": "Private source-update candidate; content and outward review pending"
+    },
+    {
+      "project_id": "SCPN-LATTICE-FUSION-CORE",
+      "record": {
+        "name": "SCPN-LATTICE-FUSION-CORE",
+        "family": "fusion_device",
+        "kind": "component",
+        "function": "Device-level description of the lattice confinement fusion family",
+        "owning_groups": [
+          "SCPN-REACTOR-SYSTEMS"
+        ],
+        "primary_group": "SCPN-REACTOR-SYSTEMS",
+        "status": "architecture stage",
+        "status_source": {
+          "where": "reactor-domain.json evidence_maturity",
+          "date": "2026-10-12"
+        },
+        "version": {
+          "value": null,
+          "source": null
+        },
+        "maturity": {
+          "value": null,
+          "source": null
+        },
+        "declared_evidence_maturity": {
+          "value": "architecture_only",
+          "source": "reactor-domain.json"
+        },
+        "device": {
+          "device_family": "lattice_confinement_fusion",
+          "confinement_family": "extension",
+          "configurations": [
+            "scpn.reactor_systems:lattice_confinement_fusion"
+          ],
+          "implemented_capabilities": 0
+        },
+        "packages": [],
+        "licence": "AGPL-3.0-or-later",
+        "commercial_licence_available": true,
+        "listed_by": "SCPN-REACTOR-SYSTEMS"
+      },
+      "repository_visibility_reported": "public",
+      "source_reported_public_url": "https://github.com/anulum/scpn-lattice-fusion-core",
+      "source_record_date": "2026-10-13",
+      "state": "Private source-update candidate; content and outward review pending"
+    },
+    {
+      "project_id": "SCPN-LEVITATED-DIPOLE-CORE",
+      "record": {
+        "name": "SCPN-LEVITATED-DIPOLE-CORE",
+        "family": "fusion_device",
+        "kind": "component",
+        "function": "Device-level description of the levitated dipole family",
+        "owning_groups": [
+          "SCPN-REACTOR-SYSTEMS"
+        ],
+        "primary_group": "SCPN-REACTOR-SYSTEMS",
+        "status": "under development",
+        "status_source": {
+          "where": "public repository without a package release",
+          "date": "2026-10-12"
+        },
+        "version": {
+          "value": null,
+          "source": null
+        },
+        "maturity": {
+          "value": null,
+          "source": null
+        },
+        "declared_evidence_maturity": {
+          "value": "computational_prototype",
+          "source": "reactor-domain.json"
+        },
+        "device": {
+          "device_family": "levitated_dipole",
+          "confinement_family": "magnetic_open",
+          "configurations": [
+            "levitated_dipole"
+          ],
+          "implemented_capabilities": 5
+        },
+        "packages": [],
+        "licence": "AGPL-3.0-or-later",
+        "commercial_licence_available": true,
+        "listed_by": "SCPN-REACTOR-SYSTEMS"
+      },
+      "repository_visibility_reported": "public",
+      "source_reported_public_url": "https://github.com/anulum/scpn-levitated-dipole-core",
+      "source_record_date": "2026-10-13",
+      "state": "Private source-update candidate; content and outward review pending"
+    },
+    {
+      "project_id": "SCPN-MAGNETIC-CUSP-CORE",
+      "record": {
+        "name": "SCPN-MAGNETIC-CUSP-CORE",
+        "family": "fusion_device",
+        "kind": "component",
+        "function": "Device-level description of the magnetic cusp family",
+        "owning_groups": [
+          "SCPN-REACTOR-SYSTEMS"
+        ],
+        "primary_group": "SCPN-REACTOR-SYSTEMS",
+        "status": "under development",
+        "status_source": {
+          "where": "public repository without a package release",
+          "date": "2026-10-12"
+        },
+        "version": {
+          "value": null,
+          "source": null
+        },
+        "maturity": {
+          "value": null,
+          "source": null
+        },
+        "declared_evidence_maturity": {
+          "value": "computational_prototype",
+          "source": "reactor-domain.json"
+        },
+        "device": {
+          "device_family": "magnetic_cusp",
+          "confinement_family": "magnetic_open",
+          "configurations": [
+            "cusp"
+          ],
+          "implemented_capabilities": 2
+        },
+        "packages": [],
+        "licence": "AGPL-3.0-or-later",
+        "commercial_licence_available": true,
+        "listed_by": "SCPN-REACTOR-SYSTEMS"
+      },
+      "repository_visibility_reported": "public",
+      "source_reported_public_url": "https://github.com/anulum/scpn-magnetic-cusp-core",
+      "source_record_date": "2026-10-13",
+      "state": "Private source-update candidate; content and outward review pending"
+    },
+    {
+      "project_id": "SCPN-MIF-CORE",
+      "record": {
+        "name": "SCPN-MIF-CORE",
+        "family": "solver_library",
+        "kind": "package",
+        "function": "Deterministic phase synchronisation and hardware synthesis for high-beta pulsed magneto-inertial fusion plasmas",
+        "owning_groups": [
+          "SCPN-REACTOR-SYSTEMS"
+        ],
+        "primary_group": "SCPN-REACTOR-SYSTEMS",
+        "status": "released",
+        "status_source": {
+          "where": "index entry scpn-mif-core 0.1.1 with release tags",
+          "date": "2026-10-12"
+        },
+        "version": {
+          "value": "0.1.1",
+          "source": "index entry scpn-mif-core"
+        },
+        "maturity": {
+          "value": "pre-alpha",
+          "source": "pyproject.toml classifier"
+        },
+        "declared_evidence_maturity": {
+          "value": null,
+          "source": null
+        },
+        "device": null,
+        "packages": [
+          {
+            "index": "PyPI scpn-mif-core",
+            "published": true
+          }
+        ],
+        "licence": "AGPL-3.0-or-later",
+        "commercial_licence_available": true,
+        "listed_by": "SCPN-REACTOR-SYSTEMS"
+      },
+      "repository_visibility_reported": "public",
+      "source_reported_public_url": "https://github.com/anulum/scpn-mif-core",
+      "source_record_date": "2026-10-13",
+      "state": "Private source-update candidate; content and outward review pending"
+    },
+    {
+      "project_id": "SCPN-MIF-LINER-CORE",
+      "record": {
+        "name": "SCPN-MIF-LINER-CORE",
+        "family": "fusion_device",
+        "kind": "component",
+        "function": "Device-level description of the mif material liner family",
+        "owning_groups": [
+          "SCPN-REACTOR-SYSTEMS"
+        ],
+        "primary_group": "SCPN-REACTOR-SYSTEMS",
+        "status": "under development",
+        "status_source": {
+          "where": "public repository without a package release",
+          "date": "2026-10-12"
+        },
+        "version": {
+          "value": null,
+          "source": null
+        },
+        "maturity": {
+          "value": null,
+          "source": null
+        },
+        "declared_evidence_maturity": {
+          "value": "computational_prototype",
+          "source": "reactor-domain.json"
+        },
+        "device": {
+          "device_family": "mif_material_liner",
+          "confinement_family": "magneto_inertial",
+          "configurations": [
+            "mechanical_or_liquid_liner_mif"
+          ],
+          "implemented_capabilities": 5
+        },
+        "packages": [],
+        "licence": "AGPL-3.0-or-later",
+        "commercial_licence_available": true,
+        "listed_by": "SCPN-REACTOR-SYSTEMS"
+      },
+      "repository_visibility_reported": "public",
+      "source_reported_public_url": "https://github.com/anulum/scpn-mif-liner-core",
+      "source_record_date": "2026-10-13",
+      "state": "Private source-update candidate; content and outward review pending"
+    },
+    {
+      "project_id": "SCPN-MIF-MAGLIF-CORE",
+      "record": {
+        "name": "SCPN-MIF-MAGLIF-CORE",
+        "family": "fusion_device",
+        "kind": "component",
+        "function": "Device-level description of the mif maglif family",
+        "owning_groups": [
+          "SCPN-REACTOR-SYSTEMS"
+        ],
+        "primary_group": "SCPN-REACTOR-SYSTEMS",
+        "status": "under development",
+        "status_source": {
+          "where": "public repository without a package release",
+          "date": "2026-10-12"
+        },
+        "version": {
+          "value": null,
+          "source": null
+        },
+        "maturity": {
+          "value": null,
+          "source": null
+        },
+        "declared_evidence_maturity": {
+          "value": "computational_prototype",
+          "source": "reactor-domain.json"
+        },
+        "device": {
+          "device_family": "mif_maglif",
+          "confinement_family": "magneto_inertial",
+          "configurations": [
+            "maglif"
+          ],
+          "implemented_capabilities": 5
+        },
+        "packages": [],
+        "licence": "AGPL-3.0-or-later",
+        "commercial_licence_available": true,
+        "listed_by": "SCPN-REACTOR-SYSTEMS"
+      },
+      "repository_visibility_reported": "public",
+      "source_reported_public_url": "https://github.com/anulum/scpn-mif-maglif-core",
+      "source_record_date": "2026-10-13",
+      "state": "Private source-update candidate; content and outward review pending"
+    },
+    {
+      "project_id": "SCPN-MIF-PLASMA-JET-CORE",
+      "record": {
+        "name": "SCPN-MIF-PLASMA-JET-CORE",
+        "family": "fusion_device",
+        "kind": "component",
+        "function": "Device-level description of the mif plasma jet family",
+        "owning_groups": [
+          "SCPN-REACTOR-SYSTEMS"
+        ],
+        "primary_group": "SCPN-REACTOR-SYSTEMS",
+        "status": "under development",
+        "status_source": {
+          "where": "public repository without a package release",
+          "date": "2026-10-12"
+        },
+        "version": {
+          "value": null,
+          "source": null
+        },
+        "maturity": {
+          "value": null,
+          "source": null
+        },
+        "declared_evidence_maturity": {
+          "value": "computational_prototype",
+          "source": "reactor-domain.json"
+        },
+        "device": {
+          "device_family": "mif_plasma_jet",
+          "confinement_family": "magneto_inertial",
+          "configurations": [
+            "plasma_jet_mif"
+          ],
+          "implemented_capabilities": 3
+        },
+        "packages": [],
+        "licence": "AGPL-3.0-or-later",
+        "commercial_licence_available": true,
+        "listed_by": "SCPN-REACTOR-SYSTEMS"
+      },
+      "repository_visibility_reported": "public",
+      "source_reported_public_url": "https://github.com/anulum/scpn-mif-plasma-jet-core",
+      "source_record_date": "2026-10-13",
+      "state": "Private source-update candidate; content and outward review pending"
+    },
+    {
+      "project_id": "SCPN-MIRROR-CORE",
+      "record": {
+        "name": "SCPN-MIRROR-CORE",
+        "family": "fusion_device",
+        "kind": "component",
+        "function": "Device-level description of the magnetic mirror family",
+        "owning_groups": [
+          "SCPN-REACTOR-SYSTEMS"
+        ],
+        "primary_group": "SCPN-REACTOR-SYSTEMS",
+        "status": "under development",
+        "status_source": {
+          "where": "public repository without a package release",
+          "date": "2026-10-12"
+        },
+        "version": {
+          "value": null,
+          "source": null
+        },
+        "maturity": {
+          "value": null,
+          "source": null
+        },
+        "declared_evidence_maturity": {
+          "value": "computational_prototype",
+          "source": "reactor-domain.json"
+        },
+        "device": {
+          "device_family": "magnetic_mirror",
+          "confinement_family": "magnetic_open",
+          "configurations": [
+            "gas_dynamic_mirror",
+            "simple_magnetic_mirror",
+            "tandem_mirror"
+          ],
+          "implemented_capabilities": 5
+        },
+        "packages": [],
+        "licence": "AGPL-3.0-or-later",
+        "commercial_licence_available": true,
+        "listed_by": "SCPN-REACTOR-SYSTEMS"
+      },
+      "repository_visibility_reported": "public",
+      "source_reported_public_url": "https://github.com/anulum/scpn-mirror-core",
+      "source_record_date": "2026-10-13",
+      "state": "Private source-update candidate; content and outward review pending"
+    },
+    {
+      "project_id": "SCPN-MUON-FUSION-CORE",
+      "record": {
+        "name": "SCPN-MUON-FUSION-CORE",
+        "family": "fusion_device",
+        "kind": "component",
+        "function": "Device-level description of the muon catalysed fusion family",
+        "owning_groups": [
+          "SCPN-REACTOR-SYSTEMS"
+        ],
+        "primary_group": "SCPN-REACTOR-SYSTEMS",
+        "status": "architecture stage",
+        "status_source": {
+          "where": "reactor-domain.json evidence_maturity",
+          "date": "2026-10-12"
+        },
+        "version": {
+          "value": null,
+          "source": null
+        },
+        "maturity": {
+          "value": null,
+          "source": null
+        },
+        "declared_evidence_maturity": {
+          "value": "architecture_only",
+          "source": "reactor-domain.json"
+        },
+        "device": {
+          "device_family": "muon_catalysed_fusion",
+          "confinement_family": "extension",
+          "configurations": [
+            "scpn.reactor_systems:muon_catalysed_fusion"
+          ],
+          "implemented_capabilities": 0
+        },
+        "packages": [],
+        "licence": "AGPL-3.0-or-later",
+        "commercial_licence_available": true,
+        "listed_by": "SCPN-REACTOR-SYSTEMS"
+      },
+      "repository_visibility_reported": "public",
+      "source_reported_public_url": "https://github.com/anulum/scpn-muon-fusion-core",
+      "source_record_date": "2026-10-13",
+      "state": "Private source-update candidate; content and outward review pending"
+    },
+    {
+      "project_id": "SCPN-REACTOR-KERNELS",
+      "record": {
+        "name": "SCPN-REACTOR-KERNELS",
+        "family": "shared_kernel_library",
+        "kind": "package",
+        "function": "Shared physics and geometry kernels of the SCPN Reactor Systems Research Group",
+        "owning_groups": [
+          "SCPN-REACTOR-SYSTEMS"
+        ],
+        "primary_group": "SCPN-REACTOR-SYSTEMS",
+        "status": "under development",
+        "status_source": {
+          "where": "public repository without a package release",
+          "date": "2026-10-12"
+        },
+        "version": {
+          "value": null,
+          "source": null
+        },
+        "maturity": {
+          "value": null,
+          "source": null
+        },
+        "declared_evidence_maturity": {
+          "value": "computational_prototype",
+          "source": "kernels-domain.json"
+        },
+        "device": null,
+        "packages": [],
+        "licence": "AGPL-3.0-or-later",
+        "commercial_licence_available": true,
+        "listed_by": "SCPN-REACTOR-SYSTEMS"
+      },
+      "repository_visibility_reported": "public",
+      "source_reported_public_url": "https://github.com/anulum/scpn-reactor-kernels",
+      "source_record_date": "2026-10-13",
+      "state": "Private source-update candidate; content and outward review pending"
+    },
+    {
+      "project_id": "SCPN-RFP-CORE",
+      "record": {
+        "name": "SCPN-RFP-CORE",
+        "family": "fusion_device",
+        "kind": "component",
+        "function": "Device-level description of the reversed field pinch family",
+        "owning_groups": [
+          "SCPN-REACTOR-SYSTEMS"
+        ],
+        "primary_group": "SCPN-REACTOR-SYSTEMS",
+        "status": "under development",
+        "status_source": {
+          "where": "public repository without a package release",
+          "date": "2026-10-12"
+        },
+        "version": {
+          "value": null,
+          "source": null
+        },
+        "maturity": {
+          "value": null,
+          "source": null
+        },
+        "declared_evidence_maturity": {
+          "value": "computational_prototype",
+          "source": "reactor-domain.json"
+        },
+        "device": {
+          "device_family": "reversed_field_pinch",
+          "confinement_family": "magnetic_closed",
+          "configurations": [
+            "reversed_field_pinch"
+          ],
+          "implemented_capabilities": 5
+        },
+        "packages": [],
+        "licence": "AGPL-3.0-or-later",
+        "commercial_licence_available": true,
+        "listed_by": "SCPN-REACTOR-SYSTEMS"
+      },
+      "repository_visibility_reported": "public",
+      "source_reported_public_url": "https://github.com/anulum/scpn-rfp-core",
+      "source_record_date": "2026-10-13",
+      "state": "Private source-update candidate; content and outward review pending"
+    },
+    {
+      "project_id": "SCPN-SPHEROMAK-CORE",
+      "record": {
+        "name": "SCPN-SPHEROMAK-CORE",
+        "family": "fusion_device",
+        "kind": "component",
+        "function": "Device-level description of the spheromak family",
+        "owning_groups": [
+          "SCPN-REACTOR-SYSTEMS"
+        ],
+        "primary_group": "SCPN-REACTOR-SYSTEMS",
+        "status": "under development",
+        "status_source": {
+          "where": "public repository without a package release",
+          "date": "2026-10-12"
+        },
+        "version": {
+          "value": null,
+          "source": null
+        },
+        "maturity": {
+          "value": null,
+          "source": null
+        },
+        "declared_evidence_maturity": {
+          "value": "computational_prototype",
+          "source": "reactor-domain.json"
+        },
+        "device": {
+          "device_family": "spheromak",
+          "confinement_family": "magnetic_closed",
+          "configurations": [
+            "spheromak"
+          ],
+          "implemented_capabilities": 5
+        },
+        "packages": [],
+        "licence": "AGPL-3.0-or-later",
+        "commercial_licence_available": true,
+        "listed_by": "SCPN-REACTOR-SYSTEMS"
+      },
+      "repository_visibility_reported": "public",
+      "source_reported_public_url": "https://github.com/anulum/scpn-spheromak-core",
+      "source_record_date": "2026-10-13",
+      "state": "Private source-update candidate; content and outward review pending"
+    },
+    {
+      "project_id": "SCPN-STELLARATOR-CORE",
+      "record": {
+        "name": "SCPN-STELLARATOR-CORE",
+        "family": "fusion_device",
+        "kind": "component",
+        "function": "Device-level description of the stellarator family",
+        "owning_groups": [
+          "SCPN-REACTOR-SYSTEMS"
+        ],
+        "primary_group": "SCPN-REACTOR-SYSTEMS",
+        "status": "under development",
+        "status_source": {
+          "where": "public repository without a package release",
+          "date": "2026-10-12"
+        },
+        "version": {
+          "value": null,
+          "source": null
+        },
+        "maturity": {
+          "value": null,
+          "source": null
+        },
+        "declared_evidence_maturity": {
+          "value": "computational_prototype",
+          "source": "reactor-domain.json"
+        },
+        "device": {
+          "device_family": "stellarator",
+          "confinement_family": "magnetic_closed",
+          "configurations": [
+            "heliotron",
+            "stellarator",
+            "torsatron"
+          ],
+          "implemented_capabilities": 2
+        },
+        "packages": [],
+        "licence": "AGPL-3.0-or-later",
+        "commercial_licence_available": true,
+        "listed_by": "SCPN-REACTOR-SYSTEMS"
+      },
+      "repository_visibility_reported": "public",
+      "source_reported_public_url": "https://github.com/anulum/scpn-stellarator-core",
+      "source_record_date": "2026-10-13",
+      "state": "Private source-update candidate; content and outward review pending"
+    },
+    {
+      "project_id": "SCPN-THETA-PINCH-CORE",
+      "record": {
+        "name": "SCPN-THETA-PINCH-CORE",
+        "family": "fusion_device",
+        "kind": "component",
+        "function": "Device-level description of the theta pinch family",
+        "owning_groups": [
+          "SCPN-REACTOR-SYSTEMS"
+        ],
+        "primary_group": "SCPN-REACTOR-SYSTEMS",
+        "status": "under development",
+        "status_source": {
+          "where": "public repository without a package release",
+          "date": "2026-10-12"
+        },
+        "version": {
+          "value": null,
+          "source": null
+        },
+        "maturity": {
+          "value": null,
+          "source": null
+        },
+        "declared_evidence_maturity": {
+          "value": "computational_prototype",
+          "source": "reactor-domain.json"
+        },
+        "device": {
+          "device_family": "theta_pinch",
+          "confinement_family": "self_magnetic",
+          "configurations": [
+            "theta_pinch"
+          ],
+          "implemented_capabilities": 5
+        },
+        "packages": [],
+        "licence": "AGPL-3.0-or-later",
+        "commercial_licence_available": true,
+        "listed_by": "SCPN-REACTOR-SYSTEMS"
+      },
+      "repository_visibility_reported": "public",
+      "source_reported_public_url": "https://github.com/anulum/scpn-theta-pinch-core",
+      "source_record_date": "2026-10-13",
+      "state": "Private source-update candidate; content and outward review pending"
+    },
+    {
+      "project_id": "SCPN-TOKAMAK-CORE",
+      "record": {
+        "name": "SCPN-TOKAMAK-CORE",
+        "family": "fusion_device",
+        "kind": "component",
+        "function": "Device-level description of the tokamak family",
+        "owning_groups": [
+          "SCPN-REACTOR-SYSTEMS"
+        ],
+        "primary_group": "SCPN-REACTOR-SYSTEMS",
+        "status": "under development",
+        "status_source": {
+          "where": "public repository without a package release",
+          "date": "2026-10-12"
+        },
+        "version": {
+          "value": null,
+          "source": null
+        },
+        "maturity": {
+          "value": null,
+          "source": null
+        },
+        "declared_evidence_maturity": {
+          "value": "computational_prototype",
+          "source": "reactor-domain.json"
+        },
+        "device": {
+          "device_family": "tokamak",
+          "confinement_family": "magnetic_closed",
+          "configurations": [
+            "conventional_tokamak",
+            "spherical_tokamak"
+          ],
+          "implemented_capabilities": 5
+        },
+        "packages": [],
+        "licence": "AGPL-3.0-or-later",
+        "commercial_licence_available": true,
+        "listed_by": "SCPN-REACTOR-SYSTEMS"
+      },
+      "repository_visibility_reported": "public",
+      "source_reported_public_url": "https://github.com/anulum/scpn-tokamak-core",
+      "source_record_date": "2026-10-13",
+      "state": "Private source-update candidate; content and outward review pending"
+    },
+    {
+      "project_id": "SCPN-Z-PINCH-CORE",
+      "record": {
+        "name": "SCPN-Z-PINCH-CORE",
+        "family": "fusion_device",
+        "kind": "component",
+        "function": "Device-level description of the z pinch family",
+        "owning_groups": [
+          "SCPN-REACTOR-SYSTEMS"
+        ],
+        "primary_group": "SCPN-REACTOR-SYSTEMS",
+        "status": "under development",
+        "status_source": {
+          "where": "public repository without a package release",
+          "date": "2026-10-12"
+        },
+        "version": {
+          "value": null,
+          "source": null
+        },
+        "maturity": {
+          "value": null,
+          "source": null
+        },
+        "declared_evidence_maturity": {
+          "value": "computational_prototype",
+          "source": "reactor-domain.json"
+        },
+        "device": {
+          "device_family": "z_pinch",
+          "confinement_family": "self_magnetic",
+          "configurations": [
+            "sheared_flow_z_pinch",
+            "z_pinch"
+          ],
+          "implemented_capabilities": 5
+        },
+        "packages": [],
+        "licence": "AGPL-3.0-or-later",
+        "commercial_licence_available": true,
+        "listed_by": "SCPN-REACTOR-SYSTEMS"
+      },
+      "repository_visibility_reported": "public",
+      "source_reported_public_url": "https://github.com/anulum/scpn-z-pinch-core",
+      "source_record_date": "2026-10-13",
+      "state": "Private source-update candidate; content and outward review pending"
+    },
+    {
+      "project_id": "SCPN-PHASE-ORCHESTRATOR",
+      "record": {
+        "name": "SCPN-PHASE-ORCHESTRATOR",
+        "kind": "package",
+        "function": "Synchronisation analysis and evaluation of early-warning detectors on coupled phase-oscillator dynamics, with a Rust kernel.",
+        "owning_groups": [
+          "SCPN-SYSTEMS-INTEGRATION-AND-CONTROL"
+        ],
+        "primary_group": "SCPN-SYSTEMS-INTEGRATION-AND-CONTROL",
+        "status": "released",
+        "status_source": {
+          "where": "Python index entry scpn-phase-orchestrator 1.4.3; git tag v1.4.3",
+          "date": "2026-10-13"
+        },
+        "version": {
+          "value": "1.4.3",
+          "source": "Python index JSON, read by program 2026-10-13; equal to pyproject.toml at head efeb0b9b"
+        },
+        "maturity": {
+          "value": "stable",
+          "source": "packaging classifier 'Development Status :: 5 - Production/Stable' (index and pyproject.toml)"
+        },
+        "packages": [
+          {
+            "index": "Python index: scpn-phase-orchestrator",
+            "published": true
+          },
+          {
+            "index": "Python index: spo-kernel (0.5.10)",
+            "published": true
+          }
+        ],
+        "licence": "AGPL-3.0-or-later",
+        "commercial_licence_available": true,
+        "listed_by": "SCPN-SYSTEMS-INTEGRATION-AND-CONTROL"
+      },
+      "repository_visibility_reported": "public",
+      "source_reported_public_url": "https://github.com/anulum/scpn-phase-orchestrator",
+      "source_record_date": "2026-10-13",
+      "state": "Private source-update candidate; content and outward review pending"
+    },
+    {
+      "project_id": "SCPN-CONTROL",
+      "record": {
+        "name": "SCPN-CONTROL",
+        "kind": "package",
+        "function": "Compiler from stochastic Petri nets to controllers with runtime contracts, and plasma-control research paths.",
+        "owning_groups": [
+          "SCPN-SYSTEMS-INTEGRATION-AND-CONTROL"
+        ],
+        "primary_group": "SCPN-SYSTEMS-INTEGRATION-AND-CONTROL",
+        "status": "released",
+        "status_source": {
+          "where": "Python index entry scpn-control 0.23.0; git tag v0.23.0",
+          "date": "2026-10-13"
+        },
+        "version": {
+          "value": "0.23.0",
+          "source": "Python index JSON, read by program 2026-10-13; equal to pyproject.toml at head 42d48506"
+        },
+        "maturity": {
+          "value": "alpha",
+          "source": "packaging classifier 'Development Status :: 3 - Alpha' (index and pyproject.toml)"
+        },
+        "packages": [
+          {
+            "index": "Python index: scpn-control",
+            "published": true
+          }
+        ],
+        "licence": "AGPL-3.0-or-later",
+        "commercial_licence_available": true,
+        "listed_by": "SCPN-SYSTEMS-INTEGRATION-AND-CONTROL"
+      },
+      "repository_visibility_reported": "public",
+      "source_reported_public_url": "https://github.com/anulum/scpn-control",
+      "source_record_date": "2026-10-13",
+      "state": "Private source-update candidate; content and outward review pending"
+    },
+    {
+      "project_id": "SYNAPSE-CHANNEL",
+      "record": {
+        "name": "SYNAPSE-CHANNEL",
+        "kind": "package",
+        "function": "Local-first coordination bus for AI agents: presence, file-scope work claims, messages, task status, receipts and an audit journal on one hub.",
+        "owning_groups": [
+          "AGENTIC-COORDINATION-ASSURANCE-AND-CONTINUITY-SYSTEMS"
+        ],
+        "primary_group": "AGENTIC-COORDINATION-ASSURANCE-AND-CONTINUITY-SYSTEMS",
+        "status": "released",
+        "status_source": {
+          "where": "group map, SYNAPSE-CHANNEL docs/ecosystem.md; status recorded 2026-10-11",
+          "date": "2026-10-11"
+        },
+        "version": {
+          "value": "0.99.38",
+          "source": "SYNAPSE-CHANNEL pyproject.toml, read when this file was built"
+        },
+        "maturity": {
+          "value": "beta",
+          "source": "packaging classifier"
+        },
+        "packages": [
+          {
+            "index": "PyPI synapse-channel",
+            "published": true
+          },
+          {
+            "index": "npm @anulum/synapse-channel (JavaScript client, its own version)",
+            "published": true
+          }
+        ],
+        "licence": "AGPL-3.0-or-later",
+        "commercial_licence_available": true,
+        "listed_by": "AGENTIC-COORDINATION-ASSURANCE-AND-CONTINUITY-SYSTEMS"
+      },
+      "repository_visibility_reported": "public",
+      "source_reported_public_url": "https://github.com/anulum/synapse-channel",
+      "source_record_date": "2026-10-13",
+      "state": "Private source-update candidate; content and outward review pending"
+    },
+    {
+      "project_id": "SYNAPSE-POLICY-CHECK-ACTION",
+      "record": {
+        "name": "SYNAPSE-POLICY-CHECK-ACTION",
+        "kind": "tool",
+        "function": "GitHub Action that checks a SYNAPSE CHANNEL release receipt against a policy file in CI.",
+        "owning_groups": [
+          "AGENTIC-COORDINATION-ASSURANCE-AND-CONTINUITY-SYSTEMS"
+        ],
+        "primary_group": "AGENTIC-COORDINATION-ASSURANCE-AND-CONTINUITY-SYSTEMS",
+        "status": "under development",
+        "status_source": {
+          "where": "group map, SYNAPSE-CHANNEL docs/ecosystem.md; status recorded 2026-10-11",
+          "date": "2026-10-11"
+        },
+        "version": {
+          "value": null,
+          "source": null
+        },
+        "maturity": {
+          "value": null,
+          "source": null
+        },
+        "packages": [],
+        "licence": "AGPL-3.0-or-later",
+        "commercial_licence_available": true,
+        "listed_by": "AGENTIC-COORDINATION-ASSURANCE-AND-CONTINUITY-SYSTEMS"
+      },
+      "repository_visibility_reported": "public",
+      "source_reported_public_url": "https://github.com/anulum/synapse-policy-check-action",
+      "source_record_date": "2026-10-13",
+      "state": "Private source-update candidate; content and outward review pending"
+    },
+    {
+      "project_id": "DIRECTOR-AI",
+      "record": {
+        "name": "DIRECTOR-AI",
+        "kind": "package",
+        "function": "Response-level guardrail for LLM output: NLI and retrieval grounding, sealed evidence packets and an optional streaming contradiction halt.",
+        "owning_groups": [
+          "AGENTIC-COORDINATION-ASSURANCE-AND-CONTINUITY-SYSTEMS"
+        ],
+        "primary_group": "AGENTIC-COORDINATION-ASSURANCE-AND-CONTINUITY-SYSTEMS",
+        "status": "released",
+        "status_source": {
+          "where": "group map, SYNAPSE-CHANNEL docs/ecosystem.md; status recorded 2026-10-11",
+          "date": "2026-10-11"
+        },
+        "version": {
+          "value": "3.21.0",
+          "source": "DIRECTOR-AI pyproject.toml, read when this file was built"
+        },
+        "maturity": {
+          "value": "beta",
+          "source": "packaging classifier"
+        },
+        "packages": [
+          {
+            "index": "PyPI director-ai",
+            "published": true
+          },
+          {
+            "index": "PyPI director-ai-lite",
+            "published": true
+          },
+          {
+            "index": "PyPI backfire-kernel",
+            "published": true
+          }
+        ],
+        "licence": "Apache-2.0 AND BUSL-1.1",
+        "commercial_licence_available": true,
+        "listed_by": "AGENTIC-COORDINATION-ASSURANCE-AND-CONTINUITY-SYSTEMS"
+      },
+      "repository_visibility_reported": "public",
+      "source_reported_public_url": "https://github.com/anulum/director-ai",
+      "source_record_date": "2026-10-13",
+      "state": "Private source-update candidate; content and outward review pending"
+    },
+    {
+      "project_id": "RIGOR-FOUNDRY",
+      "record": {
+        "name": "RIGOR-FOUNDRY",
+        "kind": "package",
+        "function": "Evidence-bound repository auditing: inventories Git-tracked content, emits reproducible audit candidates, binds review decisions to exact evidence and prepares remediation inputs.",
+        "owning_groups": [
+          "AGENTIC-COORDINATION-ASSURANCE-AND-CONTINUITY-SYSTEMS"
+        ],
+        "primary_group": "AGENTIC-COORDINATION-ASSURANCE-AND-CONTINUITY-SYSTEMS",
+        "status": "released",
+        "status_source": {
+          "where": "group map, SYNAPSE-CHANNEL docs/ecosystem.md; status recorded 2026-10-11",
+          "date": "2026-10-11"
+        },
+        "version": {
+          "value": "1.0.0",
+          "source": "RIGOR-FOUNDRY pyproject.toml, read when this file was built"
+        },
+        "maturity": {
+          "value": "pre-alpha",
+          "source": "packaging classifier"
+        },
+        "packages": [
+          {
+            "index": "PyPI rigor-foundry",
+            "published": true
+          }
+        ],
+        "licence": "Apache-2.0",
+        "commercial_licence_available": null,
+        "listed_by": "AGENTIC-COORDINATION-ASSURANCE-AND-CONTINUITY-SYSTEMS"
+      },
+      "repository_visibility_reported": "public",
+      "source_reported_public_url": "https://github.com/anulum/rigor-foundry",
+      "source_record_date": "2026-10-13",
+      "state": "Private source-update candidate; content and outward review pending"
+    },
+    {
+      "project_id": "REMANENTIA",
+      "record": {
+        "name": "REMANENTIA",
+        "kind": "package",
+        "function": "Local-first, auditable memory for AI agents and knowledge-intensive software: project-file indexing, hybrid retrieval, consolidation and an entity graph, through a CLI, an MCP server and an HTTP API.",
+        "owning_groups": [
+          "AGENTIC-COORDINATION-ASSURANCE-AND-CONTINUITY-SYSTEMS"
+        ],
+        "primary_group": "AGENTIC-COORDINATION-ASSURANCE-AND-CONTINUITY-SYSTEMS",
+        "status": "released",
+        "status_source": {
+          "where": "group map, SYNAPSE-CHANNEL docs/ecosystem.md; status recorded 2026-10-11",
+          "date": "2026-10-11"
+        },
+        "version": {
+          "value": "0.5.0",
+          "source": "REMANENTIA pyproject.toml, read when this file was built"
+        },
+        "maturity": {
+          "value": "alpha",
+          "source": "packaging classifier"
+        },
+        "packages": [
+          {
+            "index": "PyPI remanentia",
+            "published": true
+          }
+        ],
+        "licence": "AGPL-3.0-or-later",
+        "commercial_licence_available": true,
+        "listed_by": "AGENTIC-COORDINATION-ASSURANCE-AND-CONTINUITY-SYSTEMS"
+      },
+      "repository_visibility_reported": "public",
+      "source_reported_public_url": "https://github.com/anulum/remanentia",
+      "source_record_date": "2026-10-13",
+      "state": "Private source-update candidate; content and outward review pending"
+    },
+    {
+      "project_id": "HushLine",
+      "record": {
+        "name": "HushLine",
+        "kind": "tool",
+        "function": "Local command-output filter: runs a command, then limits, shapes and redacts its output before it reaches a caller. Four independent cores: Go, Rust, Python and Node.",
+        "owning_groups": [
+          "AGENTIC-COORDINATION-ASSURANCE-AND-CONTINUITY-SYSTEMS"
+        ],
+        "primary_group": "AGENTIC-COORDINATION-ASSURANCE-AND-CONTINUITY-SYSTEMS",
+        "status": "released",
+        "status_source": {
+          "where": "group map, SYNAPSE-CHANNEL docs/ecosystem.md; status recorded 2026-10-11",
+          "date": "2026-10-11"
+        },
+        "version": {
+          "value": "0.1.5",
+          "source": "HushLine/cores/core-python pyproject.toml, read when this file was built"
+        },
+        "maturity": {
+          "value": null,
+          "source": null
+        },
+        "packages": [
+          {
+            "index": "PyPI hushline",
+            "published": true
+          },
+          {
+            "index": "crates.io hushline",
+            "published": true
+          },
+          {
+            "index": "npm hushline",
+            "published": true
+          }
+        ],
+        "licence": "AGPL-3.0-or-later",
+        "commercial_licence_available": true,
+        "listed_by": "AGENTIC-COORDINATION-ASSURANCE-AND-CONTINUITY-SYSTEMS"
+      },
+      "repository_visibility_reported": "public",
+      "source_reported_public_url": "https://github.com/anulum/HushLine",
+      "source_record_date": "2026-10-13",
+      "state": "Private source-update candidate; content and outward review pending"
+    },
+    {
+      "project_id": "SC-NEUROCORE",
+      "record": {
+        "name": "SC-NEUROCORE",
+        "kind": "workbench",
+        "function": "Public development workbench of the group: stochastic-computing and spiking-network models, the equation-to-RTL compilers, training, Studio and the evidence tooling that the specialised repositories are to be extracted from.",
+        "owning_groups": [
+          "SC-NEUROMORPHIC-COMPUTING-SYSTEMS"
+        ],
+        "primary_group": "SC-NEUROMORPHIC-COMPUTING-SYSTEMS",
+        "status": "released",
+        "status_source": {
+          "where": "PyPI entry sc-neurocore 3.16.0, read 2026-10-13",
+          "date": "2026-10-13"
+        },
+        "version": {
+          "value": "3.16.0",
+          "source": "pyproject.toml line 15; PyPI"
+        },
+        "maturity": {
+          "value": "beta",
+          "source": "pyproject.toml classifier 'Development Status :: 4 - Beta'"
+        },
+        "packages": [
+          {
+            "index": "PyPI sc-neurocore",
+            "published": true
+          },
+          {
+            "index": "PyPI sc-neurocore-engine",
+            "published": true
+          }
+        ],
+        "licence": "AGPL-3.0-or-later",
+        "commercial_licence_available": true,
+        "listed_by": "SC-NEUROMORPHIC-COMPUTING-SYSTEMS"
+      },
+      "repository_visibility_reported": "public",
+      "source_reported_public_url": "https://github.com/anulum/sc-neurocore",
+      "source_record_date": "2026-10-13",
+      "state": "Private source-update candidate; content and outward review pending"
+    },
+    {
+      "project_id": "LOOP-TIMING-WITNESS",
+      "record": {
+        "name": "LOOP-TIMING-WITNESS",
+        "kind": "tool",
+        "function": "Timing instrument for loop and accelerator latency, jitter, deadlines, fault response and energy measurements.",
+        "owning_groups": [
+          "SC-NEUROMORPHIC-COMPUTING-SYSTEMS"
+        ],
+        "primary_group": "SC-NEUROMORPHIC-COMPUTING-SYSTEMS",
+        "status": "architecture stage",
+        "status_source": {
+          "where": "SC-NEUROCORE docs/ecosystem.md (public group map), line 49",
+          "date": "2026-10-13"
+        },
+        "version": {
+          "value": "0.1.0",
+          "source": "pyproject.toml line 18; PyPI entry loop-timing-witness 0.1.0"
+        },
+        "maturity": {
+          "value": "alpha",
+          "source": "pyproject.toml classifier 'Development Status :: 3 - Alpha'"
+        },
+        "packages": [
+          {
+            "index": "PyPI loop-timing-witness",
+            "published": true
+          }
+        ],
+        "licence": "AGPL-3.0-or-later",
+        "commercial_licence_available": true,
+        "listed_by": "SC-NEUROMORPHIC-COMPUTING-SYSTEMS"
+      },
+      "repository_visibility_reported": "public",
+      "source_reported_public_url": "https://github.com/anulum/loop-timing-witness",
+      "source_record_date": "2026-10-13",
+      "state": "Private source-update candidate; content and outward review pending"
+    },
+    {
+      "project_id": "RANDOMNESS-WITNESS",
+      "record": {
+        "name": "RANDOMNESS-WITNESS",
+        "kind": "shared",
+        "function": "Random and low-discrepancy source qualification for a declared use.",
+        "owning_groups": [
+          "SC-NEUROMORPHIC-COMPUTING-SYSTEMS",
+          "SCPN-QUANTUM-COMPUTING-SYSTEMS"
+        ],
+        "primary_group": "SC-NEUROMORPHIC-COMPUTING-SYSTEMS",
+        "status": "planned",
+        "status_source": {
+          "where": "SC-NEUROCORE docs/ecosystem.md (public group map), line 141; local directory is empty",
+          "date": "2026-10-13"
+        },
+        "version": {
+          "value": null,
+          "source": "no packaging exists"
+        },
+        "maturity": {
+          "value": null,
+          "source": "no packaging exists"
+        },
+        "packages": [],
+        "licence": "undecided",
+        "commercial_licence_available": null,
+        "listed_by": "SC-NEUROMORPHIC-COMPUTING-SYSTEMS"
+      },
+      "repository_visibility_reported": "not published",
+      "source_reported_public_url": null,
+      "source_record_date": "2026-10-13",
+      "state": "Private source-update candidate; content and outward review pending"
+    },
+    {
+      "project_id": "EXPERIMENT-LEDGER",
+      "record": {
+        "name": "EXPERIMENT-LEDGER",
+        "kind": "shared",
+        "function": "Queryable experiment configurations and evidence lineage.",
+        "owning_groups": [
+          "SC-NEUROMORPHIC-COMPUTING-SYSTEMS",
+          "SCPN-QUANTUM-COMPUTING-SYSTEMS"
+        ],
+        "primary_group": null,
+        "status": "planned",
+        "status_source": {
+          "where": "SC-NEUROCORE docs/ecosystem.md (public group map), line 122; local directory is empty",
+          "date": "2026-10-13"
+        },
+        "version": {
+          "value": null,
+          "source": "no packaging exists"
+        },
+        "maturity": {
+          "value": null,
+          "source": "no packaging exists"
+        },
+        "packages": [],
+        "licence": "undecided",
+        "commercial_licence_available": null,
+        "listed_by": "SC-NEUROMORPHIC-COMPUTING-SYSTEMS"
+      },
+      "repository_visibility_reported": "not published",
+      "source_reported_public_url": null,
+      "source_record_date": "2026-10-13",
+      "state": "Private source-update candidate; content and outward review pending"
+    },
+    {
+      "project_id": "SCPN-QUANTUM-CONTROL",
+      "record": {
+        "name": "SCPN-QUANTUM-CONTROL",
+        "kind": "workbench",
+        "owning_groups": [
+          "SCPN-QUANTUM-COMPUTING-SYSTEMS"
+        ],
+        "primary_group": "SCPN-QUANTUM-COMPUTING-SYSTEMS",
+        "status": "released",
+        "version": "1.2.0",
+        "maturity": "beta",
+        "licence": "AGPL-3.0-or-later",
+        "listed_by": "master map v0.7 (group-level row; the group has not delivered a data file)"
+      },
+      "repository_visibility_reported": null,
+      "source_reported_public_url": null,
+      "source_record_date": "2026-10-13",
+      "state": "Private source-update candidate; content and outward review pending"
+    },
+    {
+      "project_id": "oscillatools",
+      "record": {
+        "name": "oscillatools",
+        "kind": "package",
+        "owning_groups": [
+          "SCPN-QUANTUM-COMPUTING-SYSTEMS"
+        ],
+        "primary_group": "SCPN-QUANTUM-COMPUTING-SYSTEMS",
+        "status": "released",
+        "version": "0.1.0",
+        "maturity": "beta",
+        "licence": "AGPL-3.0-or-later",
+        "listed_by": "master map v0.7 (group-level row; the group has not delivered a data file)"
+      },
+      "repository_visibility_reported": null,
+      "source_reported_public_url": null,
+      "source_record_date": "2026-10-13",
+      "state": "Private source-update candidate; content and outward review pending"
+    },
+    {
+      "project_id": "scpn-quantum-engine",
+      "record": {
+        "name": "scpn-quantum-engine",
+        "kind": "package",
+        "owning_groups": [
+          "SCPN-QUANTUM-COMPUTING-SYSTEMS"
+        ],
+        "primary_group": "SCPN-QUANTUM-COMPUTING-SYSTEMS",
+        "status": "released",
+        "version": "0.2.0",
+        "licence": "AGPL-3.0-or-later",
+        "listed_by": "master map v0.7 (group-level row; the group has not delivered a data file)"
+      },
+      "repository_visibility_reported": null,
+      "source_reported_public_url": null,
+      "source_record_date": "2026-10-13",
+      "state": "Private source-update candidate; content and outward review pending"
+    }
+  ],
+  "held_contexts": [
+    {
+      "name": "SC-NC-* specialised repositories and supporting tools",
+      "state": "Family context"
+    },
+    {
+      "name": "SCPN-QC-* component destinations and further tools",
+      "state": "Family context"
+    }
+  ],
+  "graph_change": false,
+  "baseline_change": false,
+  "note": "Work status stays In progress. Dated source metadata and scientific/release evidence remain separate.",
+  "public_projection_updated_at_utc": "2026-10-20T21:19:24.360861+00:00"
+}
