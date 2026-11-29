@@ -141,8 +141,8 @@ sie sind Betriebssignale, keine Bewertung wissenschaftlicher Qualität.
 | 1998 | Beginn der selbständigen Ingenieurarbeit |
 | 1999–2010 | FORTIS STUDIO, der erste Rechtsträger (selbständig) |
 | 2010 | ANULUM; seither arbeitet und veröffentlicht der Gründer als „anulum fortis“ |
-| 2019 | ANULUM CH&LI (Schweiz und Liechtenstein) |
 | 2018 | Öffentliches GitHub-Konto eingerichtet |
+| 2019 | ANULUM CH&LI (Schweiz und Liechtenstein) |
 | 2025 | Öffentliche SCPN-Vorschauen, Framework-Indizes und technische Berichte auf Zenodo hinterlegt |
 | 2026 | Ausbau des öffentlichen Software- und Forschungsportfolios in KI-Sicherung, Agenteninfrastruktur, neuromorphem Rechnen, Plasmaregelung und Quantensimulation |
 

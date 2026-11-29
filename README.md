@@ -146,8 +146,8 @@ scores.
 | 1998 | Independent engineering work begins |
 | 1999–2010 | FORTIS STUDIO, the first legal entity (self-employed) |
 | 2010 | ANULUM; since then the founder works and publishes as "anulum fortis" |
-| 2019 | ANULUM CH&LI (Switzerland and Liechtenstein) |
 | 2018 | Public GitHub account established |
+| 2019 | ANULUM CH&LI (Switzerland and Liechtenstein) |
 | 2025 | Public SCPN previews, framework indexes, and technical reports deposited on Zenodo |
 | 2026 | Public software and research portfolio expands across AI assurance, agent infrastructure, neuromorphic computing, plasma control, and quantum simulation |
 

@@ -131,8 +131,8 @@ Shell、Docker 和 Linux。
 | 1998 | 开始独立工程工作 |
 | 1999–2010 | 第一个法律实体 FORTIS STUDIO（个体经营） |
 | 2010 | ANULUM；此后创始人以“anulum fortis”之名工作和发表 |
-| 2019 | ANULUM CH&LI（瑞士和列支敦士登） |
 | 2018 | 建立公开 GitHub 账户 |
+| 2019 | ANULUM CH&LI（瑞士和列支敦士登） |
 | 2025 | 在 Zenodo 发布 SCPN 预览材料与技术报告 |
 | 2026 | 公开软件与研究组合扩展至 AI 保障、神经形态、等离子体和量子系统 |
 

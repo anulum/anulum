@@ -141,8 +141,8 @@ vedeckej kvality.
 | 1998 | Začiatok samostatnej inžinierskej práce |
 | 1999–2010 | FORTIS STUDIO, prvý právny subjekt (samostatne zárobkovo činná osoba) |
 | 2010 | ANULUM; odvtedy zakladateľ pracuje a publikuje pod menom „anulum fortis“ |
-| 2019 | ANULUM CH&LI (Švajčiarsko a Lichtenštajnsko) |
 | 2018 | Založenie verejného GitHub účtu |
+| 2019 | ANULUM CH&LI (Švajčiarsko a Lichtenštajnsko) |
 | 2025 | Verejné SCPN preview dokumenty, indexy rámca a technické správy uložené na Zenodo |
 | 2026 | Rozšírenie verejného softvérového a výskumného portfólia v spoľahlivosti AI, agentovej infraštruktúre, neuromorfných výpočtoch, riadení plazmy a kvantovej simulácii |
 
