@@ -101,7 +101,7 @@ HTML/CSS、Shell、Docker、Linux。
 <a id="current-focus"></a>
 ## 現在の重点
 
-<sub>ポートフォリオ状態は <!-- verified-at -->2026-11-29<!-- /verified-at --> に検証済みです。</sub>
+<sub>ポートフォリオ状態は <!-- verified-at -->2026-11-30<!-- /verified-at --> に検証済みです。</sub>
 
 - 26 の公開 Reactor リポジトリにおける共有カーネルと管理された装置情報。
 - 所有権境界を保った協調、メモリ、応答保証、アクション審査、リポジトリエビデンス。
@@ -113,13 +113,13 @@ HTML/CSS、Shell、Docker、Linux。
 
 | 日付 | プロジェクト | リリース | 変更 |
 |---|---|---|---|
+| 2026-11-26 | SYNAPSE CHANNEL | [v0.99.68](https://github.com/anulum/synapse-channel/tree/v0.99.68) | A level is raised only through a judged count under --ladder on, and never above the ratified cap (core/handlers/operation_levels.py, core/handlers/operation_level_raise.py, core/operation_levels.py). |
+| 2026-11-26 | SYNAPSE CHANNEL | [v0.99.67](https://github.com/anulum/synapse-channel/tree/v0.99.67) | The multi-hub log serves only what followers consume (core/multihub_public_view.py). |
+| 2026-11-26 | SYNAPSE CHANNEL | [v0.99.66](https://github.com/anulum/synapse-channel/tree/v0.99.66) | A multi-hub follower stops when a peer's journal instance changes under its cursor (core/multihub_follower.py, core/multihub_equivocation.py, core/journal.py). |
+| 2026-11-25 | SYNAPSE CHANNEL | [v0.99.65](https://github.com/anulum/synapse-channel/tree/v0.99.65) | An owning hub authorises a federated peer for the request's namespace, and binds what it touches (core/federation_serving.py, core/handlers/operator_relay.py, core/handlers/multihub_claim.py, core/handlers/dead_letter_forwarding.py). |
 | 2026-11-24 | SYNAPSE CHANNEL | [v0.99.64](https://github.com/anulum/synapse-channel/tree/v0.99.64) | The tmux wait loop lives in one module. wait_and_wake and the wait command, backoff, first registration and bridge wait move to agent_tmux_wait. |
-| 2026-11-24 | SCPN-Phase-Orchestrator | [v1.5.0](https://github.com/anulum/scpn-phase-orchestrator/tree/v1.5.0) | The early-warning results (SynchronisationWarning, CriticalSlowingDownWarning, ExplosiveSyncWarning, EnsembleWarning) expose evaluated_windows and evaluable. |
-| 2026-11-24 | SCPN-Control | [v0.24.0](https://github.com/anulum/scpn-control/tree/v0.24.0) | Security: url 2.5.8 and earlier overflow the stack in Url::origin() on nested blob. |
-| 2026-11-22 | SYNAPSE CHANNEL | [v0.99.63](https://github.com/anulum/synapse-channel/tree/v0.99.63) | The coordination state publishes a committed candidate through a public port; behaviour is unchanged. |
-| 2026-11-22 | SYNAPSE CHANNEL | [v0.99.62](https://github.com/anulum/synapse-channel/tree/v0.99.62) | An opt-in approval-load policy limits how fast approval requests reach an approver and flags rubber-stamping for audit. |
 
-<sub>[anulum.li/news](https://anulum.li/news/)（各プロジェクトの CHANGELOG）と [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) から 2026-11-29 に生成。</sub>
+<sub>[anulum.li/news](https://anulum.li/news/)（各プロジェクトの CHANGELOG）と [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) から 2026-11-30 に生成。</sub>
 <!-- profile-feeds:releases:end -->
 
 <!-- profile-feeds:publication:start -->
@@ -129,7 +129,7 @@ HTML/CSS、Shell、Docker、Linux。
 |---|---|---|---|
 | 2026-10-11 | Preprint | The calibration epoch as the unit of evidence: preregistered parity-leakage and layout-transfer experiments on IQM Garnet | [10.5281/zenodo.23298119](https://doi.org/10.5281/zenodo.23298119) |
 
-<sub>[anulum.li/news](https://anulum.li/news/)（各プロジェクトの CHANGELOG）と [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) から 2026-11-29 に生成。</sub>
+<sub>[anulum.li/news](https://anulum.li/news/)（各プロジェクトの CHANGELOG）と [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) から 2026-11-30 に生成。</sub>
 <!-- profile-feeds:publication:end -->
 
 ## タイムライン
