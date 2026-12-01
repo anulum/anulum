@@ -110,7 +110,8 @@ def render_catalogue(data: dict[str, Any], language: str) -> str:
                 f"**{tr['portals']}**: " + " · ".join(f"[{url.rstrip('/').rsplit('/', 1)[-1]}]({url})" for url in urls),
             ]
         lines += ["", "</details>", ""]
-    lines += [f"**{tr['other']}**", "", tr["other_note"], ""]
+    if data["standalone_repositories"]:
+        lines += [f"**{tr['other']}**", "", tr["other_note"], ""]
     for repository in data["standalone_repositories"]:
         lines.append(f"- [{repository['name']}]({repository['url']}) · {tr['status']} · AGPL-3.0-or-later · 2026-10-15")
     return "\n".join(lines).rstrip()
