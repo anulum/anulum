@@ -50,13 +50,11 @@ GitHub 個人プロフィール概要
 
 <p align="center">
   <a href="#projects">プロジェクト</a> · <a href="#current-focus">現在の重点</a> ·
-  <a href="#portfolio-ecosystem">エコシステム</a> · <a href="#engineering-practice">標準</a> ·
-  <a href="#research-output">研究成果</a> · <a href="#collaboration">協力</a>
+  <a href="#portfolio-ecosystem">ポートフォリオ・エコシステム</a> · <a href="#research-output">研究成果</a> ·
+  <a href="#engineering-practice">エンジニアリング実践</a> · <a href="#collaboration">協力</a>
 </p>
 
-# Miroslav Šotek
-
-スイスを拠点とする独立研究者・システムエンジニアとして、Anulum の名で科学ソフトウェアと統制された研究組織を開発しています。五つの活動中グループが、原子炉システム、統合と制御、エージェント協調と保証、ニューロモーフィック計算、量子計算を担当します。第六の Scientific Discovery and Experimentation は組成中です。会社レイヤーは ANULUM Company Operations が担います。公開ソフトウェア、設計作業、ワールドモデル開発、将来のハードウェア成果は、それぞれの証拠境界を持ちます。最終的な目標は独立した研究所の設立であり、研究所と会社の共同設立をパートナーに提案しています。
+スイスを拠点とする独立研究者・システムエンジニアとして、Anulum の名で科学技術ソフトウェアを開発し、運営ルールを備えた研究組織を構築しています。活動中の 5 つのグループが、炉システム、統合と制御、エージェントの協調と保証、ニューロモーフィック計算、量子計算を担当します。6 番目のグループである Scientific Discovery and Experimentation は立ち上げ準備中で、ANULUM Company Operations が事業運営を担います。リリース済みソフトウェア、アーキテクチャ設計、ワールドモデル開発、計画段階のハードウェア成果では、エビデンスが裏付ける範囲がそれぞれ異なります。最終的な目標は独立した研究所の設立であり、研究所と会社の共同設立をパートナーに提案しています。
 
 <table>
   <tr>
@@ -70,30 +68,6 @@ GitHub 個人プロフィール概要
   </tr>
 </table>
 
-## 言語とプラットフォーム
-
-**主要実装：** Python、Rust、TypeScript、JavaScript、Go。
-
-**科学・ネイティブ・形式手法：** Julia、Mojo、C++、C、Lean 4、Jupyter、LaTeX。
-
-**ハードウェア、Web、運用：** Verilog、SystemVerilog、WGSL/WebGPU、
-HTML/CSS、Shell、Docker、Linux。
-
-<p>
-  <img alt="Python" src="assets/badges/python.svg">
-  <img alt="Rust" src="assets/badges/rust.svg">
-  <img alt="TypeScript" src="assets/badges/typescript.svg">
-  <img alt="Go" src="assets/badges/go.svg">
-  <img alt="Julia" src="assets/badges/julia.svg">
-  <img alt="Mojo" src="assets/badges/mojo.svg">
-  <img alt="C++" src="assets/badges/cpp.svg">
-  <img alt="Lean" src="assets/badges/lean.svg">
-  <img alt="Verilog" src="assets/badges/verilog.ja.svg">
-  <img alt="WebGPU" src="assets/badges/webgpu.svg">
-  <img alt="Jupyter" src="assets/badges/jupyter.svg">
-  <img alt="Docker" src="assets/badges/docker.svg">
-</p>
-
 ## はじめに
 
 **[プロジェクト](#projects)**：ソフトウェアとそのエビデンス · **[論文](https://anulum.li/papers/)**：全刊行物とソフトウェアアーカイブ（BibTeX 付き）·
@@ -105,29 +79,29 @@ HTML/CSS、Shell、Docker、Linux。
 <a id="projects"></a>
 ## プロジェクト
 
-プロジェクトは所属する研究グループごとに並べ、各グループにはそれぞれのエンブレムと説明を付けています。各カードは要約的な主張ではなく、検証可能な成果物にリンクします。エビデンスへのリンクは検証時のコミットに固定しています。リリースと CI のバッジはレジストリとワークフローの状態を示す運用上のシグナルであり、科学的品質の評価ではありません。各グループの日付付きの全一覧は[エコシステムマップ](#portfolio-ecosystem)にあります。
+プロジェクトは所属する研究グループごとに並べ、各グループにはそれぞれのエンブレムと説明を付けています。各カードは要約的な主張ではなく、検証可能な成果物にリンクします。エビデンスへのリンクは検証時のコミットに固定しています。リリースと CI のバッジはパッケージ登録サービスとワークフローの状態を示す運用上のシグナルであり、科学的品質の評価ではありません。各グループの日付付きの全一覧は [ポートフォリオ・エコシステム](#portfolio-ecosystem) にあります。
 
 <a id="group-reactor"></a>
 
 <table>
   <tr>
     <td width="260" align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/reactor-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/reactor-light.png"><img src="assets/groups/reactor-light.png" width="170" alt="SCPN Reactor Systems"></picture></td>
-    <td valign="middle"><strong>01 · SCPN Reactor Systems</strong><br><sub><strong>リポジトリ 56 件 · 公開 27 件 · 未公開 29 件</strong></sub><br><sub>原子炉とプロセスシステムを研究するためのソフトウェアとエビデンスです。核融合、核分裂、化学、ハイブリッドのモデル、共有カーネル、形状、原子炉のエビデンスを扱います。研究者がモデルやデータセットを、ソフトウェアチームが安定したインターフェースを見つけ、レビュー担当者が実行可能な計算と物理的主張を支えるエビデンスを区別できるようにします。設計は検証済みの原子炉ではありません。</sub><br><sub><a href="https://github.com/anulum/atlas-reactorum/blob/main/docs/ecosystem.md">グループマップ</a> · <a href="https://anulum.li/reactor-systems/">炉型ファミリーのポータル</a></sub></td>
+    <td valign="middle"><strong>01 · SCPN Reactor Systems</strong><br><sub><strong>リポジトリ 56 件 · 公開 27 件 · 未公開 29 件</strong></sub><br><sub>原子炉とプロセスシステムを研究するためのソフトウェアとエビデンスです。核融合、核分裂、化学、ハイブリッドのモデル、共有カーネル、形状、原子炉のエビデンスを扱います。研究者がモデルやデータセットを、ソフトウェアチームが安定したインターフェースを見つけ、レビュー担当者が実行可能な計算と物理的主張を支えるエビデンスを区別できるようにします。設計は検証済みの原子炉ではありません。</sub><br><sub><a href="https://github.com/anulum/atlas-reactorum/blob/main/docs/ecosystem.md">グループマップ</a> · <a href="https://anulum.li/reactor-systems/">炉型別ポータル</a></sub></td>
   </tr>
 </table>
 
 <table>
   <tr>
     <td width="50%" valign="top"><strong><a href="https://github.com/anulum/atlas-reactorum">ATLAS-REACTORUM</a></strong> · <sub><strong>研究進行中</strong></sub><br><sub>原子炉ポートフォリオの出典と権利のライブラリ。歴史的な炉型分類、ポートフォリオ引用、対話型の引用ビューを備えます。</sub><br><sub><a href="https://github.com/anulum/atlas-reactorum/blob/1764aa2f340046cee6650556cb7394c1d21852c5/VALIDATION.md">検証</a> · <a href="https://github.com/anulum/atlas-reactorum/blob/1764aa2f340046cee6650556cb7394c1d21852c5/metadata/reactor_portfolio/README.md">ポートフォリオ引用</a></sub><br><a href="https://github.com/anulum/atlas-reactorum/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/anulum/atlas-reactorum/actions/workflows/ci.yml/badge.svg?branch=main"></a></td>
-    <td width="50%" valign="top"><strong><a href="https://github.com/anulum/scpn-fusion-core">SCPN Fusion Core</a></strong> · <sub><strong>研究進行中</strong></sub><br><sub>トカマク物理、平衡・輸送ソルバー、実データ経路を伴う検証キャンペーン。原子炉グループの標準的なプラズマソルバー数学です。</sub><br><sub><a href="https://anulum.github.io/scpn-fusion-core/">ドキュメント</a> · <a href="https://github.com/anulum/scpn-fusion-core/blob/3c841fc13109c8efb49bb079d145f70683a4408d/VALIDATION.md">検証</a> · <a href="https://github.com/anulum/scpn-fusion-core/blob/3c841fc13109c8efb49bb079d145f70683a4408d/docs/VALIDATION_REAL_DIIID_145419.md">DIII-D 検証記録</a> · <a href="https://doi.org/10.5281/zenodo.18820864">ソフトウェア DOI</a></sub><br><a href="https://pypi.org/project/scpn-fusion/"><img alt="PyPI" src="https://img.shields.io/pypi/v/scpn-fusion?style=flat-square"></a> <a href="https://github.com/anulum/scpn-fusion-core/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/anulum/scpn-fusion-core/actions/workflows/ci.yml/badge.svg?branch=main"></a></td>
+    <td width="50%" valign="top"><strong><a href="https://github.com/anulum/scpn-fusion-core">SCPN Fusion Core</a></strong> · <sub><strong>研究進行中</strong></sub><br><sub>トカマク物理、平衡・輸送ソルバー、実データを用いる検証手順を含む一連の検証。炉システムグループのプラズマソルバーが準拠する数学的定式化です。</sub><br><sub><a href="https://anulum.github.io/scpn-fusion-core/">ドキュメント</a> · <a href="https://github.com/anulum/scpn-fusion-core/blob/3c841fc13109c8efb49bb079d145f70683a4408d/VALIDATION.md">検証</a> · <a href="https://github.com/anulum/scpn-fusion-core/blob/3c841fc13109c8efb49bb079d145f70683a4408d/docs/VALIDATION_REAL_DIIID_145419.md">DIII-D 検証記録</a> · <a href="https://doi.org/10.5281/zenodo.18820864">ソフトウェア DOI</a></sub><br><a href="https://pypi.org/project/scpn-fusion/"><img alt="PyPI" src="https://img.shields.io/pypi/v/scpn-fusion?style=flat-square"></a> <a href="https://github.com/anulum/scpn-fusion-core/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/anulum/scpn-fusion-core/actions/workflows/ci.yml/badge.svg?branch=main"></a></td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><strong><a href="https://github.com/anulum/scpn-mif-core">SCPN MIF Core</a></strong> · <sub><strong>研究進行中</strong></sub><br><sub>磁化慣性核融合のダイナミクスとランタイム。多言語と RTL のチェーンを保守しています。</sub><br><sub><a href="https://anulum.github.io/scpn-mif-core/">ドキュメント</a></sub><br><a href="https://pypi.org/project/scpn-mif-core/"><img alt="PyPI" src="https://img.shields.io/pypi/v/scpn-mif-core?style=flat-square"></a> <a href="https://github.com/anulum/scpn-mif-core/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/anulum/scpn-mif-core/actions/workflows/ci.yml/badge.svg?branch=main"></a></td>
+    <td width="50%" valign="top"><strong><a href="https://github.com/anulum/scpn-mif-core">SCPN MIF Core</a></strong> · <sub><strong>研究進行中</strong></sub><br><sub>磁気慣性核融合のダイナミクスとランタイム。複数の言語と RTL にまたがるツールチェーンを保守しています。</sub><br><sub><a href="https://anulum.github.io/scpn-mif-core/">ドキュメント</a></sub><br><a href="https://pypi.org/project/scpn-mif-core/"><img alt="PyPI" src="https://img.shields.io/pypi/v/scpn-mif-core?style=flat-square"></a> <a href="https://github.com/anulum/scpn-mif-core/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/anulum/scpn-mif-core/actions/workflows/ci.yml/badge.svg?branch=main"></a></td>
     <td width="50%" valign="top"><strong><a href="https://github.com/anulum/scpn-reactor-kernels">SCPN Reactor Kernels</a></strong> · <sub><strong>研究進行中</strong></sub><br><sub>共有の方程式、数値プリミティブ、各装置リポジトリが使う形状・CAD・エクスポートの基盤です。</sub><br><sub><a href="https://github.com/anulum/scpn-reactor-kernels/blob/efaf6466c408676977059a12077ade85a5e44ade/VALIDATION.md">検証</a></sub><br><a href="https://github.com/anulum/scpn-reactor-kernels/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/anulum/scpn-reactor-kernels/actions/workflows/ci.yml/badge.svg?branch=main"></a></td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><strong>原子炉装置ファミリー</strong> · <sub><strong>研究進行中</strong></sub><br><sub>計算プロトタイプを持つ公開装置リポジトリ 22 件：トカマク、ステラレータ、ミラー、磁気カスプ、浮上ダイポール、FRC、スフェロマック、RFP、Z ピンチ、シータピンチ、プラズマフォーカス、レーザー・ビーム・衝突型 ICF、MIF ライナー、MagLIF とプラズマジェット、IEC、ビームターゲット、ミューオン触媒、格子、核融合・核分裂ハイブリッド。</sub><br><sub><a href="https://anulum.li/reactor-systems/">炉型ファミリーのポータル</a> · <a href="https://anulum.li/reactor-systems/compare.html">比較</a></sub></td>
-    <td width="50%" valign="top"><strong><a href="https://github.com/anulum/fusion-equilibrium-challenge">Fusion Equilibrium Challenge</a></strong> · <sub><strong>エビデンス準拠</strong></sub><br><sub>核融合平衡ベンチマークの公開再現パッケージ。課題、データ分割、指標、限界を独自の記録にまとめています。</sub><br><sub><a href="https://anulum.github.io/fusion-equilibrium-challenge/">ドキュメント</a></sub></td>
+    <td width="50%" valign="top"><strong>炉・実験装置の方式別一覧</strong> · <sub><strong>研究進行中</strong></sub><br><sub>計算プロトタイプを持つ公開装置リポジトリ 22 件：トカマク、ステラレータ、ミラー、磁気カスプ、浮上ダイポール、FRC、スフェロマック、RFP、Z ピンチ、シータピンチ、高密度プラズマフォーカス、レーザー ICF、ビーム方式および衝突方式の ICF、MIF ライナー、MagLIF とプラズマジェット、IEC、ビームターゲット、ミューオン触媒、格子、核融合・核分裂ハイブリッド。</sub><br><sub><a href="https://anulum.li/reactor-systems/">炉型別ポータル</a> · <a href="https://anulum.li/reactor-systems/compare.html">比較</a></sub></td>
+    <td width="50%" valign="top"><strong><a href="https://github.com/anulum/fusion-equilibrium-challenge">Fusion Equilibrium Challenge</a></strong> · <sub><strong>エビデンスに基づく</strong></sub><br><sub>核融合平衡ベンチマークの公開再現パッケージ。課題、データ分割、指標、限界を独自の記録にまとめています。</sub><br><sub><a href="https://anulum.github.io/fusion-equilibrium-challenge/">ドキュメント</a></sub></td>
   </tr>
 </table>
 
@@ -142,8 +116,8 @@ HTML/CSS、Shell、Docker、Linux。
 
 <table>
   <tr>
-    <td width="50%" valign="top"><strong><a href="https://github.com/anulum/scpn-control">SCPN Control</a></strong> · <sub><strong>研究進行中</strong></sub><br><sub>確率ペトリネットから制御器へのコンパイラ。実行時契約、フェイルクローズドな受け入れ、リプレイのエビデンス、プラズマ制御の研究経路を備えます。</sub><br><sub><a href="https://anulum.github.io/scpn-control/">ドキュメント</a> · <a href="https://github.com/anulum/scpn-control/blob/b0b8e805db00e3adcf91bf08cf5ea737b47432a9/VALIDATION.md">検証</a> · <a href="https://github.com/anulum/scpn-control/blob/b0b8e805db00e3adcf91bf08cf5ea737b47432a9/docs/architecture.md">アーキテクチャ</a></sub><br><a href="https://pypi.org/project/scpn-control/"><img alt="PyPI" src="https://img.shields.io/pypi/v/scpn-control?style=flat-square"></a> <a href="https://github.com/anulum/scpn-control/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/anulum/scpn-control/actions/workflows/ci.yml/badge.svg?branch=main"></a></td>
-    <td width="50%" valign="top"><strong><a href="https://github.com/anulum/scpn-phase-orchestrator">SCPN Phase Orchestrator</a></strong> · <sub><strong>研究進行中</strong></sub><br><sub>結合リズムシステムのためのエビデンス優先の同期解析と、レビュー専用の制御提案。誤警報率をそろえた評価、否定的結果、範囲を限定した移転の主張を含みます。</sub><br><sub><a href="https://anulum.github.io/scpn-phase-orchestrator/">ドキュメント</a> · <a href="https://github.com/anulum/scpn-phase-orchestrator/blob/1e9eea39fa6681dde2cfbdf074c08ff03a528b58/papers/submissions/README.md">投稿索引</a> · <a href="https://doi.org/10.5281/zenodo.22113062">否定的結果のプレプリント</a> · <a href="https://doi.org/10.5281/zenodo.22113116">電力網レジームマップのプレプリント</a></sub><br><a href="https://pypi.org/project/scpn-phase-orchestrator/"><img alt="PyPI" src="https://img.shields.io/pypi/v/scpn-phase-orchestrator?style=flat-square"></a> <a href="https://pypi.org/project/spo-kernel/"><img alt="PyPI" src="https://img.shields.io/pypi/v/spo-kernel?style=flat-square"></a> <a href="https://github.com/anulum/scpn-phase-orchestrator/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/anulum/scpn-phase-orchestrator/actions/workflows/ci.yml/badge.svg?branch=main"></a></td>
+    <td width="50%" valign="top"><strong><a href="https://github.com/anulum/scpn-control">SCPN Control</a></strong> · <sub><strong>研究進行中</strong></sub><br><sub>確率ペトリネットから制御器へのコンパイラ。実行時契約、許可条件を確認できない場合は実行を認めない受付制御、リプレイのエビデンス、プラズマ制御の研究経路を備えます。</sub><br><sub><a href="https://anulum.github.io/scpn-control/">ドキュメント</a> · <a href="https://github.com/anulum/scpn-control/blob/b0b8e805db00e3adcf91bf08cf5ea737b47432a9/VALIDATION.md">検証</a> · <a href="https://github.com/anulum/scpn-control/blob/b0b8e805db00e3adcf91bf08cf5ea737b47432a9/docs/architecture.md">アーキテクチャ</a></sub><br><a href="https://pypi.org/project/scpn-control/"><img alt="PyPI" src="https://img.shields.io/pypi/v/scpn-control?style=flat-square"></a> <a href="https://github.com/anulum/scpn-control/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/anulum/scpn-control/actions/workflows/ci.yml/badge.svg?branch=main"></a></td>
+    <td width="50%" valign="top"><strong><a href="https://github.com/anulum/scpn-phase-orchestrator">SCPN Phase Orchestrator</a></strong> · <sub><strong>研究進行中</strong></sub><br><sub>結合リズムシステムのためのエビデンス優先の同期解析と、レビューに限って提示する制御提案。誤警報率をそろえた評価、否定的な結果、他の系への適用可能性について範囲を限定した主張を含みます。</sub><br><sub><a href="https://anulum.github.io/scpn-phase-orchestrator/">ドキュメント</a> · <a href="https://github.com/anulum/scpn-phase-orchestrator/blob/1e9eea39fa6681dde2cfbdf074c08ff03a528b58/papers/submissions/README.md">投稿索引</a> · <a href="https://doi.org/10.5281/zenodo.22113062">否定的結果のプレプリント</a> · <a href="https://doi.org/10.5281/zenodo.22113116">電力網レジームマップのプレプリント</a></sub><br><a href="https://pypi.org/project/scpn-phase-orchestrator/"><img alt="PyPI" src="https://img.shields.io/pypi/v/scpn-phase-orchestrator?style=flat-square"></a> <a href="https://pypi.org/project/spo-kernel/"><img alt="PyPI" src="https://img.shields.io/pypi/v/spo-kernel?style=flat-square"></a> <a href="https://github.com/anulum/scpn-phase-orchestrator/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/anulum/scpn-phase-orchestrator/actions/workflows/ci.yml/badge.svg?branch=main"></a></td>
   </tr>
   <tr>
     <td width="50%" valign="top"><strong>SCPN Studio Platform</strong> · <sub><strong>研究進行中</strong></sub><br><sub>全グループの Studio 向けのドメイン中立 SDK。エビデンスバンドル、機能マニフェスト、範囲を限定したジョブ、テナント対応の ID を提供します。パッケージは公開、リポジトリと各 Studio を連携する Studio Hub は非公開です。</sub><br><sub><a href="https://pypi.org/project/scpn-studio-platform/">PyPI パッケージ</a></sub><br><a href="https://pypi.org/project/scpn-studio-platform/"><img alt="PyPI" src="https://img.shields.io/pypi/v/scpn-studio-platform?style=flat-square"></a></td>
@@ -162,33 +136,33 @@ HTML/CSS、Shell、Docker、Linux。
 
 <table>
   <tr>
-    <td width="50%" valign="top"><strong><a href="https://github.com/anulum/synapse-channel">Synapse Channel</a></strong> · <sub><strong>現在利用可能</strong></sub><br><sub>コーディングエージェント群のコントロールプレーン：主張、役割、永続的なメールボックス、受領証、監査、フェデレーション。</sub><br><sub><a href="https://anulum.github.io/synapse-channel/">ドキュメント</a> · <a href="https://github.com/anulum/synapse-channel/blob/dd65c898a9693b47fad051e3baa92cef07da2e63/VALIDATION.md">検証</a> · <a href="https://github.com/anulum/synapse-channel/blob/dd65c898a9693b47fad051e3baa92cef07da2e63/docs/coordination-spec.md">協調仕様</a> · <a href="https://github.com/anulum/synapse-channel/blob/dd65c898a9693b47fad051e3baa92cef07da2e63/docs/sandbox-threat-model.md">脅威モデル</a></sub><br><a href="https://pypi.org/project/synapse-channel/"><img alt="PyPI" src="https://img.shields.io/pypi/v/synapse-channel?style=flat-square"></a> <a href="https://github.com/anulum/synapse-channel/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/anulum/synapse-channel/actions/workflows/ci.yml/badge.svg?branch=main"></a></td>
-    <td width="50%" valign="top"><strong><a href="https://github.com/anulum/director-ai">Director-AI</a></strong> · <sub><strong>研究進行中</strong></sub><br><sub>リアルタイム LLM ガードレール：NLI/RAG による根拠付け、主張レビュー、ネイティブ高速化、任意の主張単位ストリーミング停止、宣言された機能境界。</sub><br><sub><a href="https://anulum.github.io/director-ai/">ドキュメント</a> · <a href="https://github.com/anulum/director-ai/blob/fc155051367bb48180f2f5dc92f4120c2549cddd/VALIDATION.md">検証</a> · <a href="https://github.com/anulum/director-ai/blob/fc155051367bb48180f2f5dc92f4120c2549cddd/benchmarks/PUBLIC_BENCHMARKS.md">公開ベンチマーク</a> · <a href="https://github.com/anulum/director-ai/blob/fc155051367bb48180f2f5dc92f4120c2549cddd/docs/_generated/capability_matrix.md">機能マトリクス</a></sub><br><a href="https://pypi.org/project/director-ai/"><img alt="PyPI" src="https://img.shields.io/pypi/v/director-ai?style=flat-square"></a> <a href="https://github.com/anulum/director-ai/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/anulum/director-ai/actions/workflows/ci.yml/badge.svg?branch=main"></a></td>
+    <td width="50%" valign="top"><strong><a href="https://github.com/anulum/synapse-channel">Synapse Channel</a></strong> · <sub><strong>現在利用可能</strong></sub><br><sub>コーディングエージェント群のコントロールプレーン：作業の担当宣言、役割、永続メールボックス、受領記録、監査、フェデレーション。</sub><br><sub><a href="https://anulum.github.io/synapse-channel/">ドキュメント</a> · <a href="https://github.com/anulum/synapse-channel/blob/dd65c898a9693b47fad051e3baa92cef07da2e63/VALIDATION.md">検証</a> · <a href="https://github.com/anulum/synapse-channel/blob/dd65c898a9693b47fad051e3baa92cef07da2e63/docs/coordination-spec.md">協調仕様</a> · <a href="https://github.com/anulum/synapse-channel/blob/dd65c898a9693b47fad051e3baa92cef07da2e63/docs/sandbox-threat-model.md">脅威モデル</a></sub><br><a href="https://pypi.org/project/synapse-channel/"><img alt="PyPI" src="https://img.shields.io/pypi/v/synapse-channel?style=flat-square"></a> <a href="https://github.com/anulum/synapse-channel/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/anulum/synapse-channel/actions/workflows/ci.yml/badge.svg?branch=main"></a></td>
+    <td width="50%" valign="top"><strong><a href="https://github.com/anulum/director-ai">Director-AI</a></strong> · <sub><strong>研究進行中</strong></sub><br><sub>リアルタイム LLM ガードレール：NLI/RAG による根拠の確認、主張のレビュー、ネイティブ高速化、主張単位でストリーミング出力を停止するオプション、明示した対応機能の範囲。</sub><br><sub><a href="https://anulum.github.io/director-ai/">ドキュメント</a> · <a href="https://github.com/anulum/director-ai/blob/fc155051367bb48180f2f5dc92f4120c2549cddd/VALIDATION.md">検証</a> · <a href="https://github.com/anulum/director-ai/blob/fc155051367bb48180f2f5dc92f4120c2549cddd/benchmarks/PUBLIC_BENCHMARKS.md">公開ベンチマーク</a> · <a href="https://github.com/anulum/director-ai/blob/fc155051367bb48180f2f5dc92f4120c2549cddd/docs/_generated/capability_matrix.md">機能マトリクス</a></sub><br><a href="https://pypi.org/project/director-ai/"><img alt="PyPI" src="https://img.shields.io/pypi/v/director-ai?style=flat-square"></a> <a href="https://github.com/anulum/director-ai/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/anulum/director-ai/actions/workflows/ci.yml/badge.svg?branch=main"></a></td>
   </tr>
   <tr>
     <td width="50%" valign="top"><strong><a href="https://github.com/anulum/rigor-foundry">Rigor Foundry</a></strong> · <sub><strong>現在利用可能</strong></sub><br><sub>エビデンスに結び付いたリポジトリ一覧、監査候補、レビューの紐付け、修復計画。</sub><br><sub><a href="https://anulum.github.io/rigor-foundry/">ドキュメント</a></sub><br><a href="https://pypi.org/project/rigor-foundry/"><img alt="PyPI" src="https://img.shields.io/pypi/v/rigor-foundry?style=flat-square"></a> <a href="https://github.com/anulum/rigor-foundry/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/anulum/rigor-foundry/actions/workflows/ci.yml/badge.svg?branch=main"></a></td>
     <td width="50%" valign="top"><strong>Remanentia</strong> · <sub><strong>現在利用可能</strong></sub><br><sub>AI エージェントと知識システムのための監査可能なメモリ：ハイブリッド検索、グラフ、統合、CLI、MCP、API。パッケージは公開、リポジトリは非公開です。</sub><br><sub><a href="https://pypi.org/project/remanentia/">PyPI パッケージ</a></sub><br><a href="https://pypi.org/project/remanentia/"><img alt="PyPI" src="https://img.shields.io/pypi/v/remanentia?style=flat-square"></a></td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><strong><a href="https://github.com/anulum/HushLine">HushLine</a></strong> · <sub><strong>現在利用可能</strong></sub><br><sub>ローカルのコマンド出力フィルター。コマンドを実行し、その出力が呼び出し元やエージェントに届く前に制限、整形、墨消しを行います。Go、Rust、Python、Node の独立した四つのコア。</sub><br><sub><a href="https://anulum.github.io/HushLine/">ドキュメント</a> · <a href="https://doi.org/10.5281/zenodo.20775432">ソフトウェア DOI</a></sub><br><a href="https://pypi.org/project/hushline/"><img alt="PyPI" src="https://img.shields.io/pypi/v/hushline?style=flat-square"></a> <a href="https://github.com/anulum/HushLine/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/anulum/HushLine/actions/workflows/ci.yml/badge.svg?branch=main"></a></td>
+    <td width="50%" valign="top"><strong><a href="https://github.com/anulum/HushLine">HushLine</a></strong> · <sub><strong>現在利用可能</strong></sub><br><sub>ローカルのコマンド出力フィルター。コマンドを実行し、その出力が呼び出し元やエージェントに届く前に制限、整形、墨消しを行います。Go、Rust、Python、Node による独立した 4 つのコア実装があります。</sub><br><sub><a href="https://anulum.github.io/HushLine/">ドキュメント</a> · <a href="https://doi.org/10.5281/zenodo.20775432">ソフトウェア DOI</a></sub><br><a href="https://pypi.org/project/hushline/"><img alt="PyPI" src="https://img.shields.io/pypi/v/hushline?style=flat-square"></a> <a href="https://github.com/anulum/HushLine/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/anulum/HushLine/actions/workflows/ci.yml/badge.svg?branch=main"></a></td>
     <td width="50%" valign="top"><strong><a href="https://github.com/anulum/synapse-policy-check-action">SYNAPSE Policy Check Action</a></strong> · <sub><strong>研究進行中</strong></sub><br><sub>CI で SYNAPSE CHANNEL のリリース受領証をポリシーファイルと照合する GitHub Action。</sub><br><sub><a href="https://github.com/anulum/synapse-policy-check-action/blob/dccd67c1e45dc3a328b3700df7d1acfd117792af/action.yml">Action 定義</a></sub><br><a href="https://github.com/anulum/synapse-policy-check-action/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/anulum/synapse-policy-check-action/actions/workflows/ci.yml/badge.svg?branch=main"></a></td>
   </tr>
 </table>
 
-<sub>本グループの非公開製品： Synapse Channel Fleet（バスの複数マシン運用）、Director Class AI（エージェントとその実行系の間の操作制御）、Director AI Cloud（ホスト型の Director-AI コントロールプレーン）、Remanentia Portal。</sub>
+<sub>本グループの非公開製品：Synapse Channel Fleet（バスの複数マシン運用）、Director Class AI（エージェントとその実行系の間の操作制御）、Director AI Cloud（ホスト型の Director-AI コントロールプレーン）、Remanentia Portal。</sub>
 
 <a id="group-neuromorphic"></a>
 
 <table>
   <tr>
     <td width="260" align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/neuromorphic-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/neuromorphic-light.png"><img src="assets/groups/neuromorphic-light.png" width="240" alt="SC Neuromorphic Computing Systems"></picture></td>
-    <td valign="middle"><strong>04 · SC Neuromorphic Computing Systems</strong><br><sub><strong>リポジトリ 58 件 · すべて公開</strong></sub><br><sub>スパイキングニューロンのモデル、回路設計、ハードウェア試験を結び付け、チームが設計を実験から検証・再現できる結果まで運べるようにします。SC-NeuroCore は恒久的な公開開発ワークベンチです。13 件の SC-NC コンポーネント基盤、18 件の CIRCUIT プラットフォーム基盤、25 件のエビデンス・ウィットネスツールが、その役割を個別のリリース、汎用回路工学、計画中のラボ・製造との統合へと広げます。</sub><br><sub><a href="https://github.com/anulum/sc-neurocore/blob/main/docs/ecosystem.md">グループマップ</a></sub></td>
+    <td valign="middle"><strong>04 · SC Neuromorphic Computing Systems</strong><br><sub><strong>リポジトリ 58 件 · すべて公開</strong></sub><br><sub>スパイキングニューロンのモデル、回路設計、ハードウェア試験を結び付け、チームが実験段階の設計を進め、検証・再現できる結果を得られるようにします。SC-NeuroCore は恒久的な公開開発ワークベンチです。13 件の SC-NC コンポーネント基盤、18 件の CIRCUIT プラットフォーム基盤、25 件のエビデンス・ウィットネスツールが、その役割を個別のリリース、汎用回路工学、計画中のラボ・製造との統合へと広げます。</sub><br><sub><a href="https://github.com/anulum/sc-neurocore/blob/main/docs/ecosystem.md">グループマップ</a></sub></td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="50%" valign="top"><strong><a href="https://github.com/anulum/sc-neurocore">SC-NeuroCore</a></strong> · <sub><strong>研究進行中</strong></sub><br><sub>確率的・ニューロモーフィックなフレームワーク：Python モデル、Rust SIMD 経路、Verilog RTL、HDC/VSA、コンパイラ面、ハードウェアのエビデンス。4.2.0 では対応するニューロン方程式をビット精度で固定小数点 SystemVerilog に変換します。</sub><br><sub><a href="https://anulum.github.io/sc-neurocore/">ドキュメント</a> · <a href="https://github.com/anulum/sc-neurocore/blob/4bbc27b808eef0677848c1e484f40bd41e8ce83d/VALIDATION.md">検証</a> · <a href="https://github.com/anulum/sc-neurocore/blob/4bbc27b808eef0677848c1e484f40bd41e8ce83d/docs/hardware/SYNTHESIS_RESULTS.md">合成結果</a> · <a href="https://github.com/anulum/sc-neurocore/blob/4bbc27b808eef0677848c1e484f40bd41e8ce83d/docs/safety/TRACEABILITY_MATRIX.md">トレーサビリティマトリクス</a></sub><br><a href="https://pypi.org/project/sc-neurocore/"><img alt="PyPI" src="https://img.shields.io/pypi/v/sc-neurocore?style=flat-square"></a> <a href="https://pypi.org/project/sc-neurocore-engine/"><img alt="PyPI" src="https://img.shields.io/pypi/v/sc-neurocore-engine?style=flat-square"></a> <a href="https://github.com/anulum/sc-neurocore/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/anulum/sc-neurocore/actions/workflows/ci.yml/badge.svg?branch=main"></a></td>
+    <td width="50%" valign="top"><strong><a href="https://github.com/anulum/sc-neurocore">SC-NeuroCore</a></strong> · <sub><strong>研究進行中</strong></sub><br><sub>確率的・ニューロモーフィックなフレームワーク：Python モデル、Rust SIMD 経路、Verilog RTL、HDC/VSA、コンパイラ機能、ハードウェアに関するエビデンス。4.2.0 では、対応するニューロン方程式を、ビット単位で一致する固定小数点演算の SystemVerilog 実装に変換します。</sub><br><sub><a href="https://anulum.github.io/sc-neurocore/">ドキュメント</a> · <a href="https://github.com/anulum/sc-neurocore/blob/4bbc27b808eef0677848c1e484f40bd41e8ce83d/VALIDATION.md">検証</a> · <a href="https://github.com/anulum/sc-neurocore/blob/4bbc27b808eef0677848c1e484f40bd41e8ce83d/docs/hardware/SYNTHESIS_RESULTS.md">合成結果</a> · <a href="https://github.com/anulum/sc-neurocore/blob/4bbc27b808eef0677848c1e484f40bd41e8ce83d/docs/safety/TRACEABILITY_MATRIX.md">トレーサビリティマトリクス</a></sub><br><a href="https://pypi.org/project/sc-neurocore/"><img alt="PyPI" src="https://img.shields.io/pypi/v/sc-neurocore?style=flat-square"></a> <a href="https://pypi.org/project/sc-neurocore-engine/"><img alt="PyPI" src="https://img.shields.io/pypi/v/sc-neurocore-engine?style=flat-square"></a> <a href="https://github.com/anulum/sc-neurocore/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/anulum/sc-neurocore/actions/workflows/ci.yml/badge.svg?branch=main"></a></td>
     <td width="50%" valign="top"><strong><a href="https://github.com/anulum/loop-timing-witness">Loop Timing Witness</a></strong> · <sub><strong>研究進行中</strong></sub><br><sub>制御ループ全体と一部のアクセラレータのタイミングを測る、FPGA ファブリッククロックによる計測器です。シミュレーションとホスト解析は、ボード上のタイミング、故障応答、電源レールのエネルギーのエビデンスと分けており、後者はまだ未完了です。</sub><br><sub><a href="https://anulum.github.io/loop-timing-witness/">ドキュメント</a> · <a href="https://github.com/anulum/loop-timing-witness/blob/275bf80e63a5e792ed0b10e23434f6faade0b37c/VALIDATION.md">検証</a> · <a href="https://github.com/anulum/loop-timing-witness/blob/275bf80e63a5e792ed0b10e23434f6faade0b37c/docs/MEASUREMENT_PROTOCOL.md">測定プロトコル</a></sub><br><a href="https://pypi.org/project/loop-timing-witness/"><img alt="PyPI" src="https://img.shields.io/pypi/v/loop-timing-witness?style=flat-square"></a> <a href="https://github.com/anulum/loop-timing-witness/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/anulum/loop-timing-witness/actions/workflows/ci.yml/badge.svg?branch=main"></a></td>
   </tr>
   <tr>
@@ -196,7 +170,7 @@ HTML/CSS、Shell、Docker、Linux。
     <td width="50%" valign="top"><strong><a href="https://github.com/anulum/sc-nc-core">SC-NC コンポーネント</a></strong> · <sub><strong>リポジトリ基盤</strong></sub><br><sub>個別リリースのためにワークベンチから切り出したコンポーネント基盤 13 件：core、catalogue、engine、bridges、learn、data、analysis、compiler、hardware、verify、studio、research、bench。</sub></td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><strong><a href="https://github.com/anulum/evidence-manifest-toolkit">エビデンス・ウィットネスツール</a></strong> · <sub><strong>リポジトリ基盤</strong></sub><br><sub>ニューロモーフィックのエビデンスを検証可能にする 25 件のツール：エビデンスマニフェスト、乱数源の評価と実験の系譜（量子グループと共有）、スパイクログとフォーマットブリッジ、コーデック・エンコーダー・較正のベンチ、NIR 適合性、発散・ミューテーションのハーネス、可塑性・信頼性・シミュレーションから実機へのウィットネス、デプロイパック、フライトレコーダー、安全性の論証。</sub><br><sub><a href="https://github.com/anulum/evidence-manifest-toolkit">EVIDENCE-MANIFEST-TOOLKIT</a> · <a href="https://github.com/anulum/spike-log">SPIKE-LOG</a> · <a href="https://github.com/anulum/nir-conformance">NIR-CONFORMANCE</a> · <a href="https://github.com/anulum/sim-real-witness">SIM-REAL-WITNESS</a></sub></td>
+    <td width="50%" valign="top"><strong><a href="https://github.com/anulum/evidence-manifest-toolkit">エビデンス・ウィットネスツール</a></strong> · <sub><strong>リポジトリ基盤</strong></sub><br><sub>ニューロモーフィックのエビデンスを検証可能にする 25 件のツール：エビデンスマニフェスト、乱数性の評価と実験履歴の追跡（量子グループと共有）、スパイクログとフォーマットブリッジ、コーデック、エンコーダー、較正の評価ベンチ、NIR 適合性、発散・ミューテーションのハーネス、可塑性・信頼性・シミュレーションから実機へのウィットネス、デプロイパック、フライトレコーダー、安全性の論証。</sub><br><sub><a href="https://github.com/anulum/evidence-manifest-toolkit">EVIDENCE-MANIFEST-TOOLKIT</a> · <a href="https://github.com/anulum/spike-log">SPIKE-LOG</a> · <a href="https://github.com/anulum/nir-conformance">NIR-CONFORMANCE</a> · <a href="https://github.com/anulum/sim-real-witness">SIM-REAL-WITNESS</a></sub></td>
     <td width="50%" valign="top"></td>
   </tr>
 </table>
@@ -206,7 +180,7 @@ HTML/CSS、Shell、Docker、Linux。
 <table>
   <tr>
     <td width="260" align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/quantum-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/quantum-light.png"><img src="assets/groups/quantum-light.png" width="170" alt="SCPN Quantum Computing Systems"></picture></td>
-    <td valign="middle"><strong>05 · SCPN Quantum Computing Systems</strong><br><sub><strong>リポジトリ 24 件 · 公開 1 件 · 未公開 23 件</strong></sub><br><sub>研究者、制御エンジニア、独立したレビュー担当者が、結合システムのモデルを最初のシミュレーションから結果の背後にある正確なエビデンスまでたどれるようにします。実行前に確定したプロトコル、生カウント付きのハードウェア結果パック、較正エポック、優位性を主張しない明確な境界を備えます。計画中の 10.0.0 への移行では、16 件のコンポーネント移行先と 8 件のエビデンスツールにそれぞれの役割を与えます。</sub><br><sub><a href="https://github.com/anulum/scpn-quantum-control/blob/main/docs/ecosystem.md">グループマップ</a></sub></td>
+    <td valign="middle"><strong>05 · SCPN Quantum Computing Systems</strong><br><sub><strong>リポジトリ 24 件 · 公開 1 件 · 未公開 23 件</strong></sub><br><sub>研究者、制御エンジニア、独立したレビュー担当者が、結合システムのモデルを最初のシミュレーションから結果の背後にある正確なエビデンスまでたどれるようにします。実行前にコミットしたプロトコル、生の測定カウント付きのハードウェア結果パック、較正エポックを備え、量子優位性を主張しないことを明記しています。計画中の 10.0.0 への移行では、16 件のコンポーネント移行先と 8 件のエビデンスツールにそれぞれの役割を与えます。</sub><br><sub><a href="https://github.com/anulum/scpn-quantum-control/blob/main/docs/ecosystem.md">グループマップ</a></sub></td>
   </tr>
 </table>
 
@@ -216,7 +190,7 @@ HTML/CSS、Shell、Docker、Linux。
     <td width="50%" valign="top"><strong>oscillatools</strong> · <sub><strong>研究進行中</strong></sub><br><sub>古典的な結合位相振動子のダイナミクス、積分器、観測量、感度、制御向けの数値計算。ワークベンチと並行して保守する独立した配布物です。</sub><br><sub><a href="https://pypi.org/project/oscillatools/">PyPI パッケージ</a></sub><br><a href="https://pypi.org/project/oscillatools/"><img alt="PyPI" src="https://img.shields.io/pypi/v/oscillatools?style=flat-square"></a></td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><strong>scpn-quantum-engine</strong> · <sub><strong>研究進行中</strong></sub><br><sub>対応するワークベンチ経路のための任意の Rust 数値カーネル実装。Python の参照経路も残しています。</sub><br><sub><a href="https://pypi.org/project/scpn-quantum-engine/">PyPI パッケージ</a></sub><br><a href="https://pypi.org/project/scpn-quantum-engine/"><img alt="PyPI" src="https://img.shields.io/pypi/v/scpn-quantum-engine?style=flat-square"></a></td>
+    <td width="50%" valign="top"><strong>scpn-quantum-engine</strong> · <sub><strong>研究進行中</strong></sub><br><sub>ワークベンチの対応処理で選択できる Rust 製数値カーネル実装。参照用の Python 実装も提供します。</sub><br><sub><a href="https://pypi.org/project/scpn-quantum-engine/">PyPI パッケージ</a></sub><br><a href="https://pypi.org/project/scpn-quantum-engine/"><img alt="PyPI" src="https://img.shields.io/pypi/v/scpn-quantum-engine?style=flat-square"></a></td>
     <td width="50%" valign="top"></td>
   </tr>
 </table>
@@ -235,14 +209,14 @@ HTML/CSS、Shell、Docker、Linux。
 <table>
   <tr>
     <td width="260" align="center" valign="middle"><img src="assets/groups/company-light.png" width="200" alt="ANULUM"></td>
-    <td valign="middle"><strong>ANULUM Company Operations</strong><br><sub><strong>会社レイヤー</strong></sub><br><sub>プログラムの会社レイヤーです。戦略、提携と資金調達、出版物、この公開プロフィール、anulum.li ウェブサイトを担います。ポートフォリオの公開記録を一貫性があり、日付付きで、検証済みの状態に保ちます。本プロフィールは、引用するすべての公開リンク、パッケージ、DOI を検証しています。</sub></td>
+    <td valign="middle"><strong>ANULUM Company Operations</strong><br><sub><strong>事業運営部門</strong></sub><br><sub>研究プログラムの事業運営を担当します。戦略、提携と資金調達、出版物、この公開プロフィール、anulum.li ウェブサイトを担います。ポートフォリオの公開記録に日付を付け、内容の整合性を保ち、記載事項を確認します。本プロフィールは、引用するすべての公開リンク、パッケージ、DOI を検証しています。</sub></td>
   </tr>
 </table>
 
 <table>
   <tr>
     <td width="50%" valign="top"><strong><a href="https://github.com/anulum/anulum">ANULUM プロフィール（本リポジトリ）</a></strong> · <sub><strong>現在利用可能</strong></sub><br><sub>日付付きのポートフォリオカタログ、研究アトラス、出版物索引、履歴書。5 言語で提供し、引用するすべての公開リンク、パッケージ、DOI を毎日確認しています。</sub><br><sub><a href="docs/atlas/README.md">研究アトラス</a> · <a href="PUBLICATIONS.md">出版物</a> · <a href="cv/Miroslav-Sotek-CV.pdf">履歴書</a></sub></td>
-    <td width="50%" valign="top"><strong><a href="https://anulum.li">anulum.li</a></strong><br><sub>会社のウェブサイト：ポートフォリオマップ、BibTeX 付きの論文、ニュースとリリース、炉型ファミリーのポータル、ライセンス。</sub><br><sub><a href="https://anulum.li/portfolio/">ポートフォリオ</a> · <a href="https://anulum.li/papers/">論文</a> · <a href="https://anulum.li/news/">ニュース</a></sub></td>
+    <td width="50%" valign="top"><strong><a href="https://anulum.li">anulum.li</a></strong><br><sub>会社のウェブサイト：ポートフォリオマップ、BibTeX 付きの論文、ニュースとリリース、炉型別ポータル、ライセンス。</sub><br><sub><a href="https://anulum.li/portfolio/">ポートフォリオ</a> · <a href="https://anulum.li/papers/">論文</a> · <a href="https://anulum.li/news/">ニュース</a></sub></td>
   </tr>
   <tr>
     <td width="50%" valign="top"><strong><a href="https://protoscience.eu">PROTOSCIENCE</a></strong><br><sub>研究所とその公開研究プログラムの総称です。</sub><br><sub><a href="https://protoscience.eu">ウェブサイト</a></sub></td>
@@ -252,7 +226,7 @@ HTML/CSS、Shell、Docker、Linux。
 
 | ラベル | 意味 |
 |---|---|
-| **現在利用可能** | インストール可能、文書化済み、CI 対応。現在も進化中 |
+| **現在利用可能** | インストール可能で、ドキュメントがあり、CI で継続的にチェックされている。開発は継続中 |
 | **研究進行中** | 実際のコードと継続中の研究。安定性を保証するものではない |
 | **実験的** | 探索段階。インターフェースや主張を固定と見なさないこと |
 | **エビデンス準拠** | 公開主張が測定または成果物に結び付いている |
@@ -261,12 +235,16 @@ HTML/CSS、Shell、Docker、Linux。
 <a id="current-focus"></a>
 ## 現在の重点
 
-<sub>ポートフォリオ状態は <!-- verified-at -->2026-12-01<!-- /verified-at --> に検証済みです。</sub>
+<sub>ポートフォリオの状況は <!-- verified-at -->2026-12-01<!-- /verified-at --> に確認しました。</sub>
 
-- 26 の公開 Reactor リポジトリにおける共有カーネルと管理された装置情報。
-- 所有権境界を保った協調、メモリ、応答保証、アクション審査、リポジトリエビデンス。
-- 科学モデルからネイティブ高速化、形式検査、RTL、確認可能な結果パックまでの経路。
-- 変更できない検査の下で AI エージェントがチップを設計・検証するオープンなチップ設計。SC-NeuroCore 4.2.0 は対応するニューロン方程式をビット精度の SystemVerilog に変換し、研究用レイアウトはオープンな IHP SG13G2 プロセスで配線済み。CIRCUIT プラットフォームの基盤 18 件も公開済み。
+<table>
+  <tr>
+    <td width="25%"><strong>炉システムのポートフォリオ</strong><br><sub>26 件の公開炉システムリポジトリにまたがる共有カーネルと、管理手順に沿って整備した装置情報を集約しています。</sub></td>
+    <td width="25%"><strong>エージェントの保証</strong><br><sub>各者の責任範囲を崩さずに、協調、記憶、応答の保証、操作レビュー、リポジトリのエビデンスをつなげています。</sub></td>
+    <td width="25%"><strong>研究からハードウェアへ</strong><br><sub>科学モデルを、ネイティブ高速化、形式的なチェック、RTL、実機での実行、検証可能な結果パックへとつなげています。</sub></td>
+    <td width="25%"><strong>オープンなチップ設計</strong><br><sub>AI エージェントは、自ら変更できない検査のもとでチップを設計・検証します。SC-NeuroCore 4.2.0 は、対応するニューロン方程式をビット単位で一致する SystemVerilog 実装に変換します。研究用レイアウトはオープンな IHP SG13G2 プロセス向けに配線できます。CIRCUIT プラットフォームの基盤 18 件を公開しています。</sub></td>
+  </tr>
+</table>
 
 <!-- profile-feeds:releases:start -->
 ### 最新リリース
@@ -322,7 +300,7 @@ flowchart LR
 矢印はグループの設計記録にある任意のソフトウェア接続であり、実証された科学的な全体ループではありません。Rigor Foundry はリポジトリを分析するもので、架空の実行時依存は加えていません。モデルとハードウェアに関する決定権は各領域が保持します。Studio Platform は公開パッケージですがリポジトリは非公開です。Phase Orchestrator の電力系統モード減衰ベンチマークは 2026 年 10 月 12 日に撤回されました。本ページは実際の電力系統についても量子優位性についても主張しません。
 
 <a id="portfolio-ecosystem"></a>
-## エコシステムマップ
+## ポートフォリオ・エコシステム
 
 <!-- profile-catalogue:inventory:start -->
 **日付付き一覧: 2026-12-01**
@@ -353,7 +331,7 @@ flowchart LR
 <details>
 <summary><strong>01 · SCPN Reactor Systems</strong> · 56 リポジトリ · 56 カタログ項目</summary>
 
-ATLAS-REACTORUM を含む 56 件の所属リポジトリ。27 件が公開、29 件がローカルで初期化済み・未公開です。核融合、核分裂、化学・ハイブリッドモデル、共通カーネル、形状、原子炉の証拠を扱います。ワールドモデル、3D シミュレーション、装置設計は開発中の成果目標であり、設計は検証済み原子炉を意味しません。
+ATLAS-REACTORUM を含む 56 件の所属リポジトリ。27 件が公開、29 件がローカルで初期化済み・未公開です。核融合、核分裂、化学・ハイブリッドモデル、共通カーネル、形状、炉システムのエビデンスを扱います。ワールドモデル、3D シミュレーション、装置設計は開発中の成果目標であり、設計は検証済みの炉を意味しません。
 
 [グループ別の設計図](https://github.com/anulum/atlas-reactorum/blob/main/docs/ecosystem.md)
 
@@ -581,54 +559,45 @@ ATLAS-REACTORUM を含む 56 件の所属リポジトリ。27 件が公開、29 
 
 ## スポンサーシップの目標
 
-オープンな研究は [GitHub Sponsors](https://github.com/sponsors/anulum) を通じて支えられています。
-ラボを途切れなく運営するための最低額は **月額およそ 25,000 米ドル** です。内訳は計算資源、GPU・QPU・FPGA の利用時間、ハードウェア、CI、ツールであり、給与ではなくラボの運営費です。この最低額を超えれば研究は拡張できます。エンジンが追加の計算資源をそのまま、より多くの開発・検証済みの成果に変えるからです。スポンサーシップはラボの費用であり、結果を買うものではありません。結果はどちらに転んでも公開します。
+オープンな研究は [GitHub Sponsors](https://github.com/sponsors/anulum) を通じて資金提供を受けています。
+ラボを途切れなく運営するための最低額は **月額およそ 25,000 米ドル** です。内訳は計算資源、GPU・QPU・FPGA の利用時間、ハードウェア、CI、ツールであり、給与ではなくラボの運営費です。この最低額を超える支援があれば、エンジンが追加の計算資源をそのまま構築・検証済みの成果に変えるため、作業の規模を広げられます。支援金はラボの運営費に充てます。支援によって研究結果が左右されることはなく、結果の内容にかかわらず公開します。
 
-支援先を指定したい場合は、スポンサー時にエンジンまたは一つの領域をお知らせください。資金はそこで使われ、四半期報告で報告します。ラボに必要なハードウェアは [LAB_EQUIPMENT.md](LAB_EQUIPMENT.md)（英語）に品目ごとに記載しており、機器の現物提供も歓迎します。
+支援先を指定したい場合は、スポンサー時にエンジンまたは一つの領域をお知らせください。支援金は指定先に充て、使途を四半期報告に記載します。ラボに必要なハードウェアは [LAB_EQUIPMENT.md](LAB_EQUIPMENT.md) に品目ごとに記載しており、機器の現物提供も歓迎します。
 
 ### エンジン
 
-**03 · Agentic Coordination, Assurance and Continuity Systems.** このページのすべてのプロジェクトを開発・検証する自律型コーディング・検証システムを、オープンなインフラとして 1.0 へ。[SYNAPSE CHANNEL](https://github.com/anulum/synapse-channel)（受領記録付きのエージェント協調）、[Rigor Foundry](https://github.com/anulum/rigor-foundry)（エビデンスに基づくレビュー）、[Director-AI](https://github.com/anulum/director-ai)（主張の根拠づけ）、Remanentia（監査可能なメモリ）で構成されます。スポンサーシップはエージェント群のモデル・GPU 時間、評価ベンチマーク、CI に充てられます。
+**03 · Agentic Coordination, Assurance and Continuity Systems.** このページのすべてのプロジェクトを構築・検査する自律型コーディング・検証システムを、オープンなインフラとして 1.0 まで仕上げます。[SYNAPSE CHANNEL](https://github.com/anulum/synapse-channel)（受領記録付きのエージェント協調）、[Rigor Foundry](https://github.com/anulum/rigor-foundry)（エビデンスに基づくレビュー）、[Director-AI](https://github.com/anulum/director-ai)（主張の根拠の確認）、Remanentia（監査可能なメモリ）で構成されます。スポンサーシップはエージェント群のモデル・GPU 時間、評価ベンチマーク、CI に充てられます。
 
 ### 四つの領域
 
 | 領域 | 目標 | スポンサーシップの用途 |
 |---|---|---|
-| **01 · Reactor Systems** | ATLAS-REACTORUM を含む 56 件の所属リポジトリ。27 件が公開、29 件がローカルで初期化済み・未公開です。核融合、核分裂、化学・ハイブリッドモデル、共通カーネル、形状、原子炉の証拠を扱います。ワールドモデル、3D シミュレーション、装置設計は開発中の成果目標であり、設計は検証済み原子炉を意味しません。 | シミュレーション計算、CAD ツール、ドキュメント |
-| **02 · Systems Integration and Control** | 全グループのスタジオを連携する **SCPN Studio Hub**：スタジオカタログ、ドメイン横断のエビデンス監査、すべての主張を実際の境界で表示し、ハードウェアに触れうる操作をフェイルクローズでゲートします。[scpn-control](https://github.com/anulum/scpn-control) と [scpn-phase-orchestrator](https://github.com/anulum/scpn-phase-orchestrator) も保守しています。 | CI、ハードウェア・イン・ザ・ループ再生、ドキュメント |
+| **01 · Reactor Systems** | ATLAS-REACTORUM を含む 56 件の所属リポジトリ。27 件が公開、29 件がローカルで初期化済み・未公開です。核融合、核分裂、化学・ハイブリッドモデル、共通カーネル、形状、炉システムのエビデンスを扱います。ワールドモデル、3D シミュレーション、装置設計は開発中の成果目標であり、設計は検証済みの炉を意味しません。 | シミュレーション計算、CAD ツール、ドキュメント |
+| **02 · Systems Integration and Control** | 全グループの Studio を連携する **SCPN Studio Hub**：Studio カタログ、分野横断のエビデンス監査、各主張を実際に裏付けられた範囲で表示する機能を備え、ハードウェアに影響し得る操作は許可条件を確認できない場合に遮断します。[scpn-control](https://github.com/anulum/scpn-control) と [scpn-phase-orchestrator](https://github.com/anulum/scpn-phase-orchestrator) も保守しています。 | CI、ハードウェア・イン・ザ・ループ再生、ドキュメント |
 | **04 · SC Neuromorphic Computing** | **SNN Studio 1.0**：スパイキングネットワークのライフサイクル全体を扱うブラウザ IDE。1.0 では、ニューロンモデルの設計、ネットワーク構築、代理勾配による学習、SystemVerilog へのコンパイル、FPGA 向けの論理合成までを扱い、実行ごとのエビデンス記録をエクスポートできるようにすることを目標としています。[sc-neurocore](https://github.com/anulum/sc-neurocore) 上に構築され、現在は開発プレビューです。 | FPGA ボードと合成時間、測定ベンチ、CI |
-| **05 · SCPN Quantum Computing** | **Quantum Studio**：[scpn-quantum-control](https://github.com/anulum/scpn-quantum-control) 上のワークベンチ。何が存在しどうつながるかのマップ、シミュレーターと実機の量子ハードウェアで設計・実行する回路、そして生データ、ハッシュ、書面のプロトコルと判定ルールを伴うすべての結果（否定的な結果を含む）。 | QPU 時間、GPU シミュレーション、ドキュメント |
+| **05 · SCPN Quantum Computing** | **Quantum Studio**：[scpn-quantum-control](https://github.com/anulum/scpn-quantum-control) を基盤とするワークベンチ。何が存在し、どうつながるかを示すマップを備え、回路を設計してシミュレーターと量子実機で実行できます。目標は、否定的な結果も含め、すべての結果を生の測定カウント、ハッシュ、文書化したプロトコルと判定規則とともにパッケージ化することです。 | QPU 時間、GPU シミュレーション、ドキュメント |
 
 ### 組織の方へ
 
 - **研究契約。** 組織はスポンサーシップの代わりに、書面の研究契約に基づき直接請求で、範囲を定めた作業に資金を提供できます。範囲と成果物は事前に合意し、結果は上記と同じルールで公開します。
-- **商用ライセンス。** AGPL-3.0-or-later のプロジェクトは、独自またはクローズドな用途向けに商用条件でライセンスできます。例：[SYNAPSE CHANNEL](https://anulum.li/synapse/pricing.html), [SC-NeuroCore](https://anulum.li/sc-neurocore/pricing.html), [SCPN Control](https://anulum.li/scpn-control/pricing.html), [SCPN Fusion Core](https://anulum.li/scpn-fusion-core/pricing.html), [SCPN Phase Orchestrator](https://anulum.li/scpn-phase-orchestrator/pricing.html), [SCPN Quantum Control](https://anulum.li/scpn-quantum-control/pricing.html)。Director-AI や Rigor Foundry などの Apache-2.0 プロジェクトは Apache-2.0 の条件で利用でき、別途の商用ライセンスは不要です。[Director-AI Pro](https://anulum.li/director-ai/pricing.html) は商用のセルフホスト版で、どのプロジェクトでもサポートと統合を契約できます。適用されるライセンスは各リポジトリの LICENSE ファイルに記載されています。
+- **商用ライセンス。** AGPL-3.0-or-later のプロジェクトは、独自またはクローズドな用途向けに商用条件でライセンスできます。対象例は [SYNAPSE CHANNEL](https://anulum.li/synapse/pricing.html)、[SC-NeuroCore](https://anulum.li/sc-neurocore/pricing.html)、[SCPN Control](https://anulum.li/scpn-control/pricing.html)、[SCPN Fusion Core](https://anulum.li/scpn-fusion-core/pricing.html)、[SCPN Phase Orchestrator](https://anulum.li/scpn-phase-orchestrator/pricing.html)、[SCPN Quantum Control](https://anulum.li/scpn-quantum-control/pricing.html) です。Director-AI や Rigor Foundry などの Apache-2.0 プロジェクトは Apache-2.0 の条件で利用でき、別途の商用ライセンスは不要です。[Director-AI Pro](https://anulum.li/director-ai/pricing.html) は商用のセルフホスト版で、どのプロジェクトでもサポートと統合を契約できます。適用されるライセンスは各リポジトリの LICENSE ファイルに記載されています。
 - **連絡先：** [protoscience@anulum.li](mailto:protoscience@anulum.li)。件名に「研究契約」または「商用ライセンス」とプロジェクト名をご記入ください。
 
-<a id="engineering-practice"></a>
-## エンジニアリング標準
+<a id="research-output"></a>
+## 研究成果
 
-<p>
-  <img alt="pytest" src="assets/badges/pytest.ja.svg">
-  <img alt="Ruff" src="assets/badges/ruff.ja.svg">
-  <img alt="mypy" src="assets/badges/mypy.ja.svg">
-  <img alt="Cargo" src="assets/badges/cargo.ja.svg">
-  <img alt="CodeQL" src="assets/badges/codeql.ja.svg">
-  <img alt="REUSE" src="assets/badges/reuse.ja.svg">
-</p>
-
-具体的な実践は各リポジトリのリスクと範囲に応じて選択され、すべての
-リポジトリがすべてのツールを実行するわけではありません。
-
-| 品質領域 | ポートフォリオで使用する実践 |
+| 対象 | 確認済みの入口 |
 |---|---|
-| 正確性 | 決定論的 pytest/Cargo テスト、カバレッジゲート、同等性テスト、回帰フィクスチャ、明示的な負例 |
-| 静的品質 | Ruff、宣言された範囲での strict mypy、Cargo fmt、警告を拒否する Clippy、API 契約チェック |
-| 再現性 | ハッシュ固定依存関係、実行前にコミットされたプロトコル、生の結果パック、コンテンツダイジェスト、再生可能な監査記録 |
-| セキュリティ | 必要に応じた Bandit、CodeQL、Scorecards、脅威モデル、最小権限、依存関係レビュー |
-| サプライチェーン | SPDX、REUSE 3.x、適用時の SBOM、固定 CI Actions、リリースマニフェスト |
-| 多言語検証 | Python/Rust 同等性、PyO3/Maturin、Go/Julia テスト、Lean ビルド、WebAssembly、RTL、形式チェック |
-| ドキュメント | strict MkDocs/Sphinx、API リファレンス、設計判断、検証記録、明示的な非主張 |
+| 研究成果の総合索引 | [刊行物、プレプリント、ソフトウェアアーカイブ、エビデンスが裏付ける範囲](PUBLICATIONS.md) |
+| 刊行物ハブ | [anulum.li/papers/](https://anulum.li/papers/)：Zenodo の全レコードと BibTeX |
+| リリースと刊行物の更新情報 | [anulum.li/news/](https://anulum.li/news/) · [RSS](https://anulum.li/news/feed.xml) |
+| 履歴書 | [1 ページ PDF](cv/Miroslav-Sotek-CV.pdf) · [Markdown ソース](cv/Miroslav-Sotek-CV.md) · [JSON Resume](cv/resume.json) |
+| 研究者識別子 | [ORCID 0009-0009-3560-0851](https://orcid.org/0009-0009-3560-0851) |
+| ソフトウェアの公開 | [PyPI の掲載済み配布物 20 件](https://pypi.org/user/anulum/) |
+| 量子制御ソフトウェア | [Zenodo DOI 10.5281/zenodo.18821929](https://doi.org/10.5281/zenodo.18821929) |
+| 核融合ソフトウェア | [Zenodo DOI 10.5281/zenodo.18820864](https://doi.org/10.5281/zenodo.18820864) |
+| 位相系のプレプリント | [誤警報率をそろえた評価の研究](https://doi.org/10.5281/zenodo.22113062)と[電力系統のレジームマップの研究](https://doi.org/10.5281/zenodo.22113116) |
+| HushLine ソフトウェア | [Zenodo DOI 10.5281/zenodo.20775432](https://doi.org/10.5281/zenodo.20775432) |
 
 ## PyPI 公開
 
@@ -666,21 +635,75 @@ ATLAS-REACTORUM を含む 56 件の所属リポジトリ。27 件が公開、29 
 </details>
 <!-- profile-catalogue:packages:end -->
 
-<a id="research-output"></a>
-## 研究成果
+## 言語とプラットフォーム
 
-| 領域 | 検証済み経路 |
+**主要な実装**
+
+<p>
+  <img alt="Python" src="assets/badges/python.svg">
+  <img alt="Rust" src="assets/badges/rust.svg">
+  <img alt="TypeScript" src="assets/badges/typescript.svg">
+  <img alt="JavaScript" src="assets/badges/javascript.svg">
+  <img alt="Go" src="assets/badges/go.svg">
+</p>
+
+<details>
+<summary><strong>科学技術計算、形式手法、ハードウェア、運用を支える技術スタック</strong></summary>
+
+**科学技術計算、ネイティブ実装、形式手法**
+
+<p>
+  <img alt="Julia" src="assets/badges/julia.svg">
+  <img alt="Mojo" src="assets/badges/mojo.svg">
+  <img alt="C++" src="assets/badges/cpp.svg">
+  <img alt="C" src="assets/badges/c.svg">
+  <img alt="Lean" src="assets/badges/lean.svg">
+  <img alt="Jupyter" src="assets/badges/jupyter.svg">
+  <img alt="LaTeX" src="assets/badges/latex.svg">
+</p>
+
+**ハードウェア、Web、運用**
+
+<p>
+  <img alt="Verilog" src="assets/badges/verilog.ja.svg">
+  <img alt="SystemVerilog" src="assets/badges/systemverilog.svg">
+  <img alt="WGSL" src="assets/badges/wgsl.svg">
+  <img alt="HTML5" src="assets/badges/html5.svg">
+  <img alt="CSS3" src="assets/badges/css3.svg">
+  <img alt="Shell" src="assets/badges/shell.svg">
+  <img alt="Docker" src="assets/badges/docker.svg">
+  <img alt="Linux" src="assets/badges/linux.svg">
+</p>
+
+ポートフォリオには、保守されている protobuf/gRPC の契約仕様、PyO3 と Maturin による Python–Rust ブリッジ、WebAssembly ターゲット、ネイティブ SIMD 実装、科学技術計算用ノートブック、多言語の API ドキュメントも含まれます。
+
+</details>
+
+<a id="engineering-practice"></a>
+## エンジニアリング実践
+
+<p>
+  <img alt="pytest" src="assets/badges/pytest.ja.svg">
+  <img alt="Ruff" src="assets/badges/ruff.ja.svg">
+  <img alt="mypy" src="assets/badges/mypy.ja.svg">
+  <img alt="Cargo" src="assets/badges/cargo.ja.svg">
+  <img alt="CodeQL" src="assets/badges/codeql.ja.svg">
+  <img alt="REUSE" src="assets/badges/reuse.ja.svg">
+  <img alt="GitHub Actions" src="assets/badges/github-actions.svg">
+</p>
+
+実践は各リポジトリのリスクと範囲に応じて適用しており、すべてのリポジトリがすべてのツールを実行するわけではありません。
+
+| 品質の観点 | ポートフォリオで用いる実践 |
 |---|---|
-| 完全な研究索引 | [出版物、プレプリント、ソフトウェアアーカイブ](PUBLICATIONS.md) |
-| 出版物ハブ | [anulum.li/papers/](https://anulum.li/papers/)：Zenodo の全レコードと BibTeX |
-| リリースと出版物のストリーム | [anulum.li/news/](https://anulum.li/news/) · [RSS](https://anulum.li/news/feed.xml) |
-| 履歴書 | [1 ページ PDF](cv/Miroslav-Sotek-CV.pdf)、[Markdown ソース](cv/Miroslav-Sotek-CV.md)、[JSON Resume](cv/resume.json) |
-| 研究者識別子 | [ORCID 0009-0009-3560-0851](https://orcid.org/0009-0009-3560-0851) |
-| ソフトウェア公開 | [PyPI の掲載済み配布物 20 件](https://pypi.org/user/anulum/) |
-| Quantum Control | [DOI 10.5281/zenodo.18821929](https://doi.org/10.5281/zenodo.18821929) |
-| Fusion Core | [DOI 10.5281/zenodo.18820864](https://doi.org/10.5281/zenodo.18820864) |
-| 位相系プレプリント | [Matched false-alarm](https://doi.org/10.5281/zenodo.22113062)、[grid regime map](https://doi.org/10.5281/zenodo.22113116) |
-| HushLine | [DOI 10.5281/zenodo.20775432](https://doi.org/10.5281/zenodo.20775432) |
+| 正確性 | 決定論的な pytest と Cargo のテストスイート、分岐を考慮したカバレッジ基準、実装間の一致テスト、回帰テスト用の固定データ、明示的な否定ケース |
+| 静的品質 | Ruff による整形と静的チェック、宣言した範囲での strict mypy、Cargo fmt、警告をエラーとする Clippy、API 契約のチェック |
+| 再現性 | ハッシュで固定した依存関係のロックファイル、実行前にコミットしたプロトコル、生の結果パック、コンテンツダイジェスト、ベンチマークのメタデータ、再生可能な監査記録 |
+| セキュリティ | 有効化している範囲での Bandit、CodeQL、Scorecards、脅威モデル、最小権限での実行、シークレットの取り扱い範囲の明確化、依存関係レビュー |
+| サプライチェーン | SPDX ヘッダー、REUSE 3.x のチェック、該当する場合の SBOM 生成、バージョンを固定した CI アクション、署名付きまたはダイジェストにひも付けたエビデンス、リリースマニフェスト |
+| 多言語の検証 | Python と Rust の一致確認、PyO3 と Maturin のブリッジ、Go と Julia のテスト、Lean のビルド、WebAssembly ターゲット、該当する場合の RTL と形式チェック |
+| ドキュメント | 警告をエラーとして扱う、または厳格モードで実行する MkDocs/Sphinx ビルド、自動生成した API リファレンス、設計判断、検証記録、主張しない事項の明記 |
+| 配布 | リポジトリごとの事前チェック、CI ワークフロー、PyPI パッケージ、wheel とソース配布物、コンテナ、ベンチマーク用ハーネス |
 
 ## スローガンではなくエビデンス
 
@@ -711,41 +734,32 @@ ATLAS-REACTORUM を含む 56 件の所属リポジトリ。27 件が公開、29 
 
 ### ライセンスモデル
 
-| モデル | 代表的な境界 |
+| モデル | 代表的な適用範囲 |
 |---|---|
-| Apache-2.0 | Director-AI、Rigor Foundry などの寛容な公開コア |
-| AGPL-3.0-or-later | ソース共有義務を伴う公開ネットワーク・研究システム |
-| Open core | 公開コアと別途ライセンスされる高度・管理製品領域 |
-| BUSL-1.1 | 将来のライセンス変更が宣言された一部の非公開システム |
-| 商用ライセンス | 公開ライセンスを利用できない場合の代替条件 |
+| Apache-2.0 | Director-AI、Rigor Foundry などの寛容なライセンスの公開コア |
+| AGPL-3.0-or-later | ソース共有義務を伴う、ネットワーク経由で提供する公開システムと研究システム |
+| Open core | 公開コアと、別途ライセンスする高度な製品または管理型製品 |
+| BUSL-1.1 | 将来適用される変更後ライセンスを明記した、一部の非公開の商用システム |
+| 商用ライセンス | 公開ライセンスを利用できない組織のための代替条件 |
 
 | 形態 | 対象 |
 |---|---|
-| 研究協力 | AI 保証、ニューロモーフィック、量子シミュレーション、プラズマ物理、制御の再現可能な研究 |
-| 技術協力 | アーキテクチャ審査、検証設計、形式手法・ハードウェア経路、エビデンス準拠ソフトウェア開発 |
-| 商用ライセンス | [Anulum licensing](#組織の方へ) を通じたデュアルライセンスと管理製品 |
-| 公開作業の支援 | [GitHub Sponsors](https://github.com/sponsors/anulum) による CI、計算、ハードウェア・量子実験、公開文書の支援 |
+| 研究協力 | AI 保証、ニューロモーフィックシステム、量子シミュレーション、プラズマ物理、制御の再現可能な研究 |
+| 技術協力 | アーキテクチャレビュー、検証設計、形式手法またはハードウェアの経路、エビデンスに基づくソフトウェア開発 |
+| 商用ライセンス | [Anulum のライセンス窓口](#組織の方へ) を通じたデュアルライセンスと管理型製品 |
+| 公開作業の支援 | [GitHub Sponsors](https://github.com/sponsors/anulum) を通じた CI、計算資源、ハードウェア・量子実験の時間、公開ドキュメントの支援 |
 
-ニューロモーフィックシステム、信頼できる AI インフラストラクチャ、
-科学技術計算、形式検証、制御に関する技術的根拠のある協力を歓迎します。
+信頼性の高い AI 基盤、マルチエージェントシステム、ニューロモーフィック計算、科学技術ソフトウェア、形式検証、量子シミュレーション、プラズマ物理、制御の分野で、技術的根拠に基づく協力を歓迎します。
 
-協力案件は選択的に受けています。研究、パイロット、ライセンスに関する
-お問い合わせを歓迎します。
+協力案件は選択的に受けています。研究、パイロット、ライセンスに関するお問い合わせを歓迎します。
 
-最初の連絡には、課題、制約、関連する先行研究、成功を示すエビデンスを
-含めてください。[protoscience@anulum.li](mailto:protoscience@anulum.li)
-または [anulum.li](https://anulum.li) の連絡窓口をご利用ください。
+最初のご連絡には、課題、制約、関連する先行研究や技術、そして何をもって成功と判定するか、その判断に必要なエビデンスを含めてください。[protoscience@anulum.li](mailto:protoscience@anulum.li) または [anulum.li](https://anulum.li) からご連絡ください。
 
-技術提案には対応します。根拠のない誇大宣伝、「デモだけ」の科学演出、
-検証できない主張を伴う仕事は引き受けません。
+技術提案には対応します。根拠のない誇大宣伝、見せるためだけの科学デモ、検証できない主張を伴う仕事は引き受けません。
 
-[GitHub Sponsors](https://github.com/sponsors/anulum) からの支援は、継続的な
-オープンワークの CI ランナー、量子・ハードウェア実験時間、公開
-ドキュメントに充てられ、マーケティングには使用しません。
+継続的な公開活動のため、[GitHub Sponsors](https://github.com/sponsors/anulum) からの支援金は CI ランナー、計算資源、ハードウェア・量子実験の時間、公開ドキュメントに充て、マーケティングには使用しません。
 
-> **透明性：** これらのリポジトリには、研究用ソフトウェア、開発者向け
-> ツール、製品候補が含まれます。プロジェクトが明示的なエビデンスを提示
-> しない限り、活発な開発は製品運用準備完了や科学的検証を意味しません。
+> **透明性：** これらのリポジトリには、研究用ソフトウェア、開発者向けツール、非公開システム、製品候補が含まれます。プロジェクトが明示的なエビデンスを示さない限り、活発な開発は本番運用の準備完了や科学的検証を意味しません。
 
 ## テキスト・データマイニングに関する権利留保
 
