@@ -10,18 +10,20 @@ Prehľad osobného profilu GitHub
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/protoscience-logo-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/protoscience-logo-light.svg">
-    <img src="assets/protoscience-logo-light.svg" width="520" alt="PROTOSCIENCE">
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/profile-header-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/profile-header-light.svg">
     <img src="assets/profile-header-dark.svg" width="1200" alt="Miroslav Šotek: dôkazy, výpočty, riadenie">
   </picture>
+</p>
+
+<p align="center">
+  <a href="https://protoscience.eu">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/protoscience-logo-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="assets/protoscience-logo-light.svg">
+      <img src="assets/protoscience-logo-light.svg" width="440" alt="PROTOSCIENCE">
+    </picture>
+  </a>
 </p>
 
 <p align="center">
@@ -50,7 +52,7 @@ Prehľad osobného profilu GitHub
   <a href="#spolupráca">Spolupráca</a>
 </p>
 
-Nezávislý výskumník a systémový inžinier pôsobiaci vo Švajčiarsku. Pod menom Anulum vyvíjam vedecký softvér a riadenú výskumnú organizáciu. Päť aktívnych skupín pokrýva reaktorové systémy, integráciu a riadenie, koordináciu a kontrolu agentov, neuromorfné a kvantové výpočty. Šiesta skupina Scientific Discovery and Experimentation sa formuje. Vydaný softvér, architektonické práce, vývoj world models a zamýšľané hardvérové výstupy majú samostatné hranice dôkazov. Výskumný inštitút a spoločnosť ponúkame na spoločné založenie s partnermi.
+Nezávislý výskumník a systémový inžinier pôsobiaci vo Švajčiarsku. Pod menom Anulum vyvíjam vedecký softvér a riadenú výskumnú organizáciu. Päť aktívnych skupín pokrýva reaktorové systémy, integráciu a riadenie, koordináciu a kontrolu agentov, neuromorfné a kvantové výpočty. Šiesta skupina Scientific Discovery and Experimentation sa formuje a firemnú vrstvu nesie ANULUM Company Operations. Vydaný softvér, architektonické práce, vývoj world models a zamýšľané hardvérové výstupy majú samostatné hranice dôkazov. Výskumný inštitút a spoločnosť ponúkame na spoločné založenie s partnermi.
 
 <table>
   <tr>
@@ -74,10 +76,54 @@ skupiny, reaktorovej rodiny a dôkazov a s klikateľnou mapou:
 
 ## Projekty
 
-Každá karta odkazuje na kontrolovateľné artefakty, nie na súhrnné tvrdenia.
-Dôkazové odkazy sú pripnuté na commit, pri ktorom boli overené. Badge-y vydania a
-CI hlásia stav registra a workflow; sú to prevádzkové signály, nie hodnotenie
-vedeckej kvality.
+Projekty sú zoradené podľa výskumnej skupiny, ktorej patria; každá skupina má vlastný znak a popis. Každá karta odkazuje na kontrolovateľné artefakty, nie na súhrnné tvrdenia. Dôkazové odkazy sú pripnuté na commit, pri ktorom boli overené. Badge-y vydania a CI hlásia stav registra a workflow; sú to prevádzkové signály, nie hodnotenie vedeckej kvality. Úplný datovaný inventár každej skupiny je v časti [Mapa ekosystému](#mapa-ekosystému).
+
+<table>
+  <tr>
+    <td width="260" align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/reactor-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/reactor-light.png"><img src="assets/groups/reactor-light.png" width="170" alt="SCPN Reactor Systems"></picture></td>
+    <td valign="middle"><strong>01 · SCPN Reactor Systems</strong><br><sub><strong>55 repozitárov · 26 verejných · 29 zatiaľ nezverejnených</strong></sub><br><sub>Softvér a dôkazy na štúdium reaktorových a procesných systémov: fúzne, štiepne, chemické a hybridné modely, spoločné jadrá, geometria a dôkazy o reaktoroch. Skupina pomáha výskumníkom nájsť model alebo dátovú sadu, softvérovým tímom stabilné rozhranie a recenzentom odlíšiť spustiteľný výpočet od dôkazu, ktorý podporuje fyzikálne tvrdenie. Návrh nie je validovaný reaktor.</sub><br><sub><a href="https://github.com/anulum/atlas-reactorum/blob/main/docs/ecosystem.md">Mapa skupiny</a> · <a href="https://anulum.li/reactor-systems/">Portály rodín reaktorov</a></sub></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><strong><a href="https://github.com/anulum/atlas-reactorum">ATLAS-REACTORUM</a></strong> · <sub><strong>Aktívny výskum</strong></sub><br><sub>Knižnica zdrojov a práv pre reaktorové portfólio: historická taxonómia reaktorov, citácie portfólia a interaktívne zobrazenia citácií.</sub><br><sub><a href="https://github.com/anulum/atlas-reactorum/blob/1764aa2f340046cee6650556cb7394c1d21852c5/VALIDATION.md">Validácia</a> · <a href="https://github.com/anulum/atlas-reactorum/blob/1764aa2f340046cee6650556cb7394c1d21852c5/metadata/reactor_portfolio/README.md">Citácie portfólia</a></sub><br><a href="https://github.com/anulum/atlas-reactorum/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/anulum/atlas-reactorum/actions/workflows/ci.yml/badge.svg?branch=main"></a></td>
+    <td width="50%" valign="top"><strong><a href="https://github.com/anulum/scpn-fusion-core">SCPN Fusion Core</a></strong> · <sub><strong>Aktívny výskum</strong></sub><br><sub>Fyzika tokamaku, riešiče rovnováhy a transportu a validačné kampane s cestami k reálnym dátam: kanonická matematika plazmových riešičov reaktorovej skupiny.</sub><br><sub><a href="https://anulum.github.io/scpn-fusion-core/">Dokumentácia</a> · <a href="https://github.com/anulum/scpn-fusion-core/blob/3c841fc13109c8efb49bb079d145f70683a4408d/VALIDATION.md">Validácia</a> · <a href="https://github.com/anulum/scpn-fusion-core/blob/3c841fc13109c8efb49bb079d145f70683a4408d/docs/VALIDATION_REAL_DIIID_145419.md">Validačný záznam DIII-D</a> · <a href="https://doi.org/10.5281/zenodo.18820864">DOI softvéru</a></sub><br><a href="https://pypi.org/project/scpn-fusion/"><img alt="PyPI" src="https://img.shields.io/pypi/v/scpn-fusion?style=flat-square"></a> <a href="https://github.com/anulum/scpn-fusion-core/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/anulum/scpn-fusion-core/actions/workflows/ci.yml/badge.svg?branch=main"></a></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><strong><a href="https://github.com/anulum/scpn-mif-core">SCPN MIF Core</a></strong> · <sub><strong>Aktívny výskum</strong></sub><br><sub>Dynamika a runtime magneto-inerciálnej fúzie s udržiavaným viacjazyčným reťazcom a RTL.</sub><br><sub><a href="https://anulum.github.io/scpn-mif-core/">Dokumentácia</a></sub><br><a href="https://pypi.org/project/scpn-mif-core/"><img alt="PyPI" src="https://img.shields.io/pypi/v/scpn-mif-core?style=flat-square"></a> <a href="https://github.com/anulum/scpn-mif-core/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/anulum/scpn-mif-core/actions/workflows/ci.yml/badge.svg?branch=main"></a></td>
+    <td width="50%" valign="top"><strong><a href="https://github.com/anulum/scpn-reactor-kernels">SCPN Reactor Kernels</a></strong> · <sub><strong>Aktívny výskum</strong></sub><br><sub>Spoločné rovnice, numerické primitíva a geometrický, CAD a exportný základ repozitárov zariadení.</sub><br><sub><a href="https://github.com/anulum/scpn-reactor-kernels/blob/efaf6466c408676977059a12077ade85a5e44ade/VALIDATION.md">Validácia</a></sub><br><a href="https://github.com/anulum/scpn-reactor-kernels/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/anulum/scpn-reactor-kernels/actions/workflows/ci.yml/badge.svg?branch=main"></a></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><strong>Rodiny reaktorových zariadení</strong> · <sub><strong>Aktívny výskum</strong></sub><br><sub>22 verejných repozitárov zariadení s výpočtovými prototypmi: tokamak, stelarátor, zrkadlo, magnetický hrot, levitujúci dipól, FRC, sferomak, RFP, Z-pinch, theta pinch, dense plasma focus, ICF s laserom, zväzkom a nárazom, MIF liner, MagLIF a plazmový prúd, IEC, zväzok a terč, mionová katalýza, mriežka a fúzno-štiepny hybrid.</sub><br><sub><a href="https://anulum.li/reactor-systems/">Portály rodín reaktorov</a> · <a href="https://anulum.li/reactor-systems/compare.html">Porovnanie</a></sub></td>
+    <td width="50%" valign="top"><strong><a href="https://github.com/anulum/fusion-equilibrium-challenge">Fusion Equilibrium Challenge</a></strong> · <sub><strong>Viazaný na dôkazy</strong></sub><br><sub>Verejný balík na zopakovanie benchmarku fúznej rovnováhy, s úlohou, rozdelením dát, metrikami a obmedzeniami vo vlastnom zázname.</sub><br><sub><a href="https://anulum.github.io/fusion-equilibrium-challenge/">Dokumentácia</a></sub></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="260" align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/integration-control-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/integration-control-light.png"><img src="assets/groups/integration-control-light.png" width="170" alt="SCPN Systems Integration and Control"></picture></td>
+    <td valign="middle"><strong>02 · SCPN Systems Integration and Control</strong><br><sub><strong>4 repozitáre · 2 verejné · 2 súkromné</strong></sub><br><sub>Systémy zložené z mnohých viazaných rytmov: elektrické siete, plazma, siete oscilátorov, mozgové a klimatické signály. Skupina sa pýta, či sa rytmy zlaďujú alebo rozchádzajú a ako ďaleko je systém od zmeny režimu, ako môže riadiaca slučka pôsobiť na toto správanie s uvedenými hranicami a ako sa dá každé výsledné číslo znova overiť. Jej spoločné kontrakty pre studiá používa celá platforma.</sub><br><sub><a href="https://github.com/anulum/scpn-phase-orchestrator/blob/main/docs/group_map.md">Mapa skupiny</a></sub></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><strong><a href="https://github.com/anulum/scpn-control">SCPN Control</a></strong> · <sub><strong>Aktívny výskum</strong></sub><br><sub>Kompilátor zo stochastických Petriho sietí na regulátory s kontraktmi za behu, fail-closed prijímaním a dôkazmi z prehrávania, a výskumné cesty riadenia plazmy.</sub><br><sub><a href="https://anulum.github.io/scpn-control/">Dokumentácia</a> · <a href="https://github.com/anulum/scpn-control/blob/b0b8e805db00e3adcf91bf08cf5ea737b47432a9/VALIDATION.md">Validácia</a> · <a href="https://github.com/anulum/scpn-control/blob/b0b8e805db00e3adcf91bf08cf5ea737b47432a9/docs/architecture.md">Architektúra</a></sub><br><a href="https://pypi.org/project/scpn-control/"><img alt="PyPI" src="https://img.shields.io/pypi/v/scpn-control?style=flat-square"></a> <a href="https://github.com/anulum/scpn-control/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/anulum/scpn-control/actions/workflows/ci.yml/badge.svg?branch=main"></a></td>
+    <td width="50%" valign="top"><strong><a href="https://github.com/anulum/scpn-phase-orchestrator">SCPN Phase Orchestrator</a></strong> · <sub><strong>Aktívny výskum</strong></sub><br><sub>Analýza synchronizácie viazaných rytmických systémov s dôkazmi na prvom mieste a návrhy riadenia len na posúdenie; hodnotenie s vyrovnanou mierou falošných poplachov, negatívne výsledky a ohraničené tvrdenia o prenose.</sub><br><sub><a href="https://anulum.github.io/scpn-phase-orchestrator/">Dokumentácia</a> · <a href="https://github.com/anulum/scpn-phase-orchestrator/blob/1e9eea39fa6681dde2cfbdf074c08ff03a528b58/papers/submissions/README.md">Index podaní</a> · <a href="https://doi.org/10.5281/zenodo.22113062">Preprint s negatívnym výsledkom</a> · <a href="https://doi.org/10.5281/zenodo.22113116">Preprint o mape režimov siete</a></sub><br><a href="https://pypi.org/project/scpn-phase-orchestrator/"><img alt="PyPI" src="https://img.shields.io/pypi/v/scpn-phase-orchestrator?style=flat-square"></a> <a href="https://pypi.org/project/spo-kernel/"><img alt="PyPI" src="https://img.shields.io/pypi/v/spo-kernel?style=flat-square"></a> <a href="https://github.com/anulum/scpn-phase-orchestrator/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/anulum/scpn-phase-orchestrator/actions/workflows/ci.yml/badge.svg?branch=main"></a></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><strong>SCPN Studio Platform</strong> · <sub><strong>Aktívny výskum</strong></sub><br><sub>Doménovo neutrálne SDK pre studiá všetkých skupín: balíky dôkazov, manifesty schopností, ohraničené úlohy a identita s viacerými nájomcami. Balík je verejný; jeho repozitár a Studio Hub, ktorý studiá federuje, sú súkromné.</sub><br><sub><a href="https://pypi.org/project/scpn-studio-platform/">Balík na PyPI</a></sub><br><a href="https://pypi.org/project/scpn-studio-platform/"><img alt="PyPI" src="https://img.shields.io/pypi/v/scpn-studio-platform?style=flat-square"></a></td>
+    <td width="50%" valign="top"></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="260" align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/agentic-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/agentic-light.png"><img src="assets/groups/agentic-light.png" width="170" alt="Agentic Coordination, Assurance and Continuity Systems"></picture></td>
+    <td valign="middle"><strong>03 · Agentic Coordination, Assurance and Continuity Systems</strong><br><sub><strong>10 repozitárov · 5 verejných · 5 súkromných</strong></sub><br><sub>Nezávislé projekty na prevádzku agentov AI ako zodpovedných účastníkov vývoja: viacero agentov pracuje na tom istom softvéri bez prekrývajúcich sa zmien, kontroluje sa, čo agent tvrdí a čo sa chystá urobiť, a vzniká overiteľný záznam toho, čo sa naozaj stalo. Koordinácia sa pýta, kto na čom pracuje a kto to smie meniť; zabezpečenie sa pýta, či je tvrdenie ukotvené, akcia povolená a dôkaz v repozitári skutočný; kontinuita sa pýta, čo si práca pamätá medzi reláciami. Toto je motor, ktorý stavia a kontroluje každý projekt na tejto stránke.</sub><br><sub><a href="https://github.com/anulum/synapse-channel/blob/main/docs/ecosystem.md">Mapa skupiny</a></sub></td>
+  </tr>
+</table>
 
 <table>
   <tr>
@@ -86,15 +132,78 @@ vedeckej kvality.
   </tr>
   <tr>
     <td width="50%" valign="top"><strong><a href="https://github.com/anulum/rigor-foundry">Rigor Foundry</a></strong> · <sub><strong>Použiteľný teraz</strong></sub><br><sub>Inventár repozitárov viazaný na dôkazy, kandidáti na audit, väzba na recenzie a plánovanie nápravy.</sub><br><sub><a href="https://anulum.github.io/rigor-foundry/">Dokumentácia</a></sub><br><a href="https://pypi.org/project/rigor-foundry/"><img alt="PyPI" src="https://img.shields.io/pypi/v/rigor-foundry?style=flat-square"></a> <a href="https://github.com/anulum/rigor-foundry/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/anulum/rigor-foundry/actions/workflows/ci.yml/badge.svg?branch=main"></a></td>
-    <td width="50%" valign="top"><strong>Remanentia</strong> · <sub><strong>Použiteľný teraz</strong></sub><br><sub>Auditovateľná pamäť pre agentov AI a znalostné systémy: hybridné vyhľadávanie, grafy, konsolidácia, CLI, MCP a API.</sub><br><sub><a href="https://pypi.org/project/remanentia/">Dokumentácia</a></sub><br><a href="https://pypi.org/project/remanentia/"><img alt="PyPI" src="https://img.shields.io/pypi/v/remanentia?style=flat-square"></a></td>
+    <td width="50%" valign="top"><strong>Remanentia</strong> · <sub><strong>Použiteľný teraz</strong></sub><br><sub>Auditovateľná pamäť pre agentov AI a znalostné systémy: hybridné vyhľadávanie, grafy, konsolidácia, CLI, MCP a API. Balík je verejný; repozitár je súkromný.</sub><br><sub><a href="https://pypi.org/project/remanentia/">Balík na PyPI</a></sub><br><a href="https://pypi.org/project/remanentia/"><img alt="PyPI" src="https://img.shields.io/pypi/v/remanentia?style=flat-square"></a></td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><strong><a href="https://github.com/anulum/sc-neurocore">SC-NeuroCore</a></strong> · <sub><strong>Aktívny výskum</strong></sub><br><sub>Stochastický a neuromorfný rámec: modely v Pythone, SIMD cesty v Ruste, Verilog RTL, HDC/VSA, kompilátorové rozhrania a hardvérové dôkazy.</sub><br><sub><a href="https://anulum.github.io/sc-neurocore/">Dokumentácia</a> · <a href="https://github.com/anulum/sc-neurocore/blob/4bbc27b808eef0677848c1e484f40bd41e8ce83d/VALIDATION.md">Validácia</a> · <a href="https://github.com/anulum/sc-neurocore/blob/4bbc27b808eef0677848c1e484f40bd41e8ce83d/docs/hardware/SYNTHESIS_RESULTS.md">Výsledky syntézy</a> · <a href="https://github.com/anulum/sc-neurocore/blob/4bbc27b808eef0677848c1e484f40bd41e8ce83d/docs/safety/TRACEABILITY_MATRIX.md">Matica sledovateľnosti</a></sub><br><a href="https://pypi.org/project/sc-neurocore/"><img alt="PyPI" src="https://img.shields.io/pypi/v/sc-neurocore?style=flat-square"></a> <a href="https://github.com/anulum/sc-neurocore/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/anulum/sc-neurocore/actions/workflows/ci.yml/badge.svg?branch=main"></a></td>
-    <td width="50%" valign="top"><strong><a href="https://github.com/anulum/scpn-fusion-core">SCPN Fusion Core</a> · <a href="https://github.com/anulum/scpn-control">SCPN Control</a></strong> · <sub><strong>Aktívny výskum</strong></sub><br><sub>Fyzika tokamaku, riešiče a validačné kampane s cestami k reálnym dátam (Fusion Core); riadiaci runtime s fail-closed prijímaním a dôkazmi z prehrávania (Control).</sub><br><sub><a href="https://github.com/anulum/scpn-fusion-core/blob/3c841fc13109c8efb49bb079d145f70683a4408d/VALIDATION.md">Validácia</a> · <a href="https://github.com/anulum/scpn-fusion-core/blob/3c841fc13109c8efb49bb079d145f70683a4408d/docs/VALIDATION_REAL_DIIID_145419.md">Validačný záznam DIII-D</a> · <a href="https://doi.org/10.5281/zenodo.18820864">DOI softvéru</a></sub><br><a href="https://pypi.org/project/scpn-fusion/"><img alt="PyPI" src="https://img.shields.io/pypi/v/scpn-fusion?style=flat-square"></a> <a href="https://pypi.org/project/scpn-control/"><img alt="PyPI" src="https://img.shields.io/pypi/v/scpn-control?style=flat-square"></a> <a href="https://github.com/anulum/scpn-fusion-core/actions/workflows/ci-python-tests.yml"><img alt="CI" src="https://github.com/anulum/scpn-fusion-core/actions/workflows/ci-python-tests.yml/badge.svg?branch=main"></a></td>
+    <td width="50%" valign="top"><strong><a href="https://github.com/anulum/HushLine">HushLine</a></strong> · <sub><strong>Použiteľný teraz</strong></sub><br><sub>Lokálny filter výstupu príkazov: spustí príkaz a jeho výstup obmedzí, upraví a začierni skôr, než sa dostane k volajúcemu alebo agentovi. Štyri nezávislé jadrá v Go, Ruste, Pythone a Node.</sub><br><sub><a href="https://anulum.github.io/HushLine/">Dokumentácia</a> · <a href="https://doi.org/10.5281/zenodo.20775432">DOI softvéru</a></sub><br><a href="https://pypi.org/project/hushline/"><img alt="PyPI" src="https://img.shields.io/pypi/v/hushline?style=flat-square"></a> <a href="https://github.com/anulum/HushLine/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/anulum/HushLine/actions/workflows/ci.yml/badge.svg?branch=main"></a></td>
+    <td width="50%" valign="top"><strong><a href="https://github.com/anulum/synapse-policy-check-action">SYNAPSE Policy Check Action</a></strong> · <sub><strong>Aktívny výskum</strong></sub><br><sub>GitHub Action, ktorá v CI overí potvrdenie o vydaní SYNAPSE CHANNEL voči súboru politiky.</sub><br><sub><a href="https://github.com/anulum/synapse-policy-check-action/blob/dccd67c1e45dc3a328b3700df7d1acfd117792af/action.yml">Definícia akcie</a></sub><br><a href="https://github.com/anulum/synapse-policy-check-action/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/anulum/synapse-policy-check-action/actions/workflows/ci.yml/badge.svg?branch=main"></a></td>
   </tr>
+</table>
+
+<sub>Súkromné produkty skupiny: Synapse Channel Fleet (prevádzka zbernice na viacerých strojoch), Director Class AI (kontrola akcií medzi agentom a jeho výkonnými prvkami), Director AI Cloud (hostovaná riadiaca rovina Director-AI) a Remanentia Portal.</sub>
+
+<table>
+  <tr>
+    <td width="260" align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/neuromorphic-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/neuromorphic-light.png"><img src="assets/groups/neuromorphic-light.png" width="240" alt="SC Neuromorphic Computing Systems"></picture></td>
+    <td valign="middle"><strong>04 · SC Neuromorphic Computing Systems</strong><br><sub><strong>58 repozitárov · všetky verejné</strong></sub><br><sub>Spája modely impulzných neurónov, návrh obvodov a testovanie hardvéru, aby tímy mohli previesť návrh od experimentu až k výsledku, ktorý vedia overiť a zopakovať. SC-NeuroCore je trvalé verejné vývojové pracovisko; trinásť základov komponentov SC-NC, osemnásť základov platformy CIRCUIT a dvadsaťpäť nástrojov pre dôkazy a overovanie nesú jeho úlohy ďalej k cieleným vydaniam, všeobecnému obvodovému inžinierstvu a plánovanému prepojeniu s laboratóriom a výrobou.</sub><br><sub><a href="https://github.com/anulum/sc-neurocore/blob/main/docs/ecosystem.md">Mapa skupiny</a></sub></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><strong><a href="https://github.com/anulum/sc-neurocore">SC-NeuroCore</a></strong> · <sub><strong>Aktívny výskum</strong></sub><br><sub>Stochastický a neuromorfný rámec: modely v Pythone, SIMD cesty v Ruste, Verilog RTL, HDC/VSA, kompilátorové rozhrania a hardvérové dôkazy. Vydanie 4.2.0 prevádza podporované rovnice neurónov bitovo presne do SystemVerilogu s pevnou desatinnou čiarkou.</sub><br><sub><a href="https://anulum.github.io/sc-neurocore/">Dokumentácia</a> · <a href="https://github.com/anulum/sc-neurocore/blob/4bbc27b808eef0677848c1e484f40bd41e8ce83d/VALIDATION.md">Validácia</a> · <a href="https://github.com/anulum/sc-neurocore/blob/4bbc27b808eef0677848c1e484f40bd41e8ce83d/docs/hardware/SYNTHESIS_RESULTS.md">Výsledky syntézy</a> · <a href="https://github.com/anulum/sc-neurocore/blob/4bbc27b808eef0677848c1e484f40bd41e8ce83d/docs/safety/TRACEABILITY_MATRIX.md">Matica sledovateľnosti</a></sub><br><a href="https://pypi.org/project/sc-neurocore/"><img alt="PyPI" src="https://img.shields.io/pypi/v/sc-neurocore?style=flat-square"></a> <a href="https://pypi.org/project/sc-neurocore-engine/"><img alt="PyPI" src="https://img.shields.io/pypi/v/sc-neurocore-engine?style=flat-square"></a> <a href="https://github.com/anulum/sc-neurocore/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/anulum/sc-neurocore/actions/workflows/ci.yml/badge.svg?branch=main"></a></td>
+    <td width="50%" valign="top"><strong><a href="https://github.com/anulum/loop-timing-witness">Loop Timing Witness</a></strong> · <sub><strong>Aktívny výskum</strong></sub><br><sub>Prístroj s taktom hradlového poľa na meranie času celej riadiacej slučky a vybraných akcelerátorov. Simulácia a analýza na hostiteľovi sú oddelené od merania na doske, reakcie na poruchy a dôkazov o energii napájacích vetiev, ktoré ešte len prídu.</sub><br><sub><a href="https://anulum.github.io/loop-timing-witness/">Dokumentácia</a> · <a href="https://github.com/anulum/loop-timing-witness/blob/275bf80e63a5e792ed0b10e23434f6faade0b37c/VALIDATION.md">Validácia</a> · <a href="https://github.com/anulum/loop-timing-witness/blob/275bf80e63a5e792ed0b10e23434f6faade0b37c/docs/MEASUREMENT_PROTOCOL.md">Protokol merania</a></sub><br><a href="https://pypi.org/project/loop-timing-witness/"><img alt="PyPI" src="https://img.shields.io/pypi/v/loop-timing-witness?style=flat-square"></a> <a href="https://github.com/anulum/loop-timing-witness/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/anulum/loop-timing-witness/actions/workflows/ci.yml/badge.svg?branch=main"></a></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><strong><a href="https://github.com/anulum/circuit-core">Platforma CIRCUIT</a></strong> · <sub><strong>Základ</strong></sub><br><sub>Osemnásť verejných základov repozitárov pre všeobecné obvodové inžinierstvo: základné kontrakty, technológia, postup návrhu, digitálne, analógové a zmiešané obvody, fyzický návrh, montáž, preberanie, laboratórium, pracovisko, výroba, automatizácia, polia, fotonika, súčiastky, učenie a prototypovanie.</sub><br><sub><a href="https://github.com/anulum/circuit-core/blob/69971af00bc670a50f7f30a7c0412f5a350c5980/docs/ARCHITECTURE.md">Architektúra</a> · <a href="https://github.com/anulum/circuit-core/blob/69971af00bc670a50f7f30a7c0412f5a350c5980/docs/THREAT_MODEL.md">Model hrozieb</a></sub><br><a href="https://github.com/anulum/circuit-core/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/anulum/circuit-core/actions/workflows/ci.yml/badge.svg?branch=main"></a></td>
+    <td width="50%" valign="top"><strong><a href="https://github.com/anulum/sc-nc-core">Komponenty SC-NC</a></strong> · <sub><strong>Základ</strong></sub><br><sub>Trinásť základov komponentov vyčlenených z pracoviska pre cielené vydania: core, catalogue, engine, bridges, learn, data, analysis, compiler, hardware, verify, studio, research a bench.</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><strong><a href="https://github.com/anulum/evidence-manifest-toolkit">Nástroje pre dôkazy a overovanie</a></strong> · <sub><strong>Základ</strong></sub><br><sub>Dvadsaťpäť nástrojov, vďaka ktorým sa dajú neuromorfné dôkazy overiť: manifesty dôkazov, posúdenie zdrojov náhodnosti a pôvod experimentov (spoločne s kvantovou skupinou), záznamy impulzov a mostíky formátov, stendy kodekov, kodérov a kalibrácie, súlad s NIR, testy divergencie a mutácií, svedkovia plasticity, spoľahlivosti a prenosu zo simulácie do reality, nasadzovacie balíky, letový zapisovač a bezpečnostný argument.</sub><br><sub><a href="https://github.com/anulum/evidence-manifest-toolkit">EVIDENCE-MANIFEST-TOOLKIT</a> · <a href="https://github.com/anulum/spike-log">SPIKE-LOG</a> · <a href="https://github.com/anulum/nir-conformance">NIR-CONFORMANCE</a> · <a href="https://github.com/anulum/sim-real-witness">SIM-REAL-WITNESS</a></sub></td>
+    <td width="50%" valign="top"></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="260" align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/quantum-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/quantum-light.png"><img src="assets/groups/quantum-light.png" width="170" alt="SCPN Quantum Computing Systems"></picture></td>
+    <td valign="middle"><strong>05 · SCPN Quantum Computing Systems</strong><br><sub><strong>24 repozitárov · 1 verejný · 23 zatiaľ nezverejnených</strong></sub><br><sub>Cesta, ako môžu výskumníci, inžinieri riadenia a nezávislí recenzenti sledovať model viazaného systému od prvej simulácie až po presné dôkazy za výsledkom: protokoly zapísané pred behom, hardvérové balíky výsledkov so surovými početnosťami, kalibračné epochy a výslovné hranice bez tvrdenia o výhode. Plánovaný prechod na 10.0.0 dáva šestnástim cieľom komponentov a ôsmim nástrojom pre dôkazy vlastné zodpovednosti.</sub><br><sub><a href="https://github.com/anulum/scpn-quantum-control/blob/main/docs/ecosystem.md">Mapa skupiny</a></sub></td>
+  </tr>
+</table>
+
+<table>
   <tr>
     <td width="50%" valign="top"><strong><a href="https://github.com/anulum/scpn-quantum-control">SCPN Quantum Control</a></strong> · <sub><strong>Experimentálny</strong></sub><br><sub>Kvantová simulácia synchronizácie viazaných oscilátorov riadená dôkazmi: protokoly zapísané pred behom, hardvérové balíky výsledkov, surové početnosti a výslovné hranice bez tvrdenia o výhode.</sub><br><sub><a href="https://github.com/anulum/scpn-quantum-control/blob/2bc0f935b75ae7b85a4835caf754b2bfd8770c98/docs/layout_relaxation_preregistration.md">Protokol layout relaxation</a> · <a href="https://github.com/anulum/scpn-quantum-control/blob/2bc0f935b75ae7b85a4835caf754b2bfd8770c98/docs/hardware_result_packs.md">Kontrakt balíkov výsledkov</a> · <a href="https://doi.org/10.5281/zenodo.18821929">DOI softvéru</a></sub><br><a href="https://pypi.org/project/scpn-quantum-control/"><img alt="PyPI" src="https://img.shields.io/pypi/v/scpn-quantum-control?style=flat-square"></a> <a href="https://github.com/anulum/scpn-quantum-control/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/anulum/scpn-quantum-control/actions/workflows/ci.yml/badge.svg?branch=main"></a></td>
-    <td width="50%" valign="top"><strong><a href="https://github.com/anulum/scpn-phase-orchestrator">SCPN Phase Orchestrator</a></strong> · <sub><strong>Aktívny výskum</strong></sub><br><sub>Analýza synchronizácie viazaných rytmických systémov s dôkazmi na prvom mieste a návrhy riadenia len na posúdenie; hodnotenie s vyrovnanou mierou falošných poplachov, negatívne výsledky a ohraničené tvrdenia o prenose.</sub><br><sub><a href="https://github.com/anulum/scpn-phase-orchestrator/blob/1e9eea39fa6681dde2cfbdf074c08ff03a528b58/papers/submissions/README.md">Index podaní</a> · <a href="https://doi.org/10.5281/zenodo.22113062">Preprint s negatívnym výsledkom</a> · <a href="https://doi.org/10.5281/zenodo.22113116">Preprint o mape režimov siete</a></sub><br><a href="https://pypi.org/project/scpn-phase-orchestrator/"><img alt="PyPI" src="https://img.shields.io/pypi/v/scpn-phase-orchestrator?style=flat-square"></a> <a href="https://github.com/anulum/scpn-phase-orchestrator/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/anulum/scpn-phase-orchestrator/actions/workflows/ci.yml/badge.svg?branch=main"></a></td>
+    <td width="50%" valign="top"><strong>oscillatools</strong> · <sub><strong>Aktívny výskum</strong></sub><br><sub>Klasická dynamika viazaných fázových oscilátorov, integrátory, pozorovateľné veličiny, citlivosti a numerika zameraná na riadenie; samostatná distribúcia udržiavaná popri pracovisku.</sub><br><sub><a href="https://pypi.org/project/oscillatools/">Balík na PyPI</a></sub><br><a href="https://pypi.org/project/oscillatools/"><img alt="PyPI" src="https://img.shields.io/pypi/v/oscillatools?style=flat-square"></a></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><strong>scpn-quantum-engine</strong> · <sub><strong>Aktívny výskum</strong></sub><br><sub>Voliteľná implementácia numerických jadier v Ruste pre podporované cesty pracoviska, s referenčnými cestami v Pythone.</sub><br><sub><a href="https://pypi.org/project/scpn-quantum-engine/">Balík na PyPI</a></sub><br><a href="https://pypi.org/project/scpn-quantum-engine/"><img alt="PyPI" src="https://img.shields.io/pypi/v/scpn-quantum-engine?style=flat-square"></a></td>
+    <td width="50%" valign="top"></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="260" align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/discovery-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/discovery-light.png"><img src="assets/groups/discovery-light.png" width="170" alt="Scientific Discovery and Experimentation"></picture></td>
+    <td valign="middle"><strong>06 · Scientific Discovery and Experimentation</strong><br><sub><strong>Vo vzniku · zatiaľ bez verejného repozitára</strong></sub><br><sub>Koordinuje experimenty naprieč vedeckými oblasťami a zaznamenáva, ako bol každý výsledok získaný, posúdený a zopakovaný: od hypotézy a jej rozhodovacieho pravidla cez konkrétny beh a verdikt vlastníka oblasti až po nezávislé zopakovanie na uchovaných dátach. Autorita nad modelmi, hardvérom a verdiktmi zostáva tímom jednotlivých oblastí. Netvrdí sa, že by bol dokončený celý cyklus objavu.</sub></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="260" align="center" valign="middle"><img src="assets/groups/company-light.png" width="200" alt="ANULUM"></td>
+    <td valign="middle"><strong>ANULUM Company Operations</strong><br><sub><strong>Firemná vrstva</strong></sub><br><sub>Firemná vrstva programu: stratégia, partnerstvá a financovanie, publikácie, tento verejný profil a web anulum.li. Udržiava verejný záznam portfólia konzistentný, datovaný a overený; tento profil overuje každý verejný odkaz, balík a DOI, ktoré uvádza.</sub></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><strong><a href="https://github.com/anulum/anulum">Profil ANULUM (tento repozitár)</a></strong> · <sub><strong>Použiteľný teraz</strong></sub><br><sub>Datovaný katalóg portfólia, výskumný atlas, index publikácií a životopis, v piatich jazykoch a každý deň overené voči každému verejnému odkazu, balíku a DOI, ktoré uvádzajú.</sub><br><sub><a href="docs/atlas/README.md">Výskumný atlas</a> · <a href="PUBLICATIONS.md">Publikácie</a> · <a href="cv/Miroslav-Sotek-CV.pdf">Životopis</a></sub></td>
+    <td width="50%" valign="top"><strong><a href="https://anulum.li">anulum.li</a></strong><br><sub>Firemný web: mapa portfólia, publikácie s BibTeX, novinky a vydania, portály rodín reaktorov a licencovanie.</sub><br><sub><a href="https://anulum.li/portfolio/">Portfólio</a> · <a href="https://anulum.li/papers/">Publikácie a BibTeX</a> · <a href="https://anulum.li/news/">Novinky</a></sub></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><strong><a href="https://protoscience.eu">PROTOSCIENCE</a></strong><br><sub>Zastrešujúci názov laboratória a jeho otvoreného výskumného programu.</sub><br><sub><a href="https://protoscience.eu">Web</a></sub></td>
+    <td width="50%" valign="top"></td>
   </tr>
 </table>
 
@@ -104,17 +213,18 @@ vedeckej kvality.
 | **Aktívny výskum** | Skutočný kód a prebiehajúca veda; nie prísľub stability |
 | **Experimentálny** | Prieskumný; rozhrania ani tvrdenia nepovažujte za nemenné |
 | **Viazaný na dôkazy** | Verejné tvrdenia sú spojené s meraniami alebo artefaktmi |
+| **Základ** | Verejný základ repozitára: architektúra, kontrakty a kostra; zatiaľ nie vydaná schopnosť |
 
 ## Aktuálne zameranie
 
-<sub>Stav portfólia overený <!-- verified-at -->2026-11-30<!-- /verified-at -->.</sub>
+<sub>Stav portfólia overený <!-- verified-at -->2026-12-01<!-- /verified-at -->.</sub>
 
 <table>
   <tr>
     <td width="25%"><strong>Reaktorové portfólio</strong><br><sub>Konsolidácia spoločných jadier a riadenej pravdy zariadení v 26 verejných reaktorových repozitároch.</sub></td>
     <td width="25%"><strong>Spoľahlivosť agentov</strong><br><sub>Spojenie koordinácie, pamäte, overovania odpovedí, kontroly akcií a dôkazov o repozitároch bez zotretia hraníc vlastníctva.</sub></td>
     <td width="25%"><strong>Od výskumu k hardvéru</strong><br><sub>Vedecké modely prevedené cez natívnu akceleráciu, formálne kontroly, RTL, hardvérové behy a kontrolovateľné balíky výsledkov.</sub></td>
-    <td width="25%"><strong>Otvorený návrh čipov</strong><br><sub>AI agenti, ktorí navrhujú a overujú čipy pod kontrolami, ktoré nemôžu meniť. SC-NeuroCore 4.2.0 prekladá podporované rovnice neurónov do bitovo presného SystemVerilogu; študijné layouty sa routujú na otvorenom procese IHP SG13G2.</sub></td>
+    <td width="25%"><strong>Otvorený návrh čipov</strong><br><sub>AI agenti, ktorí navrhujú a overujú čipy pod kontrolami, ktoré nemôžu meniť. SC-NeuroCore 4.2.0 prekladá podporované rovnice neurónov do bitovo presného SystemVerilogu; študijné layouty sa routujú na otvorenom procese IHP SG13G2; osemnásť základov platformy CIRCUIT je verejných.</sub></td>
   </tr>
 </table>
 
@@ -129,7 +239,7 @@ vedeckej kvality.
 | 2026-11-25 | SYNAPSE CHANNEL | [v0.99.65](https://github.com/anulum/synapse-channel/tree/v0.99.65) | An owning hub authorises a federated peer for the request's namespace, and binds what it touches (core/federation_serving.py, core/handlers/operator_relay.py, core/handlers/multihub_claim.py, core/handlers/dead_letter_forwarding.py). |
 | 2026-11-24 | SYNAPSE CHANNEL | [v0.99.64](https://github.com/anulum/synapse-channel/tree/v0.99.64) | The tmux wait loop lives in one module. wait_and_wake and the wait command, backoff, first registration and bridge wait move to agent_tmux_wait. |
 
-<sub>Vykreslené z [anulum.li/news](https://anulum.li/news/) (súbory CHANGELOG projektov) a [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) dňa 2026-11-30.</sub>
+<sub>Vykreslené z [anulum.li/news](https://anulum.li/news/) (súbory CHANGELOG projektov) a [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) dňa 2026-12-01.</sub>
 <!-- profile-feeds:releases:end -->
 
 <!-- profile-feeds:publication:start -->
@@ -139,7 +249,7 @@ vedeckej kvality.
 |---|---|---|---|
 | 2026-10-11 | Preprint | The calibration epoch as the unit of evidence: preregistered parity-leakage and layout-transfer experiments on IQM Garnet | [10.5281/zenodo.23298119](https://doi.org/10.5281/zenodo.23298119) |
 
-<sub>Vykreslené z [anulum.li/news](https://anulum.li/news/) (súbory CHANGELOG projektov) a [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) dňa 2026-11-30.</sub>
+<sub>Vykreslené z [anulum.li/news](https://anulum.li/news/) (súbory CHANGELOG projektov) a [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) dňa 2026-12-01.</sub>
 <!-- profile-feeds:publication:end -->
 
 ## Časová os
@@ -175,11 +285,11 @@ flowchart LR
 ## Mapa ekosystému
 
 <!-- profile-catalogue:inventory:start -->
-**Dátovaný inventár: 2026-11-17**
+**Dátovaný inventár: 2026-12-01**
 
-120 repozitárov portfólia: 36 verejných, 7 súkromných a 77 lokálne inicializovaných, nezverejnených. Ďalších 35 položiek katalógu opisuje balíky, moduly, pracoviská alebo architektonické ciele. Na všetkých sa pracuje.
+151 repozitárov portfólia: 92 verejných, 7 súkromných a 52 lokálne inicializovaných, nezverejnených. Ďalších 6 položiek katalógu opisuje balíky, moduly, pracoviská alebo architektonické ciele. Na všetkých sa pracuje.
 
-Každý riadok nesie dátum deklarácie svojej skupiny (13. októbra až 14. novembra 2026); verejnosť repozitárov bola overená 17. novembra 2026. Licencie sú deklarácie zdrojov, nie právny audit. Vydanie balíka a kvalifikácia hardvéru sú samostatné veci.
+Každý riadok nesie dátum deklarácie svojej skupiny (13. októbra až 14. novembra 2026); verejnosť repozitárov bola overená 1. decembra 2026. Licencie sú deklarácie zdrojov, nie právny audit. Vydanie balíka a kvalifikácia hardvéru sú samostatné veci.
 
 <p align="center">
   <img alt="Portfolio repositories" src="assets/badges/mapped-repositories.svg">
@@ -306,9 +416,9 @@ Desať repozitárov pre koordináciu, kontrolu, pamäť a riadené akcie. HushLi
 </details>
 
 <details>
-<summary><strong>04 · SC Neuromorphic Computing Systems</strong> · 27 repozitárov · 58 položiek katalógu</summary>
+<summary><strong>04 · SC Neuromorphic Computing Systems</strong> · 58 repozitárov · 60 položiek katalógu</summary>
 
-Základný inventár má 40 pomenovaných položiek vrátane trvalého pracoviska SC-NeuroCore a podporných nástrojov; dva modulové/podmienené ciele a šestnásť plánovaných cieľov obvodovej platformy (CIRCUIT-*) tvoria spolu 58 položiek katalógu. LOOP-TIMING-WITNESS má verejný hostiteľský balík; kvalifikácia fyzickej dosky čaká. EVIDENCE-MANIFEST-TOOLKIT je nezverejnený. Moduly a odložené ciele sú označené samostatne.
+Všetkých 58 repozitárov je verejných: trvalé pracovisko SC-NeuroCore, Loop Timing Witness, tri spoločné nástroje pre dôkazy, 22 nástrojov pre dôkazy a overovanie, 13 základov komponentov SC-NC-* vyčlenených z pracoviska a 18 základov obvodovej platformy CIRCUIT-*. Dva modulové/podmienené ciele tvoria spolu 60 položiek katalógu. Väčšina týchto repozitárov sú architektonické a repozitárové základy, nie vydané schopnosti. LOOP-TIMING-WITNESS má verejný hostiteľský balík; kvalifikácia fyzickej dosky čaká.
 
 [Architektonické mapy skupín](https://github.com/anulum/sc-neurocore/blob/main/docs/ecosystem.md)
 
@@ -316,62 +426,64 @@ Základný inventár má 40 pomenovaných položiek vrátane trvalého pracovisk
 |---|---|---|---|---|
 | [SC-NeuroCore](https://github.com/anulum/sc-neurocore)<br><sub>Permanent public development, composition and integration workbench for stochastic and spiking neural modelling, encoding, learning, simulation, selected hardware compilation and evidence inspection.</sub> | Prebieha · workbench · Released software · ongoing development | Verejný | AGPL-3.0-or-later | 2026-11-13 |
 | [Loop Timing Witness](https://github.com/anulum/loop-timing-witness)<br><sub>Fabric-clock instrument for complete control-loop and selected accelerator timing, with simulation/host analysis separated from eventual board timing, fault response and rail-energy evidence.</sub> | Prebieha · tool · Architecture and qualification | Verejný | AGPL-3.0-or-later | 2026-11-13 |
-| EVIDENCE-MANIFEST-TOOLKIT<br><sub>Canonicalises, references, seals and verifies evidence with explicit schemas, bounded sources and independently selected policy.</sub> | Prebieha · shared · Architecture and qualification | Lokálny, nezverejnený | AGPL-3.0-or-later | 2026-11-13 |
-| RANDOMNESS-WITNESS<br><sub>Assesses number-source suitability for a declared stochastic-computing use; it does not certify randomness for every purpose.</sub> | Prebieha · shared · Design and implementation | Lokálny, nezverejnený | AGPL-3.0-or-later | 2026-11-13 |
-| EXPERIMENT-LEDGER<br><sub>Records experiment lineage across tools without owning their raw evidence or running their computations.</sub> | Prebieha · shared · Design and implementation | Lokálny, nezverejnený | AGPL-3.0-or-later | 2026-11-13 |
-| SC-NC-CORE<br><sub>Neuron/synapse primitives, network graph, simulation loop, fixed-point semantics, constants and exceptions.</sub> | Prebieha · component · Workbench transition | Cieľ / modul / balík | Undecided for independent release | 2026-11-13 |
-| SC-NC-CATALOGUE<br><sub>Neuron models, model zoo and topology/connectome generators.</sub> | Prebieha · component · Workbench transition | Cieľ / modul / balík | Undecided for independent release | 2026-11-13 |
-| SC-NC-ENGINE<br><sub>Accelerated execution and its maintained language/native interfaces.</sub> | Prebieha · component · Workbench transition | Cieľ / modul / balík | Undecided for independent release | 2026-11-13 |
-| SC-NC-BRIDGES<br><sub>Interchange and cross-domain adapters including NIR, quantum, HDC/VSA and neuro-symbolic routes.</sub> | Prebieha · component · Workbench transition | Cieľ / modul / balík | Undecided for independent release | 2026-11-13 |
-| SC-NC-LEARN<br><sub>Training and adaptation, including surrogate gradients, plasticity, online learning, quantisation-aware training and distillation.</sub> | Prebieha · component · Workbench transition | Cieľ / modul / balík | Undecided for independent release | 2026-11-13 |
-| SC-NC-DATA<br><sub>Datasets, signal/event encoding, augmentation, codecs, sources and recording adapters.</sub> | Prebieha · component · Workbench transition | Cieľ / modul / balík | Undecided for independent release | 2026-11-13 |
-| SC-NC-ANALYSIS<br><sub>Spike-train analysis, visualisation and explainability.</sub> | Prebieha · component · Workbench transition | Cieľ / modul / balík | Undecided for independent release | 2026-11-13 |
-| SC-NC-COMPILER<br><sub>Equation/IR lowering and hardware collateral for supported numerical models.</sub> | Prebieha · component · Workbench transition | Cieľ / modul / balík | Undecided for independent release | 2026-11-13 |
-| SC-NC-HARDWARE<br><sub>Target profiles, mapping, deployment, drivers and power/thermal integration.</sub> | Prebieha · component · Workbench transition | Cieľ / modul / balík | Undecided for independent release | 2026-11-13 |
-| SC-NC-VERIFY<br><sub>Formal, fault, resilience and safety-readiness verification within explicit proof scopes.</sub> | Prebieha · component · Workbench transition | Cieľ / modul / balík | Undecided for independent release | 2026-11-13 |
-| SC-NC-STUDIO<br><sub>Visual composition, inspection and evidence presentation workflows.</sub> | Prebieha · component · Workbench transition | Cieľ / modul / balík | Undecided for independent release | 2026-11-13 |
-| SC-NC-RESEARCH<br><sub>Retained experimental paths, including evolutionary, biological and world-model directions.</sub> | Prebieha · component · Workbench transition | Cieľ / modul / balík | Undecided for independent release | 2026-11-13 |
-| SC-NC-BENCH<br><sub>Catalogue/workload suites and immutable source-bound benchmark records.</sub> | Prebieha · component · Workbench transition | Cieľ / modul / balík | Undecided for independent release | 2026-11-13 |
-| MODEL-PROVENANCE-PACK<br><sub>Binds a model's data, training, conversion, quantisation, encoding and supporting evidence into a verifiable provenance pack.</sub> | Prebieha · tool · Design and implementation | Lokálny, nezverejnený | AGPL-3.0-or-later | 2026-11-13 |
-| SPIKE-LOG<br><sub>Records, indexes, verifies, slices and replays event streams without losing their provenance or timebase identity.</sub> | Prebieha · tool · Design and implementation | Lokálny, nezverejnený | AGPL-3.0-or-later | 2026-11-13 |
-| SPIKE-FORMAT-BRIDGE<br><sub>Converts event recordings between declared formats and reports every permitted loss rather than hiding timestamp, polarity or side-stream changes.</sub> | Prebieha · tool · Design and implementation | Lokálny, nezverejnený | AGPL-3.0-or-later | 2026-11-13 |
-| SPIKE-CODEC-BENCH<br><sub>Measures compression of existing spike trains, comparing payload ratio, distortion, encode/decode latency and memory.</sub> | Prebieha · tool · Design and implementation | Lokálny, nezverejnený | AGPL-3.0-or-later | 2026-11-13 |
-| SPIKE-ENCODER-CHARACTERISER<br><sub>Measures the information, spike-rate and latency trade-offs of sensor-to-spike encoders.</sub> | Prebieha · tool · Design and implementation | Lokálny, nezverejnený | AGPL-3.0-or-later | 2026-11-13 |
-| SPIKE-QUALITY-GATE<br><sub>Checks event data against a named quality policy for timestamp, noise, sensor-health, rate, gap and spatial defects.</sub> | Prebieha · tool · Design and implementation | Lokálny, nezverejnený | AGPL-3.0-or-later | 2026-11-13 |
-| SPIKE-GROUNDTRUTH<br><sub>Generates reproducible event-vision, audio, sensor and control stimuli with ground truth defined by the generator.</sub> | Prebieha · tool · Design and implementation | Lokálny, nezverejnený | AGPL-3.0-or-later | 2026-11-13 |
-| SNN-DIVERGENCE-HARNESS<br><sub>Compares the same network and input across implementations under bit-exact, tolerance or statistical oracles.</sub> | Prebieha · tool · Design and implementation | Lokálny, nezverejnený | AGPL-3.0-or-later | 2026-11-13 |
-| SC-STREAM-PROVER<br><sub>Compares realised stochastic-computing arithmetic error with a declared bound for a specific circuit, source and stream-length regime.</sub> | Prebieha · tool · Design and implementation | Lokálny, nezverejnený | AGPL-3.0-or-later | 2026-11-13 |
-| MUTATION-SNN<br><sub>Measures test adequacy by generating declared semantic mutants and recording what the suite detects.</sub> | Prebieha · tool · Design and implementation | Lokálny, nezverejnený | AGPL-3.0-or-later | 2026-11-13 |
-| NIR-CONFORMANCE<br><sub>Tests importer/exporter behaviour against the known semantics of a pinned Neuromorphic Intermediate Representation version.</sub> | Prebieha · tool · Design and implementation | Lokálny, nezverejnený | AGPL-3.0-or-later | 2026-11-13 |
-| NEURO-EVIDENCE-BENCH<br><sub>Executes declared neuromorphic benchmark plans and traces each scoped result back to its raw evidence.</sub> | Prebieha · tool · Design and implementation | Lokálny, nezverejnený | AGPL-3.0-or-later | 2026-11-13 |
-| SPIKE-CALIBRATOR<br><sub>Measures classifier confidence against correctness under declared signal definitions, shifts and placements.</sub> | Prebieha · tool · Design and implementation | Lokálny, nezverejnený | AGPL-3.0-or-later | 2026-11-13 |
-| BITSTREAM-EVIDENCE-CI<br><sub>Captures pinned FPGA build inputs, reports and bitstream identity in a reproducibility-aware chained build ledger.</sub> | Prebieha · tool · Design and implementation | Lokálny, nezverejnený | AGPL-3.0-or-later | 2026-11-13 |
-| PLASTICITY-WITNESS<br><sub>Compares observed learning-rule updates with an independently defined fixed-point or statistical oracle under stated spike/load/fault protocols.</sub> | Prebieha · tool · Design and implementation | Lokálny, nezverejnený | AGPL-3.0-or-later | 2026-11-13 |
-| AER-LINK-WITNESS<br><sub>Measures event-link behaviour under load, including loss, reordering, fairness, starvation and forward progress.</sub> | Prebieha · tool · Design and implementation | Lokálny, nezverejnený | AGPL-3.0-or-later | 2026-11-13 |
-| RELIABILITY-WITNESS<br><sub>Characterises reliability within a declared physical or explicitly simulated exposure, retaining conditions, gaps and rare-event uncertainty.</sub> | Prebieha · tool · Design and implementation | Lokálny, nezverejnený | AGPL-3.0-or-later | 2026-11-13 |
-| SIM-REAL-WITNESS<br><sub>Quantifies simulation-to-fabric differences for the same model, input and observable population.</sub> | Prebieha · tool · Design and implementation | Lokálny, nezverejnený | AGPL-3.0-or-later | 2026-11-13 |
-| DEPLOY-PACK<br><sub>Composes validated deployment evidence with bitstream/driver identity into a verifiable install/update package.</sub> | Prebieha · tool · Design and implementation | Lokálny, nezverejnený | AGPL-3.0-or-later | 2026-11-13 |
-| FIELD-OPS-WITNESS<br><sub>Aggregates compact field health and drift evidence against deployment-time envelopes without actuating devices.</sub> | Prebieha · tool · Design and implementation | Lokálny, nezverejnený | AGPL-3.0-or-later | 2026-11-13 |
-| FLIGHT-RECORDER<br><sub>Retains a bounded per-device event/state history for gap-honest incident reconstruction.</sub> | Prebieha · tool · Design and implementation | Lokálny, nezverejnený | AGPL-3.0-or-later | 2026-11-13 |
-| NEURO-SAFETY-CASE<br><sub>Composes scoped evidence and open gaps into an assessor-facing assurance argument; it certifies nothing itself.</sub> | Prebieha · tool · Design and implementation | Lokálny, nezverejnený | AGPL-3.0-or-later | 2026-11-13 |
+| [EVIDENCE-MANIFEST-TOOLKIT](https://github.com/anulum/evidence-manifest-toolkit)<br><sub>Canonicalises, references, seals and verifies evidence with explicit schemas, bounded sources and independently selected policy.</sub> | Prebieha · shared · Architecture and qualification | Verejný | AGPL-3.0-or-later | 2026-11-13 |
+| [RANDOMNESS-WITNESS](https://github.com/anulum/randomness-witness)<br><sub>Assesses number-source suitability for a declared stochastic-computing use; it does not certify randomness for every purpose.</sub> | Prebieha · shared · Design and implementation | Verejný | AGPL-3.0-or-later | 2026-11-13 |
+| [EXPERIMENT-LEDGER](https://github.com/anulum/experiment-ledger)<br><sub>Records experiment lineage across tools without owning their raw evidence or running their computations.</sub> | Prebieha · shared · Design and implementation | Verejný | AGPL-3.0-or-later | 2026-11-13 |
+| [SC-NC-CORE](https://github.com/anulum/sc-nc-core)<br><sub>Neuron/synapse primitives, network graph, simulation loop, fixed-point semantics, constants and exceptions.</sub> | Prebieha · component · Repository foundation · workbench transition | Verejný | AGPL-3.0-or-later | 2026-11-13 |
+| [SC-NC-CATALOGUE](https://github.com/anulum/sc-nc-catalogue)<br><sub>Neuron models, model zoo and topology/connectome generators.</sub> | Prebieha · component · Repository foundation · workbench transition | Verejný | AGPL-3.0-or-later | 2026-11-13 |
+| [SC-NC-ENGINE](https://github.com/anulum/sc-nc-engine)<br><sub>Accelerated execution and its maintained language/native interfaces.</sub> | Prebieha · component · Repository foundation · workbench transition | Verejný | AGPL-3.0-or-later | 2026-11-13 |
+| [SC-NC-BRIDGES](https://github.com/anulum/sc-nc-bridges)<br><sub>Interchange and cross-domain adapters including NIR, quantum, HDC/VSA and neuro-symbolic routes.</sub> | Prebieha · component · Repository foundation · workbench transition | Verejný | AGPL-3.0-or-later | 2026-11-13 |
+| [SC-NC-LEARN](https://github.com/anulum/sc-nc-learn)<br><sub>Training and adaptation, including surrogate gradients, plasticity, online learning, quantisation-aware training and distillation.</sub> | Prebieha · component · Repository foundation · workbench transition | Verejný | AGPL-3.0-or-later | 2026-11-13 |
+| [SC-NC-DATA](https://github.com/anulum/sc-nc-data)<br><sub>Datasets, signal/event encoding, augmentation, codecs, sources and recording adapters.</sub> | Prebieha · component · Repository foundation · workbench transition | Verejný | AGPL-3.0-or-later | 2026-11-13 |
+| [SC-NC-ANALYSIS](https://github.com/anulum/sc-nc-analysis)<br><sub>Spike-train analysis, visualisation and explainability.</sub> | Prebieha · component · Repository foundation · workbench transition | Verejný | AGPL-3.0-or-later | 2026-11-13 |
+| [SC-NC-COMPILER](https://github.com/anulum/sc-nc-compiler)<br><sub>Equation/IR lowering and hardware collateral for supported numerical models.</sub> | Prebieha · component · Repository foundation · workbench transition | Verejný | AGPL-3.0-or-later | 2026-11-13 |
+| [SC-NC-HARDWARE](https://github.com/anulum/sc-nc-hardware)<br><sub>Target profiles, mapping, deployment, drivers and power/thermal integration.</sub> | Prebieha · component · Repository foundation · workbench transition | Verejný | AGPL-3.0-or-later | 2026-11-13 |
+| [SC-NC-VERIFY](https://github.com/anulum/sc-nc-verify)<br><sub>Formal, fault, resilience and safety-readiness verification within explicit proof scopes.</sub> | Prebieha · component · Repository foundation · workbench transition | Verejný | AGPL-3.0-or-later | 2026-11-13 |
+| [SC-NC-STUDIO](https://github.com/anulum/sc-nc-studio)<br><sub>Visual composition, inspection and evidence presentation workflows.</sub> | Prebieha · component · Repository foundation · workbench transition | Verejný | AGPL-3.0-or-later | 2026-11-13 |
+| [SC-NC-RESEARCH](https://github.com/anulum/sc-nc-research)<br><sub>Retained experimental paths, including evolutionary, biological and world-model directions.</sub> | Prebieha · component · Repository foundation · workbench transition | Verejný | AGPL-3.0-or-later | 2026-11-13 |
+| [SC-NC-BENCH](https://github.com/anulum/sc-nc-bench)<br><sub>Catalogue/workload suites and immutable source-bound benchmark records.</sub> | Prebieha · component · Repository foundation · workbench transition | Verejný | AGPL-3.0-or-later | 2026-11-13 |
+| [MODEL-PROVENANCE-PACK](https://github.com/anulum/model-provenance-pack)<br><sub>Binds a model's data, training, conversion, quantisation, encoding and supporting evidence into a verifiable provenance pack.</sub> | Prebieha · tool · Design and implementation | Verejný | AGPL-3.0-or-later | 2026-11-13 |
+| [SPIKE-LOG](https://github.com/anulum/spike-log)<br><sub>Records, indexes, verifies, slices and replays event streams without losing their provenance or timebase identity.</sub> | Prebieha · tool · Design and implementation | Verejný | AGPL-3.0-or-later | 2026-11-13 |
+| [SPIKE-FORMAT-BRIDGE](https://github.com/anulum/spike-format-bridge)<br><sub>Converts event recordings between declared formats and reports every permitted loss rather than hiding timestamp, polarity or side-stream changes.</sub> | Prebieha · tool · Design and implementation | Verejný | AGPL-3.0-or-later | 2026-11-13 |
+| [SPIKE-CODEC-BENCH](https://github.com/anulum/spike-codec-bench)<br><sub>Measures compression of existing spike trains, comparing payload ratio, distortion, encode/decode latency and memory.</sub> | Prebieha · tool · Design and implementation | Verejný | AGPL-3.0-or-later | 2026-11-13 |
+| [SPIKE-ENCODER-CHARACTERISER](https://github.com/anulum/spike-encoder-characteriser)<br><sub>Measures the information, spike-rate and latency trade-offs of sensor-to-spike encoders.</sub> | Prebieha · tool · Design and implementation | Verejný | AGPL-3.0-or-later | 2026-11-13 |
+| [SPIKE-QUALITY-GATE](https://github.com/anulum/spike-quality-gate)<br><sub>Checks event data against a named quality policy for timestamp, noise, sensor-health, rate, gap and spatial defects.</sub> | Prebieha · tool · Design and implementation | Verejný | AGPL-3.0-or-later | 2026-11-13 |
+| [SPIKE-GROUNDTRUTH](https://github.com/anulum/spike-groundtruth)<br><sub>Generates reproducible event-vision, audio, sensor and control stimuli with ground truth defined by the generator.</sub> | Prebieha · tool · Design and implementation | Verejný | AGPL-3.0-or-later | 2026-11-13 |
+| [SNN-DIVERGENCE-HARNESS](https://github.com/anulum/snn-divergence-harness)<br><sub>Compares the same network and input across implementations under bit-exact, tolerance or statistical oracles.</sub> | Prebieha · tool · Design and implementation | Verejný | AGPL-3.0-or-later | 2026-11-13 |
+| [SC-STREAM-PROVER](https://github.com/anulum/sc-stream-prover)<br><sub>Compares realised stochastic-computing arithmetic error with a declared bound for a specific circuit, source and stream-length regime.</sub> | Prebieha · tool · Design and implementation | Verejný | AGPL-3.0-or-later | 2026-11-13 |
+| [MUTATION-SNN](https://github.com/anulum/mutation-snn)<br><sub>Measures test adequacy by generating declared semantic mutants and recording what the suite detects.</sub> | Prebieha · tool · Design and implementation | Verejný | AGPL-3.0-or-later | 2026-11-13 |
+| [NIR-CONFORMANCE](https://github.com/anulum/nir-conformance)<br><sub>Tests importer/exporter behaviour against the known semantics of a pinned Neuromorphic Intermediate Representation version.</sub> | Prebieha · tool · Design and implementation | Verejný | AGPL-3.0-or-later | 2026-11-13 |
+| [NEURO-EVIDENCE-BENCH](https://github.com/anulum/neuro-evidence-bench)<br><sub>Executes declared neuromorphic benchmark plans and traces each scoped result back to its raw evidence.</sub> | Prebieha · tool · Design and implementation | Verejný | AGPL-3.0-or-later | 2026-11-13 |
+| [SPIKE-CALIBRATOR](https://github.com/anulum/spike-calibrator)<br><sub>Measures classifier confidence against correctness under declared signal definitions, shifts and placements.</sub> | Prebieha · tool · Design and implementation | Verejný | AGPL-3.0-or-later | 2026-11-13 |
+| [BITSTREAM-EVIDENCE-CI](https://github.com/anulum/bitstream-evidence-ci)<br><sub>Captures pinned FPGA build inputs, reports and bitstream identity in a reproducibility-aware chained build ledger.</sub> | Prebieha · tool · Design and implementation | Verejný | AGPL-3.0-or-later | 2026-11-13 |
+| [PLASTICITY-WITNESS](https://github.com/anulum/plasticity-witness)<br><sub>Compares observed learning-rule updates with an independently defined fixed-point or statistical oracle under stated spike/load/fault protocols.</sub> | Prebieha · tool · Design and implementation | Verejný | AGPL-3.0-or-later | 2026-11-13 |
+| [AER-LINK-WITNESS](https://github.com/anulum/aer-link-witness)<br><sub>Measures event-link behaviour under load, including loss, reordering, fairness, starvation and forward progress.</sub> | Prebieha · tool · Design and implementation | Verejný | AGPL-3.0-or-later | 2026-11-13 |
+| [RELIABILITY-WITNESS](https://github.com/anulum/reliability-witness)<br><sub>Characterises reliability within a declared physical or explicitly simulated exposure, retaining conditions, gaps and rare-event uncertainty.</sub> | Prebieha · tool · Design and implementation | Verejný | AGPL-3.0-or-later | 2026-11-13 |
+| [SIM-REAL-WITNESS](https://github.com/anulum/sim-real-witness)<br><sub>Quantifies simulation-to-fabric differences for the same model, input and observable population.</sub> | Prebieha · tool · Design and implementation | Verejný | AGPL-3.0-or-later | 2026-11-13 |
+| [DEPLOY-PACK](https://github.com/anulum/deploy-pack)<br><sub>Composes validated deployment evidence with bitstream/driver identity into a verifiable install/update package.</sub> | Prebieha · tool · Design and implementation | Verejný | AGPL-3.0-or-later | 2026-11-13 |
+| [FIELD-OPS-WITNESS](https://github.com/anulum/field-ops-witness)<br><sub>Aggregates compact field health and drift evidence against deployment-time envelopes without actuating devices.</sub> | Prebieha · tool · Design and implementation | Verejný | AGPL-3.0-or-later | 2026-11-13 |
+| [FLIGHT-RECORDER](https://github.com/anulum/flight-recorder)<br><sub>Retains a bounded per-device event/state history for gap-honest incident reconstruction.</sub> | Prebieha · tool · Design and implementation | Verejný | AGPL-3.0-or-later | 2026-11-13 |
+| [NEURO-SAFETY-CASE](https://github.com/anulum/neuro-safety-case)<br><sub>Composes scoped evidence and open gaps into an assessor-facing assurance argument; it certifies nothing itself.</sub> | Prebieha · tool · Design and implementation | Verejný | AGPL-3.0-or-later | 2026-11-13 |
 | SC-COMPUTE-ADAPTERS<br><sub>Owns the SC-NeuroCore-side wrappers and numerical/register/handshake contracts needed to put selected generated peripherals into the independent LOOP-TIMING-WITNESS DUT/capture path.</sub> | Prebieha · workbench module · Architecture and interface work | Cieľ / modul / balík | Independent distribution terms being defined | 2026-11-13 |
 | SC-NC-BIO<br><sub>Conditional destination for separately owned biological/biohybrid work if its independent release lifecycle is accepted; current experimental bioware remains in the developmental parent.</sub> | Prebieha · conditional architecture destination · Architecture and interface work | Cieľ / modul / balík | Independent distribution terms being defined | 2026-11-13 |
-| CIRCUIT-CORE<br><sub>Neutral design hierarchy, ports, units, parameters, view correspondence and operation contracts.</sub> | Prebieha · component · Design and preparation | Cieľ / modul / balík | Undecided for independent release | 2026-11-13 |
-| CIRCUIT-TECHNOLOGY<br><sub>Identified PDK, device, library, verification-deck and assembly profiles with tool compatibility and applicability.</sub> | Prebieha · component · Design and preparation | Cieľ / modul / balík | Undecided for independent release | 2026-11-13 |
-| CIRCUIT-FLOW<br><sub>Reproducible circuit workflows, admitted tool dispatch, artefact propagation and recovery.</sub> | Prebieha · component · Design and preparation | Cieľ / modul / balík | Undecided for independent release | 2026-11-13 |
-| CIRCUIT-DIGITAL<br><sub>Digital simulation, formal/synthesis and implementation adapters, timing and testability intent.</sub> | Prebieha · component · Design and preparation | Cieľ / modul / balík | Undecided for independent release | 2026-11-13 |
-| CIRCUIT-ANALOG<br><sub>Circuit/schematic and device-model integration, analogue simulation, sizing and layout constraints.</sub> | Prebieha · component · Design and preparation | Cieľ / modul / balík | Undecided for independent release | 2026-11-13 |
-| CIRCUIT-MIXED-SIGNAL<br><sub>Boundary models and co-simulation integration for continuous and discrete participants.</sub> | Prebieha · component · Design and preparation | Cieľ / modul / balík | Undecided for independent release | 2026-11-13 |
-| CIRCUIT-PHYSICAL<br><sub>Layout implementation and interchange, extraction and technology-specific physical-check integration.</sub> | Prebieha · component · Design and preparation | Cieľ / modul / balík | Undecided for independent release | 2026-11-13 |
-| CIRCUIT-ASSEMBLY<br><sub>Die, package, interposer, board and test-fixture integration.</sub> | Prebieha · component · Design and preparation | Cieľ / modul / balík | Undecided for independent release | 2026-11-13 |
-| CIRCUIT-ACCEPTANCE<br><sub>Requirement-specific checks, comparison laws, coverage and scoped acceptance.</sub> | Prebieha · component · Design and preparation | Cieľ / modul / balík | Undecided for independent release | 2026-11-13 |
-| CIRCUIT-LAB<br><sub>Hardware bring-up, instrument integration and traceable characterisation.</sub> | Prebieha · component · Design and preparation | Cieľ / modul / balík | Undecided for independent release | 2026-11-13 |
-| CIRCUIT-WORKBENCH<br><sub>General design and review workspace using the same headless operations as the library and command-line clients.</sub> | Prebieha · component · Design and preparation | Cieľ / modul / balík | Undecided for independent release | 2026-11-13 |
-| CIRCUIT-MANUFACTURING<br><sub>Versioned routes and recipes, material genealogy, work-order and inspection integration, and controlled supplier handoff.</sub> | Prebieha · component · Design and preparation | Cieľ / modul / balík | Undecided for independent release | 2026-11-13 |
-| CIRCUIT-AUTOMATION<br><sub>Admitted equipment capabilities and local execution-provider adapters for instruments, cells and robot tasks.</sub> | Prebieha · component · Design and preparation | Cieľ / modul / balík | Undecided for independent release | 2026-11-13 |
-| CIRCUIT-FIELDS<br><sub>Electromagnetic and coupled-field operations, with specialised geometry, meshes and boundary conditions.</sub> | Prebieha · component · Design and preparation | Cieľ / modul / balík | Undecided for independent release | 2026-11-13 |
-| CIRCUIT-PHOTONICS<br><sub>Optical design semantics, including wavelength, mode, polarisation, loss and electrical coupling.</sub> | Prebieha · component · Design and preparation | Cieľ / modul / balík | Undecided for independent release | 2026-11-13 |
-| CIRCUIT-DEVICES<br><sub>Device/TCAD and compact-model work, with process-specific validation.</sub> | Prebieha · component · Design and preparation | Cieľ / modul / balík | Undecided for independent release | 2026-11-13 |
+| [CIRCUIT-CORE](https://github.com/anulum/circuit-core)<br><sub>Neutral design hierarchy, ports, units, parameters, view correspondence and operation contracts.</sub> | Prebieha · component · Repository foundation · design and preparation | Verejný | AGPL-3.0-or-later | 2026-11-13 |
+| [CIRCUIT-TECHNOLOGY](https://github.com/anulum/circuit-technology)<br><sub>Identified PDK, device, library, verification-deck and assembly profiles with tool compatibility and applicability.</sub> | Prebieha · component · Repository foundation · design and preparation | Verejný | AGPL-3.0-or-later | 2026-11-13 |
+| [CIRCUIT-FLOW](https://github.com/anulum/circuit-flow)<br><sub>Reproducible circuit workflows, admitted tool dispatch, artefact propagation and recovery.</sub> | Prebieha · component · Repository foundation · design and preparation | Verejný | AGPL-3.0-or-later | 2026-11-13 |
+| [CIRCUIT-DIGITAL](https://github.com/anulum/circuit-digital)<br><sub>Digital simulation, formal/synthesis and implementation adapters, timing and testability intent.</sub> | Prebieha · component · Repository foundation · design and preparation | Verejný | AGPL-3.0-or-later | 2026-11-13 |
+| [CIRCUIT-ANALOG](https://github.com/anulum/circuit-analog)<br><sub>Circuit/schematic and device-model integration, analogue simulation, sizing and layout constraints.</sub> | Prebieha · component · Repository foundation · design and preparation | Verejný | AGPL-3.0-or-later | 2026-11-13 |
+| [CIRCUIT-MIXED-SIGNAL](https://github.com/anulum/circuit-mixed-signal)<br><sub>Boundary models and co-simulation integration for continuous and discrete participants.</sub> | Prebieha · component · Repository foundation · design and preparation | Verejný | AGPL-3.0-or-later | 2026-11-13 |
+| [CIRCUIT-PHYSICAL](https://github.com/anulum/circuit-physical)<br><sub>Layout implementation and interchange, extraction and technology-specific physical-check integration.</sub> | Prebieha · component · Repository foundation · design and preparation | Verejný | AGPL-3.0-or-later | 2026-11-13 |
+| [CIRCUIT-ASSEMBLY](https://github.com/anulum/circuit-assembly)<br><sub>Die, package, interposer, board and test-fixture integration.</sub> | Prebieha · component · Repository foundation · design and preparation | Verejný | AGPL-3.0-or-later | 2026-11-13 |
+| [CIRCUIT-ACCEPTANCE](https://github.com/anulum/circuit-acceptance)<br><sub>Requirement-specific checks, comparison laws, coverage and scoped acceptance.</sub> | Prebieha · component · Repository foundation · design and preparation | Verejný | AGPL-3.0-or-later | 2026-11-13 |
+| [CIRCUIT-LAB](https://github.com/anulum/circuit-lab)<br><sub>Hardware bring-up, instrument integration and traceable characterisation.</sub> | Prebieha · component · Repository foundation · design and preparation | Verejný | AGPL-3.0-or-later | 2026-11-13 |
+| [CIRCUIT-WORKBENCH](https://github.com/anulum/circuit-workbench)<br><sub>General design and review workspace using the same headless operations as the library and command-line clients.</sub> | Prebieha · component · Repository foundation · design and preparation | Verejný | AGPL-3.0-or-later | 2026-11-13 |
+| [CIRCUIT-MANUFACTURING](https://github.com/anulum/circuit-manufacturing)<br><sub>Versioned routes and recipes, material genealogy, work-order and inspection integration, and controlled supplier handoff.</sub> | Prebieha · component · Repository foundation · design and preparation | Verejný | AGPL-3.0-or-later | 2026-11-13 |
+| [CIRCUIT-AUTOMATION](https://github.com/anulum/circuit-automation)<br><sub>Admitted equipment capabilities and local execution-provider adapters for instruments, cells and robot tasks.</sub> | Prebieha · component · Repository foundation · design and preparation | Verejný | AGPL-3.0-or-later | 2026-11-13 |
+| [CIRCUIT-FIELDS](https://github.com/anulum/circuit-fields)<br><sub>Electromagnetic and coupled-field operations, with specialised geometry, meshes and boundary conditions.</sub> | Prebieha · component · Repository foundation · design and preparation | Verejný | AGPL-3.0-or-later | 2026-11-13 |
+| [CIRCUIT-PHOTONICS](https://github.com/anulum/circuit-photonics)<br><sub>Optical design semantics, including wavelength, mode, polarisation, loss and electrical coupling.</sub> | Prebieha · component · Repository foundation · design and preparation | Verejný | AGPL-3.0-or-later | 2026-11-13 |
+| [CIRCUIT-DEVICES](https://github.com/anulum/circuit-devices)<br><sub>Device/TCAD and compact-model work, with process-specific validation.</sub> | Prebieha · component · Repository foundation · design and preparation | Verejný | AGPL-3.0-or-later | 2026-11-13 |
+| [CIRCUIT-LEARNING](https://github.com/anulum/circuit-learning)<br><sub>Governed learning of circuit design processes.</sub> | Prebieha · component · Repository foundation · design and preparation | Verejný | AGPL-3.0-or-later | 2026-11-22 |
+| [CIRCUIT-PROTOTYPING](https://github.com/anulum/circuit-prototyping)<br><sub>Checkable FPGA emulation and prototype evidence.</sub> | Prebieha · component · Repository foundation · design and preparation | Verejný | AGPL-3.0-or-later | 2026-11-22 |
 
 </details>
 
@@ -500,33 +612,33 @@ evaluačné benchmarky a CI.
 [PyPI](https://pypi.org/user/anulum/)
 
 <!-- profile-catalogue:packages:start -->
-20 pomenovaných distribúcií bolo jednotlivo overených cez PyPI JSON API dňa 2026-11-17. Ide o overený zoznam, nie o úplný súpis celého účtu. Verzie sú metadáta balíkov, nie vedecká validácia ani zodpovedajúce historické DOI vydania.
+20 pomenovaných distribúcií bolo jednotlivo overených cez PyPI JSON API dňa 2026-12-01. Ide o overený zoznam, nie o úplný súpis celého účtu. Verzie sú metadáta balíkov, nie vedecká validácia ani zodpovedajúce historické DOI vydania.
 
 <details>
 <summary><strong>Publikované distribúcie</strong> · 20</summary>
 
 | PyPI | Verzia |
 |---|---|
-| [synapse-channel](https://pypi.org/project/synapse-channel/) | 0.99.51 |
-| [scpn-phase-orchestrator](https://pypi.org/project/scpn-phase-orchestrator/) | 1.4.3 |
-| [spo-kernel](https://pypi.org/project/spo-kernel/) | 0.5.10 |
+| [synapse-channel](https://pypi.org/project/synapse-channel/) | 0.99.70 |
+| [scpn-phase-orchestrator](https://pypi.org/project/scpn-phase-orchestrator/) | 1.5.0 |
+| [spo-kernel](https://pypi.org/project/spo-kernel/) | 0.5.11 |
 | [director-ai](https://pypi.org/project/director-ai/) | 3.21.0 |
 | [director-ai-lite](https://pypi.org/project/director-ai-lite/) | 3.21.0 |
 | [scpn-quantum-control](https://pypi.org/project/scpn-quantum-control/) | 1.3.0 |
 | [scpn-fusion-rs](https://pypi.org/project/scpn-fusion-rs/) | 4.1.0 |
 | [scpn-fusion](https://pypi.org/project/scpn-fusion/) | 4.1.0 |
 | [rigor-foundry](https://pypi.org/project/rigor-foundry/) | 1.0.0 |
-| [scpn-control](https://pypi.org/project/scpn-control/) | 0.23.0 |
+| [scpn-control](https://pypi.org/project/scpn-control/) | 0.24.0 |
 | [oscillatools](https://pypi.org/project/oscillatools/) | 0.1.1 |
 | [scpn-quantum-engine](https://pypi.org/project/scpn-quantum-engine/) | 0.3.0 |
 | [scpn-studio-platform](https://pypi.org/project/scpn-studio-platform/) | 0.11.3 |
-| [sc-neurocore-engine](https://pypi.org/project/sc-neurocore-engine/) | 4.1.0 |
-| [sc-neurocore](https://pypi.org/project/sc-neurocore/) | 4.1.0 |
+| [sc-neurocore-engine](https://pypi.org/project/sc-neurocore-engine/) | 4.2.0 |
+| [sc-neurocore](https://pypi.org/project/sc-neurocore/) | 4.2.0 |
 | [scpn-mif-core](https://pypi.org/project/scpn-mif-core/) | 0.1.1 |
 | [remanentia](https://pypi.org/project/remanentia/) | 0.5.0 |
 | [backfire-kernel](https://pypi.org/project/backfire-kernel/) | 0.1.3 |
 | [hushline](https://pypi.org/project/hushline/) | 0.1.5 |
-| [loop-timing-witness](https://pypi.org/project/loop-timing-witness/) | 0.1.0 |
+| [loop-timing-witness](https://pypi.org/project/loop-timing-witness/) | 0.4.0 |
 
 </details>
 <!-- profile-catalogue:packages:end -->

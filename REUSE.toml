@@ -47,6 +47,7 @@ path = [
   ".gitignore",
   "assets/anulum-logo-footer.jpg",
   "assets/anulum-logo.jpg",
+  "assets/groups/*.png",
   "assets/protoscience-logo-dark.svg",
   "assets/protoscience-logo-light.svg",
   "cv/Miroslav-Sotek-CV.md",

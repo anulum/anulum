@@ -7,7 +7,7 @@
 [Publications hub on anulum.li](https://anulum.li/papers/) ·
 [Releases and publications feed](https://anulum.li/news/)
 
-Zenodo inventory read on 2026-11-30: 33 records whose creator carries the ORCID
+Zenodo inventory read on 2026-12-01: 33 records whose creator carries the ORCID
 above, 18 of publication type and 15 software archives. "Published"
 on this page means publicly deposited with a resolvable record. It does not imply
 journal acceptance or peer review. Titles are the records' own.
@@ -42,7 +42,7 @@ GitHub releases; the version in this table is the one the cited record represent
 
 | Date | Software | Archived version | DOI |
 |---|---|---:|---|
-| 2026-11-29 | Synapse Channel | 0.99.68 | [10.5281/zenodo.24648724](https://doi.org/10.5281/zenodo.24648724) |
+| 2026-12-01 | Synapse Channel | 0.99.70 | [10.5281/zenodo.24713825](https://doi.org/10.5281/zenodo.24713825) |
 | 2026-11-24 | SCPN Control | 0.24.0 | [10.5281/zenodo.24500963](https://doi.org/10.5281/zenodo.24500963) |
 | 2026-11-24 | SCPN Phase Orchestrator | v1.5.0 | [10.5281/zenodo.24497351](https://doi.org/10.5281/zenodo.24497351) |
 | 2026-11-21 | Loop Timing Witness | 0.4.0 | [10.5281/zenodo.24405489](https://doi.org/10.5281/zenodo.24405489) |

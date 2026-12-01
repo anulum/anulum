@@ -42,6 +42,12 @@ python3 tools/profile_feeds.py --refresh
 python3 tools/render_publications.py
 
 TODAY="$(date -u +%F)"
+# With more than sixty public repositories the anonymous GitHub API limit (60 requests an hour) is used up
+# before the check ends, so the token of the local gh login is passed when it exists (never printed).
+if [[ -z "${GITHUB_TOKEN:-}" ]] && command -v gh >/dev/null 2>&1; then
+  GITHUB_TOKEN="$(gh auth token 2>/dev/null || true)"
+  [[ -n "$GITHUB_TOKEN" ]] && export GITHUB_TOKEN
+fi
 if python3 tools/validate_profile_online.py; then
   python3 tools/profile_feeds.py --verified "$TODAY"
   python3 tools/render_publications.py

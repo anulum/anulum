@@ -10,18 +10,20 @@ Personal GitHub profile overview
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/protoscience-logo-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/protoscience-logo-light.svg">
-    <img src="assets/protoscience-logo-light.svg" width="520" alt="PROTOSCIENCE">
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/profile-header-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/profile-header-light.svg">
     <img src="assets/profile-header-dark.svg" width="1200" alt="Miroslav Šotek: evidence, computation, control">
   </picture>
+</p>
+
+<p align="center">
+  <a href="https://protoscience.eu">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/protoscience-logo-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="assets/protoscience-logo-light.svg">
+      <img src="assets/protoscience-logo-light.svg" width="440" alt="PROTOSCIENCE">
+    </picture>
+  </a>
 </p>
 
 > **About this GitHub account.** GitHub is a public mirror and remote backup of selected ANULUM projects, not the canonical record.
@@ -55,7 +57,7 @@ Personal GitHub profile overview
   <a href="#collaboration">Collaboration</a>
 </p>
 
-Independent researcher and systems engineer based in Switzerland, developing scientific software and a governed research organisation under the Anulum name. Five active groups cover reactor systems, integration and control, agentic coordination and assurance, neuromorphic computing, and quantum computing. A sixth group, Scientific Discovery and Experimentation, is in formation. Released software, architecture work, world-model development and intended hardware outputs have separate evidence boundaries. The research institute and company are offered for joint founding with partners.
+Independent researcher and systems engineer based in Switzerland, developing scientific software and a governed research organisation under the Anulum name. Five active groups cover reactor systems, integration and control, agentic coordination and assurance, neuromorphic computing, and quantum computing. A sixth group, Scientific Discovery and Experimentation, is in formation, and ANULUM Company Operations carries the company layer. Released software, architecture work, world-model development and intended hardware outputs have separate evidence boundaries. The research institute and company are offered for joint founding with partners.
 
 <table>
   <tr>
@@ -79,10 +81,54 @@ reactor family and evidence, with a clickable map:
 
 ## Projects
 
-Each card links to inspectable artefacts, not summary claims. Evidence links
-are pinned to the commit they were verified at. Release and CI badges report
-registry and workflow state; they are operational signals, not scientific-quality
-scores.
+Projects are grouped by the research group that owns them, each group under its own emblem and description. Each card links to inspectable artefacts, not summary claims. Evidence links are pinned to the commit they were verified at. Release and CI badges report registry and workflow state; they are operational signals, not scientific-quality scores. The full dated inventory of every group is under [Portfolio ecosystem](#portfolio-ecosystem).
+
+<table>
+  <tr>
+    <td width="260" align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/reactor-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/reactor-light.png"><img src="assets/groups/reactor-light.png" width="170" alt="SCPN Reactor Systems"></picture></td>
+    <td valign="middle"><strong>01 · SCPN Reactor Systems</strong><br><sub><strong>55 repositories · 26 public · 29 not yet published</strong></sub><br><sub>Software and evidence for studying reactor and process systems: fusion, fission, chemical and hybrid models, shared kernels, geometry and reactor evidence. The group helps researchers find a model or dataset, software teams find a stable interface, and reviewers tell a runnable calculation from evidence that supports a physical claim. A design is not a validated reactor.</sub><br><sub><a href="https://github.com/anulum/atlas-reactorum/blob/main/docs/ecosystem.md">Group map</a> · <a href="https://anulum.li/reactor-systems/">Reactor family portals</a></sub></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><strong><a href="https://github.com/anulum/atlas-reactorum">ATLAS-REACTORUM</a></strong> · <sub><strong>Research active</strong></sub><br><sub>Source and rights library for the reactor portfolio: historical reactor taxonomy, portfolio citations and interactive citation views.</sub><br><sub><a href="https://github.com/anulum/atlas-reactorum/blob/1764aa2f340046cee6650556cb7394c1d21852c5/VALIDATION.md">Validation</a> · <a href="https://github.com/anulum/atlas-reactorum/blob/1764aa2f340046cee6650556cb7394c1d21852c5/metadata/reactor_portfolio/README.md">Portfolio citations</a></sub><br><a href="https://github.com/anulum/atlas-reactorum/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/anulum/atlas-reactorum/actions/workflows/ci.yml/badge.svg?branch=main"></a></td>
+    <td width="50%" valign="top"><strong><a href="https://github.com/anulum/scpn-fusion-core">SCPN Fusion Core</a></strong> · <sub><strong>Research active</strong></sub><br><sub>Tokamak physics, equilibrium and transport solvers, and validation campaigns with real-data paths: the canonical plasma-solver mathematics of the reactor group.</sub><br><sub><a href="https://anulum.github.io/scpn-fusion-core/">Documentation</a> · <a href="https://github.com/anulum/scpn-fusion-core/blob/3c841fc13109c8efb49bb079d145f70683a4408d/VALIDATION.md">Validation</a> · <a href="https://github.com/anulum/scpn-fusion-core/blob/3c841fc13109c8efb49bb079d145f70683a4408d/docs/VALIDATION_REAL_DIIID_145419.md">DIII-D validation record</a> · <a href="https://doi.org/10.5281/zenodo.18820864">Software DOI</a></sub><br><a href="https://pypi.org/project/scpn-fusion/"><img alt="PyPI" src="https://img.shields.io/pypi/v/scpn-fusion?style=flat-square"></a> <a href="https://github.com/anulum/scpn-fusion-core/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/anulum/scpn-fusion-core/actions/workflows/ci.yml/badge.svg?branch=main"></a></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><strong><a href="https://github.com/anulum/scpn-mif-core">SCPN MIF Core</a></strong> · <sub><strong>Research active</strong></sub><br><sub>Magneto-inertial fusion dynamics and runtime with a maintained multi-language and RTL chain.</sub><br><sub><a href="https://anulum.github.io/scpn-mif-core/">Documentation</a></sub><br><a href="https://pypi.org/project/scpn-mif-core/"><img alt="PyPI" src="https://img.shields.io/pypi/v/scpn-mif-core?style=flat-square"></a> <a href="https://github.com/anulum/scpn-mif-core/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/anulum/scpn-mif-core/actions/workflows/ci.yml/badge.svg?branch=main"></a></td>
+    <td width="50%" valign="top"><strong><a href="https://github.com/anulum/scpn-reactor-kernels">SCPN Reactor Kernels</a></strong> · <sub><strong>Research active</strong></sub><br><sub>Shared equations, numerical primitives and the geometry, CAD and export substrate of the device repositories.</sub><br><sub><a href="https://github.com/anulum/scpn-reactor-kernels/blob/efaf6466c408676977059a12077ade85a5e44ade/VALIDATION.md">Validation</a></sub><br><a href="https://github.com/anulum/scpn-reactor-kernels/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/anulum/scpn-reactor-kernels/actions/workflows/ci.yml/badge.svg?branch=main"></a></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><strong>Reactor device families</strong> · <sub><strong>Research active</strong></sub><br><sub>22 public device repositories with computational prototypes: tokamak, stellarator, mirror, magnetic cusp, levitated dipole, FRC, spheromak, RFP, Z-pinch, theta pinch, dense plasma focus, ICF laser, beam and impact, MIF liner, MagLIF and plasma jet, IEC, beam-target, muon-catalysed, lattice and fusion-fission hybrid.</sub><br><sub><a href="https://anulum.li/reactor-systems/">Reactor family portals</a> · <a href="https://anulum.li/reactor-systems/compare.html">Comparison</a></sub></td>
+    <td width="50%" valign="top"><strong><a href="https://github.com/anulum/fusion-equilibrium-challenge">Fusion Equilibrium Challenge</a></strong> · <sub><strong>Evidence-bound</strong></sub><br><sub>Public reproduction package for a fusion-equilibrium benchmark, with its task, data splits, metrics and limitations in its own record.</sub><br><sub><a href="https://anulum.github.io/fusion-equilibrium-challenge/">Documentation</a></sub></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="260" align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/integration-control-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/integration-control-light.png"><img src="assets/groups/integration-control-light.png" width="170" alt="SCPN Systems Integration and Control"></picture></td>
+    <td valign="middle"><strong>02 · SCPN Systems Integration and Control</strong><br><sub><strong>4 repositories · 2 public · 2 private</strong></sub><br><sub>Systems made of many coupled rhythms: power grids, plasmas, oscillator networks, brain and climate signals. The group asks whether the rhythms move into or out of step and how far a system is from a change of regime, how a control loop can act on that behaviour with its limits stated, and how every number that comes out can be checked again. Its shared studio contracts are used across the whole platform.</sub><br><sub><a href="https://github.com/anulum/scpn-phase-orchestrator/blob/main/docs/group_map.md">Group map</a></sub></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><strong><a href="https://github.com/anulum/scpn-control">SCPN Control</a></strong> · <sub><strong>Research active</strong></sub><br><sub>Compiler from stochastic Petri nets to controllers with runtime contracts, fail-closed admission and replay evidence, and plasma-control research paths.</sub><br><sub><a href="https://anulum.github.io/scpn-control/">Documentation</a> · <a href="https://github.com/anulum/scpn-control/blob/b0b8e805db00e3adcf91bf08cf5ea737b47432a9/VALIDATION.md">Validation</a> · <a href="https://github.com/anulum/scpn-control/blob/b0b8e805db00e3adcf91bf08cf5ea737b47432a9/docs/architecture.md">Architecture</a></sub><br><a href="https://pypi.org/project/scpn-control/"><img alt="PyPI" src="https://img.shields.io/pypi/v/scpn-control?style=flat-square"></a> <a href="https://github.com/anulum/scpn-control/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/anulum/scpn-control/actions/workflows/ci.yml/badge.svg?branch=main"></a></td>
+    <td width="50%" valign="top"><strong><a href="https://github.com/anulum/scpn-phase-orchestrator">SCPN Phase Orchestrator</a></strong> · <sub><strong>Research active</strong></sub><br><sub>Evidence-first synchronisation analysis and review-only control proposals for coupled rhythmic systems; matched-false-alarm evaluation, negative results, and bounded transfer claims.</sub><br><sub><a href="https://anulum.github.io/scpn-phase-orchestrator/">Documentation</a> · <a href="https://github.com/anulum/scpn-phase-orchestrator/blob/1e9eea39fa6681dde2cfbdf074c08ff03a528b58/papers/submissions/README.md">Submission index</a> · <a href="https://doi.org/10.5281/zenodo.22113062">Negative-result preprint</a> · <a href="https://doi.org/10.5281/zenodo.22113116">Grid regime-map preprint</a></sub><br><a href="https://pypi.org/project/scpn-phase-orchestrator/"><img alt="PyPI" src="https://img.shields.io/pypi/v/scpn-phase-orchestrator?style=flat-square"></a> <a href="https://pypi.org/project/spo-kernel/"><img alt="PyPI" src="https://img.shields.io/pypi/v/spo-kernel?style=flat-square"></a> <a href="https://github.com/anulum/scpn-phase-orchestrator/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/anulum/scpn-phase-orchestrator/actions/workflows/ci.yml/badge.svg?branch=main"></a></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><strong>SCPN Studio Platform</strong> · <sub><strong>Research active</strong></sub><br><sub>Domain-neutral SDK for the studios of every group: evidence bundles, capability manifests, bounded jobs and tenant-aware identity. The package is public; its repository and the Studio Hub that federates the studios are private.</sub><br><sub><a href="https://pypi.org/project/scpn-studio-platform/">PyPI package</a></sub><br><a href="https://pypi.org/project/scpn-studio-platform/"><img alt="PyPI" src="https://img.shields.io/pypi/v/scpn-studio-platform?style=flat-square"></a></td>
+    <td width="50%" valign="top"></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="260" align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/agentic-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/agentic-light.png"><img src="assets/groups/agentic-light.png" width="170" alt="Agentic Coordination, Assurance and Continuity Systems"></picture></td>
+    <td valign="middle"><strong>03 · Agentic Coordination, Assurance and Continuity Systems</strong><br><sub><strong>10 repositories · 5 public · 5 private</strong></sub><br><sub>Independent projects for running AI agents as accountable engineering participants: several agents working on the same software without overlapping changes, checks on what an agent says and what it is about to do, and a verifiable record of what actually happened. Coordination asks who is working on what and who may change it; assurance asks whether a statement is grounded, an action allowed and a repository's evidence real; continuity asks what the work remembers between sessions. This is the engine that builds and checks every project on this page.</sub><br><sub><a href="https://github.com/anulum/synapse-channel/blob/main/docs/ecosystem.md">Group map</a></sub></td>
+  </tr>
+</table>
 
 <table>
   <tr>
@@ -91,15 +137,78 @@ scores.
   </tr>
   <tr>
     <td width="50%" valign="top"><strong><a href="https://github.com/anulum/rigor-foundry">Rigor Foundry</a></strong> · <sub><strong>Usable now</strong></sub><br><sub>Evidence-bound repository inventory, audit candidates, review binding, and remediation planning.</sub><br><sub><a href="https://anulum.github.io/rigor-foundry/">Documentation</a></sub><br><a href="https://pypi.org/project/rigor-foundry/"><img alt="PyPI" src="https://img.shields.io/pypi/v/rigor-foundry?style=flat-square"></a> <a href="https://github.com/anulum/rigor-foundry/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/anulum/rigor-foundry/actions/workflows/ci.yml/badge.svg?branch=main"></a></td>
-    <td width="50%" valign="top"><strong>Remanentia</strong> · <sub><strong>Usable now</strong></sub><br><sub>Auditable memory for AI agents and knowledge systems: hybrid retrieval, graphs, consolidation, CLI, MCP, and API surfaces.</sub><br><sub><a href="https://pypi.org/project/remanentia/">Documentation</a></sub><br><a href="https://pypi.org/project/remanentia/"><img alt="PyPI" src="https://img.shields.io/pypi/v/remanentia?style=flat-square"></a></td>
+    <td width="50%" valign="top"><strong>Remanentia</strong> · <sub><strong>Usable now</strong></sub><br><sub>Auditable memory for AI agents and knowledge systems: hybrid retrieval, graphs, consolidation, CLI, MCP, and API surfaces. The package is public; the repository is private.</sub><br><sub><a href="https://pypi.org/project/remanentia/">PyPI package</a></sub><br><a href="https://pypi.org/project/remanentia/"><img alt="PyPI" src="https://img.shields.io/pypi/v/remanentia?style=flat-square"></a></td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><strong><a href="https://github.com/anulum/sc-neurocore">SC-NeuroCore</a></strong> · <sub><strong>Research active</strong></sub><br><sub>Stochastic and neuromorphic framework: Python models, Rust SIMD paths, Verilog RTL, HDC/VSA, compiler surfaces, and hardware evidence.</sub><br><sub><a href="https://anulum.github.io/sc-neurocore/">Documentation</a> · <a href="https://github.com/anulum/sc-neurocore/blob/4bbc27b808eef0677848c1e484f40bd41e8ce83d/VALIDATION.md">Validation</a> · <a href="https://github.com/anulum/sc-neurocore/blob/4bbc27b808eef0677848c1e484f40bd41e8ce83d/docs/hardware/SYNTHESIS_RESULTS.md">Synthesis results</a> · <a href="https://github.com/anulum/sc-neurocore/blob/4bbc27b808eef0677848c1e484f40bd41e8ce83d/docs/safety/TRACEABILITY_MATRIX.md">Traceability matrix</a></sub><br><a href="https://pypi.org/project/sc-neurocore/"><img alt="PyPI" src="https://img.shields.io/pypi/v/sc-neurocore?style=flat-square"></a> <a href="https://github.com/anulum/sc-neurocore/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/anulum/sc-neurocore/actions/workflows/ci.yml/badge.svg?branch=main"></a></td>
-    <td width="50%" valign="top"><strong><a href="https://github.com/anulum/scpn-fusion-core">SCPN Fusion Core</a> · <a href="https://github.com/anulum/scpn-control">SCPN Control</a></strong> · <sub><strong>Research active</strong></sub><br><sub>Tokamak physics, solvers, and validation campaigns with real-data paths (Fusion Core); control-grade runtime with fail-closed admission and replay evidence (Control).</sub><br><sub><a href="https://github.com/anulum/scpn-fusion-core/blob/3c841fc13109c8efb49bb079d145f70683a4408d/VALIDATION.md">Validation</a> · <a href="https://github.com/anulum/scpn-fusion-core/blob/3c841fc13109c8efb49bb079d145f70683a4408d/docs/VALIDATION_REAL_DIIID_145419.md">DIII-D validation record</a> · <a href="https://doi.org/10.5281/zenodo.18820864">Software DOI</a></sub><br><a href="https://pypi.org/project/scpn-fusion/"><img alt="PyPI" src="https://img.shields.io/pypi/v/scpn-fusion?style=flat-square"></a> <a href="https://pypi.org/project/scpn-control/"><img alt="PyPI" src="https://img.shields.io/pypi/v/scpn-control?style=flat-square"></a> <a href="https://github.com/anulum/scpn-fusion-core/actions/workflows/ci-python-tests.yml"><img alt="CI" src="https://github.com/anulum/scpn-fusion-core/actions/workflows/ci-python-tests.yml/badge.svg?branch=main"></a></td>
+    <td width="50%" valign="top"><strong><a href="https://github.com/anulum/HushLine">HushLine</a></strong> · <sub><strong>Usable now</strong></sub><br><sub>Local command-output filter: runs a command, then limits, shapes and redacts its output before it reaches a caller or an agent. Four independent cores in Go, Rust, Python and Node.</sub><br><sub><a href="https://anulum.github.io/HushLine/">Documentation</a> · <a href="https://doi.org/10.5281/zenodo.20775432">Software DOI</a></sub><br><a href="https://pypi.org/project/hushline/"><img alt="PyPI" src="https://img.shields.io/pypi/v/hushline?style=flat-square"></a> <a href="https://github.com/anulum/HushLine/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/anulum/HushLine/actions/workflows/ci.yml/badge.svg?branch=main"></a></td>
+    <td width="50%" valign="top"><strong><a href="https://github.com/anulum/synapse-policy-check-action">SYNAPSE Policy Check Action</a></strong> · <sub><strong>Research active</strong></sub><br><sub>GitHub Action that checks a SYNAPSE CHANNEL release receipt against a policy file in CI.</sub><br><sub><a href="https://github.com/anulum/synapse-policy-check-action/blob/dccd67c1e45dc3a328b3700df7d1acfd117792af/action.yml">Action definition</a></sub><br><a href="https://github.com/anulum/synapse-policy-check-action/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/anulum/synapse-policy-check-action/actions/workflows/ci.yml/badge.svg?branch=main"></a></td>
   </tr>
+</table>
+
+<sub>Private products of the group: Synapse Channel Fleet (multi-machine operation of the bus), Director Class AI (action control between an agent and its effectors), Director AI Cloud (hosted Director-AI control plane) and Remanentia Portal.</sub>
+
+<table>
+  <tr>
+    <td width="260" align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/neuromorphic-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/neuromorphic-light.png"><img src="assets/groups/neuromorphic-light.png" width="240" alt="SC Neuromorphic Computing Systems"></picture></td>
+    <td valign="middle"><strong>04 · SC Neuromorphic Computing Systems</strong><br><sub><strong>58 repositories · all public</strong></sub><br><sub>Connects models of spiking neurons, circuit design and hardware testing so that teams can carry a design from an experiment to a result they can check and reproduce. SC-NeuroCore is the permanent public development workbench; thirteen SC-NC component foundations, eighteen CIRCUIT platform foundations and twenty-five evidence and witness tools carry its responsibilities towards focused releases, general circuit engineering and planned laboratory and manufacturing integration.</sub><br><sub><a href="https://github.com/anulum/sc-neurocore/blob/main/docs/ecosystem.md">Group map</a></sub></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><strong><a href="https://github.com/anulum/sc-neurocore">SC-NeuroCore</a></strong> · <sub><strong>Research active</strong></sub><br><sub>Stochastic and neuromorphic framework: Python models, Rust SIMD paths, Verilog RTL, HDC/VSA, compiler surfaces, and hardware evidence. Release 4.2.0 lowers supported neuron equations to bit-exact fixed-point SystemVerilog.</sub><br><sub><a href="https://anulum.github.io/sc-neurocore/">Documentation</a> · <a href="https://github.com/anulum/sc-neurocore/blob/4bbc27b808eef0677848c1e484f40bd41e8ce83d/VALIDATION.md">Validation</a> · <a href="https://github.com/anulum/sc-neurocore/blob/4bbc27b808eef0677848c1e484f40bd41e8ce83d/docs/hardware/SYNTHESIS_RESULTS.md">Synthesis results</a> · <a href="https://github.com/anulum/sc-neurocore/blob/4bbc27b808eef0677848c1e484f40bd41e8ce83d/docs/safety/TRACEABILITY_MATRIX.md">Traceability matrix</a></sub><br><a href="https://pypi.org/project/sc-neurocore/"><img alt="PyPI" src="https://img.shields.io/pypi/v/sc-neurocore?style=flat-square"></a> <a href="https://pypi.org/project/sc-neurocore-engine/"><img alt="PyPI" src="https://img.shields.io/pypi/v/sc-neurocore-engine?style=flat-square"></a> <a href="https://github.com/anulum/sc-neurocore/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/anulum/sc-neurocore/actions/workflows/ci.yml/badge.svg?branch=main"></a></td>
+    <td width="50%" valign="top"><strong><a href="https://github.com/anulum/loop-timing-witness">Loop Timing Witness</a></strong> · <sub><strong>Research active</strong></sub><br><sub>Fabric-clock instrument for complete control-loop and selected accelerator timing. Simulation and host analysis are separated from board timing, fault response and rail-energy evidence, which remain pending.</sub><br><sub><a href="https://anulum.github.io/loop-timing-witness/">Documentation</a> · <a href="https://github.com/anulum/loop-timing-witness/blob/275bf80e63a5e792ed0b10e23434f6faade0b37c/VALIDATION.md">Validation</a> · <a href="https://github.com/anulum/loop-timing-witness/blob/275bf80e63a5e792ed0b10e23434f6faade0b37c/docs/MEASUREMENT_PROTOCOL.md">Measurement protocol</a></sub><br><a href="https://pypi.org/project/loop-timing-witness/"><img alt="PyPI" src="https://img.shields.io/pypi/v/loop-timing-witness?style=flat-square"></a> <a href="https://github.com/anulum/loop-timing-witness/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/anulum/loop-timing-witness/actions/workflows/ci.yml/badge.svg?branch=main"></a></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><strong><a href="https://github.com/anulum/circuit-core">CIRCUIT platform</a></strong> · <sub><strong>Foundation</strong></sub><br><sub>Eighteen public repository foundations for general circuit engineering: core contracts, technology, flow, digital, analog, mixed-signal, physical design, assembly, acceptance, lab, workbench, manufacturing, automation, fields, photonics, devices, learning and prototyping.</sub><br><sub><a href="https://github.com/anulum/circuit-core/blob/69971af00bc670a50f7f30a7c0412f5a350c5980/docs/ARCHITECTURE.md">Architecture</a> · <a href="https://github.com/anulum/circuit-core/blob/69971af00bc670a50f7f30a7c0412f5a350c5980/docs/THREAT_MODEL.md">Threat model</a></sub><br><a href="https://github.com/anulum/circuit-core/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/anulum/circuit-core/actions/workflows/ci.yml/badge.svg?branch=main"></a></td>
+    <td width="50%" valign="top"><strong><a href="https://github.com/anulum/sc-nc-core">SC-NC components</a></strong> · <sub><strong>Foundation</strong></sub><br><sub>Thirteen component foundations split out of the workbench for focused releases: core, catalogue, engine, bridges, learn, data, analysis, compiler, hardware, verify, studio, research and bench.</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><strong><a href="https://github.com/anulum/evidence-manifest-toolkit">Evidence and witness tools</a></strong> · <sub><strong>Foundation</strong></sub><br><sub>Twenty-five tools that make neuromorphic evidence checkable: evidence manifests, randomness assessment and experiment lineage (shared with the quantum group), spike logs and format bridges, codec, encoder and calibration benches, NIR conformance, divergence and mutation harnesses, plasticity, reliability and sim-to-real witnesses, deployment packs, a flight recorder and a safety case.</sub><br><sub><a href="https://github.com/anulum/evidence-manifest-toolkit">EVIDENCE-MANIFEST-TOOLKIT</a> · <a href="https://github.com/anulum/spike-log">SPIKE-LOG</a> · <a href="https://github.com/anulum/nir-conformance">NIR-CONFORMANCE</a> · <a href="https://github.com/anulum/sim-real-witness">SIM-REAL-WITNESS</a></sub></td>
+    <td width="50%" valign="top"></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="260" align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/quantum-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/quantum-light.png"><img src="assets/groups/quantum-light.png" width="170" alt="SCPN Quantum Computing Systems"></picture></td>
+    <td valign="middle"><strong>05 · SCPN Quantum Computing Systems</strong><br><sub><strong>24 repositories · 1 public · 23 not yet published</strong></sub><br><sub>A way for researchers, control engineers and independent reviewers to follow a coupled-system model from its first simulation through to the exact evidence behind a result: protocols committed before the run, hardware result packs with raw counts, calibration epochs and explicit non-advantage boundaries. The planned 10.0.0 transition gives sixteen component destinations and eight evidence tools their own responsibilities.</sub><br><sub><a href="https://github.com/anulum/scpn-quantum-control/blob/main/docs/ecosystem.md">Group map</a></sub></td>
+  </tr>
+</table>
+
+<table>
   <tr>
     <td width="50%" valign="top"><strong><a href="https://github.com/anulum/scpn-quantum-control">SCPN Quantum Control</a></strong> · <sub><strong>Experimental</strong></sub><br><sub>Evidence-governed quantum simulation of coupled-oscillator synchronisation: protocols committed before the run, hardware result packs, raw counts, and explicit non-advantage boundaries.</sub><br><sub><a href="https://github.com/anulum/scpn-quantum-control/blob/2bc0f935b75ae7b85a4835caf754b2bfd8770c98/docs/layout_relaxation_preregistration.md">Layout-relaxation protocol</a> · <a href="https://github.com/anulum/scpn-quantum-control/blob/2bc0f935b75ae7b85a4835caf754b2bfd8770c98/docs/hardware_result_packs.md">Result-pack contract</a> · <a href="https://doi.org/10.5281/zenodo.18821929">Software DOI</a></sub><br><a href="https://pypi.org/project/scpn-quantum-control/"><img alt="PyPI" src="https://img.shields.io/pypi/v/scpn-quantum-control?style=flat-square"></a> <a href="https://github.com/anulum/scpn-quantum-control/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/anulum/scpn-quantum-control/actions/workflows/ci.yml/badge.svg?branch=main"></a></td>
-    <td width="50%" valign="top"><strong><a href="https://github.com/anulum/scpn-phase-orchestrator">SCPN Phase Orchestrator</a></strong> · <sub><strong>Research active</strong></sub><br><sub>Evidence-first synchronisation analysis and review-only control proposals for coupled rhythmic systems; matched-false-alarm evaluation, negative results, and bounded transfer claims.</sub><br><sub><a href="https://github.com/anulum/scpn-phase-orchestrator/blob/1e9eea39fa6681dde2cfbdf074c08ff03a528b58/papers/submissions/README.md">Submission index</a> · <a href="https://doi.org/10.5281/zenodo.22113062">Negative-result preprint</a> · <a href="https://doi.org/10.5281/zenodo.22113116">Grid regime-map preprint</a></sub><br><a href="https://pypi.org/project/scpn-phase-orchestrator/"><img alt="PyPI" src="https://img.shields.io/pypi/v/scpn-phase-orchestrator?style=flat-square"></a> <a href="https://github.com/anulum/scpn-phase-orchestrator/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/anulum/scpn-phase-orchestrator/actions/workflows/ci.yml/badge.svg?branch=main"></a></td>
+    <td width="50%" valign="top"><strong>oscillatools</strong> · <sub><strong>Research active</strong></sub><br><sub>Classical coupled-phase-oscillator dynamics, integrators, observables, sensitivities and control-oriented numerics; an independent distribution maintained alongside the workbench.</sub><br><sub><a href="https://pypi.org/project/oscillatools/">PyPI package</a></sub><br><a href="https://pypi.org/project/oscillatools/"><img alt="PyPI" src="https://img.shields.io/pypi/v/oscillatools?style=flat-square"></a></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><strong>scpn-quantum-engine</strong> · <sub><strong>Research active</strong></sub><br><sub>Optional Rust implementation of numerical kernels for supported workbench paths, with Python reference paths.</sub><br><sub><a href="https://pypi.org/project/scpn-quantum-engine/">PyPI package</a></sub><br><a href="https://pypi.org/project/scpn-quantum-engine/"><img alt="PyPI" src="https://img.shields.io/pypi/v/scpn-quantum-engine?style=flat-square"></a></td>
+    <td width="50%" valign="top"></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="260" align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/discovery-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/discovery-light.png"><img src="assets/groups/discovery-light.png" width="170" alt="Scientific Discovery and Experimentation"></picture></td>
+    <td valign="middle"><strong>06 · Scientific Discovery and Experimentation</strong><br><sub><strong>In formation · no public repository yet</strong></sub><br><sub>Coordinates experiments across scientific domains and records how each result was obtained, judged and replayed: from a hypothesis and its decision rule to a particular run, the domain owner's verdict and an independent replay on the retained data. Domain teams keep authority over models, hardware and verdicts. No completed discovery loop is claimed.</sub></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="260" align="center" valign="middle"><img src="assets/groups/company-light.png" width="200" alt="ANULUM"></td>
+    <td valign="middle"><strong>ANULUM Company Operations</strong><br><sub><strong>Company layer</strong></sub><br><sub>The company layer of the programme: strategy, partnerships and funding, publications, this public profile and the anulum.li website. It keeps the public record of the portfolio consistent, dated and checked; this profile verifies every public link, package and DOI it cites.</sub></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><strong><a href="https://github.com/anulum/anulum">ANULUM profile (this repository)</a></strong> · <sub><strong>Usable now</strong></sub><br><sub>The dated portfolio catalogue, the research atlas, the publication index and the CV, in five languages and checked every day against every public link, package and DOI they cite.</sub><br><sub><a href="docs/atlas/README.md">Research atlas</a> · <a href="PUBLICATIONS.md">Publications</a> · <a href="cv/Miroslav-Sotek-CV.pdf">CV</a></sub></td>
+    <td width="50%" valign="top"><strong><a href="https://anulum.li">anulum.li</a></strong><br><sub>Company website: portfolio map, papers with BibTeX, the news and release stream, reactor family portals and licensing.</sub><br><sub><a href="https://anulum.li/portfolio/">Portfolio</a> · <a href="https://anulum.li/papers/">Papers</a> · <a href="https://anulum.li/news/">News</a></sub></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><strong><a href="https://protoscience.eu">PROTOSCIENCE</a></strong><br><sub>The umbrella name of the laboratory and its open research programme.</sub><br><sub><a href="https://protoscience.eu">Website</a></sub></td>
+    <td width="50%" valign="top"></td>
   </tr>
 </table>
 
@@ -109,17 +218,18 @@ scores.
 | **Research active** | Real code and ongoing science; not a stability promise |
 | **Experimental** | Exploratory; interfaces and claims are not fixed |
 | **Evidence-bound** | Public claims are tied to measurements or artefacts |
+| **Foundation** | Public repository foundation: architecture, contracts and scaffolding; not yet a released capability |
 
 ## Current focus
 
-<sub>Portfolio state verified <!-- verified-at -->2026-11-30<!-- /verified-at -->.</sub>
+<sub>Portfolio state verified <!-- verified-at -->2026-12-01<!-- /verified-at -->.</sub>
 
 <table>
   <tr>
     <td width="25%"><strong>Reactor portfolio</strong><br><sub>Consolidating shared kernels and governed device truth across 26 public reactor repositories.</sub></td>
     <td width="25%"><strong>Agentic assurance</strong><br><sub>Joining coordination, memory, response assurance, action review, and repository evidence without collapsing ownership boundaries.</sub></td>
     <td width="25%"><strong>Research to hardware</strong><br><sub>Carrying scientific models through native acceleration, formal checks, RTL, hardware runs, and inspectable result packs.</sub></td>
-    <td width="25%"><strong>Open chip design</strong><br><sub>AI agents that design and verify chips under checks they cannot alter. SC-NeuroCore 4.2.0 lowers supported neuron equations to bit-exact SystemVerilog; study layouts route on the open IHP SG13G2 process.</sub></td>
+    <td width="25%"><strong>Open chip design</strong><br><sub>AI agents that design and verify chips under checks they cannot alter. SC-NeuroCore 4.2.0 lowers supported neuron equations to bit-exact SystemVerilog; study layouts route on the open IHP SG13G2 process; eighteen CIRCUIT platform foundations are public.</sub></td>
   </tr>
 </table>
 
@@ -134,7 +244,7 @@ scores.
 | 2026-11-25 | SYNAPSE CHANNEL | [v0.99.65](https://github.com/anulum/synapse-channel/tree/v0.99.65) | An owning hub authorises a federated peer for the request's namespace, and binds what it touches (core/federation_serving.py, core/handlers/operator_relay.py, core/handlers/multihub_claim.py, core/handlers/dead_letter_forwarding.py). |
 | 2026-11-24 | SYNAPSE CHANNEL | [v0.99.64](https://github.com/anulum/synapse-channel/tree/v0.99.64) | The tmux wait loop lives in one module. wait_and_wake and the wait command, backoff, first registration and bridge wait move to agent_tmux_wait. |
 
-<sub>Rendered from [anulum.li/news](https://anulum.li/news/) (the projects' CHANGELOG files) and [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) on 2026-11-30.</sub>
+<sub>Rendered from [anulum.li/news](https://anulum.li/news/) (the projects' CHANGELOG files) and [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) on 2026-12-01.</sub>
 <!-- profile-feeds:releases:end -->
 
 <!-- profile-feeds:publication:start -->
@@ -144,7 +254,7 @@ scores.
 |---|---|---|---|
 | 2026-10-11 | Preprint | The calibration epoch as the unit of evidence: preregistered parity-leakage and layout-transfer experiments on IQM Garnet | [10.5281/zenodo.23298119](https://doi.org/10.5281/zenodo.23298119) |
 
-<sub>Rendered from [anulum.li/news](https://anulum.li/news/) (the projects' CHANGELOG files) and [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) on 2026-11-30.</sub>
+<sub>Rendered from [anulum.li/news](https://anulum.li/news/) (the projects' CHANGELOG files) and [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) on 2026-12-01.</sub>
 <!-- profile-feeds:publication:end -->
 
 ## Timeline
@@ -180,11 +290,11 @@ These arrows are declared optional software interfaces from the group architectu
 ## Portfolio ecosystem
 
 <!-- profile-catalogue:inventory:start -->
-**Dated inventory: 2026-11-17**
+**Dated inventory: 2026-12-01**
 
-120 portfolio repositories: 36 public, 7 private, 77 locally initialised and unpublished. A further 35 catalogue entries describe packages, modules, workspaces or architecture destinations. All work is in progress.
+151 portfolio repositories: 92 public, 7 private, 52 locally initialised and unpublished. A further 6 catalogue entries describe packages, modules, workspaces or architecture destinations. All work is in progress.
 
-Each row carries the date of its group's declaration (13 October to 14 November 2026); public visibility was checked on 17 November 2026. Licence statements are source declarations, not a legal audit. Package publication and hardware qualification are separate.
+Each row carries the date of its group's declaration (13 October to 14 November 2026); public visibility was checked on 1 December 2026. Licence statements are source declarations, not a legal audit. Package publication and hardware qualification are separate.
 
 <p align="center">
   <img alt="Portfolio repositories" src="assets/badges/mapped-repositories.svg">
@@ -311,9 +421,9 @@ Ten repositories covering coordination, assurance, memory and governed action. H
 </details>
 
 <details>
-<summary><strong>04 · SC Neuromorphic Computing Systems</strong> · 27 repositories · 58 catalogue entries</summary>
+<summary><strong>04 · SC Neuromorphic Computing Systems</strong> · 58 repositories · 60 catalogue entries</summary>
 
-The core inventory has 40 named entries including the permanent SC-NeuroCore workbench and its supporting tools; two module/conditional destinations and sixteen planned circuit-platform destinations (CIRCUIT-*) bring the catalogue to 58 entries. LOOP-TIMING-WITNESS has a public host package; physical board qualification remains pending. EVIDENCE-MANIFEST-TOOLKIT is unpublished. Named modules and deferred destinations are labelled separately.
+All 58 repositories are public: the permanent SC-NeuroCore workbench, Loop Timing Witness, three shared evidence tools, 22 evidence and witness tools, 13 SC-NC-* component foundations split out of the workbench and 18 CIRCUIT-* circuit-platform foundations. Two module/conditional destinations bring the catalogue to 60 entries. Most of these repositories are architecture and repository foundations, not released capabilities. LOOP-TIMING-WITNESS has a public host package; physical board qualification remains pending.
 
 [Group architecture maps](https://github.com/anulum/sc-neurocore/blob/main/docs/ecosystem.md)
 
@@ -321,62 +431,64 @@ The core inventory has 40 named entries including the permanent SC-NeuroCore wor
 |---|---|---|---|---|
 | [SC-NeuroCore](https://github.com/anulum/sc-neurocore)<br><sub>Permanent public development, composition and integration workbench for stochastic and spiking neural modelling, encoding, learning, simulation, selected hardware compilation and evidence inspection.</sub> | In progress · workbench · Released software · ongoing development | Public | AGPL-3.0-or-later | 2026-11-13 |
 | [Loop Timing Witness](https://github.com/anulum/loop-timing-witness)<br><sub>Fabric-clock instrument for complete control-loop and selected accelerator timing, with simulation/host analysis separated from eventual board timing, fault response and rail-energy evidence.</sub> | In progress · tool · Architecture and qualification | Public | AGPL-3.0-or-later | 2026-11-13 |
-| EVIDENCE-MANIFEST-TOOLKIT<br><sub>Canonicalises, references, seals and verifies evidence with explicit schemas, bounded sources and independently selected policy.</sub> | In progress · shared · Architecture and qualification | Local, unpublished | AGPL-3.0-or-later | 2026-11-13 |
-| RANDOMNESS-WITNESS<br><sub>Assesses number-source suitability for a declared stochastic-computing use; it does not certify randomness for every purpose.</sub> | In progress · shared · Design and implementation | Local, unpublished | AGPL-3.0-or-later | 2026-11-13 |
-| EXPERIMENT-LEDGER<br><sub>Records experiment lineage across tools without owning their raw evidence or running their computations.</sub> | In progress · shared · Design and implementation | Local, unpublished | AGPL-3.0-or-later | 2026-11-13 |
-| SC-NC-CORE<br><sub>Neuron/synapse primitives, network graph, simulation loop, fixed-point semantics, constants and exceptions.</sub> | In progress · component · Workbench transition | Destination / module / package | Undecided for independent release | 2026-11-13 |
-| SC-NC-CATALOGUE<br><sub>Neuron models, model zoo and topology/connectome generators.</sub> | In progress · component · Workbench transition | Destination / module / package | Undecided for independent release | 2026-11-13 |
-| SC-NC-ENGINE<br><sub>Accelerated execution and its maintained language/native interfaces.</sub> | In progress · component · Workbench transition | Destination / module / package | Undecided for independent release | 2026-11-13 |
-| SC-NC-BRIDGES<br><sub>Interchange and cross-domain adapters including NIR, quantum, HDC/VSA and neuro-symbolic routes.</sub> | In progress · component · Workbench transition | Destination / module / package | Undecided for independent release | 2026-11-13 |
-| SC-NC-LEARN<br><sub>Training and adaptation, including surrogate gradients, plasticity, online learning, quantisation-aware training and distillation.</sub> | In progress · component · Workbench transition | Destination / module / package | Undecided for independent release | 2026-11-13 |
-| SC-NC-DATA<br><sub>Datasets, signal/event encoding, augmentation, codecs, sources and recording adapters.</sub> | In progress · component · Workbench transition | Destination / module / package | Undecided for independent release | 2026-11-13 |
-| SC-NC-ANALYSIS<br><sub>Spike-train analysis, visualisation and explainability.</sub> | In progress · component · Workbench transition | Destination / module / package | Undecided for independent release | 2026-11-13 |
-| SC-NC-COMPILER<br><sub>Equation/IR lowering and hardware collateral for supported numerical models.</sub> | In progress · component · Workbench transition | Destination / module / package | Undecided for independent release | 2026-11-13 |
-| SC-NC-HARDWARE<br><sub>Target profiles, mapping, deployment, drivers and power/thermal integration.</sub> | In progress · component · Workbench transition | Destination / module / package | Undecided for independent release | 2026-11-13 |
-| SC-NC-VERIFY<br><sub>Formal, fault, resilience and safety-readiness verification within explicit proof scopes.</sub> | In progress · component · Workbench transition | Destination / module / package | Undecided for independent release | 2026-11-13 |
-| SC-NC-STUDIO<br><sub>Visual composition, inspection and evidence presentation workflows.</sub> | In progress · component · Workbench transition | Destination / module / package | Undecided for independent release | 2026-11-13 |
-| SC-NC-RESEARCH<br><sub>Retained experimental paths, including evolutionary, biological and world-model directions.</sub> | In progress · component · Workbench transition | Destination / module / package | Undecided for independent release | 2026-11-13 |
-| SC-NC-BENCH<br><sub>Catalogue/workload suites and immutable source-bound benchmark records.</sub> | In progress · component · Workbench transition | Destination / module / package | Undecided for independent release | 2026-11-13 |
-| MODEL-PROVENANCE-PACK<br><sub>Binds a model's data, training, conversion, quantisation, encoding and supporting evidence into a verifiable provenance pack.</sub> | In progress · tool · Design and implementation | Local, unpublished | AGPL-3.0-or-later | 2026-11-13 |
-| SPIKE-LOG<br><sub>Records, indexes, verifies, slices and replays event streams without losing their provenance or timebase identity.</sub> | In progress · tool · Design and implementation | Local, unpublished | AGPL-3.0-or-later | 2026-11-13 |
-| SPIKE-FORMAT-BRIDGE<br><sub>Converts event recordings between declared formats and reports every permitted loss rather than hiding timestamp, polarity or side-stream changes.</sub> | In progress · tool · Design and implementation | Local, unpublished | AGPL-3.0-or-later | 2026-11-13 |
-| SPIKE-CODEC-BENCH<br><sub>Measures compression of existing spike trains, comparing payload ratio, distortion, encode/decode latency and memory.</sub> | In progress · tool · Design and implementation | Local, unpublished | AGPL-3.0-or-later | 2026-11-13 |
-| SPIKE-ENCODER-CHARACTERISER<br><sub>Measures the information, spike-rate and latency trade-offs of sensor-to-spike encoders.</sub> | In progress · tool · Design and implementation | Local, unpublished | AGPL-3.0-or-later | 2026-11-13 |
-| SPIKE-QUALITY-GATE<br><sub>Checks event data against a named quality policy for timestamp, noise, sensor-health, rate, gap and spatial defects.</sub> | In progress · tool · Design and implementation | Local, unpublished | AGPL-3.0-or-later | 2026-11-13 |
-| SPIKE-GROUNDTRUTH<br><sub>Generates reproducible event-vision, audio, sensor and control stimuli with ground truth defined by the generator.</sub> | In progress · tool · Design and implementation | Local, unpublished | AGPL-3.0-or-later | 2026-11-13 |
-| SNN-DIVERGENCE-HARNESS<br><sub>Compares the same network and input across implementations under bit-exact, tolerance or statistical oracles.</sub> | In progress · tool · Design and implementation | Local, unpublished | AGPL-3.0-or-later | 2026-11-13 |
-| SC-STREAM-PROVER<br><sub>Compares realised stochastic-computing arithmetic error with a declared bound for a specific circuit, source and stream-length regime.</sub> | In progress · tool · Design and implementation | Local, unpublished | AGPL-3.0-or-later | 2026-11-13 |
-| MUTATION-SNN<br><sub>Measures test adequacy by generating declared semantic mutants and recording what the suite detects.</sub> | In progress · tool · Design and implementation | Local, unpublished | AGPL-3.0-or-later | 2026-11-13 |
-| NIR-CONFORMANCE<br><sub>Tests importer/exporter behaviour against the known semantics of a pinned Neuromorphic Intermediate Representation version.</sub> | In progress · tool · Design and implementation | Local, unpublished | AGPL-3.0-or-later | 2026-11-13 |
-| NEURO-EVIDENCE-BENCH<br><sub>Executes declared neuromorphic benchmark plans and traces each scoped result back to its raw evidence.</sub> | In progress · tool · Design and implementation | Local, unpublished | AGPL-3.0-or-later | 2026-11-13 |
-| SPIKE-CALIBRATOR<br><sub>Measures classifier confidence against correctness under declared signal definitions, shifts and placements.</sub> | In progress · tool · Design and implementation | Local, unpublished | AGPL-3.0-or-later | 2026-11-13 |
-| BITSTREAM-EVIDENCE-CI<br><sub>Captures pinned FPGA build inputs, reports and bitstream identity in a reproducibility-aware chained build ledger.</sub> | In progress · tool · Design and implementation | Local, unpublished | AGPL-3.0-or-later | 2026-11-13 |
-| PLASTICITY-WITNESS<br><sub>Compares observed learning-rule updates with an independently defined fixed-point or statistical oracle under stated spike/load/fault protocols.</sub> | In progress · tool · Design and implementation | Local, unpublished | AGPL-3.0-or-later | 2026-11-13 |
-| AER-LINK-WITNESS<br><sub>Measures event-link behaviour under load, including loss, reordering, fairness, starvation and forward progress.</sub> | In progress · tool · Design and implementation | Local, unpublished | AGPL-3.0-or-later | 2026-11-13 |
-| RELIABILITY-WITNESS<br><sub>Characterises reliability within a declared physical or explicitly simulated exposure, retaining conditions, gaps and rare-event uncertainty.</sub> | In progress · tool · Design and implementation | Local, unpublished | AGPL-3.0-or-later | 2026-11-13 |
-| SIM-REAL-WITNESS<br><sub>Quantifies simulation-to-fabric differences for the same model, input and observable population.</sub> | In progress · tool · Design and implementation | Local, unpublished | AGPL-3.0-or-later | 2026-11-13 |
-| DEPLOY-PACK<br><sub>Composes validated deployment evidence with bitstream/driver identity into a verifiable install/update package.</sub> | In progress · tool · Design and implementation | Local, unpublished | AGPL-3.0-or-later | 2026-11-13 |
-| FIELD-OPS-WITNESS<br><sub>Aggregates compact field health and drift evidence against deployment-time envelopes without actuating devices.</sub> | In progress · tool · Design and implementation | Local, unpublished | AGPL-3.0-or-later | 2026-11-13 |
-| FLIGHT-RECORDER<br><sub>Retains a bounded per-device event/state history for gap-honest incident reconstruction.</sub> | In progress · tool · Design and implementation | Local, unpublished | AGPL-3.0-or-later | 2026-11-13 |
-| NEURO-SAFETY-CASE<br><sub>Composes scoped evidence and open gaps into an assessor-facing assurance argument; it certifies nothing itself.</sub> | In progress · tool · Design and implementation | Local, unpublished | AGPL-3.0-or-later | 2026-11-13 |
+| [EVIDENCE-MANIFEST-TOOLKIT](https://github.com/anulum/evidence-manifest-toolkit)<br><sub>Canonicalises, references, seals and verifies evidence with explicit schemas, bounded sources and independently selected policy.</sub> | In progress · shared · Architecture and qualification | Public | AGPL-3.0-or-later | 2026-11-13 |
+| [RANDOMNESS-WITNESS](https://github.com/anulum/randomness-witness)<br><sub>Assesses number-source suitability for a declared stochastic-computing use; it does not certify randomness for every purpose.</sub> | In progress · shared · Design and implementation | Public | AGPL-3.0-or-later | 2026-11-13 |
+| [EXPERIMENT-LEDGER](https://github.com/anulum/experiment-ledger)<br><sub>Records experiment lineage across tools without owning their raw evidence or running their computations.</sub> | In progress · shared · Design and implementation | Public | AGPL-3.0-or-later | 2026-11-13 |
+| [SC-NC-CORE](https://github.com/anulum/sc-nc-core)<br><sub>Neuron/synapse primitives, network graph, simulation loop, fixed-point semantics, constants and exceptions.</sub> | In progress · component · Repository foundation · workbench transition | Public | AGPL-3.0-or-later | 2026-11-13 |
+| [SC-NC-CATALOGUE](https://github.com/anulum/sc-nc-catalogue)<br><sub>Neuron models, model zoo and topology/connectome generators.</sub> | In progress · component · Repository foundation · workbench transition | Public | AGPL-3.0-or-later | 2026-11-13 |
+| [SC-NC-ENGINE](https://github.com/anulum/sc-nc-engine)<br><sub>Accelerated execution and its maintained language/native interfaces.</sub> | In progress · component · Repository foundation · workbench transition | Public | AGPL-3.0-or-later | 2026-11-13 |
+| [SC-NC-BRIDGES](https://github.com/anulum/sc-nc-bridges)<br><sub>Interchange and cross-domain adapters including NIR, quantum, HDC/VSA and neuro-symbolic routes.</sub> | In progress · component · Repository foundation · workbench transition | Public | AGPL-3.0-or-later | 2026-11-13 |
+| [SC-NC-LEARN](https://github.com/anulum/sc-nc-learn)<br><sub>Training and adaptation, including surrogate gradients, plasticity, online learning, quantisation-aware training and distillation.</sub> | In progress · component · Repository foundation · workbench transition | Public | AGPL-3.0-or-later | 2026-11-13 |
+| [SC-NC-DATA](https://github.com/anulum/sc-nc-data)<br><sub>Datasets, signal/event encoding, augmentation, codecs, sources and recording adapters.</sub> | In progress · component · Repository foundation · workbench transition | Public | AGPL-3.0-or-later | 2026-11-13 |
+| [SC-NC-ANALYSIS](https://github.com/anulum/sc-nc-analysis)<br><sub>Spike-train analysis, visualisation and explainability.</sub> | In progress · component · Repository foundation · workbench transition | Public | AGPL-3.0-or-later | 2026-11-13 |
+| [SC-NC-COMPILER](https://github.com/anulum/sc-nc-compiler)<br><sub>Equation/IR lowering and hardware collateral for supported numerical models.</sub> | In progress · component · Repository foundation · workbench transition | Public | AGPL-3.0-or-later | 2026-11-13 |
+| [SC-NC-HARDWARE](https://github.com/anulum/sc-nc-hardware)<br><sub>Target profiles, mapping, deployment, drivers and power/thermal integration.</sub> | In progress · component · Repository foundation · workbench transition | Public | AGPL-3.0-or-later | 2026-11-13 |
+| [SC-NC-VERIFY](https://github.com/anulum/sc-nc-verify)<br><sub>Formal, fault, resilience and safety-readiness verification within explicit proof scopes.</sub> | In progress · component · Repository foundation · workbench transition | Public | AGPL-3.0-or-later | 2026-11-13 |
+| [SC-NC-STUDIO](https://github.com/anulum/sc-nc-studio)<br><sub>Visual composition, inspection and evidence presentation workflows.</sub> | In progress · component · Repository foundation · workbench transition | Public | AGPL-3.0-or-later | 2026-11-13 |
+| [SC-NC-RESEARCH](https://github.com/anulum/sc-nc-research)<br><sub>Retained experimental paths, including evolutionary, biological and world-model directions.</sub> | In progress · component · Repository foundation · workbench transition | Public | AGPL-3.0-or-later | 2026-11-13 |
+| [SC-NC-BENCH](https://github.com/anulum/sc-nc-bench)<br><sub>Catalogue/workload suites and immutable source-bound benchmark records.</sub> | In progress · component · Repository foundation · workbench transition | Public | AGPL-3.0-or-later | 2026-11-13 |
+| [MODEL-PROVENANCE-PACK](https://github.com/anulum/model-provenance-pack)<br><sub>Binds a model's data, training, conversion, quantisation, encoding and supporting evidence into a verifiable provenance pack.</sub> | In progress · tool · Design and implementation | Public | AGPL-3.0-or-later | 2026-11-13 |
+| [SPIKE-LOG](https://github.com/anulum/spike-log)<br><sub>Records, indexes, verifies, slices and replays event streams without losing their provenance or timebase identity.</sub> | In progress · tool · Design and implementation | Public | AGPL-3.0-or-later | 2026-11-13 |
+| [SPIKE-FORMAT-BRIDGE](https://github.com/anulum/spike-format-bridge)<br><sub>Converts event recordings between declared formats and reports every permitted loss rather than hiding timestamp, polarity or side-stream changes.</sub> | In progress · tool · Design and implementation | Public | AGPL-3.0-or-later | 2026-11-13 |
+| [SPIKE-CODEC-BENCH](https://github.com/anulum/spike-codec-bench)<br><sub>Measures compression of existing spike trains, comparing payload ratio, distortion, encode/decode latency and memory.</sub> | In progress · tool · Design and implementation | Public | AGPL-3.0-or-later | 2026-11-13 |
+| [SPIKE-ENCODER-CHARACTERISER](https://github.com/anulum/spike-encoder-characteriser)<br><sub>Measures the information, spike-rate and latency trade-offs of sensor-to-spike encoders.</sub> | In progress · tool · Design and implementation | Public | AGPL-3.0-or-later | 2026-11-13 |
+| [SPIKE-QUALITY-GATE](https://github.com/anulum/spike-quality-gate)<br><sub>Checks event data against a named quality policy for timestamp, noise, sensor-health, rate, gap and spatial defects.</sub> | In progress · tool · Design and implementation | Public | AGPL-3.0-or-later | 2026-11-13 |
+| [SPIKE-GROUNDTRUTH](https://github.com/anulum/spike-groundtruth)<br><sub>Generates reproducible event-vision, audio, sensor and control stimuli with ground truth defined by the generator.</sub> | In progress · tool · Design and implementation | Public | AGPL-3.0-or-later | 2026-11-13 |
+| [SNN-DIVERGENCE-HARNESS](https://github.com/anulum/snn-divergence-harness)<br><sub>Compares the same network and input across implementations under bit-exact, tolerance or statistical oracles.</sub> | In progress · tool · Design and implementation | Public | AGPL-3.0-or-later | 2026-11-13 |
+| [SC-STREAM-PROVER](https://github.com/anulum/sc-stream-prover)<br><sub>Compares realised stochastic-computing arithmetic error with a declared bound for a specific circuit, source and stream-length regime.</sub> | In progress · tool · Design and implementation | Public | AGPL-3.0-or-later | 2026-11-13 |
+| [MUTATION-SNN](https://github.com/anulum/mutation-snn)<br><sub>Measures test adequacy by generating declared semantic mutants and recording what the suite detects.</sub> | In progress · tool · Design and implementation | Public | AGPL-3.0-or-later | 2026-11-13 |
+| [NIR-CONFORMANCE](https://github.com/anulum/nir-conformance)<br><sub>Tests importer/exporter behaviour against the known semantics of a pinned Neuromorphic Intermediate Representation version.</sub> | In progress · tool · Design and implementation | Public | AGPL-3.0-or-later | 2026-11-13 |
+| [NEURO-EVIDENCE-BENCH](https://github.com/anulum/neuro-evidence-bench)<br><sub>Executes declared neuromorphic benchmark plans and traces each scoped result back to its raw evidence.</sub> | In progress · tool · Design and implementation | Public | AGPL-3.0-or-later | 2026-11-13 |
+| [SPIKE-CALIBRATOR](https://github.com/anulum/spike-calibrator)<br><sub>Measures classifier confidence against correctness under declared signal definitions, shifts and placements.</sub> | In progress · tool · Design and implementation | Public | AGPL-3.0-or-later | 2026-11-13 |
+| [BITSTREAM-EVIDENCE-CI](https://github.com/anulum/bitstream-evidence-ci)<br><sub>Captures pinned FPGA build inputs, reports and bitstream identity in a reproducibility-aware chained build ledger.</sub> | In progress · tool · Design and implementation | Public | AGPL-3.0-or-later | 2026-11-13 |
+| [PLASTICITY-WITNESS](https://github.com/anulum/plasticity-witness)<br><sub>Compares observed learning-rule updates with an independently defined fixed-point or statistical oracle under stated spike/load/fault protocols.</sub> | In progress · tool · Design and implementation | Public | AGPL-3.0-or-later | 2026-11-13 |
+| [AER-LINK-WITNESS](https://github.com/anulum/aer-link-witness)<br><sub>Measures event-link behaviour under load, including loss, reordering, fairness, starvation and forward progress.</sub> | In progress · tool · Design and implementation | Public | AGPL-3.0-or-later | 2026-11-13 |
+| [RELIABILITY-WITNESS](https://github.com/anulum/reliability-witness)<br><sub>Characterises reliability within a declared physical or explicitly simulated exposure, retaining conditions, gaps and rare-event uncertainty.</sub> | In progress · tool · Design and implementation | Public | AGPL-3.0-or-later | 2026-11-13 |
+| [SIM-REAL-WITNESS](https://github.com/anulum/sim-real-witness)<br><sub>Quantifies simulation-to-fabric differences for the same model, input and observable population.</sub> | In progress · tool · Design and implementation | Public | AGPL-3.0-or-later | 2026-11-13 |
+| [DEPLOY-PACK](https://github.com/anulum/deploy-pack)<br><sub>Composes validated deployment evidence with bitstream/driver identity into a verifiable install/update package.</sub> | In progress · tool · Design and implementation | Public | AGPL-3.0-or-later | 2026-11-13 |
+| [FIELD-OPS-WITNESS](https://github.com/anulum/field-ops-witness)<br><sub>Aggregates compact field health and drift evidence against deployment-time envelopes without actuating devices.</sub> | In progress · tool · Design and implementation | Public | AGPL-3.0-or-later | 2026-11-13 |
+| [FLIGHT-RECORDER](https://github.com/anulum/flight-recorder)<br><sub>Retains a bounded per-device event/state history for gap-honest incident reconstruction.</sub> | In progress · tool · Design and implementation | Public | AGPL-3.0-or-later | 2026-11-13 |
+| [NEURO-SAFETY-CASE](https://github.com/anulum/neuro-safety-case)<br><sub>Composes scoped evidence and open gaps into an assessor-facing assurance argument; it certifies nothing itself.</sub> | In progress · tool · Design and implementation | Public | AGPL-3.0-or-later | 2026-11-13 |
 | SC-COMPUTE-ADAPTERS<br><sub>Owns the SC-NeuroCore-side wrappers and numerical/register/handshake contracts needed to put selected generated peripherals into the independent LOOP-TIMING-WITNESS DUT/capture path.</sub> | In progress · workbench module · Architecture and interface work | Destination / module / package | Independent distribution terms being defined | 2026-11-13 |
 | SC-NC-BIO<br><sub>Conditional destination for separately owned biological/biohybrid work if its independent release lifecycle is accepted; current experimental bioware remains in the developmental parent.</sub> | In progress · conditional architecture destination · Architecture and interface work | Destination / module / package | Independent distribution terms being defined | 2026-11-13 |
-| CIRCUIT-CORE<br><sub>Neutral design hierarchy, ports, units, parameters, view correspondence and operation contracts.</sub> | In progress · component · Design and preparation | Destination / module / package | Undecided for independent release | 2026-11-13 |
-| CIRCUIT-TECHNOLOGY<br><sub>Identified PDK, device, library, verification-deck and assembly profiles with tool compatibility and applicability.</sub> | In progress · component · Design and preparation | Destination / module / package | Undecided for independent release | 2026-11-13 |
-| CIRCUIT-FLOW<br><sub>Reproducible circuit workflows, admitted tool dispatch, artefact propagation and recovery.</sub> | In progress · component · Design and preparation | Destination / module / package | Undecided for independent release | 2026-11-13 |
-| CIRCUIT-DIGITAL<br><sub>Digital simulation, formal/synthesis and implementation adapters, timing and testability intent.</sub> | In progress · component · Design and preparation | Destination / module / package | Undecided for independent release | 2026-11-13 |
-| CIRCUIT-ANALOG<br><sub>Circuit/schematic and device-model integration, analogue simulation, sizing and layout constraints.</sub> | In progress · component · Design and preparation | Destination / module / package | Undecided for independent release | 2026-11-13 |
-| CIRCUIT-MIXED-SIGNAL<br><sub>Boundary models and co-simulation integration for continuous and discrete participants.</sub> | In progress · component · Design and preparation | Destination / module / package | Undecided for independent release | 2026-11-13 |
-| CIRCUIT-PHYSICAL<br><sub>Layout implementation and interchange, extraction and technology-specific physical-check integration.</sub> | In progress · component · Design and preparation | Destination / module / package | Undecided for independent release | 2026-11-13 |
-| CIRCUIT-ASSEMBLY<br><sub>Die, package, interposer, board and test-fixture integration.</sub> | In progress · component · Design and preparation | Destination / module / package | Undecided for independent release | 2026-11-13 |
-| CIRCUIT-ACCEPTANCE<br><sub>Requirement-specific checks, comparison laws, coverage and scoped acceptance.</sub> | In progress · component · Design and preparation | Destination / module / package | Undecided for independent release | 2026-11-13 |
-| CIRCUIT-LAB<br><sub>Hardware bring-up, instrument integration and traceable characterisation.</sub> | In progress · component · Design and preparation | Destination / module / package | Undecided for independent release | 2026-11-13 |
-| CIRCUIT-WORKBENCH<br><sub>General design and review workspace using the same headless operations as the library and command-line clients.</sub> | In progress · component · Design and preparation | Destination / module / package | Undecided for independent release | 2026-11-13 |
-| CIRCUIT-MANUFACTURING<br><sub>Versioned routes and recipes, material genealogy, work-order and inspection integration, and controlled supplier handoff.</sub> | In progress · component · Design and preparation | Destination / module / package | Undecided for independent release | 2026-11-13 |
-| CIRCUIT-AUTOMATION<br><sub>Admitted equipment capabilities and local execution-provider adapters for instruments, cells and robot tasks.</sub> | In progress · component · Design and preparation | Destination / module / package | Undecided for independent release | 2026-11-13 |
-| CIRCUIT-FIELDS<br><sub>Electromagnetic and coupled-field operations, with specialised geometry, meshes and boundary conditions.</sub> | In progress · component · Design and preparation | Destination / module / package | Undecided for independent release | 2026-11-13 |
-| CIRCUIT-PHOTONICS<br><sub>Optical design semantics, including wavelength, mode, polarisation, loss and electrical coupling.</sub> | In progress · component · Design and preparation | Destination / module / package | Undecided for independent release | 2026-11-13 |
-| CIRCUIT-DEVICES<br><sub>Device/TCAD and compact-model work, with process-specific validation.</sub> | In progress · component · Design and preparation | Destination / module / package | Undecided for independent release | 2026-11-13 |
+| [CIRCUIT-CORE](https://github.com/anulum/circuit-core)<br><sub>Neutral design hierarchy, ports, units, parameters, view correspondence and operation contracts.</sub> | In progress · component · Repository foundation · design and preparation | Public | AGPL-3.0-or-later | 2026-11-13 |
+| [CIRCUIT-TECHNOLOGY](https://github.com/anulum/circuit-technology)<br><sub>Identified PDK, device, library, verification-deck and assembly profiles with tool compatibility and applicability.</sub> | In progress · component · Repository foundation · design and preparation | Public | AGPL-3.0-or-later | 2026-11-13 |
+| [CIRCUIT-FLOW](https://github.com/anulum/circuit-flow)<br><sub>Reproducible circuit workflows, admitted tool dispatch, artefact propagation and recovery.</sub> | In progress · component · Repository foundation · design and preparation | Public | AGPL-3.0-or-later | 2026-11-13 |
+| [CIRCUIT-DIGITAL](https://github.com/anulum/circuit-digital)<br><sub>Digital simulation, formal/synthesis and implementation adapters, timing and testability intent.</sub> | In progress · component · Repository foundation · design and preparation | Public | AGPL-3.0-or-later | 2026-11-13 |
+| [CIRCUIT-ANALOG](https://github.com/anulum/circuit-analog)<br><sub>Circuit/schematic and device-model integration, analogue simulation, sizing and layout constraints.</sub> | In progress · component · Repository foundation · design and preparation | Public | AGPL-3.0-or-later | 2026-11-13 |
+| [CIRCUIT-MIXED-SIGNAL](https://github.com/anulum/circuit-mixed-signal)<br><sub>Boundary models and co-simulation integration for continuous and discrete participants.</sub> | In progress · component · Repository foundation · design and preparation | Public | AGPL-3.0-or-later | 2026-11-13 |
+| [CIRCUIT-PHYSICAL](https://github.com/anulum/circuit-physical)<br><sub>Layout implementation and interchange, extraction and technology-specific physical-check integration.</sub> | In progress · component · Repository foundation · design and preparation | Public | AGPL-3.0-or-later | 2026-11-13 |
+| [CIRCUIT-ASSEMBLY](https://github.com/anulum/circuit-assembly)<br><sub>Die, package, interposer, board and test-fixture integration.</sub> | In progress · component · Repository foundation · design and preparation | Public | AGPL-3.0-or-later | 2026-11-13 |
+| [CIRCUIT-ACCEPTANCE](https://github.com/anulum/circuit-acceptance)<br><sub>Requirement-specific checks, comparison laws, coverage and scoped acceptance.</sub> | In progress · component · Repository foundation · design and preparation | Public | AGPL-3.0-or-later | 2026-11-13 |
+| [CIRCUIT-LAB](https://github.com/anulum/circuit-lab)<br><sub>Hardware bring-up, instrument integration and traceable characterisation.</sub> | In progress · component · Repository foundation · design and preparation | Public | AGPL-3.0-or-later | 2026-11-13 |
+| [CIRCUIT-WORKBENCH](https://github.com/anulum/circuit-workbench)<br><sub>General design and review workspace using the same headless operations as the library and command-line clients.</sub> | In progress · component · Repository foundation · design and preparation | Public | AGPL-3.0-or-later | 2026-11-13 |
+| [CIRCUIT-MANUFACTURING](https://github.com/anulum/circuit-manufacturing)<br><sub>Versioned routes and recipes, material genealogy, work-order and inspection integration, and controlled supplier handoff.</sub> | In progress · component · Repository foundation · design and preparation | Public | AGPL-3.0-or-later | 2026-11-13 |
+| [CIRCUIT-AUTOMATION](https://github.com/anulum/circuit-automation)<br><sub>Admitted equipment capabilities and local execution-provider adapters for instruments, cells and robot tasks.</sub> | In progress · component · Repository foundation · design and preparation | Public | AGPL-3.0-or-later | 2026-11-13 |
+| [CIRCUIT-FIELDS](https://github.com/anulum/circuit-fields)<br><sub>Electromagnetic and coupled-field operations, with specialised geometry, meshes and boundary conditions.</sub> | In progress · component · Repository foundation · design and preparation | Public | AGPL-3.0-or-later | 2026-11-13 |
+| [CIRCUIT-PHOTONICS](https://github.com/anulum/circuit-photonics)<br><sub>Optical design semantics, including wavelength, mode, polarisation, loss and electrical coupling.</sub> | In progress · component · Repository foundation · design and preparation | Public | AGPL-3.0-or-later | 2026-11-13 |
+| [CIRCUIT-DEVICES](https://github.com/anulum/circuit-devices)<br><sub>Device/TCAD and compact-model work, with process-specific validation.</sub> | In progress · component · Repository foundation · design and preparation | Public | AGPL-3.0-or-later | 2026-11-13 |
+| [CIRCUIT-LEARNING](https://github.com/anulum/circuit-learning)<br><sub>Governed learning of circuit design processes.</sub> | In progress · component · Repository foundation · design and preparation | Public | AGPL-3.0-or-later | 2026-11-22 |
+| [CIRCUIT-PROTOTYPING](https://github.com/anulum/circuit-prototyping)<br><sub>Checkable FPGA emulation and prototype evidence.</sub> | In progress · component · Repository foundation · design and preparation | Public | AGPL-3.0-or-later | 2026-11-22 |
 
 </details>
 
@@ -506,33 +618,33 @@ time for the agent fleet, evaluation benchmarks and CI.
 [PyPI](https://pypi.org/user/anulum/)
 
 <!-- profile-catalogue:packages:start -->
-20 named distributions checked individually against the PyPI JSON API on 2026-11-17. This is a verified list, not a claim that the entire account has been exhaustively indexed. Versions are package metadata, not scientific validation or matched historical DOI releases.
+20 named distributions checked individually against the PyPI JSON API on 2026-12-01. This is a verified list, not a claim that the entire account has been exhaustively indexed. Versions are package metadata, not scientific validation or matched historical DOI releases.
 
 <details>
 <summary><strong>Published distributions</strong> · 20</summary>
 
 | PyPI | Version |
 |---|---|
-| [synapse-channel](https://pypi.org/project/synapse-channel/) | 0.99.51 |
-| [scpn-phase-orchestrator](https://pypi.org/project/scpn-phase-orchestrator/) | 1.4.3 |
-| [spo-kernel](https://pypi.org/project/spo-kernel/) | 0.5.10 |
+| [synapse-channel](https://pypi.org/project/synapse-channel/) | 0.99.70 |
+| [scpn-phase-orchestrator](https://pypi.org/project/scpn-phase-orchestrator/) | 1.5.0 |
+| [spo-kernel](https://pypi.org/project/spo-kernel/) | 0.5.11 |
 | [director-ai](https://pypi.org/project/director-ai/) | 3.21.0 |
 | [director-ai-lite](https://pypi.org/project/director-ai-lite/) | 3.21.0 |
 | [scpn-quantum-control](https://pypi.org/project/scpn-quantum-control/) | 1.3.0 |
 | [scpn-fusion-rs](https://pypi.org/project/scpn-fusion-rs/) | 4.1.0 |
 | [scpn-fusion](https://pypi.org/project/scpn-fusion/) | 4.1.0 |
 | [rigor-foundry](https://pypi.org/project/rigor-foundry/) | 1.0.0 |
-| [scpn-control](https://pypi.org/project/scpn-control/) | 0.23.0 |
+| [scpn-control](https://pypi.org/project/scpn-control/) | 0.24.0 |
 | [oscillatools](https://pypi.org/project/oscillatools/) | 0.1.1 |
 | [scpn-quantum-engine](https://pypi.org/project/scpn-quantum-engine/) | 0.3.0 |
 | [scpn-studio-platform](https://pypi.org/project/scpn-studio-platform/) | 0.11.3 |
-| [sc-neurocore-engine](https://pypi.org/project/sc-neurocore-engine/) | 4.1.0 |
-| [sc-neurocore](https://pypi.org/project/sc-neurocore/) | 4.1.0 |
+| [sc-neurocore-engine](https://pypi.org/project/sc-neurocore-engine/) | 4.2.0 |
+| [sc-neurocore](https://pypi.org/project/sc-neurocore/) | 4.2.0 |
 | [scpn-mif-core](https://pypi.org/project/scpn-mif-core/) | 0.1.1 |
 | [remanentia](https://pypi.org/project/remanentia/) | 0.5.0 |
 | [backfire-kernel](https://pypi.org/project/backfire-kernel/) | 0.1.3 |
 | [hushline](https://pypi.org/project/hushline/) | 0.1.5 |
-| [loop-timing-witness](https://pypi.org/project/loop-timing-witness/) | 0.1.0 |
+| [loop-timing-witness](https://pypi.org/project/loop-timing-witness/) | 0.4.0 |
 
 </details>
 <!-- profile-catalogue:packages:end -->
