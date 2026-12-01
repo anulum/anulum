@@ -334,7 +334,7 @@ Technical scope descriptions below quote the English source records. A named des
 <details>
 <summary><strong>01 · SCPN Reactor Systems</strong> · 56 repositories · 56 catalogue entries</summary>
 
-55 owning repositories, including ATLAS-REACTORUM: 26 public and 29 locally initialised but unpublished. Fusion, fission, chemical and hybrid models, shared kernels, geometry and reactor evidence. World models, 3D simulations and device designs are programme outputs under development; a design is not a validated reactor.
+56 owning repositories, including ATLAS-REACTORUM: 27 public and 29 locally initialised but unpublished. Fusion, fission, chemical and hybrid models, shared kernels, geometry and reactor evidence. World models, 3D simulations and device designs are programme outputs under development; a design is not a validated reactor.
 
 [Group architecture maps](https://github.com/anulum/atlas-reactorum/blob/main/docs/ecosystem.md)
 
@@ -589,7 +589,7 @@ time for the agent fleet, evaluation benchmarks and CI.
 
 | Domain | Goal | Sponsorship pays for |
 |---|---|---|
-| **01 · Reactor Systems** | 55 owning repositories, including ATLAS-REACTORUM: 26 public and 29 locally initialised but unpublished. Fusion, fission, chemical and hybrid models, shared kernels, geometry and reactor evidence. World models, 3D simulations and device designs are programme outputs under development; a design is not a validated reactor. | simulation compute, CAD tooling, documentation |
+| **01 · Reactor Systems** | 56 owning repositories, including ATLAS-REACTORUM: 27 public and 29 locally initialised but unpublished. Fusion, fission, chemical and hybrid models, shared kernels, geometry and reactor evidence. World models, 3D simulations and device designs are programme outputs under development; a design is not a validated reactor. | simulation compute, CAD tooling, documentation |
 | **02 · Systems Integration and Control** | The **SCPN Studio Hub**, which federates the studios of all groups: a studio catalogue, evidence audited across domains, every claim shown at its true boundary, and fail-closed gating of anything that could touch hardware. The group also maintains [scpn-control](https://github.com/anulum/scpn-control) and [scpn-phase-orchestrator](https://github.com/anulum/scpn-phase-orchestrator). | CI, hardware-in-the-loop replay, documentation |
 | **04 · SC Neuromorphic Computing** | **SNN Studio 1.0**, the browser IDE for the whole spiking-network lifecycle: design neuron models, build networks, train with surrogate gradients, compile to SystemVerilog and synthesise to FPGA, with an exportable evidence record for every run. Built on [sc-neurocore](https://github.com/anulum/sc-neurocore); a development preview today. | FPGA boards and synthesis time, measurement bench, CI |
 | **05 · SCPN Quantum Computing** | **Quantum Studio**, a workbench on [scpn-quantum-control](https://github.com/anulum/scpn-quantum-control): a map of what exists and how it connects, circuits designed and run on simulators and real quantum hardware, and every result packaged with raw counts, hashes and a written protocol and decision rule, negative results included.  | QPU time, GPU simulation, documentation |
@@ -602,7 +602,7 @@ time for the agent fleet, evaluation benchmarks and CI.
   published under the same rule as above.
 - **Commercial licence.** Projects under AGPL-3.0-or-later can be licensed
   on commercial terms for proprietary or closed use, for example [SYNAPSE CHANNEL](https://anulum.li/synapse/pricing.html), [SC-NeuroCore](https://anulum.li/sc-neurocore/pricing.html), [SCPN Control](https://anulum.li/scpn-control/pricing.html), [SCPN Fusion Core](https://anulum.li/scpn-fusion-core/pricing.html), [SCPN Phase Orchestrator](https://anulum.li/scpn-phase-orchestrator/pricing.html), [SCPN Quantum Control](https://anulum.li/scpn-quantum-control/pricing.html).
-  Apache-2.0 projects such as Director-AI and Rigor Foundry need no licence;
+  Apache-2.0 projects such as Director-AI and Rigor Foundry need no commercial licence and are used on the Apache-2.0 terms;
   [Director-AI Pro](https://anulum.li/director-ai/pricing.html) is a commercial self-hosted edition, and support
   and integration can be contracted for any project. The LICENSE file of each
   repository states which licence applies.

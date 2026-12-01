@@ -26,6 +26,11 @@ GitHub 個人プロフィール概要
   </a>
 </p>
 
+> **この GitHub アカウントについて。** GitHub は ANULUM の一部プロジェクトの公開ミラー兼リモートバックアップであり、正本ではありません。
+> 正本のリポジトリ、開発履歴、内部プロジェクトは ANULUM 自身のインフラに保管しており、公開していません。
+> 構想は 1996 年、コードは 2020 年にさかのぼります。ここでのリポジトリ作成日は、プロジェクトの開始日ではなく、初めて公開した時期を示します。
+> いくつかのプロジェクトはここにミラーしていません。商用ライセンス：protoscience@anulum.li
+
 <p align="center">
   <a href="README.md"><img alt="English" src="assets/badges/lang-en.svg"></a>
   <a href="README.de.md"><img alt="Deutsch" src="assets/badges/lang-de.svg"></a>
@@ -91,16 +96,10 @@ HTML/CSS、Shell、Docker、Linux。
 
 ## はじめに
 
-| 必要なもの | プロジェクト |
-|---|---|
-| 互いの作業を上書きしない並列コーディングエージェント | [Synapse Channel](https://github.com/anulum/synapse-channel) · [ドキュメント](https://anulum.github.io/synapse-channel/) |
-| LLM の主張保護と事実整合性チェック | [Director-AI](https://github.com/anulum/director-ai) · [ドキュメント](https://anulum.github.io/director-ai/) |
-| リポジトリ監査と修復計画 | [Rigor Foundry](https://github.com/anulum/rigor-foundry) · [ドキュメント](https://anulum.github.io/rigor-foundry/) |
-| ニューロモーフィックおよび確率的コンピューティング研究 | [SC-NeuroCore](https://github.com/anulum/sc-neurocore) · [ドキュメント](https://anulum.github.io/sc-neurocore/) |
-| 結合振動子と量子シミュレーションの研究 | [SCPN Quantum Control](https://github.com/anulum/scpn-quantum-control) |
-
-各プロジェクトのドキュメントは、それぞれの Pages サイトと
-[anulum.li](https://anulum.li) にも掲載されています。
+**[プロジェクト](#projects)**：ソフトウェアとそのエビデンス · **[論文](https://anulum.li/papers/)**：全刊行物とソフトウェアアーカイブ（BibTeX 付き）·
+**[連絡先](mailto:protoscience@anulum.li)**：技術提案。初めての方は
+[anulum.li/start/](https://anulum.li/start/) で立場に合った入口を選べます。登録済みの全プロジェクトは、グループ、炉型、エビデンスで絞り込めるクリック可能な地図とともに
+[anulum.li/portfolio/](https://anulum.li/portfolio/) で参照できます。
 
 <a id="verified-work"></a>
 <a id="projects"></a>
@@ -297,16 +296,18 @@ HTML/CSS、Shell、Docker、Linux。
 
 | 期間 | 公開情報で確認できるマイルストーン |
 |---|---|
-| 1996 年以降 | 自己公開された概念開発の期間 |
+| 1996 年以降 | 研究プログラム全体にわたる構想開発の時期（本人公表） |
 | 1998 | 独立したエンジニアリング活動を開始 |
-| 1999–2010 | 最初の法人 FORTIS STUDIO（個人事業） |
+| 1999–2010 | 最初の事業体 FORTIS STUDIO（個人事業） |
 | 2010 | ANULUM。以後、創設者は「anulum fortis」の名で活動・発表 |
 | 2018 | 公開 GitHub アカウント開設 |
 | 2019 | ANULUM CH&LI（スイスとリヒテンシュタイン） |
-| 2025 | SCPN プレビューと技術報告を Zenodo に公開 |
-| 2026 | AI 保証、ニューロモーフィック、プラズマ、量子システムへ公開ソフトウェア・研究ポートフォリオを拡大 |
+| 2025 | SCPN の公開プレビュー、フレームワーク索引、技術報告を Zenodo に登録 |
+| 2026 | AI 保証、エージェント基盤、ニューロモーフィック計算、プラズマ制御、量子シミュレーションへ公開ソフトウェア・研究ポートフォリオを拡大 |
 
-## ラボマップ
+この年表では、登録記録で確認できる事実と本人が公表した経緯を区別しています。各項目は、学術機関への所属、外部検証、資金提供、受賞を示すものではありません。
+
+## ソフトウェア構成の使われ方
 
 ```mermaid
 flowchart LR
@@ -318,7 +319,7 @@ flowchart LR
     R["Rigor Foundry · repository analysis"]
 ```
 
-矢印はグループの設計記録にある任意のソフトウェア接続であり、実証された科学的な全体ループではありません。Rigor Foundry はリポジトリを分析するもので、架空の実行時依存は加えていません。各領域はモデルとハードウェア権限を保持します。Studio Platform は公開パッケージですがリポジトリは非公開です。Phase Orchestrator の電力系統モード減衰ベンチマークは 2026 年 10 月 12 日に撤回されました。本ページは実系統での成果や量子優位性を主張しません。
+矢印はグループの設計記録にある任意のソフトウェア接続であり、実証された科学的な全体ループではありません。Rigor Foundry はリポジトリを分析するもので、架空の実行時依存は加えていません。モデルとハードウェアに関する決定権は各領域が保持します。Studio Platform は公開パッケージですがリポジトリは非公開です。Phase Orchestrator の電力系統モード減衰ベンチマークは 2026 年 10 月 12 日に撤回されました。本ページは実際の電力系統についても量子優位性についても主張しません。
 
 <a id="portfolio-ecosystem"></a>
 ## エコシステムマップ
@@ -352,7 +353,7 @@ flowchart LR
 <details>
 <summary><strong>01 · SCPN Reactor Systems</strong> · 56 リポジトリ · 56 カタログ項目</summary>
 
-ATLAS-REACTORUM を含む 55 件の所属リポジトリ。26 件が公開、29 件がローカルで初期化済み・未公開です。核融合、核分裂、化学・ハイブリッドモデル、共通カーネル、形状、原子炉の証拠を扱います。ワールドモデル、3D シミュレーション、装置設計は開発中の成果目標であり、設計は検証済み原子炉を意味しません。
+ATLAS-REACTORUM を含む 56 件の所属リポジトリ。27 件が公開、29 件がローカルで初期化済み・未公開です。核融合、核分裂、化学・ハイブリッドモデル、共通カーネル、形状、原子炉の証拠を扱います。ワールドモデル、3D シミュレーション、装置設計は開発中の成果目標であり、設計は検証済み原子炉を意味しません。
 
 [グループ別の設計図](https://github.com/anulum/atlas-reactorum/blob/main/docs/ecosystem.md)
 
@@ -593,15 +594,15 @@ ATLAS-REACTORUM を含む 55 件の所属リポジトリ。26 件が公開、29 
 
 | 領域 | 目標 | スポンサーシップの用途 |
 |---|---|---|
-| **01 · Reactor Systems** | ATLAS-REACTORUM を含む 55 件の所属リポジトリ。26 件が公開、29 件がローカルで初期化済み・未公開です。核融合、核分裂、化学・ハイブリッドモデル、共通カーネル、形状、原子炉の証拠を扱います。ワールドモデル、3D シミュレーション、装置設計は開発中の成果目標であり、設計は検証済み原子炉を意味しません。 | シミュレーション計算、CAD ツール、ドキュメント |
+| **01 · Reactor Systems** | ATLAS-REACTORUM を含む 56 件の所属リポジトリ。27 件が公開、29 件がローカルで初期化済み・未公開です。核融合、核分裂、化学・ハイブリッドモデル、共通カーネル、形状、原子炉の証拠を扱います。ワールドモデル、3D シミュレーション、装置設計は開発中の成果目標であり、設計は検証済み原子炉を意味しません。 | シミュレーション計算、CAD ツール、ドキュメント |
 | **02 · Systems Integration and Control** | 全グループのスタジオを連携する **SCPN Studio Hub**：スタジオカタログ、ドメイン横断のエビデンス監査、すべての主張を実際の境界で表示し、ハードウェアに触れうる操作をフェイルクローズでゲートします。[scpn-control](https://github.com/anulum/scpn-control) と [scpn-phase-orchestrator](https://github.com/anulum/scpn-phase-orchestrator) も保守しています。 | CI、ハードウェア・イン・ザ・ループ再生、ドキュメント |
-| **04 · SC Neuromorphic Computing** | **SNN Studio 1.0**：スパイキングネットワークのライフサイクル全体を扱うブラウザ IDE。ニューロンモデルの設計、ネットワーク構築、代理勾配による学習、SystemVerilog へのコンパイル、FPGA への合成までを行い、各実行のエビデンス記録を出力できます。[sc-neurocore](https://github.com/anulum/sc-neurocore) 上に構築され、現在は開発プレビューです。 | FPGA ボードと合成時間、測定ベンチ、CI |
+| **04 · SC Neuromorphic Computing** | **SNN Studio 1.0**：スパイキングネットワークのライフサイクル全体を扱うブラウザ IDE。1.0 では、ニューロンモデルの設計、ネットワーク構築、代理勾配による学習、SystemVerilog へのコンパイル、FPGA 向けの論理合成までを扱い、実行ごとのエビデンス記録をエクスポートできるようにすることを目標としています。[sc-neurocore](https://github.com/anulum/sc-neurocore) 上に構築され、現在は開発プレビューです。 | FPGA ボードと合成時間、測定ベンチ、CI |
 | **05 · SCPN Quantum Computing** | **Quantum Studio**：[scpn-quantum-control](https://github.com/anulum/scpn-quantum-control) 上のワークベンチ。何が存在しどうつながるかのマップ、シミュレーターと実機の量子ハードウェアで設計・実行する回路、そして生データ、ハッシュ、書面のプロトコルと判定ルールを伴うすべての結果（否定的な結果を含む）。 | QPU 時間、GPU シミュレーション、ドキュメント |
 
 ### 組織の方へ
 
 - **研究契約。** 組織はスポンサーシップの代わりに、書面の研究契約に基づき直接請求で、範囲を定めた作業に資金を提供できます。範囲と成果物は事前に合意し、結果は上記と同じルールで公開します。
-- **商用ライセンス。** AGPL-3.0-or-later のプロジェクトは、独自またはクローズドな用途向けに商用条件でライセンスできます。例：[SYNAPSE CHANNEL](https://anulum.li/synapse/pricing.html), [SC-NeuroCore](https://anulum.li/sc-neurocore/pricing.html), [SCPN Control](https://anulum.li/scpn-control/pricing.html), [SCPN Fusion Core](https://anulum.li/scpn-fusion-core/pricing.html), [SCPN Phase Orchestrator](https://anulum.li/scpn-phase-orchestrator/pricing.html), [SCPN Quantum Control](https://anulum.li/scpn-quantum-control/pricing.html)。Director-AI や Rigor Foundry などの Apache-2.0 プロジェクトにはライセンスは不要です。[Director-AI Pro](https://anulum.li/director-ai/pricing.html) は商用のセルフホスト版で、どのプロジェクトでもサポートと統合を契約できます。適用されるライセンスは各リポジトリの LICENSE ファイルに記載されています。
+- **商用ライセンス。** AGPL-3.0-or-later のプロジェクトは、独自またはクローズドな用途向けに商用条件でライセンスできます。例：[SYNAPSE CHANNEL](https://anulum.li/synapse/pricing.html), [SC-NeuroCore](https://anulum.li/sc-neurocore/pricing.html), [SCPN Control](https://anulum.li/scpn-control/pricing.html), [SCPN Fusion Core](https://anulum.li/scpn-fusion-core/pricing.html), [SCPN Phase Orchestrator](https://anulum.li/scpn-phase-orchestrator/pricing.html), [SCPN Quantum Control](https://anulum.li/scpn-quantum-control/pricing.html)。Director-AI や Rigor Foundry などの Apache-2.0 プロジェクトは Apache-2.0 の条件で利用でき、別途の商用ライセンスは不要です。[Director-AI Pro](https://anulum.li/director-ai/pricing.html) は商用のセルフホスト版で、どのプロジェクトでもサポートと統合を契約できます。適用されるライセンスは各リポジトリの LICENSE ファイルに記載されています。
 - **連絡先：** [protoscience@anulum.li](mailto:protoscience@anulum.li)。件名に「研究契約」または「商用ライセンス」とプロジェクト名をご記入ください。
 
 <a id="engineering-practice"></a>
@@ -684,11 +685,11 @@ ATLAS-REACTORUM を含む 55 件の所属リポジトリ。26 件が公開、29 
 ## スローガンではなくエビデンス
 
 否定的結果や帰無結果も、実在する場合は公開します。公開主張はスローガン
-ではなく、測定、実行前にコミットされたプロトコル、生の結果パック、実行可能な検証などの
+ではなく、測定、実行前にコミットされたプロトコル、生の結果パック、ソースにひも付いたレビュー、実行可能な検証などの
 成果物に結び付けます。
 
-例：[scpn-quantum-control](https://github.com/anulum/scpn-quantum-control)
-にある実行前にコミットされた量子制御プロトコルとハッシュ結合結果パック。
+例：[SCPN Quantum Control](https://github.com/anulum/scpn-quantum-control)
+は、実行前にコミットしたプロトコルとハッシュにひも付いた結果パックを公開し、実験を行ったこと自体を準備完了や量子優位性の主張にはしません。
 
 ## 作業原則
 
@@ -696,7 +697,8 @@ ATLAS-REACTORUM を含む 55 件の所属リポジトリ。26 件が公開、29 
 - 発表より先に再現可能な成果物を作る。
 - 研究、検証、製品準備状態の境界を明確にする。
 - 性能またはハードウェア統合に有用な場合は言語横断実装を行う。
-- 失敗を正直に記録する。否定的結果も研究成果の一部である。
+- 来歴、権限、エビデンスのいずれかが不完全な場合は、操作を遮断する（フェイルクローズ）。
+- 否定的な結果と失敗の記録も研究成果の一部として残す。
 
 <a id="collaboration"></a>
 ## 共同研究・協力
@@ -744,6 +746,14 @@ ATLAS-REACTORUM を含む 55 件の所属リポジトリ。26 件が公開、29 
 > **透明性：** これらのリポジトリには、研究用ソフトウェア、開発者向け
 > ツール、製品候補が含まれます。プロジェクトが明示的なエビデンスを提示
 > しない限り、活発な開発は製品運用準備完了や科学的検証を意味しません。
+
+## テキスト・データマイニングに関する権利留保
+
+権利者である Miroslav Šotek（ANULUM）は、指令（EU）2019/790 第 4 条第 3 項およびこれを国内法化する規定に従い、本リポジトリ内の著作物をテキスト・データマイニングに利用することについて、明示的に権利を留保します。これには、機械学習モデルや人工知能モデルの学習、ファインチューニング、評価を目的として本コンテンツを収集し、利用することが含まれます。
+
+`LICENSE` に記載されたライセンスが認める範囲を超えて、このような利用は許諾していません。この権利留保はライセンスを変更しません。ライセンスが認める利用は、表示および継承の条件を含め、その条件に従って引き続き認められます。
+
+権利留保日：2026 年 10 月 20 日。許諾をご希望の場合は、本リポジトリに記載の連絡先から権利者にお問い合わせください。
 
 <p align="center"><em>I AM THAT</em></p>
 

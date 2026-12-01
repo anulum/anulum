@@ -26,6 +26,11 @@ GitHub 个人资料概览
   </a>
 </p>
 
+> **关于此 GitHub 账号。** GitHub 是 ANULUM 部分项目的公开镜像和远程备份，并非权威记录。
+> 权威仓库、开发历史和内部项目均保存在 ANULUM 自有的基础设施上，不对外公开。
+> 相关构想可追溯至 1996 年，代码可追溯至 2020 年；此处仓库的创建日期表示项目首次公开的时间，而非项目开始的时间。
+> 部分项目未在此镜像。商业许可：protoscience@anulum.li
+
 <p align="center">
   <a href="README.md"><img alt="English" src="assets/badges/lang-en.svg"></a>
   <a href="README.de.md"><img alt="Deutsch" src="assets/badges/lang-de.svg"></a>
@@ -91,16 +96,10 @@ Shell、Docker 和 Linux。
 
 ## 从这里开始
 
-| 如果您需要… | 请前往 |
-|---|---|
-| 不会互相覆盖工作的并行编程智能体 | [Synapse Channel](https://github.com/anulum/synapse-channel) · [文档](https://anulum.github.io/synapse-channel/) |
-| LLM 主张防护与事实一致性检查 | [Director-AI](https://github.com/anulum/director-ai) · [文档](https://anulum.github.io/director-ai/) |
-| 仓库审计与修复规划 | [Rigor Foundry](https://github.com/anulum/rigor-foundry) · [文档](https://anulum.github.io/rigor-foundry/) |
-| 神经形态与随机计算研究 | [SC-NeuroCore](https://github.com/anulum/sc-neurocore) · [文档](https://anulum.github.io/sc-neurocore/) |
-| 耦合振荡器与量子模拟研究 | [SCPN Quantum Control](https://github.com/anulum/scpn-quantum-control) |
-
-项目文档也发布在各仓库的 Pages 站点以及
-[anulum.li](https://anulum.li)。
+**[项目](#projects)**：软件及其证据 · **[论文](https://anulum.li/papers/)**：全部出版物和软件存档（含 BibTeX）·
+**[联系](mailto:protoscience@anulum.li)**：提交技术提案。初次来访的读者可在
+[anulum.li/start/](https://anulum.li/start/) 按身份选择入口。所有已登记项目均可按研究组、反应堆类别和证据筛选，并附可点击的地图：
+[anulum.li/portfolio/](https://anulum.li/portfolio/)。
 
 <a id="verified-work"></a>
 <a id="projects"></a>
@@ -297,16 +296,18 @@ Shell、Docker 和 Linux。
 
 | 时期 | 有公开依据的里程碑 |
 |---|---|
-| 1996 年起 | 自行发布的概念开发时间范围 |
+| 1996 年起 | 据自行发布的记录，整个研究计划的构想开发始于这一时期 |
 | 1998 | 开始独立工程工作 |
 | 1999–2010 | 第一个法律实体 FORTIS STUDIO（个体经营） |
 | 2010 | ANULUM；此后创始人以“anulum fortis”之名工作和发表 |
 | 2018 | 建立公开 GitHub 账户 |
 | 2019 | ANULUM CH&LI（瑞士和列支敦士登） |
-| 2025 | 在 Zenodo 发布 SCPN 预览材料与技术报告 |
-| 2026 | 公开软件与研究组合扩展至 AI 保障、神经形态、等离子体和量子系统 |
+| 2025 | 在 Zenodo 存档公开的 SCPN 预览材料、框架索引和技术报告 |
+| 2026 | 公开软件与研究项目扩展至 AI 保障、智能体基础设施、神经形态计算、等离子体控制和量子模拟 |
 
-## 实验室地图
+时间线将登记记录所载事实与自行发布的时间记录区分开来。这些条目不代表学术机构隶属关系、外部验证、资金支持或获奖。
+
+## 软件栈的使用方式
 
 ```mermaid
 flowchart LR
@@ -318,7 +319,7 @@ flowchart LR
     R["Rigor Foundry · repository analysis"]
 ```
 
-箭头表示各组架构记录中声明的可选软件接口，并非经过测试的端到端科学闭环。Rigor Foundry 分析仓库，此处不虚构运行时依赖。各领域保留模型与硬件权限。Studio Platform 是已发布软件包，其仓库仍私有。Phase Orchestrator 的电网模态阻尼基准于 2026 年 10 月 12 日撤回；本页不声称已在实际电网上获得成果或实现量子优势。
+箭头表示各组架构记录中声明的可选软件接口，并非经过测试的端到端科学闭环。Rigor Foundry 提供仓库分析，图中单独列出，未虚设任何运行时依赖。模型和硬件的决定权由各领域保留。Studio Platform 是已发布软件包，其仓库仍私有。Phase Orchestrator 的电网模态阻尼基准于 2026 年 10 月 12 日撤回；本页不对实际电网作出任何主张，也不声称量子优势。
 
 <a id="portfolio-ecosystem"></a>
 ## 生态系统地图
@@ -352,7 +353,7 @@ flowchart LR
 <details>
 <summary><strong>01 · SCPN Reactor Systems</strong> · 56 个仓库 · 56 个目录条目</summary>
 
-55 个所属仓库，包括 ATLAS-REACTORUM：26 个公开，29 个在本地初始化且尚未公开。涵盖聚变、裂变、化学及混合模型、共享内核、几何和反应堆证据。世界模型、3D 仿真和装置设计属于正在开发的计划产出；设计不等于已验证的反应堆。
+56 个所属仓库，包括 ATLAS-REACTORUM：27 个公开，29 个在本地初始化且尚未公开。涵盖聚变、裂变、化学及混合模型、共享内核、几何和反应堆证据。世界模型、3D 仿真和装置设计属于正在开发的计划产出；设计不等于已验证的反应堆。
 
 [各组架构图](https://github.com/anulum/atlas-reactorum/blob/main/docs/ecosystem.md)
 
@@ -593,15 +594,15 @@ flowchart LR
 
 | 领域 | 目标 | 赞助用途 |
 |---|---|---|
-| **01 · Reactor Systems** | 55 个所属仓库，包括 ATLAS-REACTORUM：26 个公开，29 个在本地初始化且尚未公开。涵盖聚变、裂变、化学及混合模型、共享内核、几何和反应堆证据。世界模型、3D 仿真和装置设计属于正在开发的计划产出；设计不等于已验证的反应堆。 | 仿真计算、CAD 工具、文档 |
+| **01 · Reactor Systems** | 56 个所属仓库，包括 ATLAS-REACTORUM：27 个公开，29 个在本地初始化且尚未公开。涵盖聚变、裂变、化学及混合模型、共享内核、几何和反应堆证据。世界模型、3D 仿真和装置设计属于正在开发的计划产出；设计不等于已验证的反应堆。 | 仿真计算、CAD 工具、文档 |
 | **02 · Systems Integration and Control** | **SCPN Studio Hub**，联结所有研究组的工作室：工作室目录、跨领域证据审计、每项声明都在其真实边界内呈现，并对任何可能触及硬件的操作进行失效关闭（fail-closed）把关。该组还维护 [scpn-control](https://github.com/anulum/scpn-control) 和 [scpn-phase-orchestrator](https://github.com/anulum/scpn-phase-orchestrator)。 | CI、硬件在环回放、文档 |
 | **04 · SC Neuromorphic Computing** | **SNN Studio 1.0**：覆盖脉冲神经网络完整生命周期的浏览器 IDE：设计神经元模型、构建网络、用替代梯度训练、编译为 SystemVerilog 并综合到 FPGA，每次运行都可导出证据记录。基于 [sc-neurocore](https://github.com/anulum/sc-neurocore)，目前为开发预览版。 | FPGA 开发板与综合机时、测量平台、CI |
 | **05 · SCPN Quantum Computing** | **Quantum Studio**：基于 [scpn-quantum-control](https://github.com/anulum/scpn-quantum-control) 的工作台：呈现现有内容及其关联的地图，在模拟器和真实量子硬件上设计并运行的电路，每个结果都附有原始计数、哈希以及书面协议和判定规则，包括负面结果。 | QPU 机时、GPU 仿真、文档 |
 
 ### 面向机构
 
-- **研究协议。** 机构可以不通过赞助，而是依据书面研究协议资助一项界定明确的工作，并直接开具发票。范围和交付成果事先约定；研究发现按上述同一规则公开。
-- **商业许可。** 采用 AGPL-3.0-or-later 的项目可按商业条款授权用于专有或闭源用途，例如 [SYNAPSE CHANNEL](https://anulum.li/synapse/pricing.html), [SC-NeuroCore](https://anulum.li/sc-neurocore/pricing.html), [SCPN Control](https://anulum.li/scpn-control/pricing.html), [SCPN Fusion Core](https://anulum.li/scpn-fusion-core/pricing.html), [SCPN Phase Orchestrator](https://anulum.li/scpn-phase-orchestrator/pricing.html), [SCPN Quantum Control](https://anulum.li/scpn-quantum-control/pricing.html)。Director-AI 和 Rigor Foundry 等 Apache-2.0 项目无需许可；[Director-AI Pro](https://anulum.li/director-ai/pricing.html) 是商业自托管版本，任何项目均可签约获得支持与集成服务。适用的许可以各仓库的 LICENSE 文件为准。
+- **研究协议。** 机构可依据书面研究协议为一项界定明确的工作提供资金，由研究方直接开具发票，而不经由赞助渠道。范围和交付成果事先约定；研究发现按上述同一规则公开。
+- **商业许可。** 采用 AGPL-3.0-or-later 的项目可按商业条款授权用于专有或闭源用途，例如 [SYNAPSE CHANNEL](https://anulum.li/synapse/pricing.html), [SC-NeuroCore](https://anulum.li/sc-neurocore/pricing.html), [SCPN Control](https://anulum.li/scpn-control/pricing.html), [SCPN Fusion Core](https://anulum.li/scpn-fusion-core/pricing.html), [SCPN Phase Orchestrator](https://anulum.li/scpn-phase-orchestrator/pricing.html), [SCPN Quantum Control](https://anulum.li/scpn-quantum-control/pricing.html)。Director-AI 和 Rigor Foundry 等 Apache-2.0 项目按 Apache-2.0 条款使用，无须另行取得商业许可；[Director-AI Pro](https://anulum.li/director-ai/pricing.html) 是商业自托管版本，任何项目均可签约获得支持与集成服务。适用的许可以各仓库的 LICENSE 文件为准。
 - **联系：** [protoscience@anulum.li](mailto:protoscience@anulum.li)，请在主题中注明“研究协议”或“商业许可”以及项目名称。
 
 <a id="engineering-practice"></a>
@@ -683,10 +684,10 @@ flowchart LR
 ## 证据，而非口号
 
 真实的负面结果和零结果会被公开。公开主张始终绑定到测量、运行前提交的协议、
-原始结果包或可执行验证等工件，而不是口号。
+原始结果包、与源码绑定的审查或可执行验证。
 
-示例：[scpn-quantum-control](https://github.com/anulum/scpn-quantum-control)
-中运行前提交的量子控制协议与哈希绑定结果包。
+示例：[SCPN Quantum Control](https://github.com/anulum/scpn-quantum-control)
+公开运行前提交的协议和哈希绑定的结果包，而不把实验活动本身当作就绪程度或量子优势的主张。
 
 ## 工作原则
 
@@ -694,7 +695,8 @@ flowchart LR
 - 可复现工件先于展示。
 - 明确区分研究、验证和产品就绪度。
 - 在性能或硬件集成确有需要时采用跨语言实现。
-- 如实记录失败：负面结果也是研究产出的一部分。
+- 来源、权限或证据不完整时，默认拒绝（fail closed）。
+- 负结果和失败记录均是研究产出的一部分。
 
 <a id="collaboration"></a>
 ## 合作
@@ -739,6 +741,14 @@ flowchart LR
 
 > **透明度：** 这些仓库涵盖研究软件、开发者工具和候选产品。除非项目
 > 提供明确证据，否则活跃开发并不代表生产就绪或科学验证。
+
+## 文本与数据挖掘权利保留
+
+权利人 Miroslav Šotek（ANULUM）依据指令（EU）2019/790 第 4 条第 3 款及其国内转化规定，明确保留将本仓库作品用于文本与数据挖掘的权利，包括为训练、微调或评估机器学习和人工智能模型而收集本仓库内容，以及将这些内容用于上述目的。
+
+除 `LICENSE` 所载许可证授予的范围外，未授予此类用途的许可。本保留声明不改变该许可证：许可证允许的用途仍可依其条款进行，包括署名和相同方式共享的条件。
+
+本保留声明作于 2026 年 10 月 20 日。如需申请许可，请通过本仓库列明的联系方式联系权利人。
 
 <p align="center"><em>I AM THAT</em></p>
 

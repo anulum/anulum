@@ -4157,7 +4157,7 @@
       "entry_count": "catalogue entries",
       "formation": "Registered 12 October 2026; in formation; zero registered projects and repositories. Owns hypothesis → experiment → check → record → model-update proposals and the shared benchmark/report format. Domain models, hardware and execution authority remain with the owning groups. No completed discovery loop is claimed.",
       "descriptions": [
-        "55 owning repositories, including ATLAS-REACTORUM: 26 public and 29 locally initialised but unpublished. Fusion, fission, chemical and hybrid models, shared kernels, geometry and reactor evidence. World models, 3D simulations and device designs are programme outputs under development; a design is not a validated reactor.",
+        "56 owning repositories, including ATLAS-REACTORUM: 27 public and 29 locally initialised but unpublished. Fusion, fission, chemical and hybrid models, shared kernels, geometry and reactor evidence. World models, 3D simulations and device designs are programme outputs under development; a design is not a validated reactor.",
         "Four products of equal standing. Control and Phase Orchestrator are public; Studio Hub and the Studio Platform repository are private. The public scpn-studio-platform package is available separately. Declared Studio interfaces do not prove tested federation.",
         "Ten repositories covering coordination, assurance, memory and governed action. HushLine is a group tool; SYNAPSE-POLICY-CHECK-ACTION is included. Each product keeps its own licence and capability boundary.",
         "All 58 repositories are public: the permanent SC-NeuroCore workbench, Loop Timing Witness, three shared evidence tools, 22 evidence and witness tools, 13 SC-NC-* component foundations split out of the workbench and 18 CIRCUIT-* circuit-platform foundations. Two module/conditional destinations bring the catalogue to 60 entries. Most of these repositories are architecture and repository foundations, not released capabilities. LOOP-TIMING-WITNESS has a public host package; physical board qualification remains pending.",
@@ -4197,7 +4197,7 @@
       "entry_count": "položiek katalógu",
       "formation": "Registrovaná 12. októbra 2026; vo formovaní; nula registrovaných projektov a repozitárov. Vlastní postup hypotéza → experiment → kontrola → záznam → návrh aktualizácie modelu a spoločný formát benchmarku a správy. Doménové modely, hardvér a oprávnenie na vykonávanie zostávajú príslušným skupinám. Uzavretý vedecký cyklus sa nedeklaruje.",
       "descriptions": [
-        "55 vlastnených repozitárov vrátane ATLAS-REACTORUM: 26 verejných a 29 lokálne inicializovaných, nezverejnených. Modely fúzie, štiepenia, chemických a hybridných systémov, spoločné jadrá, geometria a dôkazy o reaktoroch. World models, 3D simulácie a návrhy zariadení sú vyvíjané výstupy programu; návrh nie je overený reaktor.",
+        "56 vlastnených repozitárov vrátane ATLAS-REACTORUM: 27 verejných a 29 lokálne inicializovaných, nezverejnených. Modely fúzie, štiepenia, chemických a hybridných systémov, spoločné jadrá, geometria a dôkazy o reaktoroch. World models, 3D simulácie a návrhy zariadení sú vyvíjané výstupy programu; návrh nie je overený reaktor.",
         "Štyri rovnocenné produkty. Control a Phase Orchestrator sú verejné; Studio Hub aj repozitár Studio Platform sú súkromné. Verejný balík scpn-studio-platform je dostupný samostatne. Deklarované rozhrania Studio nedokazujú otestovanú federáciu.",
         "Desať repozitárov pre koordináciu, kontrolu, pamäť a riadené akcie. HushLine patrí medzi nástroje skupiny; zahrnutý je aj SYNAPSE-POLICY-CHECK-ACTION. Každý produkt má vlastnú licenciu a hranice schopností.",
         "Všetkých 58 repozitárov je verejných: trvalé pracovisko SC-NeuroCore, Loop Timing Witness, tri spoločné nástroje pre dôkazy, 22 nástrojov pre dôkazy a overovanie, 13 základov komponentov SC-NC-* vyčlenených z pracoviska a 18 základov obvodovej platformy CIRCUIT-*. Dva modulové/podmienené ciele tvoria spolu 60 položiek katalógu. Väčšina týchto repozitárov sú architektonické a repozitárové základy, nie vydané schopnosti. LOOP-TIMING-WITNESS má verejný hostiteľský balík; kvalifikácia fyzickej dosky čaká.",
@@ -4237,7 +4237,7 @@
       "entry_count": "Katalogeinträge",
       "formation": "Registriert am 12. Oktober 2026; im Aufbau; null registrierte Projekte und Repositories. Zuständig für Hypothese → Experiment → Prüfung → Protokoll → Modelländerungsvorschlag und das gemeinsame Benchmark-/Berichtsformat. Domänenmodelle, Hardware und Ausführungsbefugnisse verbleiben bei den zuständigen Gruppen. Kein geschlossener wissenschaftlicher Zyklus wird behauptet.",
       "descriptions": [
-        "55 zugeordnete Repositories einschliesslich ATLAS-REACTORUM: 26 öffentlich und 29 lokal initialisiert, unveröffentlicht. Fusions-, Spaltungs-, chemische und hybride Modelle, gemeinsame Kerne, Geometrie und Reaktornachweise. World Models, 3D-Simulationen und Geräteentwürfe sind laufende Programmziele; ein Entwurf ist kein validierter Reaktor.",
+        "56 zugeordnete Repositories einschliesslich ATLAS-REACTORUM: 27 öffentlich und 29 lokal initialisiert, unveröffentlicht. Fusions-, Spaltungs-, chemische und hybride Modelle, gemeinsame Kerne, Geometrie und Reaktornachweise. World Models, 3D-Simulationen und Geräteentwürfe sind laufende Programmziele; ein Entwurf ist kein validierter Reaktor.",
         "Vier gleichrangige Produkte. Control und Phase Orchestrator sind öffentlich; Studio Hub und das Studio-Platform-Repository sind privat. Das öffentliche Paket scpn-studio-platform ist separat verfügbar. Deklarierte Studio-Schnittstellen belegen keine getestete Föderation.",
         "Zehn Repositories für Koordination, Absicherung, Gedächtnis und geregelte Aktionen. HushLine gehört zu den Gruppenwerkzeugen; SYNAPSE-POLICY-CHECK-ACTION ist enthalten. Jedes Produkt behält seine Lizenz und Fähigkeitsgrenzen.",
         "Alle 58 Repositorien sind öffentlich: die permanente SC-NeuroCore-Werkbank, Loop Timing Witness, drei gemeinsame Evidenzwerkzeuge, 22 Evidenz- und Witness-Werkzeuge, 13 aus der Werkbank ausgelagerte Komponentengrundlagen (SC-NC-*) und 18 Grundlagen der Schaltungsplattform (CIRCUIT-*). Zwei Modul-/bedingte Ziele ergeben 60 Katalogeinträge. Die meisten dieser Repositorien sind Architektur- und Repository-Grundlagen, keine veröffentlichten Fähigkeiten. LOOP-TIMING-WITNESS besitzt ein öffentliches Host-Paket; die physische Boardqualifikation steht aus.",
@@ -4277,7 +4277,7 @@
       "entry_count": "个目录条目",
       "formation": "2026 年 10 月 12 日注册，正在组建；已注册项目及仓库均为零。负责假设 → 实验 → 检查 → 记录 → 模型更新建议，以及共同的基准测试与报告格式。领域模型、硬件及执行权限仍归所属组。未宣称已完成闭环科学发现。",
       "descriptions": [
-        "55 个所属仓库，包括 ATLAS-REACTORUM：26 个公开，29 个在本地初始化且尚未公开。涵盖聚变、裂变、化学及混合模型、共享内核、几何和反应堆证据。世界模型、3D 仿真和装置设计属于正在开发的计划产出；设计不等于已验证的反应堆。",
+        "56 个所属仓库，包括 ATLAS-REACTORUM：27 个公开，29 个在本地初始化且尚未公开。涵盖聚变、裂变、化学及混合模型、共享内核、几何和反应堆证据。世界模型、3D 仿真和装置设计属于正在开发的计划产出；设计不等于已验证的反应堆。",
         "四个同等地位的产品。Control 与 Phase Orchestrator 公开；Studio Hub 和 Studio Platform 仓库私有。公开的 scpn-studio-platform 软件包可单独获取。已声明的 Studio 接口不等于已测试的联邦集成。",
         "十个仓库，涵盖协调、保障、记忆及受治理的行动。HushLine 是组内工具，清单也包括 SYNAPSE-POLICY-CHECK-ACTION。各产品保留各自的许可证及能力边界。",
         "全部 58 个仓库均已公开：永久 SC-NeuroCore 工作台、Loop Timing Witness、三个共享证据工具、22 个证据与见证工具、从工作台拆分出的 13 个组件基础仓库（SC-NC-*）以及 18 个电路平台基础仓库（CIRCUIT-*）。两个模块/条件目标使目录总数达到 60。这些仓库大多是架构与仓库基础，并非已发布的功能。LOOP-TIMING-WITNESS 已有公开的主机端软件包；物理板卡资格验证仍待完成。",
@@ -4317,7 +4317,7 @@
       "entry_count": "カタログ項目",
       "formation": "2026 年 10 月 12 日登録、組成中。登録済みプロジェクトとリポジトリはいずれもゼロです。仮説 → 実験 → 検査 → 記録 → モデル更新提案と、共通のベンチマーク・報告形式を担当します。領域モデル、ハードウェア、実行権限は各担当グループに残ります。完結した科学的発見ループは主張しません。",
       "descriptions": [
-        "ATLAS-REACTORUM を含む 55 件の所属リポジトリ。26 件が公開、29 件がローカルで初期化済み・未公開です。核融合、核分裂、化学・ハイブリッドモデル、共通カーネル、形状、原子炉の証拠を扱います。ワールドモデル、3D シミュレーション、装置設計は開発中の成果目標であり、設計は検証済み原子炉を意味しません。",
+        "ATLAS-REACTORUM を含む 56 件の所属リポジトリ。27 件が公開、29 件がローカルで初期化済み・未公開です。核融合、核分裂、化学・ハイブリッドモデル、共通カーネル、形状、原子炉の証拠を扱います。ワールドモデル、3D シミュレーション、装置設計は開発中の成果目標であり、設計は検証済み原子炉を意味しません。",
         "同等の立場にある四つの製品です。Control と Phase Orchestrator は公開、Studio Hub と Studio Platform のリポジトリは非公開です。公開パッケージ scpn-studio-platform は別に入手できます。申告された Studio インターフェースは、連携試験済みであることを意味しません。",
         "協調、保証、記憶、統制された行動を扱う十件のリポジトリです。HushLine はグループのツールであり、SYNAPSE-POLICY-CHECK-ACTION も含まれます。各製品のライセンスと機能境界は独立しています。",
         "58 件のリポジトリはすべて公開されています。恒久的な SC-NeuroCore ワークベンチ、Loop Timing Witness、共有エビデンスツール 3 件、エビデンス・ウィットネスツール 22 件、ワークベンチから切り出したコンポーネント基盤 13 件（SC-NC-*）、回路プラットフォーム基盤 18 件（CIRCUIT-*）です。二つのモジュール/条件付き移行先を合わせて計 60 件です。これらの多くはアーキテクチャとリポジトリの基盤であり、公開済みの機能ではありません。LOOP-TIMING-WITNESS には公開ホスト用パッケージがありますが、実機ボードの適格性確認は未完了です。",

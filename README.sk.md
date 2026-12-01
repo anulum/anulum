@@ -26,6 +26,11 @@ Prehľad osobného profilu GitHub
   </a>
 </p>
 
+> **O tomto účte GitHub.** GitHub je verejné zrkadlo a vzdialená záloha vybraných projektov ANULUM, nie kanonický záznam.
+> Kanonické repozitáre, história vývoja a interné projekty sú uložené na vlastnej infraštruktúre ANULUM a nie sú verejné.
+> Koncepty siahajú do roku 1996 a kód do roku 2020; dátumy vytvorenia repozitárov tu ukazujú, kedy bol projekt prvýkrát zverejnený, nie kedy vznikol.
+> Viaceré projekty tu zrkadlené nie sú. Komerčné licencie: protoscience@anulum.li
+
 <p align="center">
   <a href="README.md"><img alt="English" src="assets/badges/lang-en.svg"></a>
   <a href="README.de.md"><img alt="Deutsch" src="assets/badges/lang-de.svg"></a>
@@ -329,7 +334,7 @@ Technické opisy nižšie citujú anglické zdrojové záznamy. Pomenovaný cie�
 <details>
 <summary><strong>01 · SCPN Reactor Systems</strong> · 56 repozitárov · 56 položiek katalógu</summary>
 
-55 vlastnených repozitárov vrátane ATLAS-REACTORUM: 26 verejných a 29 lokálne inicializovaných, nezverejnených. Modely fúzie, štiepenia, chemických a hybridných systémov, spoločné jadrá, geometria a dôkazy o reaktoroch. World models, 3D simulácie a návrhy zariadení sú vyvíjané výstupy programu; návrh nie je overený reaktor.
+56 vlastnených repozitárov vrátane ATLAS-REACTORUM: 27 verejných a 29 lokálne inicializovaných, nezverejnených. Modely fúzie, štiepenia, chemických a hybridných systémov, spoločné jadrá, geometria a dôkazy o reaktoroch. World models, 3D simulácie a návrhy zariadení sú vyvíjané výstupy programu; návrh nie je overený reaktor.
 
 [Architektonické mapy skupín](https://github.com/anulum/atlas-reactorum/blob/main/docs/ecosystem.md)
 
@@ -583,7 +588,7 @@ evaluačné benchmarky a CI.
 
 | Doména | Cieľ | Sponzorstvo platí |
 |---|---|---|
-| **01 · Reactor Systems** | 55 vlastnených repozitárov vrátane ATLAS-REACTORUM: 26 verejných a 29 lokálne inicializovaných, nezverejnených. Modely fúzie, štiepenia, chemických a hybridných systémov, spoločné jadrá, geometria a dôkazy o reaktoroch. World models, 3D simulácie a návrhy zariadení sú vyvíjané výstupy programu; návrh nie je overený reaktor. | výpočty pre simulácie, CAD nástroje, dokumentácia |
+| **01 · Reactor Systems** | 56 vlastnených repozitárov vrátane ATLAS-REACTORUM: 27 verejných a 29 lokálne inicializovaných, nezverejnených. Modely fúzie, štiepenia, chemických a hybridných systémov, spoločné jadrá, geometria a dôkazy o reaktoroch. World models, 3D simulácie a návrhy zariadení sú vyvíjané výstupy programu; návrh nie je overený reaktor. | výpočty pre simulácie, CAD nástroje, dokumentácia |
 | **02 · Systems Integration and Control** | **SCPN Studio Hub**, ktorý spája štúdiá všetkých skupín: katalóg štúdií, audit dôkazov naprieč doménami, každé tvrdenie zobrazené na svojej skutočnej hranici a fail-closed brána pre všetko, čo by sa mohlo dotknúť hardvéru. Skupina spravuje aj [scpn-control](https://github.com/anulum/scpn-control) a [scpn-phase-orchestrator](https://github.com/anulum/scpn-phase-orchestrator). | CI, hardware-in-the-loop replay, dokumentácia |
 | **04 · SC Neuromorphic Computing** | **SNN Studio 1.0**, prehliadačové IDE pre celý životný cyklus spikových sietí: návrh modelov neurónov, stavba sietí, tréning so surogátnymi gradientmi, kompilácia do SystemVerilogu a syntéza na FPGA, s exportovateľným dôkazovým záznamom každého behu. Postavené na [sc-neurocore](https://github.com/anulum/sc-neurocore); dnes vo fáze development preview. | FPGA dosky a čas na syntézu, meracie pracovisko, CI |
 | **05 · SCPN Quantum Computing** | **Quantum Studio**, pracovné prostredie nad [scpn-quantum-control](https://github.com/anulum/scpn-quantum-control): mapa toho, čo existuje a ako to súvisí, obvody navrhnuté a spustené na simulátoroch aj na skutočnom kvantovom hardvéri, a každý výsledok zabalený so surovými dátami, hashmi, písomným protokolom a rozhodovacím pravidlom, vrátane negatívnych výsledkov. | čas na QPU, GPU simulácie, dokumentácia |
@@ -596,8 +601,8 @@ evaluačné benchmarky a CI.
   pravidla ako vyššie.
 - **Komerčná licencia.** Projekty pod AGPL-3.0-or-later možno licencovať za
   komerčných podmienok pre proprietárne alebo uzavreté použitie, napríklad [SYNAPSE CHANNEL](https://anulum.li/synapse/pricing.html), [SC-NeuroCore](https://anulum.li/sc-neurocore/pricing.html), [SCPN Control](https://anulum.li/scpn-control/pricing.html), [SCPN Fusion Core](https://anulum.li/scpn-fusion-core/pricing.html), [SCPN Phase Orchestrator](https://anulum.li/scpn-phase-orchestrator/pricing.html), [SCPN Quantum Control](https://anulum.li/scpn-quantum-control/pricing.html).
-  Projekty pod Apache-2.0, ako Director-AI a Rigor Foundry, licenciu
-  nepotrebujú; [Director-AI Pro](https://anulum.li/director-ai/pricing.html) je komerčná self-hosted edícia
+  Projekty pod Apache-2.0, ako Director-AI a Rigor Foundry, komerčnú licenciu
+  nepotrebujú, platia pre ne podmienky Apache-2.0; [Director-AI Pro](https://anulum.li/director-ai/pricing.html) je komerčná self-hosted edícia
   a podporu a integráciu možno zazmluvniť pre ktorýkoľvek projekt. Ktorá
   licencia platí, určuje súbor LICENSE v každom repozitári.
 - **Kontakt:** [protoscience@anulum.li](mailto:protoscience@anulum.li), v predmete „výskumná dohoda“ alebo
@@ -793,6 +798,22 @@ verejnú dokumentáciu, nie marketing.
 > nástroje, súkromné systémy a produktových kandidátov. Aktívny vývoj neznamená
 > pripravenosť na produkciu ani vedeckú validáciu, pokiaľ projekt neposkytuje
 > explicitné dôkazy.
+
+## Výhrada práv na vyťažovanie textov a údajov
+
+Nositeľ práv, Miroslav Šotek (ANULUM), si výslovne vyhradzuje použitie diel
+v tomto repozitári na vyťažovanie textov a údajov vrátane zhromažďovania tohto
+obsahu na trénovanie, dolaďovanie alebo hodnotenie modelov strojového učenia
+a umelej inteligencie a jeho použitia na tieto účely, v súlade s článkom 4
+ods. 3 smernice (EÚ) 2019/790 a vnútroštátnymi predpismi, ktoré ju preberajú.
+
+Na takéto použitie nebolo udelené povolenie nad rámec toho, čo udeľuje licencia
+v súbore `LICENSE`. Táto výhrada licenciu nemení: použitia, ktoré licencia
+povoľuje, zostávajú povolené za jej podmienok vrátane podmienok uvedenia autora
+a šírenia za rovnakých podmienok.
+
+Výhrada bola urobená 20. októbra 2026. Žiadosti o povolenie posielajte nositeľovi
+práv cez kontakt uvedený v tomto repozitári.
 
 <p align="center"><em>I AM THAT</em></p>
 

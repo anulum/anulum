@@ -26,6 +26,11 @@ Persönliche GitHub-Profilübersicht
   </a>
 </p>
 
+> **Über dieses GitHub-Konto.** GitHub ist ein öffentlicher Spiegel und eine entfernte Sicherung ausgewählter ANULUM-Projekte, nicht der massgebliche Bestand.
+> Die massgeblichen Repositories, die Entwicklungsgeschichte und interne Projekte liegen auf der eigenen Infrastruktur von ANULUM und sind nicht öffentlich.
+> Die Konzepte reichen bis 1996 zurück, der Code bis 2020; die Erstellungsdaten der Repositories zeigen, wann ein Projekt zuerst veröffentlicht wurde, nicht, wann es begann.
+> Mehrere Projekte sind hier nicht gespiegelt. Kommerzielle Lizenzen: protoscience@anulum.li
+
 <p align="center">
   <a href="README.md"><img alt="English" src="assets/badges/lang-en.svg"></a>
   <a href="README.de.md"><img alt="Deutsch" src="assets/badges/lang-de.svg"></a>
@@ -330,7 +335,7 @@ Die technischen Beschreibungen zitieren die englischen Quelldatensätze. Ein ben
 <details>
 <summary><strong>01 · SCPN Reactor Systems</strong> · 56 Repositories · 56 Katalogeinträge</summary>
 
-55 zugeordnete Repositories einschliesslich ATLAS-REACTORUM: 26 öffentlich und 29 lokal initialisiert, unveröffentlicht. Fusions-, Spaltungs-, chemische und hybride Modelle, gemeinsame Kerne, Geometrie und Reaktornachweise. World Models, 3D-Simulationen und Geräteentwürfe sind laufende Programmziele; ein Entwurf ist kein validierter Reaktor.
+56 zugeordnete Repositories einschliesslich ATLAS-REACTORUM: 27 öffentlich und 29 lokal initialisiert, unveröffentlicht. Fusions-, Spaltungs-, chemische und hybride Modelle, gemeinsame Kerne, Geometrie und Reaktornachweise. World Models, 3D-Simulationen und Geräteentwürfe sind laufende Programmziele; ein Entwurf ist kein validierter Reaktor.
 
 [Architekturkarten der Gruppen](https://github.com/anulum/atlas-reactorum/blob/main/docs/ecosystem.md)
 
@@ -587,7 +592,7 @@ Evaluations-Benchmarks und CI.
 
 | Domäne | Ziel | Sponsoring bezahlt |
 |---|---|---|
-| **01 · Reactor Systems** | 55 zugeordnete Repositories einschliesslich ATLAS-REACTORUM: 26 öffentlich und 29 lokal initialisiert, unveröffentlicht. Fusions-, Spaltungs-, chemische und hybride Modelle, gemeinsame Kerne, Geometrie und Reaktornachweise. World Models, 3D-Simulationen und Geräteentwürfe sind laufende Programmziele; ein Entwurf ist kein validierter Reaktor. | Rechenzeit für Simulationen, CAD-Werkzeuge, Dokumentation |
+| **01 · Reactor Systems** | 56 zugeordnete Repositories einschliesslich ATLAS-REACTORUM: 27 öffentlich und 29 lokal initialisiert, unveröffentlicht. Fusions-, Spaltungs-, chemische und hybride Modelle, gemeinsame Kerne, Geometrie und Reaktornachweise. World Models, 3D-Simulationen und Geräteentwürfe sind laufende Programmziele; ein Entwurf ist kein validierter Reaktor. | Rechenzeit für Simulationen, CAD-Werkzeuge, Dokumentation |
 | **02 · Systems Integration and Control** | Der **SCPN Studio Hub**, der die Studios aller Gruppen verbindet: ein Studio-Katalog, domänenübergreifend geprüfte Evidenz, jede Aussage an ihrer tatsächlichen Grenze dargestellt und ein Fail-closed-Gate für alles, was Hardware berühren könnte. Die Gruppe pflegt auch [scpn-control](https://github.com/anulum/scpn-control) und [scpn-phase-orchestrator](https://github.com/anulum/scpn-phase-orchestrator). | CI, Hardware-in-the-Loop-Replay, Dokumentation |
 | **04 · SC Neuromorphic Computing** | **SNN Studio 1.0**, die Browser-IDE für den ganzen Lebenszyklus spikender Netze: Neuronenmodelle entwerfen, Netze bauen, mit Surrogatgradienten trainieren, nach SystemVerilog kompilieren und auf FPGA synthetisieren, mit einem exportierbaren Evidenzdatensatz für jeden Lauf. Aufgebaut auf [sc-neurocore](https://github.com/anulum/sc-neurocore); heute eine Entwicklungsvorschau. | FPGA-Boards und Synthesezeit, Messplatz, CI |
 | **05 · SCPN Quantum Computing** | **Quantum Studio**, eine Arbeitsumgebung auf [scpn-quantum-control](https://github.com/anulum/scpn-quantum-control): eine Karte dessen, was existiert und wie es zusammenhängt, Schaltungen, die auf Simulatoren und echter Quantenhardware entworfen und ausgeführt werden, und jedes Ergebnis mit Rohdaten, Hashes, schriftlichem Protokoll und Entscheidungsregel, negative Ergebnisse eingeschlossen. | QPU-Zeit, GPU-Simulation, Dokumentation |
@@ -601,7 +606,7 @@ Evaluations-Benchmarks und CI.
 - **Kommerzielle Lizenz.** Projekte unter AGPL-3.0-or-later können für
   proprietäre oder geschlossene Nutzung zu kommerziellen Bedingungen lizenziert
   werden, zum Beispiel [SYNAPSE CHANNEL](https://anulum.li/synapse/pricing.html), [SC-NeuroCore](https://anulum.li/sc-neurocore/pricing.html), [SCPN Control](https://anulum.li/scpn-control/pricing.html), [SCPN Fusion Core](https://anulum.li/scpn-fusion-core/pricing.html), [SCPN Phase Orchestrator](https://anulum.li/scpn-phase-orchestrator/pricing.html), [SCPN Quantum Control](https://anulum.li/scpn-quantum-control/pricing.html). Apache-2.0-Projekte wie Director-AI und
-  Rigor Foundry brauchen keine Lizenz; [Director-AI Pro](https://anulum.li/director-ai/pricing.html) ist eine
+  Rigor Foundry brauchen keine kommerzielle Lizenz, sie gelten zu den Apache-2.0-Bedingungen; [Director-AI Pro](https://anulum.li/director-ai/pricing.html) ist eine
   kommerzielle selbst gehostete Edition, und Support und Integration lassen
   sich für jedes Projekt vertraglich vereinbaren. Welche Lizenz gilt, steht in
   der LICENSE-Datei des jeweiligen Repositorys.
@@ -801,6 +806,23 @@ offene Arbeit CI-Runner, Rechenzeit, Hardware- und Quantenexperimentzeit sowie
 > Entwicklerwerkzeuge, private Systeme und Produktkandidaten. Aktive
 > Entwicklung bedeutet weder Produktionsreife noch wissenschaftliche
 > Validierung, sofern ein Projekt dafür keine ausdrückliche Evidenz vorlegt.
+
+## Vorbehalt zum Text- und Data-Mining
+
+Der Rechteinhaber, Miroslav Šotek (ANULUM), behält sich die Nutzung der Werke in
+diesem Repository für Text- und Data-Mining ausdrücklich vor, einschliesslich der
+Sammlung dieser Inhalte für das Training, das Feintuning oder die Evaluation von
+Modellen des maschinellen Lernens und der künstlichen Intelligenz und ihrer
+Verwendung dafür, gemäss Artikel 4 Absatz 3 der Richtlinie (EU) 2019/790 und den
+nationalen Vorschriften zu ihrer Umsetzung.
+
+Über das hinaus, was die Lizenz in `LICENSE` gewährt, ist keine Erlaubnis für eine
+solche Nutzung erteilt. Dieser Vorbehalt ändert die Lizenz nicht: Nutzungen, die
+sie erlaubt, bleiben zu ihren Bedingungen erlaubt, einschliesslich der
+Bedingungen zur Namensnennung und zur Weitergabe unter gleichen Bedingungen.
+
+Vorbehalt erklärt am 20. Oktober 2026. Anfragen um Erlaubnis richten Sie über die
+in diesem Repository angegebene Kontaktadresse an den Rechteinhaber.
 
 <p align="center"><em>I AM THAT</em></p>
 
