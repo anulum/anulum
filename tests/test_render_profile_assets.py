@@ -83,6 +83,27 @@ class RenderProfileAssetsTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             renderer.render_all(mutated)
 
+    def test_display_lines_use_the_display_font(self) -> None:
+        """The name, the map heading and the group titles are Audiowide outlines; other lines are body outlines."""
+        header = self.rendered[ROOT / "assets" / "profile-header-dark.svg"]
+        graph = self.rendered[ROOT / "assets" / "ecosystem-map-light.svg"]
+        name = self.data["profile"]["name"].upper()
+        for text, label in ((header, name), (graph, "PORTFOLIO ECOSYSTEM")):
+            start = text.index(f'aria-label="{label}"')
+            run = text[start : text.index("</g>", start)]
+            self.assertIn('xlink:href="#d-', run, label)
+            self.assertNotIn('xlink:href="#g', run, label)
+        tagline_start = header.index(f'aria-label="{self.data["profile"]["tagline"]}"')
+        self.assertNotIn('xlink:href="#d-', header[tagline_start : header.index("</g>", tagline_start)])
+        self.assertEqual(renderer.DISPLAY_FONT_FILES[0].name, "audiowide-regular.ttf")
+
+    def test_display_run_refuses_a_glyph_the_display_font_lacks(self) -> None:
+        """A display run never falls back to a body font, so a missing glyph stops the render."""
+        typeset = renderer.Typesetter(renderer.FONT_FILES, renderer.DISPLAY_FONT_FILES)
+        self.assertGreater(typeset.measure("Ě", 10, 400), 0)
+        with self.assertRaisesRegex(ValueError, "display fonts"):
+            typeset.run("名", 0, 0, size=10, weight=400, fill="#000", display=True)
+
     def test_checked_in_assets_are_current(self) -> None:
         result = subprocess.run(
             [sys.executable, "tools/render_profile_assets.py", "--check"],

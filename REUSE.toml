@@ -116,9 +116,22 @@ SPDX-FileCopyrightText = [
 ]
 SPDX-License-Identifier = "OFL-1.1"
 
+# Upstream font rights are retained; font ownership was read from name ID 0.
+# The file is the unmodified upstream release; the licence reserves the font name.
+[[annotations]]
+path = [
+  "assets/fonts/audiowide-regular.ttf",
+]
+precedence = "aggregate"
+SPDX-FileCopyrightText = [
+  "2012 Brian J. Bonislawsky DBA Astigmatic (AOETI) (astigma@astigmatic.com)",
+]
+SPDX-License-Identifier = "OFL-1.1"
+
 # Original upstream OFL notices retain their embedded copyright statements.
 [[annotations]]
 path = [
+  "assets/fonts/OFL-audiowide.txt",
   "assets/fonts/OFL-noto-sans-cjk.txt",
   "assets/fonts/OFL-space-grotesk.txt",
 ]

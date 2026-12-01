@@ -10,10 +10,14 @@
 
 Every count, name and tagline in the two images comes from the manifest, so the
 pictures cannot drift from the README tables that the validator already gates.
-Text is emitted as glyph outlines of Space Grotesk (``assets/fonts``), because
-GitHub's image proxy loads no external fonts and system fallbacks differ per
-platform. Each SVG carries a machine-readable ``<desc>`` line with the counts it
-was rendered from; ``validate_profile.py`` compares that line with the manifest.
+Text is emitted as glyph outlines (``assets/fonts``), because GitHub's image
+proxy loads no external fonts and system fallbacks differ per platform. The
+display lines (the name in the header, the map heading and the group titles) use
+Audiowide, the face closest to the PROTOSCIENCE wordmark; every other line uses
+Space Grotesk. Audiowide is bundled as the unmodified upstream file, because its
+licence reserves the font name for unmodified versions. Each SVG carries a
+machine-readable ``<desc>`` line with the counts it was rendered from;
+``validate_profile.py`` compares that line with the manifest.
 
 Usage: ``python3 tools/render_profile_assets.py [--check]``
 
@@ -41,6 +45,7 @@ FONT_FILES = (
     ROOT / "assets" / "fonts" / "space-grotesk-latin.woff2",
     ROOT / "assets" / "fonts" / "space-grotesk-latin-ext.woff2",
 )
+DISPLAY_FONT_FILES = (ROOT / "assets" / "fonts" / "audiowide-regular.ttf",)
 OUTPUTS = {
     ("header", "dark"): ROOT / "assets" / "profile-header-dark.svg",
     ("header", "light"): ROOT / "assets" / "profile-header-light.svg",
@@ -177,10 +182,20 @@ def load_counts(data: dict[str, Any]) -> Counts:
 
 
 class Typesetter:
-    """Convert text runs into SVG path groups using the bundled variable font."""
+    """Convert text runs into SVG path groups using the bundled fonts.
 
-    def __init__(self, font_files: tuple[Path, ...]) -> None:
+    Parameters
+    ----------
+    font_files
+        Body fonts, searched in order for each character.
+    display_files
+        Display fonts used by runs with ``display=True``. A display run never
+        falls back to a body font: a character the display fonts lack is refused.
+    """
+
+    def __init__(self, font_files: tuple[Path, ...], display_files: tuple[Path, ...] = ()) -> None:
         self._files = font_files
+        self._display_files = display_files
         self._instances: dict[tuple[Path, int], tuple[Any, dict[int, str], int]] = {}
         self._defs: dict[str, str] = {}
 
@@ -200,21 +215,24 @@ class Typesetter:
             self._instances[key] = (static.getGlyphSet(), static.getBestCmap(), static["head"].unitsPerEm)
         return self._instances[key]
 
-    def _glyph(self, char: str, weight: int) -> tuple[Any, str, int] | None:
-        for path in self._files:
+    def _glyph(self, char: str, weight: int, display: bool = False) -> tuple[Any, str, int] | None:
+        for path in self._display_files if display else self._files:
             glyph_set, cmap, upm = self._instance(path, weight)
             name = cmap.get(ord(char))
             if name is not None:
                 return glyph_set, name, upm
         return None
 
-    def measure(self, text: str, size: float, weight: int, letter_spacing: float = 0.0) -> float:
+    def measure(
+        self, text: str, size: float, weight: int, letter_spacing: float = 0.0, *, display: bool = False
+    ) -> float:
         """Return the advance width of ``text`` in user units."""
         width = 0.0
         for char in text:
-            found = self._glyph(char, weight)
+            found = self._glyph(char, weight, display)
             if found is None:
-                raise ValueError(f"glyph missing in bundled fonts: {char!r}")
+                family = "display" if display else "body"
+                raise ValueError(f"glyph missing in bundled {family} fonts: {char!r}")
             glyph_set, name, upm = found
             width += glyph_set[name].width * size / upm + letter_spacing
         return width - letter_spacing if text else 0.0
@@ -230,9 +248,10 @@ class Typesetter:
         fill: str,
         letter_spacing: float = 0.0,
         anchor: str = "start",
+        display: bool = False,
     ) -> str:
         """Return a ``<g>`` of glyph outlines for ``text`` with its baseline at ``y``."""
-        width = self.measure(text, size, weight, letter_spacing)
+        width = self.measure(text, size, weight, letter_spacing, display=display)
         if anchor == "middle":
             x -= width / 2
         elif anchor == "end":
@@ -240,12 +259,12 @@ class Typesetter:
         parts: list[str] = []
         advance = 0.0
         for char in text:
-            found = self._glyph(char, weight)
+            found = self._glyph(char, weight, display)
             assert found is not None
             glyph_set, name, upm = found
             glyph = glyph_set[name]
             scale = size / upm
-            key = f"g{weight}-{name}"
+            key = f"d-{name}" if display else f"g{weight}-{name}"
             if key not in self._defs:
                 pen = SVGPathPen(glyph_set, ntos=lambda value: f"{value:.0f}")
                 glyph.draw(pen)
@@ -270,7 +289,7 @@ def render_header(data: dict[str, Any], theme: str, typeset: Typesetter, counts:
     typeset.reset()
     text_runs = "\n".join(
         [
-            typeset.run(name, 72, 139, size=54, weight=650, fill=palette["text"], letter_spacing=2),
+            typeset.run(name, 72, 139, size=50, weight=650, fill=palette["text"], letter_spacing=2, display=True),
             typeset.run(tagline, 75, 189, size=22, weight=450, fill=palette["muted"], letter_spacing=5),
             typeset.run(subtitle, 75, 236, size=17, weight=400, fill=palette["faint"], letter_spacing=1.2),
         ]
@@ -368,8 +387,11 @@ def render_map(data: dict[str, Any], theme: str, typeset: Typesetter, counts: Co
         title = portfolio["short_name"]
         if slot.count == "public":
             number_fill = palette["gold2"] if accent == "gold" else palette["muted"]
-            title_size = 21.0 if accent == "gold" else 19.0
-            parts.append(typeset.run(title, x + 32, y + 43, size=title_size, weight=650, fill=palette["text"]))
+            title_cap = 21.0 if accent == "gold" else 19.0
+            title_size = min(title_cap, (w - 64) / typeset.measure(title, 1, 650, display=True))
+            parts.append(
+                typeset.run(title, x + 32, y + 43, size=title_size, weight=650, fill=palette["text"], display=True)
+            )
             number = str(public)
             parts.append(typeset.run(number, x + 32, y + 79, size=34, weight=700, fill=number_fill))
             number_width = typeset.measure(number, 34, 700)
@@ -380,8 +402,10 @@ def render_map(data: dict[str, Any], theme: str, typeset: Typesetter, counts: Co
             parts.append(typeset.run(portfolio["tagline"], x + 32, y + 117, size=14, weight=400, fill=palette["faint"]))
         else:
             line_fill = palette["gold2"] if accent == "gold" else palette["tealtext"]
-            title_size = min(21.0, (w - 70) / typeset.measure(title, 1, 650))
-            parts.append(typeset.run(title, x + 35, y + 44, size=title_size, weight=650, fill=palette["text"]))
+            title_size = min(21.0, (w - 70) / typeset.measure(title, 1, 650, display=True))
+            parts.append(
+                typeset.run(title, x + 35, y + 44, size=title_size, weight=650, fill=palette["text"], display=True)
+            )
             total = public + private + unpublished
             line = (
                 "IN FORMATION · NO REGISTERED PROJECTS"
@@ -392,7 +416,9 @@ def render_map(data: dict[str, Any], theme: str, typeset: Typesetter, counts: Co
             parts.append(typeset.run(line, x + 35, y + 84, size=line_size, weight=400, fill=line_fill))
         cards.append("    <g>\n      " + "\n      ".join(parts) + "\n    </g>")
 
-    heading = typeset.run("PORTFOLIO ECOSYSTEM", 60, 52, size=28, weight=650, fill=palette["text"], letter_spacing=3)
+    heading = typeset.run(
+        "PORTFOLIO ECOSYSTEM", 60, 52, size=28, weight=650, fill=palette["text"], letter_spacing=3, display=True
+    )
     summary = f"{counts.repositories} REPOSITORIES · {counts.portfolios} INDEPENDENT GROUPS"
     summary_run = typeset.run(
         summary, 1140, 50, size=15, weight=400, fill=palette["label"], letter_spacing=1.4, anchor="end"
@@ -466,7 +492,7 @@ def render_map(data: dict[str, Any], theme: str, typeset: Typesetter, counts: Co
 
 def render_all(data: dict[str, Any]) -> dict[Path, str]:
     """Render every output file into memory."""
-    typeset = Typesetter(FONT_FILES)
+    typeset = Typesetter(FONT_FILES, DISPLAY_FONT_FILES)
     counts = load_counts(data)
     rendered: dict[Path, str] = {}
     for (kind, theme), path in OUTPUTS.items():
