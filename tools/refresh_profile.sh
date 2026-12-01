@@ -15,8 +15,10 @@
 # 4. run the offline validator and the profile test modules,
 # 5. commit in the local repository when something changed, under the SYNAPSE
 #    identity CEO/profile-refresh with a claim on the regenerated paths; a
-#    refused claim or commit restores those paths. Never pushes: publication
-#    of the commit stays a separate, approved step.
+#    refused claim or commit restores those paths,
+# 6. publish (owner, 2026-12-01: "automatizujme"): push to origin/main only when
+#    every unpublished commit is a commit of this refresh, as a fast-forward.
+#    Any other unpublished local work blocks the push; it is published by hand.
 #
 # Run by the anulum-profile-refresh systemd user timer (tools/systemd/) or by hand:
 #   tools/refresh_profile.sh
@@ -102,7 +104,28 @@ Authored by Anulum Fortis & Arcane Sapience (protoscience@anulum.li)
 Seat: profile_refresh
 Automation: anulum-profile-refresh.timer
 MSG
-echo "committed $(git rev-parse --short HEAD) (local only; push is a separate step)"
+echo "committed $(git rev-parse --short HEAD) locally"
 # Commit-triggered release did not always drop the claim (observed 14 Nov 2026),
 # so release it explicitly; a claim that is already gone is not an error.
 "$SYNAPSE_BIN" release "profile-refresh-$TODAY" --name "$SYN_IDENTITY" || true
+
+# Publication: the local commit exists first (canonical history), then the mirror
+# receives it. Only refresh commits may be published automatically; anything else
+# unpublished (work awaiting the owner's word) stops the push.
+if ! git fetch -q origin main; then
+  echo "not pushed: fetch from origin failed"
+  exit 0
+fi
+if ! git merge-base --is-ancestor origin/main HEAD; then
+  echo "not pushed: origin/main is not an ancestor of the local main (diverged)"
+  exit 0
+fi
+unpublished="$(git rev-list origin/main..HEAD)"
+for commit in $unpublished; do
+  if ! git log -1 --format=%B "$commit" | grep -qx "Automation: anulum-profile-refresh.timer"; then
+    echo "not pushed: unpublished commit $(git rev-parse --short "$commit") is not a refresh commit; publish by hand"
+    exit 0
+  fi
+done
+git push origin HEAD:main
+echo "published $(git rev-parse --short HEAD) to origin/main"
