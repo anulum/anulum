@@ -1,9 +1,10 @@
 ---
 title: "Miroslav Šotek"
-subtitle: "Independent researcher · Founder · ML and systems engineer"
+subtitle: "Founder and principal systems architect, ANULUM CH&LI · PROTOSCIENCE"
 ---
 
-**Switzerland** · [anulum.li](https://anulum.li) ·
+**Marbach SG, Switzerland** · [anulum.li](https://anulum.li) ·
+[protoscience.eu](https://protoscience.eu) ·
 [GitHub](https://github.com/anulum) ·
 [ORCID 0009-0009-3560-0851](https://orcid.org/0009-0009-3560-0851) ·
 [PyPI](https://pypi.org/user/anulum/) ·
@@ -12,120 +13,91 @@ subtitle: "Independent researcher · Founder · ML and systems engineer"
 
 ## Profile
 
-Founder and engineering lead of ANULUM CH&LI, an independent research lab. I
-build world models, ML evaluation systems and accelerated scientific software,
-and I bind every claim to a replayable record. The lab runs on one engine: an
-autonomous coding and verification system that builds, tests and reviews each
-project. It is applied in four domains: reactor systems, systems integration
-and control, neuromorphic computing, and quantum computing. Work runs from
-mathematical models through reproducible software, native and GPU acceleration,
-formal checks and hardware-facing paths. Long-standing research interest in
-lasers, masers and electromagnetic systems.
+Principal systems architect and founder with 27 years of hands-on engineering
+across embedded control electronics, real-time systems, complex systems
+architecture, machine learning and multi-agent software systems. Self-employed
+since 1999; founder of ANULUM since 2010; complex systems architecture, ML and
+AI since 2017 (cloud computing, data mining, model training and inference
+optimisation, and quantum hardware experiments).
+
+I designed the multi-agent engineering organisation, its operating rules and
+the control architecture under which AI agents from five model families build,
+test and review open-source software every day, under file-scope claims,
+independent review and replayable audit journals: 279,912 recorded coordination
+events since 21 June 2026, and 1.49 M source and 1.36 M test lines counted
+across 62 coordination and platform repositories, built as a single operator on
+a 6-core workstation with an 8 GB GPU and a 2012 server.
 
 ## Experience
 
-- **1999–present, self-employed:** independent consulting, development and
-  research; founder of ANULUM CH&LI.
-- Consulting and development in embedded control electronics and real-time
-  systems for industrial clients (under NDA); early work on pulsed
-  electromagnetic acceleration and switching control.
+**2010–present · Founder, principal architect and engineering lead, ANULUM**
+(ANULUM CH&LI, Switzerland and Liechtenstein, since 2019)
 
-## Education
+- **Agentic Coordination, Assurance and Continuity Systems:** a ten-repository
+  stack for running AI agents as accountable engineering participants.
+  SYNAPSE CHANNEL (coordination bus with file-scope claims, single-use
+  approvals and signed audit journals), DIRECTOR-AI (NLI/RAG grounding
+  guardrail), RIGOR FOUNDRY (evidence-bound auditing), REMANENTIA (auditable
+  agent memory) and HushLine (output filter in Go, Rust, Python and Node).
+  About 2,900 non-merge commits in 30 days (as of 26 November 2026).
+- **SC Neuromorphic Computing Systems:** SC-NeuroCore 4.2.0 lowers neuron
+  equations to bit-exact fixed-point SystemVerilog (3,895 SHD samples
+  bit-exact; three study layouts routed on open IHP SG13G2 at one typical
+  corner, not sign-off); Loop Timing Witness 0.4.0; 58 public repositories,
+  including 13 SC-NC component and 18 CIRCUIT platform foundations.
+- **ML models:** fine-tuned and distilled DeBERTa-v3 hallucination
+  classifiers, a lightweight NLI model and a ModernBERT token-level RAGTruth
+  detector, evaluated on AggreFact, RAGTruth and HaluEval and released on
+  Hugging Face.
+- **SCPN ecosystem:** reactor world models and SCPN Fusion Core; SCPN Control
+  (fail-closed control runtime) and SCPN Phase Orchestrator; SCPN Quantum
+  Control (preregistered experiments on 156-qubit IBM Quantum processors and
+  IQM Garnet under extended IQM Resonance access).
 
-- **SOŠ elektrotechnická, 1994–1998:** electrical and electromechanical
-  engineering; electrical engineering with a focus on computing. Self-directed,
-  lifelong study since, including daily work with LLM-assisted research tools.
+**1999–2010 · FORTIS STUDIO, Lučenec, Slovakia (self-employed)**
 
-## Technical Scope
+- Consulting, architecture and development in embedded control electronics
+  and real-time systems for industrial clients (under NDA).
+- Hands-on R&D in pulsed electromagnetic acceleration (linear magnetic and
+  rail accelerators) and high-speed power switching control.
 
-**ML and evaluation:** training, fine-tuning and distillation (DeBERTa,
-ModernBERT, LoRA), world models and neural surrogates, evaluation harnesses
-with reference solutions and automated graders, benchmark design under
-matched false-alarm protocols, hallucination detection and NLI/RAG grounding.
+## Technical competence
 
-**Inference and acceleration:** GPU inference with ONNX Runtime (CUDA) and
-PyTorch FP16/FP32, batched and sequential serving, profiling and regression
-tracking, Rust hot paths via PyO3/Maturin, SIMD, WebGPU/WGSL, WebAssembly,
-FPGA RTL.
+- **Agentic systems and assurance:** multi-agent orchestration (36 parallel
+  sessions observed on one workstation, 20 November 2026), file-scope work
+  claims, verification boundaries outside the author's write access,
+  append-only signed audit journals (Ed25519 + ML-DSA-65), cross-family
+  review, offline replay.
+- **ML and native acceleration:** Python, Rust (PyO3/Maturin, SIMD), C/C++,
+  TypeScript, Go, Julia, Lean 4; PyTorch, ONNX Runtime, LoRA; deterministic
+  test suites, strict typing, SPDX/REUSE, SBOMs, hash-pinned supply chains.
+- **Hardware and verification:** Verilog, SystemVerilog, bit-exact
+  co-simulation, Yosys, SymbiYosys formal verification, FPGA synthesis and
+  timing closure, open-flow IHP SG13G2 (OpenROAD, KLayout).
+- **Industrial electronics:** embedded real-time control, pulsed
+  electromagnetic systems, hardware-in-the-loop bench architecture.
 
-**Languages:** Python, Rust, TypeScript, JavaScript, Go, Julia, Mojo, C/C++,
-Lean 4, Verilog, SystemVerilog, WGSL, Shell and LaTeX.
+## Public record
 
-**Quality:** deterministic tests, coverage gates, strict typing, Ruff, Cargo
-fmt/Clippy, CodeQL, Bandit, SPDX/REUSE, SBOMs, hash-pinned dependencies,
-protocols committed before the run and replayable result packs.
-
-## Selected Work
-
-**ML, inference and evaluation**
-
-- **Director-AI:** response-level LLM factual-consistency and contradiction
-  guardrail with NLI/RAG evidence. Benchmarked GPU inference across ONNX CUDA
-  and PyTorch: 16 pairs in 233 ms batched on GPU, against 1042 ms sequential on
-  GPU and 6124 ms batched on CPU. Native Rust paths reach 10–21x over Python on
-  index-heavy workloads (Criterion). Evaluated on AggreFact, RAGTruth and
-  HaluEval.
-- **Released models:** DeBERTa-v3 large and base hallucination classifiers, a
-  lightweight NLI model and a ModernBERT token-level RAGTruth detector, with a
-  training dataset and a demo Space on Hugging Face.
-- **Sieving:** denoising-robust fine-tuning for NLI
+- **Software:** [github.com/anulum](https://github.com/anulum), 93 public
+  repositories; 417 releases across 20 PyPI distributions since February 2026
+  (counted on 1 December 2026, excluding yanked releases).
+- **Zenodo (read 1 December 2026):** 33 ORCID-linked records (18 preprints,
+  technical notes and reports, 15 software archives; deposited records with
+  DOIs, not peer-reviewed journal papers), including the SCPN Framework v1.0
+  technical specification
+  ([10.5281/zenodo.18507639](https://doi.org/10.5281/zenodo.18507639)),
+  coupled-oscillator synchronisation on a 156-qubit processor
+  ([10.5281/zenodo.20382203](https://doi.org/10.5281/zenodo.20382203)),
+  preregistered experiments on IQM Garnet
+  ([10.5281/zenodo.23298119](https://doi.org/10.5281/zenodo.23298119)) and
+  denoising-robust fine-tuning for NLI
   ([10.5281/zenodo.18985467](https://doi.org/10.5281/zenodo.18985467)).
-- **Fusion Equilibrium Challenge (NeurIPS 2026):** tokamak equilibrium
-  reconstruction without magnetic measurements; code, weights, study and the
-  full experiment record are public.
+  Full list: [PUBLICATIONS.md](https://github.com/anulum/anulum/blob/main/PUBLICATIONS.md).
 
-**World models: reactor systems**
+## Training and languages
 
-- **SCPN Reactor Systems:** 55 repositories of physics-based world models
-  covering fusion, fission, chemical and hybrid reactor families, with shared
-  kernels, geometry and a source-and-rights library (ATLAS-REACTORUM).
-- **SCPN Fusion Core:** plasma physics, solvers, control and validation.
-
-**The engine**
-
-- **Synapse Channel:** local-first coordination bus for agent fleets with
-  claims, durable messaging, receipts, audit and federation.
-- **Rigor Foundry:** evidence-bound repository inventory, audit-candidate
-  generation and remediation planning.
-- **Remanentia:** auditable memory for AI agents with hybrid retrieval and
-  consolidation.
-
-**Further domains**
-
-- **Systems integration and control:** SCPN Control, a control-grade runtime
-  with fail-closed admission; SCPN Phase Orchestrator for synchronisation
-  analysis; KYMA, trainable oscillator abstractions for verifiable reasoning
-  and planning.
-- **Neuromorphic computing:** SC-NeuroCore, a stochastic and neuromorphic stack
-  spanning Python, Rust SIMD, HDC/VSA and RTL generation.
-- **Quantum computing:** SCPN Quantum Control, coupled-oscillator experiments on
-  IQM and IBM Quantum hardware with protocols committed before the run and
-  hash-bound result packs; preregistered parity-leakage and layout-transfer
-  experiments on IQM Garnet
-  ([10.5281/zenodo.23298119](https://doi.org/10.5281/zenodo.23298119)). A
-  hardware abstraction layer connects to IBM Quantum (Qiskit), IQM, Amazon
-  Braket, Azure Quantum, Google Cirq, IonQ, Quantinuum, Rigetti, OQC, Pasqal,
-  QuEra, Quandela, D-Wave, PennyLane, qBraid and Strangeworks. IQM granted
-  extended IQM Resonance access for this research.
-
-## Portfolio And Research Output
-
-A mapped ecosystem of **97 portfolio repositories** across Reactor, Systems
-Integration and Control, Agentic Assurance, Neuromorphic Computing and Quantum
-Computing, of which 37 are public. **20 packages** on PyPI and **7 models,
-datasets and Spaces** on Hugging Face, verified 2026-10-20.
-
-- 31 ORCID-linked Zenodo records as of 2026-10-20: technical notes, preprints
-  and software archives. See the
-  [publication index](https://github.com/anulum/anulum/blob/main/PUBLICATIONS.md).
-- SCPN Framework v1.0 technical specification:
-  [10.5281/zenodo.18507639](https://doi.org/10.5281/zenodo.18507639).
-- Phase-system matched-false-alarm and grid regime-map preprints:
-  [10.5281/zenodo.22113062](https://doi.org/10.5281/zenodo.22113062) and
-  [10.5281/zenodo.22113116](https://doi.org/10.5281/zenodo.22113116).
-
-## Collaboration
-
-Open to selective research, engineering and partnership work under written
-agreements with direct invoicing; AGPL projects are available under commercial
-licences.
+- **Technical training:** SOŠ elektrotechnická (1994–1998), electrical and
+  electromechanical engineering with a computing focus; continuous
+  self-directed research and industrial systems engineering since 1998.
+- **Languages:** Slovak (native), Czech, Polish, German and English (fluent).

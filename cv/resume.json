@@ -2,12 +2,13 @@
   "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/master/schema.json",
   "basics": {
     "name": "Miroslav Šotek",
-    "label": "Independent researcher, founder, ML and systems engineer",
+    "label": "Founder and principal systems architect, ANULUM CH&LI",
     "email": "protoscience@anulum.li",
     "url": "https://anulum.li",
-    "summary": "Founder-led research lab building world models, ML evaluation systems and accelerated scientific software on one engine, an autonomous coding and verification system that builds, tests and reviews every project, applied in four domains: reactor systems, systems integration and control, neuromorphic computing, and quantum computing.",
+    "summary": "Principal systems architect and founder with 27 years of hands-on engineering across embedded control electronics, real-time systems, complex systems architecture, machine learning and multi-agent software systems. Designed the multi-agent engineering organisation, its operating rules and the control architecture under which AI agents from five model families build, test and review open-source software every day.",
     "location": {
-      "region": "Switzerland",
+      "city": "Marbach SG",
+      "region": "St. Gallen",
       "countryCode": "CH"
     },
     "profiles": [
@@ -30,22 +31,29 @@
         "network": "Hugging Face",
         "username": "anulum",
         "url": "https://huggingface.co/anulum"
+      },
+      {
+        "network": "Website",
+        "username": "protoscience.eu",
+        "url": "https://protoscience.eu"
       }
     ]
   },
   "work": [
     {
-      "name": "ANULUM CH&LI",
-      "position": "Founder and engineering lead",
-      "url": "https://www.anulum.ch/en/about/",
-      "startDate": "1998-08-07",
-      "summary": "Founder role is self-entered in the public ORCID record. Current public work covers private AI infrastructure, research software, validation systems and managed technical delivery."
+      "name": "ANULUM (ANULUM CH&LI since 2019)",
+      "position": "Founder, principal architect and engineering lead",
+      "url": "https://anulum.li",
+      "startDate": "2010",
+      "summary": "Agentic coordination, assurance and continuity systems; SC Neuromorphic Computing Systems (SC-NeuroCore 4.2.0, Loop Timing Witness 0.4.0, 58 public repositories); released ML models; SCPN reactor, control and quantum ecosystems."
     },
     {
-      "name": "Self-employed",
-      "position": "Self-employed consultant, developer and researcher",
+      "name": "FORTIS STUDIO",
+      "position": "Self-employed engineer, consultant and researcher",
+      "location": "Lučenec, Slovakia",
       "startDate": "1999",
-      "summary": "Independent consulting, development and research, including consulting and development in embedded control electronics and real-time systems for industrial clients (under NDA) and early work on pulsed electromagnetic acceleration and switching control."
+      "endDate": "2010",
+      "summary": "Consulting, architecture and development in embedded control electronics and real-time systems for industrial clients (under NDA); hands-on R&D in pulsed electromagnetic acceleration and high-speed power switching control."
     }
   ],
   "skills": [
@@ -113,7 +121,7 @@
     {
       "name": "Remanentia",
       "description": "Auditable memory for AI agents with hybrid retrieval and consolidation.",
-      "url": "https://github.com/anulum/remanentia"
+      "url": "https://pypi.org/project/remanentia/"
     },
     {
       "name": "SC-NeuroCore",
@@ -132,8 +140,23 @@
     },
     {
       "name": "Fusion Equilibrium Challenge",
-      "description": "Tokamak equilibrium reconstruction without magnetic measurements (NeurIPS 2026 entry).",
+      "description": "Public reproduction package for a fusion-equilibrium benchmark: task, data splits, metrics and limitations in its own record.",
       "url": "https://github.com/anulum/fusion-equilibrium-challenge"
+    },
+    {
+      "name": "SCPN Control",
+      "description": "Compiler from stochastic Petri nets to controllers with runtime contracts and fail-closed admission.",
+      "url": "https://github.com/anulum/scpn-control"
+    },
+    {
+      "name": "Loop Timing Witness",
+      "description": "Fabric-clock instrument for complete control-loop and selected accelerator timing.",
+      "url": "https://github.com/anulum/loop-timing-witness"
+    },
+    {
+      "name": "HushLine",
+      "description": "Local command-output filter with four independent cores in Go, Rust, Python and Node.",
+      "url": "https://github.com/anulum/HushLine"
     }
   ],
   "publications": [
@@ -166,11 +189,16 @@
       "publisher": "Zenodo preprint",
       "releaseDate": "2026-10-11",
       "url": "https://doi.org/10.5281/zenodo.23298119"
+    },
+    {
+      "name": "Quantum simulation of coupled-oscillator synchronisation on a 156-qubit processor",
+      "publisher": "Zenodo",
+      "url": "https://doi.org/10.5281/zenodo.20382203"
     }
   ],
   "meta": {
     "canonical": "https://github.com/anulum/anulum/blob/main/cv/resume.json",
-    "lastModified": "2026-10-20"
+    "lastModified": "2026-12-01"
   },
   "education": [
     {

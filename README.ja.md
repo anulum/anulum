@@ -51,7 +51,19 @@ GitHub 個人プロフィール概要
 
 # Miroslav Šotek
 
-スイスを拠点とする独立研究者・システムエンジニアとして、Anulum の名で科学ソフトウェアと統制された研究組織を開発しています。五つの活動中グループが、原子炉システム、統合と制御、エージェント協調と保証、ニューロモーフィック計算、量子計算を担当します。第六の Scientific Discovery and Experimentation は組成中です。会社レイヤーは ANULUM Company Operations が担います。公開ソフトウェア、設計作業、ワールドモデル開発、将来のハードウェア成果は、それぞれの証拠境界を持ちます。研究所と会社の共同設立をパートナーに提案しています。
+スイスを拠点とする独立研究者・システムエンジニアとして、Anulum の名で科学ソフトウェアと統制された研究組織を開発しています。五つの活動中グループが、原子炉システム、統合と制御、エージェント協調と保証、ニューロモーフィック計算、量子計算を担当します。第六の Scientific Discovery and Experimentation は組成中です。会社レイヤーは ANULUM Company Operations が担います。公開ソフトウェア、設計作業、ワールドモデル開発、将来のハードウェア成果は、それぞれの証拠境界を持ちます。最終的な目標は独立した研究所の設立であり、研究所と会社の共同設立をパートナーに提案しています。
+
+<table>
+  <tr>
+    <td align="center" valign="bottom" width="14%"><a href="#group-reactor"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/reactor-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/reactor-light.png"><img src="assets/groups/reactor-light.png" height="72" alt="SCPN Reactor Systems"></picture></a><br><sub>原子炉システム</sub></td>
+    <td align="center" valign="bottom" width="14%"><a href="#group-integration-control"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/integration-control-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/integration-control-light.png"><img src="assets/groups/integration-control-light.png" height="72" alt="SCPN Systems Integration and Control"></picture></a><br><sub>統合と制御</sub></td>
+    <td align="center" valign="bottom" width="14%"><a href="#group-agentic"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/agentic-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/agentic-light.png"><img src="assets/groups/agentic-light.png" height="72" alt="Agentic Coordination, Assurance and Continuity Systems"></picture></a><br><sub>エージェントシステム</sub></td>
+    <td align="center" valign="bottom" width="14%"><a href="#group-neuromorphic"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/neuromorphic-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/neuromorphic-light.png"><img src="assets/groups/neuromorphic-light.png" height="40" alt="SC Neuromorphic Computing Systems"></picture></a><br><sub>ニューロモーフィック計算</sub></td>
+    <td align="center" valign="bottom" width="14%"><a href="#group-quantum"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/quantum-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/quantum-light.png"><img src="assets/groups/quantum-light.png" height="72" alt="SCPN Quantum Computing Systems"></picture></a><br><sub>量子計算</sub></td>
+    <td align="center" valign="bottom" width="14%"><a href="#group-discovery"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/discovery-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/discovery-light.png"><img src="assets/groups/discovery-light.png" height="72" alt="Scientific Discovery and Experimentation"></picture></a><br><sub>科学的発見</sub></td>
+    <td align="center" valign="bottom" width="14%"><a href="#group-company"><img src="assets/groups/company-light.png" height="46" alt="ANULUM Company Operations"></a><br><sub>会社</sub></td>
+  </tr>
+</table>
 
 ## 言語とプラットフォーム
 
@@ -96,6 +108,8 @@ HTML/CSS、Shell、Docker、Linux。
 
 プロジェクトは所属する研究グループごとに並べ、各グループにはそれぞれのエンブレムと説明を付けています。各カードは要約的な主張ではなく、検証可能な成果物にリンクします。エビデンスへのリンクは検証時のコミットに固定しています。リリースと CI のバッジはレジストリとワークフローの状態を示す運用上のシグナルであり、科学的品質の評価ではありません。各グループの日付付きの全一覧は[エコシステムマップ](#portfolio-ecosystem)にあります。
 
+<a id="group-reactor"></a>
+
 <table>
   <tr>
     <td width="260" align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/reactor-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/reactor-light.png"><img src="assets/groups/reactor-light.png" width="170" alt="SCPN Reactor Systems"></picture></td>
@@ -118,6 +132,8 @@ HTML/CSS、Shell、Docker、Linux。
   </tr>
 </table>
 
+<a id="group-integration-control"></a>
+
 <table>
   <tr>
     <td width="260" align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/integration-control-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/integration-control-light.png"><img src="assets/groups/integration-control-light.png" width="170" alt="SCPN Systems Integration and Control"></picture></td>
@@ -135,6 +151,8 @@ HTML/CSS、Shell、Docker、Linux。
     <td width="50%" valign="top"></td>
   </tr>
 </table>
+
+<a id="group-agentic"></a>
 
 <table>
   <tr>
@@ -160,6 +178,8 @@ HTML/CSS、Shell、Docker、Linux。
 
 <sub>本グループの非公開製品： Synapse Channel Fleet（バスの複数マシン運用）、Director Class AI（エージェントとその実行系の間の操作制御）、Director AI Cloud（ホスト型の Director-AI コントロールプレーン）、Remanentia Portal。</sub>
 
+<a id="group-neuromorphic"></a>
+
 <table>
   <tr>
     <td width="260" align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/neuromorphic-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/neuromorphic-light.png"><img src="assets/groups/neuromorphic-light.png" width="240" alt="SC Neuromorphic Computing Systems"></picture></td>
@@ -182,6 +202,8 @@ HTML/CSS、Shell、Docker、Linux。
   </tr>
 </table>
 
+<a id="group-quantum"></a>
+
 <table>
   <tr>
     <td width="260" align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/quantum-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/quantum-light.png"><img src="assets/groups/quantum-light.png" width="170" alt="SCPN Quantum Computing Systems"></picture></td>
@@ -200,12 +222,16 @@ HTML/CSS、Shell、Docker、Linux。
   </tr>
 </table>
 
+<a id="group-discovery"></a>
+
 <table>
   <tr>
     <td width="260" align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/discovery-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/discovery-light.png"><img src="assets/groups/discovery-light.png" width="170" alt="Scientific Discovery and Experimentation"></picture></td>
     <td valign="middle"><strong>06 · Scientific Discovery and Experimentation</strong><br><sub><strong>設立準備中 · 公開リポジトリはまだありません</strong></sub><br><sub>科学分野をまたいで実験を調整し、各結果がどのように得られ、判定され、再実行されたかを記録します。仮説とその判断ルールから、特定の実行、分野責任者の判定、保持データでの独立した再実行までをたどれます。モデル、ハードウェア、判定の権限は各分野のチームに残ります。発見のループが完了したとは主張しません。</sub></td>
   </tr>
 </table>
+
+<a id="group-company"></a>
 
 <table>
   <tr>
@@ -683,7 +709,7 @@ Fusion Equilibrium Challenge はグループ一覧作成後の 2026 年 10 月 1
 <!-- profile-catalogue:partner:start -->
 ### 共同設立・研究パートナー
 
-研究所、会社、非営利研究会社を共同設立するため、プレシード資金とパートナーを求めています。現在の計画は一人の個人に属しており、法人や拠点は提案段階で、設立済み機関ではありません。初期の地理的構想は、スイスまたはリヒテンシュタイン、チェコまたはスロバキア、そして場所未定の中東の第三拠点です。私たちはソフトウェア、研究計画、統制されたエージェント組織を提供します。パートナーには資金、独立再現、実測データ、半導体設計・製造、研究室、計測器、ハードウェア・イン・ザ・ループ設備などを期待します。最初の協力では、一つの課題、一つの成果、成功を判定する証拠を定めます。既存の参加確約や資金獲得は示唆しません。
+独立した研究所の設立が、このプログラムの最終的な目標です。製品と商業活動を担う会社、そして非営利研究会社とともに研究所を設立するため、プレシード資金とパートナーを求めています。現在の計画は一人の個人に属しており、法人や拠点は提案段階で、設立済み機関ではありません。初期の地理的構想は、スイスまたはリヒテンシュタイン、チェコまたはスロバキア、そして場所未定の中東の第三拠点です。私たちはソフトウェア、研究計画、統制されたエージェント組織を提供します。パートナーには資金、独立再現、実測データ、半導体設計・製造、研究室、計測器、ハードウェア・イン・ザ・ループ設備などを期待します。最初の協力では、一つの課題、一つの成果、成功を判定する証拠を定めます。既存の参加確約や資金獲得は示唆しません。
 <!-- profile-catalogue:partner:end -->
 
 ### ライセンスモデル

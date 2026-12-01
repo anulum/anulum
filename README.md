@@ -57,15 +57,17 @@ Personal GitHub profile overview
   <a href="#collaboration">Collaboration</a>
 </p>
 
-Independent researcher and systems engineer based in Switzerland, developing scientific software and a governed research organisation under the Anulum name. Five active groups cover reactor systems, integration and control, agentic coordination and assurance, neuromorphic computing, and quantum computing. A sixth group, Scientific Discovery and Experimentation, is in formation, and ANULUM Company Operations carries the company layer. Released software, architecture work, world-model development and intended hardware outputs have separate evidence boundaries. The research institute and company are offered for joint founding with partners.
+Independent researcher and systems engineer based in Switzerland, developing scientific software and a governed research organisation under the Anulum name. Five active groups cover reactor systems, integration and control, agentic coordination and assurance, neuromorphic computing, and quantum computing. A sixth group, Scientific Discovery and Experimentation, is in formation, and ANULUM Company Operations carries the company layer. Released software, architecture work, world-model development and intended hardware outputs have separate evidence boundaries. Founding an independent research institute is the ultimate aim; the institute and the company are offered for joint founding with partners.
 
 <table>
   <tr>
-    <td width="20%"><strong>The engine</strong><br><sub>Agent coordination with receipts, evidence-bound review, claim grounding, auditable memory</sub></td>
-    <td width="20%"><strong>Reactor systems</strong><br><sub>Reactor concept catalogue, 3D/CAD, level-0 physics, Reactor Studio</sub></td>
-    <td width="20%"><strong>Integration and control</strong><br><sub>Studio Hub, control runtime, synchronisation analysis, fail-closed hardware gating</sub></td>
-    <td width="20%"><strong>Neuromorphic computing</strong><br><sub>SNN Studio, Rust SIMD, Verilog RTL, FPGA synthesis</sub></td>
-    <td width="20%"><strong>Quantum computing</strong><br><sub>Circuits on simulators and real hardware, result packs with raw counts</sub></td>
+    <td align="center" valign="bottom" width="14%"><a href="#group-reactor"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/reactor-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/reactor-light.png"><img src="assets/groups/reactor-light.png" height="72" alt="SCPN Reactor Systems"></picture></a><br><sub>Reactor systems</sub></td>
+    <td align="center" valign="bottom" width="14%"><a href="#group-integration-control"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/integration-control-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/integration-control-light.png"><img src="assets/groups/integration-control-light.png" height="72" alt="SCPN Systems Integration and Control"></picture></a><br><sub>Integration and control</sub></td>
+    <td align="center" valign="bottom" width="14%"><a href="#group-agentic"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/agentic-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/agentic-light.png"><img src="assets/groups/agentic-light.png" height="72" alt="Agentic Coordination, Assurance and Continuity Systems"></picture></a><br><sub>Agentic systems</sub></td>
+    <td align="center" valign="bottom" width="14%"><a href="#group-neuromorphic"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/neuromorphic-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/neuromorphic-light.png"><img src="assets/groups/neuromorphic-light.png" height="40" alt="SC Neuromorphic Computing Systems"></picture></a><br><sub>Neuromorphic computing</sub></td>
+    <td align="center" valign="bottom" width="14%"><a href="#group-quantum"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/quantum-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/quantum-light.png"><img src="assets/groups/quantum-light.png" height="72" alt="SCPN Quantum Computing Systems"></picture></a><br><sub>Quantum computing</sub></td>
+    <td align="center" valign="bottom" width="14%"><a href="#group-discovery"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/discovery-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/discovery-light.png"><img src="assets/groups/discovery-light.png" height="72" alt="Scientific Discovery and Experimentation"></picture></a><br><sub>Discovery</sub></td>
+    <td align="center" valign="bottom" width="14%"><a href="#group-company"><img src="assets/groups/company-light.png" height="46" alt="ANULUM Company Operations"></a><br><sub>Company</sub></td>
   </tr>
 </table>
 
@@ -82,6 +84,8 @@ reactor family and evidence, with a clickable map:
 ## Projects
 
 Projects are grouped by the research group that owns them, each group under its own emblem and description. Each card links to inspectable artefacts, not summary claims. Evidence links are pinned to the commit they were verified at. Release and CI badges report registry and workflow state; they are operational signals, not scientific-quality scores. The full dated inventory of every group is under [Portfolio ecosystem](#portfolio-ecosystem).
+
+<a id="group-reactor"></a>
 
 <table>
   <tr>
@@ -105,6 +109,8 @@ Projects are grouped by the research group that owns them, each group under its 
   </tr>
 </table>
 
+<a id="group-integration-control"></a>
+
 <table>
   <tr>
     <td width="260" align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/integration-control-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/integration-control-light.png"><img src="assets/groups/integration-control-light.png" width="170" alt="SCPN Systems Integration and Control"></picture></td>
@@ -122,6 +128,8 @@ Projects are grouped by the research group that owns them, each group under its 
     <td width="50%" valign="top"></td>
   </tr>
 </table>
+
+<a id="group-agentic"></a>
 
 <table>
   <tr>
@@ -147,6 +155,8 @@ Projects are grouped by the research group that owns them, each group under its 
 
 <sub>Private products of the group: Synapse Channel Fleet (multi-machine operation of the bus), Director Class AI (action control between an agent and its effectors), Director AI Cloud (hosted Director-AI control plane) and Remanentia Portal.</sub>
 
+<a id="group-neuromorphic"></a>
+
 <table>
   <tr>
     <td width="260" align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/neuromorphic-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/neuromorphic-light.png"><img src="assets/groups/neuromorphic-light.png" width="240" alt="SC Neuromorphic Computing Systems"></picture></td>
@@ -169,6 +179,8 @@ Projects are grouped by the research group that owns them, each group under its 
   </tr>
 </table>
 
+<a id="group-quantum"></a>
+
 <table>
   <tr>
     <td width="260" align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/quantum-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/quantum-light.png"><img src="assets/groups/quantum-light.png" width="170" alt="SCPN Quantum Computing Systems"></picture></td>
@@ -187,12 +199,16 @@ Projects are grouped by the research group that owns them, each group under its 
   </tr>
 </table>
 
+<a id="group-discovery"></a>
+
 <table>
   <tr>
     <td width="260" align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/discovery-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/discovery-light.png"><img src="assets/groups/discovery-light.png" width="170" alt="Scientific Discovery and Experimentation"></picture></td>
     <td valign="middle"><strong>06 · Scientific Discovery and Experimentation</strong><br><sub><strong>In formation · no public repository yet</strong></sub><br><sub>Coordinates experiments across scientific domains and records how each result was obtained, judged and replayed: from a hypothesis and its decision rule to a particular run, the domain owner's verdict and an independent replay on the retained data. Domain teams keep authority over models, hardware and verdicts. No completed discovery loop is claimed.</sub></td>
   </tr>
 </table>
+
+<a id="group-company"></a>
 
 <table>
   <tr>
@@ -746,7 +762,7 @@ advantage claim.
 <!-- profile-catalogue:partner:start -->
 ### Founding and research partners
 
-We seek pre-seed backing and partners to jointly found a research institute, a company and a non-profit research company. The programme currently belongs to one individual; these vehicles and sites are proposals, not established institutions. The initial geographic picture is Switzerland or Liechtenstein, Czechia or Slovakia, and a third site in the Middle East whose location is open. We bring the software, research programme and governed agent organisation. Partners can bring capital, independent replication, measured domain data, chip design and fabrication, laboratories, instrumentation or hardware-in-the-loop facilities. A first engagement should specify one problem, one deliverable and the evidence that will decide success. No partner commitment or funding award is implied.
+Founding an independent research institute is the programme's ultimate aim. We seek pre-seed backing and partners to found it together with a company, which carries the products and the commercial work, and a non-profit research company. The programme currently belongs to one individual; these vehicles and sites are proposals, not established institutions. The initial geographic picture is Switzerland or Liechtenstein, Czechia or Slovakia, and a third site in the Middle East whose location is open. We bring the software, research programme and governed agent organisation. Partners can bring capital, independent replication, measured domain data, chip design and fabrication, laboratories, instrumentation or hardware-in-the-loop facilities. A first engagement should specify one problem, one deliverable and the evidence that will decide success. No partner commitment or funding award is implied.
 <!-- profile-catalogue:partner:end -->
 
 ### Licensing model

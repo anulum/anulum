@@ -52,15 +52,17 @@ Persönliche GitHub-Profilübersicht
   <a href="#zusammenarbeit">Zusammenarbeit</a>
 </p>
 
-Unabhängiger Forscher und Systemingenieur mit Sitz in der Schweiz. Unter dem Namen Anulum entwickle ich wissenschaftliche Software und eine geregelte Forschungsorganisation. Fünf aktive Gruppen arbeiten an Reaktorsystemen, Integration und Regelung, Agentenkoordination und Absicherung, neuromorphem Rechnen und Quantencomputing. Eine sechste Gruppe, Scientific Discovery and Experimentation, befindet sich im Aufbau, und ANULUM Company Operations trägt die Unternehmensebene. Veröffentlichte Software, Architekturarbeit, World Models und angestrebte Hardwareergebnisse haben getrennte Evidenzgrenzen. Forschungsinstitut und Unternehmen werden zur gemeinsamen Gründung mit Partnern angeboten.
+Unabhängiger Forscher und Systemingenieur mit Sitz in der Schweiz. Unter dem Namen Anulum entwickle ich wissenschaftliche Software und eine geregelte Forschungsorganisation. Fünf aktive Gruppen arbeiten an Reaktorsystemen, Integration und Regelung, Agentenkoordination und Absicherung, neuromorphem Rechnen und Quantencomputing. Eine sechste Gruppe, Scientific Discovery and Experimentation, befindet sich im Aufbau, und ANULUM Company Operations trägt die Unternehmensebene. Veröffentlichte Software, Architekturarbeit, World Models und angestrebte Hardwareergebnisse haben getrennte Evidenzgrenzen. Die Gründung eines unabhängigen Forschungsinstituts ist das eigentliche Ziel; Institut und Unternehmen werden zur gemeinsamen Gründung mit Partnern angeboten.
 
 <table>
   <tr>
-    <td width="20%"><strong>Der Motor</strong><br><sub>Agentenkoordination mit Quittungen, evidenzgebundene Reviews, Verankerung von Aussagen, auditierbares Gedächtnis</sub></td>
-    <td width="20%"><strong>Reaktorsysteme</strong><br><sub>Katalog von Reaktorkonzepten, 3D/CAD, Level-0-Physik, Reactor Studio</sub></td>
-    <td width="20%"><strong>Integration und Regelung</strong><br><sub>Studio Hub, Regelungs-Runtime, Synchronisationsanalyse, Fail-closed-Freigabe für Hardware</sub></td>
-    <td width="20%"><strong>Neuromorphes Rechnen</strong><br><sub>SNN Studio, Rust-SIMD, Verilog-RTL, FPGA-Synthese</sub></td>
-    <td width="20%"><strong>Quantencomputing</strong><br><sub>Schaltungen auf Simulatoren und echter Hardware, Ergebnispakete mit Rohdaten</sub></td>
+    <td align="center" valign="bottom" width="14%"><a href="#group-reactor"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/reactor-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/reactor-light.png"><img src="assets/groups/reactor-light.png" height="72" alt="SCPN Reactor Systems"></picture></a><br><sub>Reaktorsysteme</sub></td>
+    <td align="center" valign="bottom" width="14%"><a href="#group-integration-control"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/integration-control-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/integration-control-light.png"><img src="assets/groups/integration-control-light.png" height="72" alt="SCPN Systems Integration and Control"></picture></a><br><sub>Integration und Regelung</sub></td>
+    <td align="center" valign="bottom" width="14%"><a href="#group-agentic"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/agentic-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/agentic-light.png"><img src="assets/groups/agentic-light.png" height="72" alt="Agentic Coordination, Assurance and Continuity Systems"></picture></a><br><sub>Agentensysteme</sub></td>
+    <td align="center" valign="bottom" width="14%"><a href="#group-neuromorphic"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/neuromorphic-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/neuromorphic-light.png"><img src="assets/groups/neuromorphic-light.png" height="40" alt="SC Neuromorphic Computing Systems"></picture></a><br><sub>Neuromorphes Rechnen</sub></td>
+    <td align="center" valign="bottom" width="14%"><a href="#group-quantum"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/quantum-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/quantum-light.png"><img src="assets/groups/quantum-light.png" height="72" alt="SCPN Quantum Computing Systems"></picture></a><br><sub>Quantencomputing</sub></td>
+    <td align="center" valign="bottom" width="14%"><a href="#group-discovery"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/discovery-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/discovery-light.png"><img src="assets/groups/discovery-light.png" height="72" alt="Scientific Discovery and Experimentation"></picture></a><br><sub>Discovery</sub></td>
+    <td align="center" valign="bottom" width="14%"><a href="#group-company"><img src="assets/groups/company-light.png" height="46" alt="ANULUM Company Operations"></a><br><sub>Unternehmen</sub></td>
   </tr>
 </table>
 
@@ -77,6 +79,8 @@ klickbarer Karte: [anulum.li/portfolio/](https://anulum.li/portfolio/).
 ## Projekte
 
 Die Projekte sind nach der Forschungsgruppe geordnet, der sie gehören; jede Gruppe steht unter ihrem eigenen Emblem und ihrer Beschreibung. Jede Karte verweist auf prüfbare Artefakte, nicht auf zusammenfassende Aussagen. Evidenzlinks sind an den Commit gebunden, bei dem sie verifiziert wurden. Release- und CI-Badges melden den Zustand von Registry und Workflow; sie sind Betriebssignale, keine Bewertung wissenschaftlicher Qualität. Das vollständige datierte Inventar jeder Gruppe steht unter [Ökosystemkarte](#ökosystemkarte).
+
+<a id="group-reactor"></a>
 
 <table>
   <tr>
@@ -100,6 +104,8 @@ Die Projekte sind nach der Forschungsgruppe geordnet, der sie gehören; jede Gru
   </tr>
 </table>
 
+<a id="group-integration-control"></a>
+
 <table>
   <tr>
     <td width="260" align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/integration-control-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/integration-control-light.png"><img src="assets/groups/integration-control-light.png" width="170" alt="SCPN Systems Integration and Control"></picture></td>
@@ -117,6 +123,8 @@ Die Projekte sind nach der Forschungsgruppe geordnet, der sie gehören; jede Gru
     <td width="50%" valign="top"></td>
   </tr>
 </table>
+
+<a id="group-agentic"></a>
 
 <table>
   <tr>
@@ -142,6 +150,8 @@ Die Projekte sind nach der Forschungsgruppe geordnet, der sie gehören; jede Gru
 
 <sub>Private Produkte der Gruppe: Synapse Channel Fleet (Betrieb des Busses über mehrere Maschinen), Director Class AI (Handlungskontrolle zwischen einem Agenten und seinen Aktoren), Director AI Cloud (gehostete Control Plane für Director-AI) und Remanentia Portal.</sub>
 
+<a id="group-neuromorphic"></a>
+
 <table>
   <tr>
     <td width="260" align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/neuromorphic-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/neuromorphic-light.png"><img src="assets/groups/neuromorphic-light.png" width="240" alt="SC Neuromorphic Computing Systems"></picture></td>
@@ -164,6 +174,8 @@ Die Projekte sind nach der Forschungsgruppe geordnet, der sie gehören; jede Gru
   </tr>
 </table>
 
+<a id="group-quantum"></a>
+
 <table>
   <tr>
     <td width="260" align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/quantum-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/quantum-light.png"><img src="assets/groups/quantum-light.png" width="170" alt="SCPN Quantum Computing Systems"></picture></td>
@@ -182,12 +194,16 @@ Die Projekte sind nach der Forschungsgruppe geordnet, der sie gehören; jede Gru
   </tr>
 </table>
 
+<a id="group-discovery"></a>
+
 <table>
   <tr>
     <td width="260" align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/discovery-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/discovery-light.png"><img src="assets/groups/discovery-light.png" width="170" alt="Scientific Discovery and Experimentation"></picture></td>
     <td valign="middle"><strong>06 · Scientific Discovery and Experimentation</strong><br><sub><strong>Im Aufbau · noch kein öffentliches Repositorium</strong></sub><br><sub>Koordiniert Experimente über wissenschaftliche Domänen hinweg und hält fest, wie jedes Ergebnis gewonnen, beurteilt und wiederholt wurde: von einer Hypothese und ihrer Entscheidungsregel über einen bestimmten Lauf und das Urteil des Domäneninhabers bis zu einer unabhängigen Wiederholung auf den aufbewahrten Daten. Die Domänenteams behalten die Hoheit über Modelle, Hardware und Urteile. Ein abgeschlossener Entdeckungszyklus wird nicht behauptet.</sub></td>
   </tr>
 </table>
+
+<a id="group-company"></a>
 
 <table>
   <tr>
@@ -745,7 +761,7 @@ oder Vorteilsbehauptung umzudeuten.
 <!-- profile-catalogue:partner:start -->
 ### Gründungs- und Forschungspartner
 
-Wir suchen Pre-Seed-Kapital und Partner zur gemeinsamen Gründung eines Forschungsinstituts, eines Unternehmens und einer gemeinnützigen Forschungsgesellschaft. Das Programm gehört derzeit einer Einzelperson; Rechtsträger und Standorte sind Vorschläge, keine bereits gegründeten Institutionen. Das anfängliche geografische Bild umfasst die Schweiz oder Liechtenstein, Tschechien oder die Slowakei sowie einen noch offenen dritten Standort im Nahen Osten. Wir bringen Software, Forschungsprogramm und eine geregelte Agentenorganisation ein. Partner können Kapital, unabhängige Replikation, gemessene Domänendaten, Chipentwurf und Fertigung, Labore, Instrumente oder Hardware-in-the-Loop-Einrichtungen beitragen. Eine erste Zusammenarbeit sollte ein Problem, ein Ergebnis und die Erfolgskriterien festlegen. Weder eine Partnerzusage noch eine bewilligte Finanzierung wird behauptet.
+Die Gründung eines unabhängigen Forschungsinstituts ist das eigentliche Ziel des Programms. Wir suchen Pre-Seed-Kapital und Partner, um es gemeinsam mit einem Unternehmen, das die Produkte und die kommerzielle Arbeit trägt, und einer gemeinnützigen Forschungsgesellschaft zu gründen. Das Programm gehört derzeit einer Einzelperson; Rechtsträger und Standorte sind Vorschläge, keine bereits gegründeten Institutionen. Das anfängliche geografische Bild umfasst die Schweiz oder Liechtenstein, Tschechien oder die Slowakei sowie einen noch offenen dritten Standort im Nahen Osten. Wir bringen Software, Forschungsprogramm und eine geregelte Agentenorganisation ein. Partner können Kapital, unabhängige Replikation, gemessene Domänendaten, Chipentwurf und Fertigung, Labore, Instrumente oder Hardware-in-the-Loop-Einrichtungen beitragen. Eine erste Zusammenarbeit sollte ein Problem, ein Ergebnis und die Erfolgskriterien festlegen. Weder eine Partnerzusage noch eine bewilligte Finanzierung wird behauptet.
 <!-- profile-catalogue:partner:end -->
 
 ### Lizenzmodelle

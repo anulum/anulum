@@ -52,15 +52,17 @@ Prehľad osobného profilu GitHub
   <a href="#spolupráca">Spolupráca</a>
 </p>
 
-Nezávislý výskumník a systémový inžinier pôsobiaci vo Švajčiarsku. Pod menom Anulum vyvíjam vedecký softvér a riadenú výskumnú organizáciu. Päť aktívnych skupín pokrýva reaktorové systémy, integráciu a riadenie, koordináciu a kontrolu agentov, neuromorfné a kvantové výpočty. Šiesta skupina Scientific Discovery and Experimentation sa formuje a firemnú vrstvu nesie ANULUM Company Operations. Vydaný softvér, architektonické práce, vývoj world models a zamýšľané hardvérové výstupy majú samostatné hranice dôkazov. Výskumný inštitút a spoločnosť ponúkame na spoločné založenie s partnermi.
+Nezávislý výskumník a systémový inžinier pôsobiaci vo Švajčiarsku. Pod menom Anulum vyvíjam vedecký softvér a riadenú výskumnú organizáciu. Päť aktívnych skupín pokrýva reaktorové systémy, integráciu a riadenie, koordináciu a kontrolu agentov, neuromorfné a kvantové výpočty. Šiesta skupina Scientific Discovery and Experimentation sa formuje a firemnú vrstvu nesie ANULUM Company Operations. Vydaný softvér, architektonické práce, vývoj world models a zamýšľané hardvérové výstupy majú samostatné hranice dôkazov. Najvyšším cieľom je založiť nezávislý výskumný inštitút; inštitút a spoločnosť ponúkame na spoločné založenie s partnermi.
 
 <table>
   <tr>
-    <td width="20%"><strong>Motor</strong><br><sub>Koordinácia agentov s potvrdeniami, review viazané na dôkazy, ukotvenie tvrdení, auditovateľná pamäť</sub></td>
-    <td width="20%"><strong>Reaktorové systémy</strong><br><sub>Katalóg reaktorových konceptov, 3D/CAD, fyzika úrovne 0, Reactor Studio</sub></td>
-    <td width="20%"><strong>Integrácia a riadenie</strong><br><sub>Studio Hub, riadiaci runtime, analýza synchronizácie, fail-closed brána k hardvéru</sub></td>
-    <td width="20%"><strong>Neuromorfné výpočty</strong><br><sub>SNN Studio, Rust SIMD, Verilog RTL, syntéza na FPGA</sub></td>
-    <td width="20%"><strong>Kvantové výpočty</strong><br><sub>Obvody na simulátoroch aj skutočnom hardvéri, výsledkové balíky so surovými dátami</sub></td>
+    <td align="center" valign="bottom" width="14%"><a href="#group-reactor"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/reactor-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/reactor-light.png"><img src="assets/groups/reactor-light.png" height="72" alt="SCPN Reactor Systems"></picture></a><br><sub>Reaktorové systémy</sub></td>
+    <td align="center" valign="bottom" width="14%"><a href="#group-integration-control"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/integration-control-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/integration-control-light.png"><img src="assets/groups/integration-control-light.png" height="72" alt="SCPN Systems Integration and Control"></picture></a><br><sub>Integrácia a riadenie</sub></td>
+    <td align="center" valign="bottom" width="14%"><a href="#group-agentic"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/agentic-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/agentic-light.png"><img src="assets/groups/agentic-light.png" height="72" alt="Agentic Coordination, Assurance and Continuity Systems"></picture></a><br><sub>Agentické systémy</sub></td>
+    <td align="center" valign="bottom" width="14%"><a href="#group-neuromorphic"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/neuromorphic-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/neuromorphic-light.png"><img src="assets/groups/neuromorphic-light.png" height="40" alt="SC Neuromorphic Computing Systems"></picture></a><br><sub>Neuromorfné výpočty</sub></td>
+    <td align="center" valign="bottom" width="14%"><a href="#group-quantum"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/quantum-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/quantum-light.png"><img src="assets/groups/quantum-light.png" height="72" alt="SCPN Quantum Computing Systems"></picture></a><br><sub>Kvantové výpočty</sub></td>
+    <td align="center" valign="bottom" width="14%"><a href="#group-discovery"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/discovery-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/discovery-light.png"><img src="assets/groups/discovery-light.png" height="72" alt="Scientific Discovery and Experimentation"></picture></a><br><sub>Objavy</sub></td>
+    <td align="center" valign="bottom" width="14%"><a href="#group-company"><img src="assets/groups/company-light.png" height="46" alt="ANULUM Company Operations"></a><br><sub>Firma</sub></td>
   </tr>
 </table>
 
@@ -77,6 +79,8 @@ skupiny, reaktorovej rodiny a dôkazov a s klikateľnou mapou:
 ## Projekty
 
 Projekty sú zoradené podľa výskumnej skupiny, ktorej patria; každá skupina má vlastný znak a popis. Každá karta odkazuje na kontrolovateľné artefakty, nie na súhrnné tvrdenia. Dôkazové odkazy sú pripnuté na commit, pri ktorom boli overené. Badge-y vydania a CI hlásia stav registra a workflow; sú to prevádzkové signály, nie hodnotenie vedeckej kvality. Úplný datovaný inventár každej skupiny je v časti [Mapa ekosystému](#mapa-ekosystému).
+
+<a id="group-reactor"></a>
 
 <table>
   <tr>
@@ -100,6 +104,8 @@ Projekty sú zoradené podľa výskumnej skupiny, ktorej patria; každá skupina
   </tr>
 </table>
 
+<a id="group-integration-control"></a>
+
 <table>
   <tr>
     <td width="260" align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/integration-control-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/integration-control-light.png"><img src="assets/groups/integration-control-light.png" width="170" alt="SCPN Systems Integration and Control"></picture></td>
@@ -117,6 +123,8 @@ Projekty sú zoradené podľa výskumnej skupiny, ktorej patria; každá skupina
     <td width="50%" valign="top"></td>
   </tr>
 </table>
+
+<a id="group-agentic"></a>
 
 <table>
   <tr>
@@ -142,6 +150,8 @@ Projekty sú zoradené podľa výskumnej skupiny, ktorej patria; každá skupina
 
 <sub>Súkromné produkty skupiny: Synapse Channel Fleet (prevádzka zbernice na viacerých strojoch), Director Class AI (kontrola akcií medzi agentom a jeho výkonnými prvkami), Director AI Cloud (hostovaná riadiaca rovina Director-AI) a Remanentia Portal.</sub>
 
+<a id="group-neuromorphic"></a>
+
 <table>
   <tr>
     <td width="260" align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/neuromorphic-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/neuromorphic-light.png"><img src="assets/groups/neuromorphic-light.png" width="240" alt="SC Neuromorphic Computing Systems"></picture></td>
@@ -164,6 +174,8 @@ Projekty sú zoradené podľa výskumnej skupiny, ktorej patria; každá skupina
   </tr>
 </table>
 
+<a id="group-quantum"></a>
+
 <table>
   <tr>
     <td width="260" align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/quantum-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/quantum-light.png"><img src="assets/groups/quantum-light.png" width="170" alt="SCPN Quantum Computing Systems"></picture></td>
@@ -182,12 +194,16 @@ Projekty sú zoradené podľa výskumnej skupiny, ktorej patria; každá skupina
   </tr>
 </table>
 
+<a id="group-discovery"></a>
+
 <table>
   <tr>
     <td width="260" align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/discovery-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/discovery-light.png"><img src="assets/groups/discovery-light.png" width="170" alt="Scientific Discovery and Experimentation"></picture></td>
     <td valign="middle"><strong>06 · Scientific Discovery and Experimentation</strong><br><sub><strong>Vo vzniku · zatiaľ bez verejného repozitára</strong></sub><br><sub>Koordinuje experimenty naprieč vedeckými oblasťami a zaznamenáva, ako bol každý výsledok získaný, posúdený a zopakovaný: od hypotézy a jej rozhodovacieho pravidla cez konkrétny beh a verdikt vlastníka oblasti až po nezávislé zopakovanie na uchovaných dátach. Autorita nad modelmi, hardvérom a verdiktmi zostáva tímom jednotlivých oblastí. Netvrdí sa, že by bol dokončený celý cyklus objavu.</sub></td>
   </tr>
 </table>
+
+<a id="group-company"></a>
 
 <table>
   <tr>
@@ -739,7 +755,7 @@ tvrdenie o pripravenosti alebo výhode.
 <!-- profile-catalogue:partner:start -->
 ### Zakladajúci a výskumní partneri
 
-Hľadáme pre-seed financovanie a partnerov na spoločné založenie výskumného inštitútu, spoločnosti a neziskovej výskumnej spoločnosti. Program dnes patrí jednej fyzickej osobe; tieto subjekty a pracoviská sú návrhmi, nie už založenými inštitúciami. Počiatočná geografická predstava zahŕňa Švajčiarsko alebo Lichtenštajnsko, Česko alebo Slovensko a tretie pracovisko na Blízkom východe, ktorého miesto zostáva otvorené. Prinášame softvér, výskumný program a riadenú organizáciu agentov. Partneri môžu priniesť kapitál, nezávislú replikáciu, merané doménové dáta, návrh a výrobu čipov, laboratóriá, prístroje či pracoviská hardware-in-the-loop. Prvá spolupráca má určiť jeden problém, jeden výstup a dôkazy úspechu. Nedeklarujeme záväzok partnera ani udelené financovanie.
+Založenie nezávislého výskumného inštitútu je najvyšším cieľom programu. Hľadáme pre-seed financovanie a partnerov, aby sme ho založili spolu so spoločnosťou, ktorá ponesie produkty a komerčnú prácu, a s neziskovou výskumnou spoločnosťou. Program dnes patrí jednej fyzickej osobe; tieto subjekty a pracoviská sú návrhmi, nie už založenými inštitúciami. Počiatočná geografická predstava zahŕňa Švajčiarsko alebo Lichtenštajnsko, Česko alebo Slovensko a tretie pracovisko na Blízkom východe, ktorého miesto zostáva otvorené. Prinášame softvér, výskumný program a riadenú organizáciu agentov. Partneri môžu priniesť kapitál, nezávislú replikáciu, merané doménové dáta, návrh a výrobu čipov, laboratóriá, prístroje či pracoviská hardware-in-the-loop. Prvá spolupráca má určiť jeden problém, jeden výstup a dôkazy úspechu. Nedeklarujeme záväzok partnera ani udelené financovanie.
 <!-- profile-catalogue:partner:end -->
 
 ### Licenčné modely

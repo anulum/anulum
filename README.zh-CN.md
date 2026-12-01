@@ -51,7 +51,19 @@ GitHub 个人资料概览
 
 # Miroslav Šotek
 
-我是常驻瑞士的独立研究人员与系统工程师，以 Anulum 名义开发科学软件及受治理的研究组织。五个活跃组覆盖反应堆系统、集成与控制、智能体协调与保障、神经形态计算以及量子计算。第六组 Scientific Discovery and Experimentation 正在组建，公司层由 ANULUM Company Operations 承担。已发布软件、架构工作、世界模型开发及预期硬件产出各有独立的证据边界。我们寻求与伙伴共同成立研究所和公司。
+我是常驻瑞士的独立研究人员与系统工程师，以 Anulum 名义开发科学软件及受治理的研究组织。五个活跃组覆盖反应堆系统、集成与控制、智能体协调与保障、神经形态计算以及量子计算。第六组 Scientific Discovery and Experimentation 正在组建，公司层由 ANULUM Company Operations 承担。已发布软件、架构工作、世界模型开发及预期硬件产出各有独立的证据边界。最终目标是创建一所独立研究所；我们寻求与伙伴共同成立研究所和公司。
+
+<table>
+  <tr>
+    <td align="center" valign="bottom" width="14%"><a href="#group-reactor"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/reactor-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/reactor-light.png"><img src="assets/groups/reactor-light.png" height="72" alt="SCPN Reactor Systems"></picture></a><br><sub>反应堆系统</sub></td>
+    <td align="center" valign="bottom" width="14%"><a href="#group-integration-control"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/integration-control-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/integration-control-light.png"><img src="assets/groups/integration-control-light.png" height="72" alt="SCPN Systems Integration and Control"></picture></a><br><sub>集成与控制</sub></td>
+    <td align="center" valign="bottom" width="14%"><a href="#group-agentic"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/agentic-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/agentic-light.png"><img src="assets/groups/agentic-light.png" height="72" alt="Agentic Coordination, Assurance and Continuity Systems"></picture></a><br><sub>智能体系统</sub></td>
+    <td align="center" valign="bottom" width="14%"><a href="#group-neuromorphic"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/neuromorphic-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/neuromorphic-light.png"><img src="assets/groups/neuromorphic-light.png" height="40" alt="SC Neuromorphic Computing Systems"></picture></a><br><sub>神经形态计算</sub></td>
+    <td align="center" valign="bottom" width="14%"><a href="#group-quantum"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/quantum-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/quantum-light.png"><img src="assets/groups/quantum-light.png" height="72" alt="SCPN Quantum Computing Systems"></picture></a><br><sub>量子计算</sub></td>
+    <td align="center" valign="bottom" width="14%"><a href="#group-discovery"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/discovery-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/discovery-light.png"><img src="assets/groups/discovery-light.png" height="72" alt="Scientific Discovery and Experimentation"></picture></a><br><sub>科学发现</sub></td>
+    <td align="center" valign="bottom" width="14%"><a href="#group-company"><img src="assets/groups/company-light.png" height="46" alt="ANULUM Company Operations"></a><br><sub>公司</sub></td>
+  </tr>
+</table>
 
 ## 语言与平台
 
@@ -96,6 +108,8 @@ Shell、Docker 和 Linux。
 
 项目按所属研究组排列，每个组都有自己的标志和说明。每张卡片都链接到可检查的工件，而不是概括性主张。证据链接固定在完成验证时的提交上。发布与 CI 徽章反映注册表和工作流状态；它们是运行信号，不是科学质量评分。各组完整的带日期清单见[生态系统地图](#portfolio-ecosystem)。
 
+<a id="group-reactor"></a>
+
 <table>
   <tr>
     <td width="260" align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/reactor-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/reactor-light.png"><img src="assets/groups/reactor-light.png" width="170" alt="SCPN Reactor Systems"></picture></td>
@@ -118,6 +132,8 @@ Shell、Docker 和 Linux。
   </tr>
 </table>
 
+<a id="group-integration-control"></a>
+
 <table>
   <tr>
     <td width="260" align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/integration-control-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/integration-control-light.png"><img src="assets/groups/integration-control-light.png" width="170" alt="SCPN Systems Integration and Control"></picture></td>
@@ -135,6 +151,8 @@ Shell、Docker 和 Linux。
     <td width="50%" valign="top"></td>
   </tr>
 </table>
+
+<a id="group-agentic"></a>
 
 <table>
   <tr>
@@ -160,6 +178,8 @@ Shell、Docker 和 Linux。
 
 <sub>本组的私有产品： Synapse Channel Fleet（总线的多机运行）、Director Class AI（智能体与其执行器之间的操作控制）、Director AI Cloud（托管的 Director-AI 控制平面）和 Remanentia Portal。</sub>
 
+<a id="group-neuromorphic"></a>
+
 <table>
   <tr>
     <td width="260" align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/neuromorphic-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/neuromorphic-light.png"><img src="assets/groups/neuromorphic-light.png" width="240" alt="SC Neuromorphic Computing Systems"></picture></td>
@@ -182,6 +202,8 @@ Shell、Docker 和 Linux。
   </tr>
 </table>
 
+<a id="group-quantum"></a>
+
 <table>
   <tr>
     <td width="260" align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/quantum-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/quantum-light.png"><img src="assets/groups/quantum-light.png" width="170" alt="SCPN Quantum Computing Systems"></picture></td>
@@ -200,12 +222,16 @@ Shell、Docker 和 Linux。
   </tr>
 </table>
 
+<a id="group-discovery"></a>
+
 <table>
   <tr>
     <td width="260" align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/discovery-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/discovery-light.png"><img src="assets/groups/discovery-light.png" width="170" alt="Scientific Discovery and Experimentation"></picture></td>
     <td valign="middle"><strong>06 · Scientific Discovery and Experimentation</strong><br><sub><strong>筹建中 · 尚无公开仓库</strong></sub><br><sub>协调跨科学领域的实验，并记录每个结果是如何获得、评判和重放的：从假设及其决策规则，到具体的一次运行、领域负责人的结论，再到基于保留数据的独立重放。模型、硬件和结论的权限仍归各领域团队所有。不声称已完成任何发现闭环。</sub></td>
   </tr>
 </table>
+
+<a id="group-company"></a>
 
 <table>
   <tr>
@@ -681,7 +707,7 @@ Fusion Equilibrium Challenge 是 2026 年 10 月 14 日创建的公开复现软�
 <!-- profile-catalogue:partner:start -->
 ### 创始与研究伙伴
 
-我们寻求种子前融资与伙伴，共同成立研究所、公司及非营利研究公司。目前研究计划属于一名自然人；这些实体与站点仍为提议，尚非已成立机构。初步地域构想包括瑞士或列支敦士登、捷克或斯洛伐克，以及地点尚未确定的中东第三站点。我们提供软件、研究计划与受治理的智能体组织。伙伴可提供资本、独立复现、实测领域数据、芯片设计与制造、实验室、仪器或硬件在环设施。首次合作应明确一个问题、一个产出及判定成功的证据。不暗示已有伙伴承诺或获得融资。
+创建一所独立研究所是本计划的最终目标。我们寻求种子前融资与伙伴，与承担产品和商业工作的公司以及一家非营利研究公司一起创建它。目前研究计划属于一名自然人；这些实体与站点仍为提议，尚非已成立机构。初步地域构想包括瑞士或列支敦士登、捷克或斯洛伐克，以及地点尚未确定的中东第三站点。我们提供软件、研究计划与受治理的智能体组织。伙伴可提供资本、独立复现、实测领域数据、芯片设计与制造、实验室、仪器或硬件在环设施。首次合作应明确一个问题、一个产出及判定成功的证据。不暗示已有伙伴承诺或获得融资。
 <!-- profile-catalogue:partner:end -->
 
 ### 许可模型
