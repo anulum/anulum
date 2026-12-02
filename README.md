@@ -238,7 +238,7 @@ Projects are grouped by the research group that owns them, each group under its 
 
 ## Current focus
 
-<sub>Portfolio state verified <!-- verified-at -->2026-12-01<!-- /verified-at -->.</sub>
+<sub>Portfolio state verified <!-- verified-at -->2026-12-02<!-- /verified-at -->.</sub>
 
 <table>
   <tr>
@@ -260,7 +260,7 @@ Projects are grouped by the research group that owns them, each group under its 
 | 2026-11-25 | SYNAPSE CHANNEL | [v0.99.65](https://github.com/anulum/synapse-channel/tree/v0.99.65) | An owning hub authorises a federated peer for the request's namespace, and binds what it touches (core/federation_serving.py, core/handlers/operator_relay.py, core/handlers/multihub_claim.py, core/handlers/dead_letter_forwarding.py). |
 | 2026-11-24 | SYNAPSE CHANNEL | [v0.99.64](https://github.com/anulum/synapse-channel/tree/v0.99.64) | The tmux wait loop lives in one module. wait_and_wake and the wait command, backoff, first registration and bridge wait move to agent_tmux_wait. |
 
-<sub>Rendered from [anulum.li/news](https://anulum.li/news/) (the projects' CHANGELOG files) and [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) on 2026-12-01.</sub>
+<sub>Rendered from [anulum.li/news](https://anulum.li/news/) (the projects' CHANGELOG files) and [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) on 2026-12-02.</sub>
 <!-- profile-feeds:releases:end -->
 
 <!-- profile-feeds:publication:start -->
@@ -270,7 +270,7 @@ Projects are grouped by the research group that owns them, each group under its 
 |---|---|---|---|
 | 2026-10-11 | Preprint | The calibration epoch as the unit of evidence: preregistered parity-leakage and layout-transfer experiments on IQM Garnet | [10.5281/zenodo.23298119](https://doi.org/10.5281/zenodo.23298119) |
 
-<sub>Rendered from [anulum.li/news](https://anulum.li/news/) (the projects' CHANGELOG files) and [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) on 2026-12-01.</sub>
+<sub>Rendered from [anulum.li/news](https://anulum.li/news/) (the projects' CHANGELOG files) and [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) on 2026-12-02.</sub>
 <!-- profile-feeds:publication:end -->
 
 ## Timeline
