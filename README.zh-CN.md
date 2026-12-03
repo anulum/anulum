@@ -235,7 +235,7 @@ GitHub 个人资料概览
 <a id="current-focus"></a>
 ## 当前重点
 
-<sub>项目组合状态于 <!-- verified-at -->2026-12-02<!-- /verified-at --> 验证。</sub>
+<sub>项目组合状态于 <!-- verified-at -->2026-12-03<!-- /verified-at --> 验证。</sub>
 
 <table>
   <tr>
@@ -257,7 +257,7 @@ GitHub 个人资料概览
 | 2026-11-25 | SYNAPSE CHANNEL | [v0.99.65](https://github.com/anulum/synapse-channel/tree/v0.99.65) | An owning hub authorises a federated peer for the request's namespace, and binds what it touches (core/federation_serving.py, core/handlers/operator_relay.py, core/handlers/multihub_claim.py, core/handlers/dead_letter_forwarding.py). |
 | 2026-11-24 | SYNAPSE CHANNEL | [v0.99.64](https://github.com/anulum/synapse-channel/tree/v0.99.64) | The tmux wait loop lives in one module. wait_and_wake and the wait command, backoff, first registration and bridge wait move to agent_tmux_wait. |
 
-<sub>根据 [anulum.li/news](https://anulum.li/news/)（各项目的 CHANGELOG 文件）和 [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) 于 2026-12-02 生成。</sub>
+<sub>根据 [anulum.li/news](https://anulum.li/news/)（各项目的 CHANGELOG 文件）和 [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) 于 2026-12-03 生成。</sub>
 <!-- profile-feeds:releases:end -->
 
 <!-- profile-feeds:publication:start -->
@@ -267,7 +267,7 @@ GitHub 个人资料概览
 |---|---|---|---|
 | 2026-10-11 | Preprint | The calibration epoch as the unit of evidence: preregistered parity-leakage and layout-transfer experiments on IQM Garnet | [10.5281/zenodo.23298119](https://doi.org/10.5281/zenodo.23298119) |
 
-<sub>根据 [anulum.li/news](https://anulum.li/news/)（各项目的 CHANGELOG 文件）和 [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) 于 2026-12-02 生成。</sub>
+<sub>根据 [anulum.li/news](https://anulum.li/news/)（各项目的 CHANGELOG 文件）和 [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) 于 2026-12-03 生成。</sub>
 <!-- profile-feeds:publication:end -->
 
 ## 时间线
