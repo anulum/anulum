@@ -593,7 +593,7 @@ flowchart LR
 
 **03 · Agentic Coordination, Assurance and Continuity Systems.** 构建并检查本页所有项目的自主编码与验证系统，将作为开放基础设施推进到 1.0。它由 [SYNAPSE CHANNEL](https://github.com/anulum/synapse-channel)（带回执的智能体协调）、[Rigor Foundry](https://github.com/anulum/rigor-foundry)（受证据约束的审查）、[Director-AI](https://github.com/anulum/director-ai)（核对陈述是否有依据）和 Remanentia（可审计的记忆）组成。赞助用于智能体集群的模型与 GPU 机时、评估基准和 CI。
 
-### 四个领域
+### 五个领域
 
 | 领域 | 目标 | 赞助用途 |
 |---|---|---|
@@ -601,6 +601,7 @@ flowchart LR
 | **02 · Systems Integration and Control** | **SCPN Studio Hub**，联接所有研究组的 Studio：提供 Studio 目录和跨领域证据审计，按每项陈述实际适用的范围展示，并对任何可能接触硬件的操作执行准入检查，检查无法通过时默认拒绝。该组还维护 [scpn-control](https://github.com/anulum/scpn-control) 和 [scpn-phase-orchestrator](https://github.com/anulum/scpn-phase-orchestrator)。 | CI、硬件在环回放、文档 |
 | **04 · SC Neuromorphic Computing** | **SNN Studio 1.0**：覆盖脉冲神经网络完整生命周期的浏览器 IDE，目标是设计神经元模型、构建网络、用替代梯度训练、编译为 SystemVerilog 并综合到 FPGA，并为每次运行导出证据记录。基于 [sc-neurocore](https://github.com/anulum/sc-neurocore)，目前为开发预览版。 | FPGA 开发板与综合机时、测量平台、CI |
 | **05 · SCPN Quantum Computing** | **Quantum Studio**：基于 [scpn-quantum-control](https://github.com/anulum/scpn-quantum-control) 的工作台，提供现有内容及其关联的地图，支持设计电路并在模拟器和真实量子硬件上运行；每项结果都将附带原始计数、哈希、书面协议和判定规则，负结果也包括在内。 | QPU 机时、GPU 仿真、文档 |
+| **06 · Scientific Discovery and Experimentation** | **Probantia**：贯穿各组的受治理发现循环：运行前登记假设及其决策规则，以计算出的声明上限准入证据，用统一的基准测试与报告格式比较结果，所有记录只可追加，以便独立重放。目前有七个公开的仓库基础；不声称已完成任何发现闭环。 | 重放与复现计算、基准数据、CI |
 
 ### 面向机构
 

@@ -609,7 +609,7 @@ na dôkazy), [Director-AI](https://github.com/anulum/director-ai) (ukotvenie tvr
 (auditovateľná pamäť). Sponzorstvo platí čas modelov a GPU pre flotilu agentov,
 evaluačné benchmarky a CI.
 
-### Štyri domény
+### Päť domén
 
 | Doména | Cieľ | Sponzorstvo platí |
 |---|---|---|
@@ -617,6 +617,7 @@ evaluačné benchmarky a CI.
 | **02 · Systems Integration and Control** | **SCPN Studio Hub**, ktorý spája štúdiá všetkých skupín: katalóg štúdií, audit dôkazov naprieč doménami, každé tvrdenie zobrazené na svojej skutočnej hranici a fail-closed brána pre všetko, čo by sa mohlo dotknúť hardvéru. Skupina spravuje aj [scpn-control](https://github.com/anulum/scpn-control) a [scpn-phase-orchestrator](https://github.com/anulum/scpn-phase-orchestrator). | CI, hardware-in-the-loop replay, dokumentácia |
 | **04 · SC Neuromorphic Computing** | **SNN Studio 1.0**, prehliadačové IDE pre celý životný cyklus spikových sietí: návrh modelov neurónov, stavba sietí, tréning so surogátnymi gradientmi, kompilácia do SystemVerilogu a syntéza na FPGA, s exportovateľným dôkazovým záznamom každého behu. Postavené na [sc-neurocore](https://github.com/anulum/sc-neurocore); dnes vo fáze development preview. | FPGA dosky a čas na syntézu, meracie pracovisko, CI |
 | **05 · SCPN Quantum Computing** | **Quantum Studio**, pracovné prostredie nad [scpn-quantum-control](https://github.com/anulum/scpn-quantum-control): mapa toho, čo existuje a ako to súvisí, obvody navrhnuté a spustené na simulátoroch aj na skutočnom kvantovom hardvéri, a každý výsledok zabalený so surovými dátami, hashmi, písomným protokolom a rozhodovacím pravidlom, vrátane negatívnych výsledkov. | čas na QPU, GPU simulácie, dokumentácia |
+| **06 · Scientific Discovery and Experimentation** | **Probantia**, riadený cyklus objavovania naprieč skupinami: hypotéza a jej rozhodovacie pravidlo sa zaregistrujú pred behom, dôkazy sa prijímajú s vypočítaným stropom tvrdení, výsledky sa porovnávajú v jednom formáte benchmarku a správy a každý záznam sa uchováva tak, že sa doň len pridáva, aby sa dal nezávisle zopakovať. Dnes sedem verejných repozitárových základov; netvrdí sa, že by bol dokončený celý cyklus objavu. | výpočtový čas na zopakovanie a replikáciu, dáta pre benchmarky, CI |
 
 ### Pre organizácie
 

@@ -610,7 +610,7 @@ review), [Director-AI](https://github.com/anulum/director-ai) (grounding of clai
 Remanentia (auditable memory). Sponsorship pays for model and GPU
 time for the agent fleet, evaluation benchmarks and CI.
 
-### Four domains
+### Five domains
 
 | Domain | Goal | Sponsorship pays for |
 |---|---|---|
@@ -618,6 +618,7 @@ time for the agent fleet, evaluation benchmarks and CI.
 | **02 · Systems Integration and Control** | The **SCPN Studio Hub**, which federates the studios of all groups: a studio catalogue, evidence audited across domains, every claim shown at its true boundary, and fail-closed gating of anything that could touch hardware. The group also maintains [scpn-control](https://github.com/anulum/scpn-control) and [scpn-phase-orchestrator](https://github.com/anulum/scpn-phase-orchestrator). | CI, hardware-in-the-loop replay, documentation |
 | **04 · SC Neuromorphic Computing** | **SNN Studio 1.0**, the browser IDE for the whole spiking-network lifecycle: design neuron models, build networks, train with surrogate gradients, compile to SystemVerilog and synthesise to FPGA, with an exportable evidence record for every run. Built on [sc-neurocore](https://github.com/anulum/sc-neurocore); a development preview today. | FPGA boards and synthesis time, measurement bench, CI |
 | **05 · SCPN Quantum Computing** | **Quantum Studio**, a workbench on [scpn-quantum-control](https://github.com/anulum/scpn-quantum-control): a map of what exists and how it connects, circuits designed and run on simulators and real quantum hardware, and every result packaged with raw counts, hashes and a written protocol and decision rule, negative results included.  | QPU time, GPU simulation, documentation |
+| **06 · Scientific Discovery and Experimentation** | **Probantia**, a governed discovery cycle that runs across the groups: a hypothesis and its decision rule registered before the run, evidence admitted with computed claim ceilings, results compared in one benchmark and report format, and every record kept append-only for independent replay. Seven public repository foundations today; no completed discovery loop is claimed. | replay and replication compute, benchmark data, CI |
 
 ### For organisations
 

@@ -593,7 +593,7 @@ ATLAS-REACTORUM を含む 56 件の所属リポジトリ。27 件が公開、29 
 
 **03 · Agentic Coordination, Assurance and Continuity Systems.** このページのすべてのプロジェクトを構築・検査する自律型コーディング・検証システムを、オープンなインフラとして 1.0 まで仕上げます。[SYNAPSE CHANNEL](https://github.com/anulum/synapse-channel)（受領記録付きのエージェント協調）、[Rigor Foundry](https://github.com/anulum/rigor-foundry)（エビデンスに基づくレビュー）、[Director-AI](https://github.com/anulum/director-ai)（主張の根拠の確認）、Remanentia（監査可能なメモリ）で構成されます。スポンサーシップはエージェント群のモデル・GPU 時間、評価ベンチマーク、CI に充てられます。
 
-### 四つの領域
+### 五つの領域
 
 | 領域 | 目標 | スポンサーシップの用途 |
 |---|---|---|
@@ -601,6 +601,7 @@ ATLAS-REACTORUM を含む 56 件の所属リポジトリ。27 件が公開、29 
 | **02 · Systems Integration and Control** | 全グループの Studio を連携する **SCPN Studio Hub**：Studio カタログ、分野横断のエビデンス監査、各主張を実際に裏付けられた範囲で表示する機能を備え、ハードウェアに影響し得る操作は許可条件を確認できない場合に遮断します。[scpn-control](https://github.com/anulum/scpn-control) と [scpn-phase-orchestrator](https://github.com/anulum/scpn-phase-orchestrator) も保守しています。 | CI、ハードウェア・イン・ザ・ループ再生、ドキュメント |
 | **04 · SC Neuromorphic Computing** | **SNN Studio 1.0**：スパイキングネットワークのライフサイクル全体を扱うブラウザ IDE。1.0 では、ニューロンモデルの設計、ネットワーク構築、代理勾配による学習、SystemVerilog へのコンパイル、FPGA 向けの論理合成までを扱い、実行ごとのエビデンス記録をエクスポートできるようにすることを目標としています。[sc-neurocore](https://github.com/anulum/sc-neurocore) 上に構築され、現在は開発プレビューです。 | FPGA ボードと合成時間、測定ベンチ、CI |
 | **05 · SCPN Quantum Computing** | **Quantum Studio**：[scpn-quantum-control](https://github.com/anulum/scpn-quantum-control) を基盤とするワークベンチ。何が存在し、どうつながるかを示すマップを備え、回路を設計してシミュレーターと量子実機で実行できます。目標は、否定的な結果も含め、すべての結果を生の測定カウント、ハッシュ、文書化したプロトコルと判定規則とともにパッケージ化することです。 | QPU 時間、GPU シミュレーション、ドキュメント |
+| **06 · Scientific Discovery and Experimentation** | **Probantia**：グループ横断で統制された発見サイクルです。仮説と判断ルールを実行前に登録し、主張の上限を計算してエビデンスを受け入れ、結果を共通のベンチマーク・報告形式で比較し、すべての記録を追記のみで保持して独立した再実行に備えます。現在は七つの公開リポジトリ基盤があり、発見のループが完了したとは主張しません。 | 再実行と再現の計算資源、ベンチマークデータ、CI |
 
 ### 組織の方へ
 

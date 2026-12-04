@@ -613,7 +613,7 @@ entwickelt und prüft, als offene Infrastruktur bis zur Version 1.0. Es verbinde
 Sponsoring bezahlt Modell- und GPU-Zeit für die Agentenflotte,
 Evaluations-Benchmarks und CI.
 
-### Vier Domänen
+### Fünf Domänen
 
 | Domäne | Ziel | Sponsoring bezahlt |
 |---|---|---|
@@ -621,6 +621,7 @@ Evaluations-Benchmarks und CI.
 | **02 · Systems Integration and Control** | Der **SCPN Studio Hub**, der die Studios aller Gruppen verbindet: ein Studio-Katalog, domänenübergreifend geprüfte Evidenz, jede Aussage an ihrer tatsächlichen Grenze dargestellt und ein Fail-closed-Gate für alles, was Hardware berühren könnte. Die Gruppe pflegt auch [scpn-control](https://github.com/anulum/scpn-control) und [scpn-phase-orchestrator](https://github.com/anulum/scpn-phase-orchestrator). | CI, Hardware-in-the-Loop-Replay, Dokumentation |
 | **04 · SC Neuromorphic Computing** | **SNN Studio 1.0**, die Browser-IDE für den ganzen Lebenszyklus spikender Netze: Neuronenmodelle entwerfen, Netze bauen, mit Surrogatgradienten trainieren, nach SystemVerilog kompilieren und auf FPGA synthetisieren, mit einem exportierbaren Evidenzdatensatz für jeden Lauf. Aufgebaut auf [sc-neurocore](https://github.com/anulum/sc-neurocore); heute eine Entwicklungsvorschau. | FPGA-Boards und Synthesezeit, Messplatz, CI |
 | **05 · SCPN Quantum Computing** | **Quantum Studio**, eine Arbeitsumgebung auf [scpn-quantum-control](https://github.com/anulum/scpn-quantum-control): eine Karte dessen, was existiert und wie es zusammenhängt, Schaltungen, die auf Simulatoren und echter Quantenhardware entworfen und ausgeführt werden, und jedes Ergebnis mit Rohdaten, Hashes, schriftlichem Protokoll und Entscheidungsregel, negative Ergebnisse eingeschlossen. | QPU-Zeit, GPU-Simulation, Dokumentation |
+| **06 · Scientific Discovery and Experimentation** | **Probantia**, ein geregelter Entdeckungszyklus über alle Gruppen: Hypothese und Entscheidungsregel werden vor dem Lauf registriert, Evidenz wird mit berechneten Obergrenzen für Aussagen zugelassen, Ergebnisse werden in einem gemeinsamen Benchmark- und Berichtsformat verglichen, und jede Aufzeichnung bleibt für eine unabhängige Wiederholung nur erweiterbar. Heute sieben öffentliche Repository-Grundlagen; ein abgeschlossener Entdeckungszyklus wird nicht behauptet. | Rechenzeit für Wiederholung und Replikation, Benchmark-Daten, CI |
 
 ### Für Organisationen
 
