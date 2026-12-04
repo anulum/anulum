@@ -227,7 +227,7 @@ GitHub 個人プロフィール概要
   </tr>
   <tr>
     <td width="50%" valign="top"><strong><a href="https://protoscience.eu">PROTOSCIENCE</a></strong><br><sub>研究所とその公開研究プログラムの総称です。</sub><br><sub><a href="https://protoscience.eu">ウェブサイト</a></sub></td>
-    <td width="50%" valign="top"><strong><a href="https://fluctara.com/">FLUCTARA</a></strong> · <sub><strong>製品</strong></sub><br><sub>生成され、測定される構造化オーディオです。セッションは、決定的シードを用いる Rust と WebAudio のエンジンで名前付きパラメータ（バイノーラル、モノラル、アイソクロニック構成）から生成され、ラウドネスとトゥルーピークを確認したうえで、改ざんを検出できるレシートダイジェストで封印されます。プログラムは直接ダウンロードとアプリで提供しています。医療機器ではなく、診断や治療を行わず、専門的なケアに代わるものではありません。</sub><br><sub><a href="https://fluctara.com/">ウェブサイト</a> · <a href="https://app.fluctara.com/session">アプリ</a> · <a href="https://fluctara.com/technology/">技術</a> · <a href="https://fluctara.com/evidence-architecture/">エビデンス</a> · <a href="https://fluctara.com/safety/">安全な聴取</a></sub></td>
+    <td width="50%" valign="top"><strong><a href="https://fluctara.com/">FLUCTARA</a></strong> · <sub><strong>製品</strong></sub><br><sub>生成され、測定される構造化オーディオです。セッションは、決定的シードを用いる Rust と WebAudio のエンジンで名前付きパラメータ（バイノーラル、モノラル、アイソクロニック構成）から生成され、ラウドネスとトゥルーピークを確認したうえで、改ざんを検出できるレシートダイジェストで封印されます。プログラムは直接ダウンロードとアプリで提供しています。医療機器ではなく、診断や治療を行わず、専門的なケアに代わるものではありません。</sub><br><sub><a href="https://fluctara.com/">ウェブサイト</a> · <a href="https://app.fluctara.com/session">アプリ</a> · <a href="https://fluctara.com/technology/">技術</a> · <a href="https://fluctara.com/evidence-architecture/">エビデンス</a> · <a href="https://fluctara.com/sensory/">感覚ボディマップ</a> · <a href="https://fluctara.com/safety/">安全な聴取</a></sub></td>
   </tr>
 </table>
 

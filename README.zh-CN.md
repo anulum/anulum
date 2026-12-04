@@ -227,7 +227,7 @@ GitHub 个人资料概览
   </tr>
   <tr>
     <td width="50%" valign="top"><strong><a href="https://protoscience.eu">PROTOSCIENCE</a></strong><br><sub>实验室及其开放研究计划的总称。</sub><br><sub><a href="https://protoscience.eu">网站</a></sub></td>
-    <td width="50%" valign="top"><strong><a href="https://fluctara.com/">FLUCTARA</a></strong> · <sub><strong>产品</strong></sub><br><sub>结构化音频，经生成并测量。会话由具名参数（双耳、单耳和等时构造）在采用确定性种子的 Rust 与 WebAudio 引擎中生成，经过响度与真峰值检查，并以防篡改的回执摘要封存；节目以直接下载和应用内形式提供。并非医疗器械：不用于诊断或治疗，也不能替代专业护理。</sub><br><sub><a href="https://fluctara.com/">网站</a> · <a href="https://app.fluctara.com/session">应用</a> · <a href="https://fluctara.com/technology/">技术</a> · <a href="https://fluctara.com/evidence-architecture/">证据</a> · <a href="https://fluctara.com/safety/">安全收听</a></sub></td>
+    <td width="50%" valign="top"><strong><a href="https://fluctara.com/">FLUCTARA</a></strong> · <sub><strong>产品</strong></sub><br><sub>结构化音频，经生成并测量。会话由具名参数（双耳、单耳和等时构造）在采用确定性种子的 Rust 与 WebAudio 引擎中生成，经过响度与真峰值检查，并以防篡改的回执摘要封存；节目以直接下载和应用内形式提供。并非医疗器械：不用于诊断或治疗，也不能替代专业护理。</sub><br><sub><a href="https://fluctara.com/">网站</a> · <a href="https://app.fluctara.com/session">应用</a> · <a href="https://fluctara.com/technology/">技术</a> · <a href="https://fluctara.com/evidence-architecture/">证据</a> · <a href="https://fluctara.com/sensory/">感官身体图</a> · <a href="https://fluctara.com/safety/">安全收听</a></sub></td>
   </tr>
 </table>
 
