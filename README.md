@@ -57,7 +57,7 @@ Personal GitHub profile overview
   <a href="#collaboration">Collaboration</a>
 </p>
 
-Independent researcher and systems engineer based in Switzerland, developing scientific software and a governed research organisation under the Anulum name. Six active groups cover reactor systems, integration and control, agentic coordination and assurance, neuromorphic computing, quantum computing, and scientific discovery and experimentation; ANULUM Company Operations carries the company layer. Released software, architecture work, world-model development and intended hardware outputs have separate evidence boundaries. Founding an independent research institute is the ultimate aim; the institute and the company are offered for joint founding with partners.
+Independent researcher and systems engineer based in Switzerland, developing scientific software and a governed research organisation under the Anulum name. Six active groups cover reactor systems, integration and control, agentic coordination and assurance, neuromorphic computing, quantum computing, and scientific discovery and experimentation; ANULUM Company Operations carries the company layer. FLUCTARA, a structured-audio product that is generated and measured, is offered to the public at [fluctara.com](https://fluctara.com/). Released software, architecture work, world-model development and intended hardware outputs have separate evidence boundaries. Founding an independent research institute is the ultimate aim; the institute and the company are offered for joint founding with partners.
 
 <table>
   <tr>
@@ -231,7 +231,7 @@ Projects are grouped by the research group that owns them, each group under its 
   </tr>
   <tr>
     <td width="50%" valign="top"><strong><a href="https://protoscience.eu">PROTOSCIENCE</a></strong><br><sub>The umbrella name of the laboratory and its open research programme.</sub><br><sub><a href="https://protoscience.eu">Website</a></sub></td>
-    <td width="50%" valign="top"></td>
+    <td width="50%" valign="top"><strong><a href="https://fluctara.com/">FLUCTARA</a></strong> · <sub><strong>Product</strong></sub><br><sub>Structured audio, generated and measured. Sessions are generated from named parameters (binaural, monaural and isochronic construction) by a Rust and WebAudio engine with deterministic seeds, checked for loudness and true peak, and sealed with a tamper-evident receipt digest; programmes are sold as direct downloads and in the app. Not a medical device: it does not diagnose, treat or replace professional care.</sub><br><sub><a href="https://fluctara.com/">Website</a> · <a href="https://app.fluctara.com/session">App</a> · <a href="https://fluctara.com/technology/">Technology</a> · <a href="https://fluctara.com/evidence-architecture/">Evidence</a> · <a href="https://fluctara.com/safety/">Listening safety</a></sub></td>
   </tr>
 </table>
 
@@ -242,6 +242,7 @@ Projects are grouped by the research group that owns them, each group under its 
 | **Experimental** | Exploratory; interfaces and claims are not fixed |
 | **Evidence-bound** | Public claims are tied to measurements or artefacts |
 | **Foundation** | Public repository foundation: architecture, contracts and scaffolding; not yet a released capability |
+| **Product** | Offered to the public, with its own website, terms and prices |
 
 ## Current focus
 

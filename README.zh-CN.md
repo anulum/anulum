@@ -54,7 +54,7 @@ GitHub 个人资料概览
   <a href="#engineering-practice">工程实践</a> · <a href="#collaboration">合作</a>
 </p>
 
-我是常驻瑞士的独立研究人员和系统工程师，以 Anulum 名义开发科学软件，并建设一个具有治理机制的研究组织。六个活跃的研究组分别负责反应堆系统、集成与控制、智能体协调与保障、神经形态计算、量子计算以及科学发现与实验；ANULUM Company Operations 负责公司层面的事务。已发布的软件、架构工作、世界模型开发和计划中的硬件产出各有其证据边界。最终目标是创建一所独立研究所；我们寻求与伙伴共同创建研究所和公司。
+我是常驻瑞士的独立研究人员和系统工程师，以 Anulum 名义开发科学软件，并建设一个具有治理机制的研究组织。六个活跃的研究组分别负责反应堆系统、集成与控制、智能体协调与保障、神经形态计算、量子计算以及科学发现与实验；ANULUM Company Operations 负责公司层面的事务。FLUCTARA 是一款经生成并测量的结构化音频产品，已在 [fluctara.com](https://fluctara.com/) 面向公众提供。已发布的软件、架构工作、世界模型开发和计划中的硬件产出各有其证据边界。最终目标是创建一所独立研究所；我们寻求与伙伴共同创建研究所和公司。
 
 <table>
   <tr>
@@ -227,7 +227,7 @@ GitHub 个人资料概览
   </tr>
   <tr>
     <td width="50%" valign="top"><strong><a href="https://protoscience.eu">PROTOSCIENCE</a></strong><br><sub>实验室及其开放研究计划的总称。</sub><br><sub><a href="https://protoscience.eu">网站</a></sub></td>
-    <td width="50%" valign="top"></td>
+    <td width="50%" valign="top"><strong><a href="https://fluctara.com/">FLUCTARA</a></strong> · <sub><strong>产品</strong></sub><br><sub>结构化音频，经生成并测量。会话由具名参数（双耳、单耳和等时构造）在采用确定性种子的 Rust 与 WebAudio 引擎中生成，经过响度与真峰值检查，并以防篡改的回执摘要封存；节目以直接下载和应用内形式提供。并非医疗器械：不用于诊断或治疗，也不能替代专业护理。</sub><br><sub><a href="https://fluctara.com/">网站</a> · <a href="https://app.fluctara.com/session">应用</a> · <a href="https://fluctara.com/technology/">技术</a> · <a href="https://fluctara.com/evidence-architecture/">证据</a> · <a href="https://fluctara.com/safety/">安全收听</a></sub></td>
   </tr>
 </table>
 
@@ -238,6 +238,7 @@ GitHub 个人资料概览
 | **实验性** | 探索阶段；请勿将接口或主张视为固定 |
 | **证据约束** | 公开主张与测量或工件相绑定 |
 | **仓库基础** | 公开的仓库基础：架构、契约和框架；尚不是已发布的功能 |
+| **产品** | 面向公众提供，有自己的网站、条款和价格 |
 
 <a id="current-focus"></a>
 ## 当前重点

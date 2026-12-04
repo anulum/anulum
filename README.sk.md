@@ -57,7 +57,7 @@ Prehľad osobného profilu GitHub
   <a href="#spolupráca">Spolupráca</a>
 </p>
 
-Nezávislý výskumník a systémový inžinier pôsobiaci vo Švajčiarsku. Pod menom Anulum vyvíjam vedecký softvér a riadenú výskumnú organizáciu. Šesť aktívnych skupín pokrýva reaktorové systémy, integráciu a riadenie, koordináciu a kontrolu agentov, neuromorfné a kvantové výpočty a vedecké objavovanie a experimentovanie; firemnú vrstvu nesie ANULUM Company Operations. Vydaný softvér, architektonické práce, vývoj world models a zamýšľané hardvérové výstupy majú samostatné hranice dôkazov. Najvyšším cieľom je založiť nezávislý výskumný inštitút; inštitút a spoločnosť ponúkame na spoločné založenie s partnermi.
+Nezávislý výskumník a systémový inžinier pôsobiaci vo Švajčiarsku. Pod menom Anulum vyvíjam vedecký softvér a riadenú výskumnú organizáciu. Šesť aktívnych skupín pokrýva reaktorové systémy, integráciu a riadenie, koordináciu a kontrolu agentov, neuromorfné a kvantové výpočty a vedecké objavovanie a experimentovanie; firemnú vrstvu nesie ANULUM Company Operations. FLUCTARA, produkt so štruktúrovaným zvukom, ktorý sa generuje a meria, je verejne dostupná na [fluctara.com](https://fluctara.com/). Vydaný softvér, architektonické práce, vývoj world models a zamýšľané hardvérové výstupy majú samostatné hranice dôkazov. Najvyšším cieľom je založiť nezávislý výskumný inštitút; inštitút a spoločnosť ponúkame na spoločné založenie s partnermi.
 
 <table>
   <tr>
@@ -231,7 +231,7 @@ Projekty sú zoradené podľa výskumnej skupiny, ktorej patria; každá skupina
   </tr>
   <tr>
     <td width="50%" valign="top"><strong><a href="https://protoscience.eu">PROTOSCIENCE</a></strong><br><sub>Zastrešujúci názov laboratória a jeho otvoreného výskumného programu.</sub><br><sub><a href="https://protoscience.eu">Web</a></sub></td>
-    <td width="50%" valign="top"></td>
+    <td width="50%" valign="top"><strong><a href="https://fluctara.com/">FLUCTARA</a></strong> · <sub><strong>Produkt</strong></sub><br><sub>Štruktúrovaný zvuk, generovaný a meraný. Sedenia vznikajú z pomenovaných parametrov (binaurálna, monaurálna a izochrónna konštrukcia) v jadre napísanom v Ruste a WebAudio s deterministickými seedmi, kontroluje sa ich hlasitosť a skutočná špička (true peak) a uzatvárajú sa odtlačkom potvrdenia, ktorý odhalí každý zásah; programy sa predávajú ako priame stiahnutia a v aplikácii. Nie je to zdravotnícka pomôcka: nediagnostikuje, nelieči a nenahrádza odbornú starostlivosť.</sub><br><sub><a href="https://fluctara.com/">Web</a> · <a href="https://app.fluctara.com/session">Aplikácia</a> · <a href="https://fluctara.com/technology/">Technológia</a> · <a href="https://fluctara.com/evidence-architecture/">Dôkazy</a> · <a href="https://fluctara.com/safety/">Bezpečné počúvanie</a></sub></td>
   </tr>
 </table>
 
@@ -242,6 +242,7 @@ Projekty sú zoradené podľa výskumnej skupiny, ktorej patria; každá skupina
 | **Experimentálny** | Prieskumný; rozhrania ani tvrdenia nepovažujte za nemenné |
 | **Viazaný na dôkazy** | Verejné tvrdenia sú spojené s meraniami alebo artefaktmi |
 | **Základ** | Verejný základ repozitára: architektúra, kontrakty a kostra; zatiaľ nie vydaná schopnosť |
+| **Produkt** | Ponúkaný verejnosti, s vlastným webom, podmienkami a cenami |
 
 ## Aktuálne zameranie
 

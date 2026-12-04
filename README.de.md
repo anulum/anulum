@@ -57,7 +57,7 @@ Persönliche GitHub-Profilübersicht
   <a href="#zusammenarbeit">Zusammenarbeit</a>
 </p>
 
-Unabhängiger Forscher und Systemingenieur mit Sitz in der Schweiz. Unter dem Namen Anulum entwickle ich wissenschaftliche Software und eine geregelte Forschungsorganisation. Sechs aktive Gruppen arbeiten an Reaktorsystemen, Integration und Regelung, Agentenkoordination und Absicherung, neuromorphem Rechnen, Quantencomputing sowie wissenschaftlicher Entdeckung und Experimentation; ANULUM Company Operations trägt die Unternehmensebene. Veröffentlichte Software, Architekturarbeit, World Models und angestrebte Hardwareergebnisse haben getrennte Evidenzgrenzen. Die Gründung eines unabhängigen Forschungsinstituts ist das eigentliche Ziel; Institut und Unternehmen werden zur gemeinsamen Gründung mit Partnern angeboten.
+Unabhängiger Forscher und Systemingenieur mit Sitz in der Schweiz. Unter dem Namen Anulum entwickle ich wissenschaftliche Software und eine geregelte Forschungsorganisation. Sechs aktive Gruppen arbeiten an Reaktorsystemen, Integration und Regelung, Agentenkoordination und Absicherung, neuromorphem Rechnen, Quantencomputing sowie wissenschaftlicher Entdeckung und Experimentation; ANULUM Company Operations trägt die Unternehmensebene. FLUCTARA, ein Produkt für strukturierten Klang, der erzeugt und gemessen wird, wird öffentlich auf [fluctara.com](https://fluctara.com/) angeboten. Veröffentlichte Software, Architekturarbeit, World Models und angestrebte Hardwareergebnisse haben getrennte Evidenzgrenzen. Die Gründung eines unabhängigen Forschungsinstituts ist das eigentliche Ziel; Institut und Unternehmen werden zur gemeinsamen Gründung mit Partnern angeboten.
 
 <table>
   <tr>
@@ -231,7 +231,7 @@ Die Projekte sind nach der Forschungsgruppe geordnet, der sie gehören; jede Gru
   </tr>
   <tr>
     <td width="50%" valign="top"><strong><a href="https://protoscience.eu">PROTOSCIENCE</a></strong><br><sub>Der Dachname des Labors und seines offenen Forschungsprogramms.</sub><br><sub><a href="https://protoscience.eu">Website</a></sub></td>
-    <td width="50%" valign="top"></td>
+    <td width="50%" valign="top"><strong><a href="https://fluctara.com/">FLUCTARA</a></strong> · <sub><strong>Produkt</strong></sub><br><sub>Strukturierter Klang, erzeugt und gemessen. Sitzungen entstehen aus benannten Parametern (binaurale, monaurale und isochrone Konstruktion) in einer Rust- und WebAudio-Engine mit deterministischen Seeds, werden auf Lautheit und True Peak geprüft und mit einem manipulationssicheren Beleg-Digest versiegelt; Programme gibt es als direkte Downloads und in der App. Kein Medizinprodukt: Es stellt keine Diagnosen, behandelt nicht und ersetzt keine professionelle Versorgung.</sub><br><sub><a href="https://fluctara.com/">Website</a> · <a href="https://app.fluctara.com/session">App</a> · <a href="https://fluctara.com/technology/">Technologie</a> · <a href="https://fluctara.com/evidence-architecture/">Evidenz</a> · <a href="https://fluctara.com/safety/">Sicheres Hören</a></sub></td>
   </tr>
 </table>
 
@@ -242,6 +242,7 @@ Die Projekte sind nach der Forschungsgruppe geordnet, der sie gehören; jede Gru
 | **Experimentell** | Explorativ; Schnittstellen und Aussagen sind nicht als fest zu betrachten |
 | **Evidenzgebunden** | Öffentliche Aussagen sind an Messungen oder Artefakte gebunden |
 | **Grundlage** | Öffentliche Repository-Grundlage: Architektur, Verträge und Gerüst; noch keine veröffentlichte Fähigkeit |
+| **Produkt** | Öffentlich angeboten, mit eigener Website, eigenen Bedingungen und Preisen |
 
 ## Aktueller Fokus
 

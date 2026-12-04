@@ -54,7 +54,7 @@ GitHub 個人プロフィール概要
   <a href="#engineering-practice">エンジニアリング実践</a> · <a href="#collaboration">協力</a>
 </p>
 
-スイスを拠点とする独立研究者・システムエンジニアとして、Anulum の名で科学技術ソフトウェアを開発し、運営ルールを備えた研究組織を構築しています。活動中の 6 つのグループが、炉システム、統合と制御、エージェントの協調と保証、ニューロモーフィック計算、量子計算、科学的発見と実験を担当し、ANULUM Company Operations が事業運営を担います。リリース済みソフトウェア、アーキテクチャ設計、ワールドモデル開発、計画段階のハードウェア成果では、エビデンスが裏付ける範囲がそれぞれ異なります。最終的な目標は独立した研究所の設立であり、研究所と会社の共同設立をパートナーに提案しています。
+スイスを拠点とする独立研究者・システムエンジニアとして、Anulum の名で科学技術ソフトウェアを開発し、運営ルールを備えた研究組織を構築しています。活動中の 6 つのグループが、炉システム、統合と制御、エージェントの協調と保証、ニューロモーフィック計算、量子計算、科学的発見と実験を担当し、ANULUM Company Operations が事業運営を担います。FLUCTARA は、生成と測定を行う構造化オーディオの製品で、[fluctara.com](https://fluctara.com/) で一般に提供しています。リリース済みソフトウェア、アーキテクチャ設計、ワールドモデル開発、計画段階のハードウェア成果では、エビデンスが裏付ける範囲がそれぞれ異なります。最終的な目標は独立した研究所の設立であり、研究所と会社の共同設立をパートナーに提案しています。
 
 <table>
   <tr>
@@ -227,7 +227,7 @@ GitHub 個人プロフィール概要
   </tr>
   <tr>
     <td width="50%" valign="top"><strong><a href="https://protoscience.eu">PROTOSCIENCE</a></strong><br><sub>研究所とその公開研究プログラムの総称です。</sub><br><sub><a href="https://protoscience.eu">ウェブサイト</a></sub></td>
-    <td width="50%" valign="top"></td>
+    <td width="50%" valign="top"><strong><a href="https://fluctara.com/">FLUCTARA</a></strong> · <sub><strong>製品</strong></sub><br><sub>生成され、測定される構造化オーディオです。セッションは、決定的シードを用いる Rust と WebAudio のエンジンで名前付きパラメータ（バイノーラル、モノラル、アイソクロニック構成）から生成され、ラウドネスとトゥルーピークを確認したうえで、改ざんを検出できるレシートダイジェストで封印されます。プログラムは直接ダウンロードとアプリで提供しています。医療機器ではなく、診断や治療を行わず、専門的なケアに代わるものではありません。</sub><br><sub><a href="https://fluctara.com/">ウェブサイト</a> · <a href="https://app.fluctara.com/session">アプリ</a> · <a href="https://fluctara.com/technology/">技術</a> · <a href="https://fluctara.com/evidence-architecture/">エビデンス</a> · <a href="https://fluctara.com/safety/">安全な聴取</a></sub></td>
   </tr>
 </table>
 
@@ -238,6 +238,7 @@ GitHub 個人プロフィール概要
 | **実験的** | 探索段階。インターフェースや主張を固定と見なさないこと |
 | **エビデンス準拠** | 公開主張が測定または成果物に結び付いている |
 | **リポジトリ基盤** | 公開リポジトリの基盤：アーキテクチャ、契約、骨組み。まだ公開済みの機能ではない |
+| **製品** | 独自のウェブサイト、利用条件、価格のもとで一般に提供している |
 
 <a id="current-focus"></a>
 ## 現在の重点
