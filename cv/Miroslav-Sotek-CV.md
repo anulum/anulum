@@ -43,8 +43,8 @@ a 6-core workstation with an 8 GB GPU and a 2012 server.
 - **SC Neuromorphic Computing Systems:** SC-NeuroCore 4.2.0 lowers neuron
   equations to bit-exact fixed-point SystemVerilog (3,895 SHD samples
   bit-exact; three study layouts routed on open IHP SG13G2 at one typical
-  corner, not sign-off); Loop Timing Witness 0.4.0; 58 public repositories,
-  including 13 SC-NC component and 18 CIRCUIT platform foundations.
+  corner, not sign-off); Loop Timing Witness 0.4.0; 62 canonical repositories,
+  including 13 SC-NC component and 22 CIRCUIT platform foundations.
 - **ML models:** fine-tuned and distilled DeBERTa-v3 hallucination
   classifiers, a lightweight NLI model and a ModernBERT token-level RAGTruth
   detector, evaluated on AggreFact, RAGTruth and HaluEval and released on
