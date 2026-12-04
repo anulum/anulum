@@ -314,7 +314,7 @@ flowchart LR
 <!-- profile-catalogue:inventory:start -->
 **带日期的清单: 2026-12-04**
 
-项目组合共有 165 个仓库：100 个公开、7 个私有、58 个已在本地初始化但尚未公开。另有 3 个目录条目说明软件包、模块、工作区或架构目标。所有工作均在进行中。
+项目组合共有 165 个仓库：104 个公开、7 个私有、54 个已在本地初始化但尚未公开。另有 3 个目录条目说明软件包、模块、工作区或架构目标。所有工作均在进行中。
 
 每一行均注明其所属组的声明日期（2026 年 10 月 13 日至 12 月 4 日）。日期为 11 月 28 日至 12 月 4 日的行依据各组在本地规范主分支上的地图，公开镜像会延迟同步；公开状态于 2026 年 12 月 4 日检查。许可证信息是来源声明，并非法律审计。软件包发布与硬件资格验证各自独立。
 
@@ -512,10 +512,10 @@ flowchart LR
 | [CIRCUIT-DEVICES](https://github.com/anulum/circuit-devices)<br><sub>Device/TCAD and compact-model work, with process-specific validation.</sub> | 进行中 · component · Architecture documented · scaffold · implementation planned | 公开 | AGPL-3.0-or-later | 2026-12-04 |
 | [CIRCUIT-LEARNING](https://github.com/anulum/circuit-learning)<br><sub>The learning application of the circuit design process, built on DIRECTOR-AI: the process-model inventory, grader bundles, study templates and the circuit-graph exchange contract. It trains nothing itself and is never a sign-off verifier.</sub> | 进行中 · component · Architecture documented · scaffold · implementation planned | 公开 | AGPL-3.0-or-later | 2026-12-04 |
 | [CIRCUIT-PROTOTYPING](https://github.com/anulum/circuit-prototyping)<br><sub>FPGA emulation and prototype runs of one pinned chip design: design intake, ASIC-to-FPGA conversion with every substitution recorded, partition, inter-FPGA links, runs, debug captures and the host side of a hybrid run.</sub> | 进行中 · component · Architecture documented · scaffold · implementation planned | 公开 | AGPL-3.0-or-later | 2026-12-04 |
-| CIRCUIT-COMPONENTS<br><sub>Qualified part identity, approved sources, schematic symbols, footprints, 3D bodies, derating and validity of behavioural models.</sub> | 进行中 · component · Architecture documented · scaffold · integration and runtime planned | 本地，尚未公开 | AGPL-3.0-or-later; hardware design files CERN-OHL-S-2.0 | 2026-12-04 |
-| CIRCUIT-SCHEMATICS<br><sub>Hierarchical sheets, canonical connectivity, electrical rules, power and isolation. The simulation deck is an output of the canonical schematic.</sub> | 进行中 · component · Architecture documented · scaffold · integration and runtime planned | 本地，尚未公开 | AGPL-3.0-or-later; hardware design files CERN-OHL-S-2.0 | 2026-12-04 |
-| CIRCUIT-PCB<br><sub>Board stackup, layout, design rules, panel and test points, board integrity and references to field models. Consumes the canonical netlist.</sub> | 进行中 · component · Architecture documented · scaffold · integration and runtime planned | 本地，尚未公开 | AGPL-3.0-or-later; hardware design files CERN-OHL-S-2.0 | 2026-12-04 |
-| CIRCUIT-POWER-AND-INTERLOCKS<br><sub>Power and hardwired protection specifications, fault analysis and observation interfaces for local safety authority.</sub> | 进行中 · component · Architecture documented · scaffold · integration and runtime planned | 本地，尚未公开 | AGPL-3.0-or-later; hardware design files CERN-OHL-S-2.0 | 2026-12-04 |
+| [CIRCUIT-COMPONENTS](https://github.com/anulum/circuit-components)<br><sub>Qualified part identity, approved sources, schematic symbols, footprints, 3D bodies, derating and validity of behavioural models.</sub> | 进行中 · component · Architecture documented · scaffold · integration and runtime planned | 公开 | AGPL-3.0-or-later; hardware design files CERN-OHL-S-2.0 | 2026-12-04 |
+| [CIRCUIT-SCHEMATICS](https://github.com/anulum/circuit-schematics)<br><sub>Hierarchical sheets, canonical connectivity, electrical rules, power and isolation. The simulation deck is an output of the canonical schematic.</sub> | 进行中 · component · Architecture documented · scaffold · integration and runtime planned | 公开 | AGPL-3.0-or-later; hardware design files CERN-OHL-S-2.0 | 2026-12-04 |
+| [CIRCUIT-PCB](https://github.com/anulum/circuit-pcb)<br><sub>Board stackup, layout, design rules, panel and test points, board integrity and references to field models. Consumes the canonical netlist.</sub> | 进行中 · component · Architecture documented · scaffold · integration and runtime planned | 公开 | AGPL-3.0-or-later; hardware design files CERN-OHL-S-2.0 | 2026-12-04 |
+| [CIRCUIT-POWER-AND-INTERLOCKS](https://github.com/anulum/circuit-power-and-interlocks)<br><sub>Power and hardwired protection specifications, fault analysis and observation interfaces for local safety authority.</sub> | 进行中 · component · Architecture documented · scaffold · integration and runtime planned | 公开 | AGPL-3.0-or-later; hardware design files CERN-OHL-S-2.0 | 2026-12-04 |
 
 </details>
 

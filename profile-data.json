@@ -12,12 +12,12 @@
   },
   "stats": {
     "portfolio_repositories": 165,
-    "public_portfolio_repositories": 100,
+    "public_portfolio_repositories": 104,
     "private_portfolio_repositories": 7,
-    "unpublished_portfolio_repositories": 58,
+    "unpublished_portfolio_repositories": 54,
     "standalone_public_repositories": 0,
     "portfolios": 6,
-    "public_projects": 100,
+    "public_projects": 104,
     "pypi_projects": 20,
     "catalogue_entries": 168
   },
@@ -833,26 +833,26 @@
         {
           "id": "CIRCUIT-COMPONENTS",
           "name": "CIRCUIT-COMPONENTS",
-          "url": null,
-          "access": "unpublished"
+          "url": "https://github.com/anulum/circuit-components",
+          "access": "public"
         },
         {
           "id": "CIRCUIT-SCHEMATICS",
           "name": "CIRCUIT-SCHEMATICS",
-          "url": null,
-          "access": "unpublished"
+          "url": "https://github.com/anulum/circuit-schematics",
+          "access": "public"
         },
         {
           "id": "CIRCUIT-PCB",
           "name": "CIRCUIT-PCB",
-          "url": null,
-          "access": "unpublished"
+          "url": "https://github.com/anulum/circuit-pcb",
+          "access": "public"
         },
         {
           "id": "CIRCUIT-POWER-AND-INTERLOCKS",
           "name": "CIRCUIT-POWER-AND-INTERLOCKS",
-          "url": null,
-          "access": "unpublished"
+          "url": "https://github.com/anulum/circuit-power-and-interlocks",
+          "access": "public"
         }
       ],
       "group_id": "SC-NEUROMORPHIC-COMPUTING-SYSTEMS"
@@ -3487,8 +3487,8 @@
       "stage": "Architecture documented · scaffold · integration and runtime planned",
       "source_date": "2026-12-04",
       "licence": "AGPL-3.0-or-later; hardware design files CERN-OHL-S-2.0",
-      "access": "unpublished",
-      "url": null,
+      "access": "public",
+      "url": "https://github.com/anulum/circuit-components",
       "local_repository": true,
       "repository": true,
       "release": null,
@@ -3504,8 +3504,8 @@
       "stage": "Architecture documented · scaffold · integration and runtime planned",
       "source_date": "2026-12-04",
       "licence": "AGPL-3.0-or-later; hardware design files CERN-OHL-S-2.0",
-      "access": "unpublished",
-      "url": null,
+      "access": "public",
+      "url": "https://github.com/anulum/circuit-schematics",
       "local_repository": true,
       "repository": true,
       "release": null,
@@ -3521,8 +3521,8 @@
       "stage": "Architecture documented · scaffold · integration and runtime planned",
       "source_date": "2026-12-04",
       "licence": "AGPL-3.0-or-later; hardware design files CERN-OHL-S-2.0",
-      "access": "unpublished",
-      "url": null,
+      "access": "public",
+      "url": "https://github.com/anulum/circuit-pcb",
       "local_repository": true,
       "repository": true,
       "release": null,
@@ -3538,8 +3538,8 @@
       "stage": "Architecture documented · scaffold · integration and runtime planned",
       "source_date": "2026-12-04",
       "licence": "AGPL-3.0-or-later; hardware design files CERN-OHL-S-2.0",
-      "access": "unpublished",
-      "url": null,
+      "access": "public",
+      "url": "https://github.com/anulum/circuit-power-and-interlocks",
       "local_repository": true,
       "repository": true,
       "release": null,
