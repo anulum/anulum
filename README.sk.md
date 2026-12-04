@@ -57,7 +57,7 @@ Prehľad osobného profilu GitHub
   <a href="#spolupráca">Spolupráca</a>
 </p>
 
-Nezávislý výskumník a systémový inžinier pôsobiaci vo Švajčiarsku. Pod menom Anulum vyvíjam vedecký softvér a riadenú výskumnú organizáciu. Päť aktívnych skupín pokrýva reaktorové systémy, integráciu a riadenie, koordináciu a kontrolu agentov, neuromorfné a kvantové výpočty. Šiesta skupina Scientific Discovery and Experimentation sa formuje a firemnú vrstvu nesie ANULUM Company Operations. Vydaný softvér, architektonické práce, vývoj world models a zamýšľané hardvérové výstupy majú samostatné hranice dôkazov. Najvyšším cieľom je založiť nezávislý výskumný inštitút; inštitút a spoločnosť ponúkame na spoločné založenie s partnermi.
+Nezávislý výskumník a systémový inžinier pôsobiaci vo Švajčiarsku. Pod menom Anulum vyvíjam vedecký softvér a riadenú výskumnú organizáciu. Šesť aktívnych skupín pokrýva reaktorové systémy, integráciu a riadenie, koordináciu a kontrolu agentov, neuromorfné a kvantové výpočty a vedecké objavovanie a experimentovanie; firemnú vrstvu nesie ANULUM Company Operations. Vydaný softvér, architektonické práce, vývoj world models a zamýšľané hardvérové výstupy majú samostatné hranice dôkazov. Najvyšším cieľom je založiť nezávislý výskumný inštitút; inštitút a spoločnosť ponúkame na spoločné založenie s partnermi.
 
 <table>
   <tr>
@@ -134,7 +134,7 @@ Projekty sú zoradené podľa výskumnej skupiny, ktorej patria; každá skupina
 <table>
   <tr>
     <td width="260" align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/agentic-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/agentic-light.png"><img src="assets/groups/agentic-light.png" width="170" alt="Agentic Coordination, Assurance and Continuity Systems"></picture></td>
-    <td valign="middle"><strong>03 · Agentic Coordination, Assurance and Continuity Systems</strong><br><sub><strong>10 repozitárov · 5 verejných · 5 súkromných</strong></sub><br><sub>Nezávislé projekty na prevádzku agentov AI ako zodpovedných účastníkov vývoja: viacero agentov pracuje na tom istom softvéri bez prekrývajúcich sa zmien, kontroluje sa, čo agent tvrdí a čo sa chystá urobiť, a vzniká overiteľný záznam toho, čo sa naozaj stalo. Koordinácia sa pýta, kto na čom pracuje a kto to smie meniť; zabezpečenie sa pýta, či je tvrdenie ukotvené, akcia povolená a dôkaz v repozitári skutočný; kontinuita sa pýta, čo si práca pamätá medzi reláciami. Toto je motor, ktorý stavia a kontroluje každý projekt na tejto stránke.</sub><br><sub><a href="https://github.com/anulum/synapse-channel/blob/main/docs/ecosystem.md">Mapa skupiny</a></sub></td>
+    <td valign="middle"><strong>03 · Agentic Coordination, Assurance and Continuity Systems</strong><br><sub><strong>10 repozitárov · 5 verejných · 5 súkromných</strong></sub><br><sub>Nezávislé projekty na prevádzku agentov AI ako zodpovedných účastníkov vývoja: viacero agentov pracuje na tom istom softvéri bez prekrývajúcich sa zmien, kontroluje sa, čo agent tvrdí a čo sa chystá urobiť, a vzniká overiteľný záznam toho, čo sa naozaj stalo. Koordinácia sa pýta, kto na čom pracuje a kto to smie meniť; zabezpečenie sa pýta, či je tvrdenie ukotvené, akcia povolená a dôkaz v repozitári skutočný; kontinuita sa pýta, čo si práca pamätá medzi reláciami. SYNAPSE CHANNEL sa predstavuje ako koordinácia flotíl agentov AI pre kritické nasadenia: každý dôležitý krok sa pred vykonaním zarezervuje, ak to pravidlá vyžadujú, schváli ho oprávnený operátor, zapíše sa do denníka, do ktorého sa len pridáva, a dá sa neskôr zrekonštruovať. Toto je motor, ktorý stavia a kontroluje každý projekt na tejto stránke.</sub><br><sub><a href="https://github.com/anulum/synapse-channel/blob/main/docs/ecosystem.md">Mapa skupiny</a></sub></td>
   </tr>
 </table>
 
@@ -160,7 +160,7 @@ Projekty sú zoradené podľa výskumnej skupiny, ktorej patria; každá skupina
 <table>
   <tr>
     <td width="260" align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/neuromorphic-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/neuromorphic-light.png"><img src="assets/groups/neuromorphic-light.png" width="240" alt="SC Neuromorphic Computing Systems"></picture></td>
-    <td valign="middle"><strong>04 · SC Neuromorphic Computing Systems</strong><br><sub><strong>58 repozitárov · všetky verejné</strong></sub><br><sub>Spája modely impulzných neurónov, návrh obvodov a testovanie hardvéru, aby tímy mohli previesť návrh od experimentu až k výsledku, ktorý vedia overiť a zopakovať. SC-NeuroCore je trvalé verejné vývojové pracovisko; trinásť základov komponentov SC-NC, osemnásť základov platformy CIRCUIT a dvadsaťpäť nástrojov pre dôkazy a overovanie nesú jeho úlohy ďalej k cieleným vydaniam, všeobecnému obvodovému inžinierstvu a plánovanému prepojeniu s laboratóriom a výrobou.</sub><br><sub><a href="https://github.com/anulum/sc-neurocore/blob/main/docs/ecosystem.md">Mapa skupiny</a></sub></td>
+    <td valign="middle"><strong>04 · SC Neuromorphic Computing Systems</strong><br><sub><strong>62 repozitárov · 58 verejných · 4 zatiaľ nezverejnené</strong></sub><br><sub>Spája modely impulzných neurónov, návrh obvodov a testovanie hardvéru, aby tímy mohli previesť návrh od experimentu až k výsledku, ktorý vedia overiť a zopakovať. SC-NeuroCore je trvalé verejné vývojové pracovisko; trinásť základov komponentov SC-NC, osemnásť základov platformy CIRCUIT a dvadsaťpäť nástrojov pre dôkazy a overovanie nesú jeho úlohy ďalej k cieleným vydaniam, všeobecnému obvodovému inžinierstvu a plánovanému prepojeniu s laboratóriom a výrobou. Štyri ďalšie základy CIRCUIT, založené lokálne 3. decembra 2026 a zatiaľ nezverejnené, nesú proces elektroniky: súčiastky, schémy, dosky plošných spojov a obvody napájania a blokovania.</sub><br><sub><a href="https://github.com/anulum/sc-neurocore/blob/main/docs/ecosystem.md">Mapa skupiny</a></sub></td>
   </tr>
 </table>
 
@@ -184,7 +184,7 @@ Projekty sú zoradené podľa výskumnej skupiny, ktorej patria; každá skupina
 <table>
   <tr>
     <td width="260" align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/quantum-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/quantum-light.png"><img src="assets/groups/quantum-light.png" width="170" alt="SCPN Quantum Computing Systems"></picture></td>
-    <td valign="middle"><strong>05 · SCPN Quantum Computing Systems</strong><br><sub><strong>24 repozitárov · 1 verejný · 23 zatiaľ nezverejnených</strong></sub><br><sub>Cesta, ako môžu výskumníci, inžinieri riadenia a nezávislí recenzenti sledovať model viazaného systému od prvej simulácie až po presné dôkazy za výsledkom: protokoly zapísané pred behom, hardvérové balíky výsledkov so surovými početnosťami, kalibračné epochy a výslovné hranice bez tvrdenia o výhode. Plánovaný prechod na 10.0.0 dáva šestnástim cieľom komponentov a ôsmim nástrojom pre dôkazy vlastné zodpovednosti.</sub><br><sub><a href="https://github.com/anulum/scpn-quantum-control/blob/main/docs/ecosystem.md">Mapa skupiny</a></sub></td>
+    <td valign="middle"><strong>05 · SCPN Quantum Computing Systems</strong><br><sub><strong>26 repozitárov · 1 verejný · 25 zatiaľ nezverejnených</strong></sub><br><sub>Cesta, ako môžu výskumníci, inžinieri riadenia a nezávislí recenzenti sledovať model viazaného systému od prvej simulácie až po presné dôkazy za výsledkom: protokoly zapísané pred behom, hardvérové balíky výsledkov so surovými početnosťami, kalibračné epochy a výslovné hranice bez tvrdenia o výhode. Plánovaný prechod na 10.0.0 dáva šestnástim cieľom komponentov a ôsmim nástrojom pre dôkazy vlastné zodpovednosti. TRANSPILE-WITNESS má už vlastný lokálny repozitár a QUANTIZATION-WITNESS, ďalší overovací nástroj pre prechodové frekvencie, vznikol 2. decembra 2026.</sub><br><sub><a href="https://github.com/anulum/scpn-quantum-control/blob/main/docs/ecosystem.md">Mapa skupiny</a></sub></td>
   </tr>
 </table>
 
@@ -204,7 +204,14 @@ Projekty sú zoradené podľa výskumnej skupiny, ktorej patria; každá skupina
 <table>
   <tr>
     <td width="260" align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/discovery-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/discovery-light.png"><img src="assets/groups/discovery-light.png" width="170" alt="Scientific Discovery and Experimentation"></picture></td>
-    <td valign="middle"><strong>06 · Scientific Discovery and Experimentation</strong><br><sub><strong>Vo vzniku · zatiaľ bez verejného repozitára</strong></sub><br><sub>Koordinuje experimenty naprieč vedeckými oblasťami a zaznamenáva, ako bol každý výsledok získaný, posúdený a zopakovaný: od hypotézy a jej rozhodovacieho pravidla cez konkrétny beh a verdikt vlastníka oblasti až po nezávislé zopakovanie na uchovaných dátach. Autorita nad modelmi, hardvérom a verdiktmi zostáva tímom jednotlivých oblastí. Netvrdí sa, že by bol dokončený celý cyklus objavu.</sub></td>
+    <td valign="middle"><strong>06 · Scientific Discovery and Experimentation</strong><br><sub><strong>7 repozitárov · všetky verejné</strong></sub><br><sub>Koordinuje experimenty naprieč vedeckými oblasťami a zaznamenáva, ako bol každý výsledok získaný, posúdený a zopakovaný: od hypotézy a jej rozhodovacieho pravidla cez konkrétny beh a verdikt vlastníka oblasti až po nezávislé zopakovanie na uchovaných dátach. Od 3. decembra 2026 túto prácu nesie sedem verejných repozitárových základov; žiadna schopnosť zatiaľ nie je vydaná. Autorita nad modelmi, hardvérom a verdiktmi zostáva tímom jednotlivých oblastí. Netvrdí sa, že by bol dokončený celý cyklus objavu.</sub></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><strong><a href="https://github.com/anulum/probantia">Probantia</a></strong> · <sub><strong>Základ</strong></sub><br><sub>Hlavný projekt skupiny: cyklus vedeckého objavovania s výslovným oprávnením, s požiadavkami a rozhodnutiami, denníkom behov, evidenciou výdavkov a balíkmi na replikáciu.</sub></td>
+    <td width="50%" valign="top"><strong><a href="https://github.com/anulum/probantia-admission">Základy Discovery</a></strong> · <sub><strong>Základ</strong></sub><br><sub>Šesť ďalších verejných základov: <a href="https://github.com/anulum/probantia-admission">prijímanie dôkazov</a> s vypočítaným stropom tvrdení, <a href="https://github.com/anulum/congruentia-benchmark">benchmark Congruentia</a> s formátom správy, <a href="https://github.com/anulum/probantia-experiments">adaptéry experimentov</a>, <a href="https://github.com/anulum/probantia-registry">register záznamov</a>, do ktorého sa len pridáva, <a href="https://github.com/anulum/probantia-agent-calibration">kalibrácia agentov</a> a <a href="https://github.com/anulum/probantia-laboratory-bridge">most k laboratóriám</a> len na čítanie.</sub></td>
   </tr>
 </table>
 
@@ -238,14 +245,15 @@ Projekty sú zoradené podľa výskumnej skupiny, ktorej patria; každá skupina
 
 ## Aktuálne zameranie
 
-<sub>Stav portfólia overený <!-- verified-at -->2026-12-03<!-- /verified-at -->.</sub>
+<sub>Stav portfólia overený <!-- verified-at -->2026-12-04<!-- /verified-at -->.</sub>
 
 <table>
   <tr>
-    <td width="25%"><strong>Reaktorové portfólio</strong><br><sub>Konsolidácia spoločných jadier a riadenej pravdy zariadení v 26 verejných reaktorových repozitároch.</sub></td>
-    <td width="25%"><strong>Spoľahlivosť agentov</strong><br><sub>Spojenie koordinácie, pamäte, overovania odpovedí, kontroly akcií a dôkazov o repozitároch bez zotretia hraníc vlastníctva.</sub></td>
-    <td width="25%"><strong>Od výskumu k hardvéru</strong><br><sub>Vedecké modely prevedené cez natívnu akceleráciu, formálne kontroly, RTL, hardvérové behy a kontrolovateľné balíky výsledkov.</sub></td>
-    <td width="25%"><strong>Otvorený návrh čipov</strong><br><sub>AI agenti, ktorí navrhujú a overujú čipy pod kontrolami, ktoré nemôžu meniť. SC-NeuroCore 4.2.0 prekladá podporované rovnice neurónov do bitovo presného SystemVerilogu; študijné layouty sa routujú na otvorenom procese IHP SG13G2; osemnásť základov platformy CIRCUIT je verejných.</sub></td>
+    <td width="20%"><strong>Reaktorové portfólio</strong><br><sub>Konsolidácia spoločných jadier a riadenej pravdy zariadení v 26 verejných reaktorových repozitároch.</sub></td>
+    <td width="20%"><strong>Spoľahlivosť agentov</strong><br><sub>Koordinácia flotíl agentov AI pre kritické nasadenia spojená s ukotvením odpovedí, kontrolou akcií, pamäťou a dôkazmi o repozitároch bez zotretia hraníc vlastníctva.</sub></td>
+    <td width="20%"><strong>Od výskumu k hardvéru</strong><br><sub>Vedecké modely prevedené cez natívnu akceleráciu, formálne kontroly, RTL, hardvérové behy a kontrolovateľné balíky výsledkov.</sub></td>
+    <td width="20%"><strong>Otvorený návrh čipov</strong><br><sub>AI agenti, ktorí navrhujú a overujú čipy pod kontrolami, ktoré nemôžu meniť. SC-NeuroCore 4.2.0 prekladá podporované rovnice neurónov do bitovo presného SystemVerilogu; študijné layouty sa routujú na otvorenom procese IHP SG13G2; osemnásť základov platformy CIRCUIT je verejných a štyri ďalšie pre súčiastky, schémy, dosky a blokovania vznikli lokálne 3. decembra 2026.</sub></td>
+    <td width="20%"><strong>Vedecké objavovanie</strong><br><sub>Sedem verejných repozitárových základov pre riadený cyklus objavovania: prijímanie dôkazov s vypočítaným stropom tvrdení, spoločný formát benchmarku a správy a register záznamov, do ktorého sa len pridáva. Netvrdí sa, že by bol dokončený celý cyklus objavu.</sub></td>
   </tr>
 </table>
 
@@ -260,7 +268,7 @@ Projekty sú zoradené podľa výskumnej skupiny, ktorej patria; každá skupina
 | 2026-11-25 | SYNAPSE CHANNEL | [v0.99.65](https://github.com/anulum/synapse-channel/tree/v0.99.65) | An owning hub authorises a federated peer for the request's namespace, and binds what it touches (core/federation_serving.py, core/handlers/operator_relay.py, core/handlers/multihub_claim.py, core/handlers/dead_letter_forwarding.py). |
 | 2026-11-24 | SYNAPSE CHANNEL | [v0.99.64](https://github.com/anulum/synapse-channel/tree/v0.99.64) | The tmux wait loop lives in one module. wait_and_wake and the wait command, backoff, first registration and bridge wait move to agent_tmux_wait. |
 
-<sub>Vykreslené z [anulum.li/news](https://anulum.li/news/) (súbory CHANGELOG projektov) a [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) dňa 2026-12-03.</sub>
+<sub>Vykreslené z [anulum.li/news](https://anulum.li/news/) (súbory CHANGELOG projektov) a [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) dňa 2026-12-04.</sub>
 <!-- profile-feeds:releases:end -->
 
 <!-- profile-feeds:publication:start -->
@@ -270,7 +278,7 @@ Projekty sú zoradené podľa výskumnej skupiny, ktorej patria; každá skupina
 |---|---|---|---|
 | 2026-10-11 | Preprint | The calibration epoch as the unit of evidence: preregistered parity-leakage and layout-transfer experiments on IQM Garnet | [10.5281/zenodo.23298119](https://doi.org/10.5281/zenodo.23298119) |
 
-<sub>Vykreslené z [anulum.li/news](https://anulum.li/news/) (súbory CHANGELOG projektov) a [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) dňa 2026-12-03.</sub>
+<sub>Vykreslené z [anulum.li/news](https://anulum.li/news/) (súbory CHANGELOG projektov) a [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) dňa 2026-12-04.</sub>
 <!-- profile-feeds:publication:end -->
 
 ## Časová os
@@ -306,11 +314,11 @@ flowchart LR
 ## Mapa ekosystému
 
 <!-- profile-catalogue:inventory:start -->
-**Dátovaný inventár: 2026-12-01**
+**Dátovaný inventár: 2026-12-04**
 
-152 repozitárov portfólia: 93 verejných, 7 súkromných a 52 lokálne inicializovaných, nezverejnených. Ďalších 6 položiek katalógu opisuje balíky, moduly, pracoviská alebo architektonické ciele. Na všetkých sa pracuje.
+165 repozitárov portfólia: 100 verejných, 7 súkromných a 58 lokálne inicializovaných, nezverejnených. Ďalších 5 položiek katalógu opisuje balíky, moduly, pracoviská alebo architektonické ciele. Na všetkých sa pracuje.
 
-Každý riadok nesie dátum deklarácie svojej skupiny (13. októbra až 1. decembra 2026; riadky s dátumom od 28. novembra vychádzajú z máp skupín z toho dňa); verejnosť repozitárov bola overená 1. decembra 2026. Licencie sú deklarácie zdrojov, nie právny audit. Vydanie balíka a kvalifikácia hardvéru sú samostatné veci.
+Každý riadok nesie dátum deklarácie svojej skupiny (13. októbra až 3. decembra 2026; riadky s dátumom 28. novembra vychádzajú z máp skupín z toho dňa a riadky z 2. alebo 3. decembra z vlastných deklarácií nových repozitárov); verejnosť repozitárov bola overená 4. decembra 2026. Licencie sú deklarácie zdrojov, nie právny audit. Vydanie balíka a kvalifikácia hardvéru sú samostatné veci.
 
 <p align="center">
   <img alt="Portfolio repositories" src="assets/badges/mapped-repositories.svg">
@@ -438,9 +446,9 @@ Desať repozitárov pre koordináciu, kontrolu, pamäť a riadené akcie. HushLi
 </details>
 
 <details>
-<summary><strong>04 · SC Neuromorphic Computing Systems</strong> · 58 repozitárov · 60 položiek katalógu</summary>
+<summary><strong>04 · SC Neuromorphic Computing Systems</strong> · 62 repozitárov · 64 položiek katalógu</summary>
 
-Všetkých 58 repozitárov je verejných: trvalé pracovisko SC-NeuroCore, Loop Timing Witness, tri spoločné nástroje pre dôkazy, 22 nástrojov pre dôkazy a overovanie, 13 základov komponentov SC-NC-* vyčlenených z pracoviska a 18 základov obvodovej platformy CIRCUIT-*. Dva modulové/podmienené ciele tvoria spolu 60 položiek katalógu. Väčšina týchto repozitárov sú architektonické a repozitárové základy, nie vydané schopnosti. LOOP-TIMING-WITNESS má verejný hostiteľský balík; kvalifikácia fyzickej dosky čaká.
+62 repozitárov, z toho 58 verejných: trvalé pracovisko SC-NeuroCore, Loop Timing Witness, tri spoločné nástroje pre dôkazy, 22 nástrojov pre dôkazy a overovanie, 13 základov komponentov SC-NC-* vyčlenených z pracoviska a 18 základov obvodovej platformy CIRCUIT-*. Štyri ďalšie základy CIRCUIT-* pre súčiastky, schémy, dosky plošných spojov a obvody napájania a blokovania vznikli lokálne 3. decembra 2026 a zatiaľ nie sú zverejnené. Dva modulové/podmienené ciele tvoria spolu 64 položiek katalógu. Väčšina týchto repozitárov sú architektonické a repozitárové základy, nie vydané schopnosti. LOOP-TIMING-WITNESS má verejný hostiteľský balík; kvalifikácia fyzickej dosky čaká.
 
 [Architektonické mapy skupín](https://github.com/anulum/sc-neurocore/blob/main/docs/ecosystem.md)
 
@@ -506,13 +514,17 @@ Všetkých 58 repozitárov je verejných: trvalé pracovisko SC-NeuroCore, Loop 
 | [CIRCUIT-DEVICES](https://github.com/anulum/circuit-devices)<br><sub>Device/TCAD and compact-model work, with process-specific validation.</sub> | Prebieha · component · Public scaffold · repository foundation, no domain runtime | Verejný | AGPL-3.0-or-later | 2026-11-28 |
 | [CIRCUIT-LEARNING](https://github.com/anulum/circuit-learning)<br><sub>Governed learning of circuit design processes.</sub> | Prebieha · component · Public scaffold · repository foundation, no domain runtime | Verejný | AGPL-3.0-or-later | 2026-11-28 |
 | [CIRCUIT-PROTOTYPING](https://github.com/anulum/circuit-prototyping)<br><sub>Checkable FPGA emulation and prototype evidence.</sub> | Prebieha · component · Public scaffold · repository foundation, no domain runtime | Verejný | AGPL-3.0-or-later | 2026-11-28 |
+| CIRCUIT-COMPONENTS<br><sub>One checkable identity for every electronic part: manufacturer part number, approved vendors and parametric limits, decided deterministically without machine learning.</sub> | Prebieha · component · Local foundation · founded 2026-12-03, not yet published | Lokálny, nezverejnený | AGPL-3.0-or-later; hardware design files CERN-OHL-S-2.0 | 2026-12-03 |
+| CIRCUIT-SCHEMATICS<br><sub>Turns a board design into one checkable circuit: hierarchical schematic sheets, one compiled netlist that layout and fabrication test both follow, and a power tree with budgets and sequencing.</sub> | Prebieha · component · Local foundation · founded 2026-12-03, not yet published | Lokálny, nezverejnený | AGPL-3.0-or-later; hardware design files CERN-OHL-S-2.0 | 2026-12-03 |
+| CIRCUIT-PCB<br><sub>Printed circuit board design and checks: stackups with frequency- and temperature-dependent materials, board geometry, and design rules for clearance and creepage, RF, cryogenic stress and manufacturability.</sub> | Prebieha · component · Local foundation · founded 2026-12-03, not yet published | Lokálny, nezverejnený | AGPL-3.0-or-later; hardware design files CERN-OHL-S-2.0 | 2026-12-03 |
+| CIRCUIT-POWER-AND-INTERLOCKS<br><sub>Circuits where a fault can hurt people or destroy equipment: hardwired, fail-closed interlock and veto circuits with no software in the trip path, single-fault analyses and high-voltage pulsed-power drivers.</sub> | Prebieha · component · Local foundation · founded 2026-12-03, not yet published | Lokálny, nezverejnený | AGPL-3.0-or-later; hardware design files CERN-OHL-S-2.0 | 2026-12-03 |
 
 </details>
 
 <details>
-<summary><strong>05 · SCPN Quantum Computing Systems</strong> · 24 repozitárov · 28 položiek katalógu</summary>
+<summary><strong>05 · SCPN Quantum Computing Systems</strong> · 26 repozitárov · 29 položiek katalógu</summary>
 
-Trvalé pracovisko SCPN-QUANTUM-CONTROL; oscillatools a SCPN-QUANTUM-ENGINE sú samostatné distribúcie, nie ďalšie pracoviská. Vyvíja sa šestnásť komponentových a osem nástrojových cieľov; QUANTUM_LAB je pracovný priestor. Licencie a vydania samostatných balíkov sa odlišujú od rodičovského projektu.
+Trvalé pracovisko SCPN-QUANTUM-CONTROL; oscillatools a SCPN-QUANTUM-ENGINE sú samostatné distribúcie, nie ďalšie pracoviská. Vyvíja sa šestnásť komponentových a osem nástrojových cieľov. TRANSPILE-WITNESS má už vlastný lokálny repozitár a QUANTIZATION-WITNESS vznikol lokálne 2. decembra 2026 ako ďalší overovací nástroj. QUANTUM_LAB je pracovný priestor. Licencie a vydania samostatných balíkov sa odlišujú od rodičovského projektu.
 
 [Architektonické mapy skupín](https://github.com/anulum/scpn-quantum-control/blob/main/docs/ecosystem.md)
 
@@ -522,7 +534,7 @@ Trvalé pracovisko SCPN-QUANTUM-CONTROL; oscillatools a SCPN-QUANTUM-ENGINE sú 
 | oscillatools<br><sub>Classical coupled-phase-oscillator dynamics, observables, sensitivities and control-oriented numerical tools.</sub> | Prebieha · package · Released software · ongoing development | Cieľ / modul / balík | AGPL-3.0-or-later | 2026-11-14 |
 | scpn-quantum-engine<br><sub>Optional Rust/PyO3 numerical acceleration and native computation used by supported workbench paths.</sub> | Prebieha · package · Released software · ongoing development | Cieľ / modul / balík | AGPL-3.0-or-later | 2026-11-14 |
 | QPU-RESULT-PACK<br><sub>Preserve raw results and their provenance, derivations and reviewable presentation.</sub> | Prebieha · tool · Implementation and integration | Lokálny, nezverejnený | AGPL-3.0-or-later by file headers; no licence field in packaging | 2026-11-14 |
-| TRANSPILE-WITNESS<br><sub>Retain scoped observations about compilation semantics, layout, global phase and replay.</sub> | Prebieha · tool · Implementation and integration | Cieľ / modul / balík | AGPL-3.0-or-later by file headers; no licence field in packaging | 2026-11-14 |
+| TRANSPILE-WITNESS<br><sub>Retains observations about quantum circuit compilation: equivalence checks in separate processes, actual compiler callbacks, complete QPY output bytes and explicit layout maps.</sub> | Prebieha · tool · Local repository initialised · source under development, no release | Lokálny, nezverejnený | AGPL-3.0-or-later | 2026-12-02 |
 | MITIGATION-WITNESS<br><sub>Evaluate mitigation on declared measurement panels with retained inputs and uncertainty.</sub> | Prebieha · tool · Implementation and integration | Lokálny, nezverejnený | AGPL-3.0-or-later | 2026-11-14 |
 | SCPN-QC-CONTRACTS<br><sub>Versioned parameter, result, semantic and evidence interface contracts shared by components.</sub> | Prebieha · component · In development · workbench transition, no domain package version | Lokálny, nezverejnený | AGPL-3.0-or-later by its LICENSE file and file headers; no licence field in packaging | 2026-11-28 |
 | SCPN-QC-CORE<br><sub>Configuration, logging, resource budgets and generic Kuramoto-XY problem foundations, separated from paper-specific research assumptions.</sub> | Prebieha · component · Planned name · workbench transition, no standalone version | Lokálny, nezverejnený | Undecided for independent release | 2026-11-28 |
@@ -546,16 +558,26 @@ Trvalé pracovisko SCPN-QUANTUM-CONTROL; oscillatools a SCPN-QUANTUM-ENGINE sú 
 | GRADIENT-WITNESS<br><sub>Check software derivatives against declared analytic, parameter-shift and finite-difference references, including complex, finite-shot and cross-framework cases.</sub> | Prebieha · tool · Planned name · no standalone version | Lokálny, nezverejnený | Undecided for independent release | 2026-11-28 |
 | CONFORMANCE-WITNESS<br><sub>Check versioned OpenQASM 3, adapter behaviour, provenance fields and repository-evidence criteria against their normative clauses and actual entry points.</sub> | Prebieha · tool · Planned name · no standalone version | Lokálny, nezverejnený | Undecided for independent release | 2026-11-28 |
 | QUANTUM_LAB<br><sub>Reserved research workspace name; implementation role is not assigned in the group map.</sub> | Prebieha · workspace · Planned name · reserved research workspace | Cieľ / modul / balík | Not stated | 2026-11-28 |
+| QUANTIZATION-WITNESS<br><sub>Independently verifies transition frequencies against a physical circuit model with explicit mode identity, units and design provenance; the local implementation checks a single lossless LC mode.</sub> | Prebieha · tool · Local construction preview · no release | Lokálny, nezverejnený | AGPL-3.0-or-later | 2026-12-02 |
 
 ↔ EVIDENCE-MANIFEST-TOOLKIT · RANDOMNESS-WITNESS · EXPERIMENT-LEDGER
 
 </details>
 
 <details>
-<summary><strong>06 · Scientific Discovery and Experimentation</strong> · 0 repozitárov · 0 položiek katalógu</summary>
+<summary><strong>06 · Scientific Discovery and Experimentation</strong> · 7 repozitárov · 7 položiek katalógu</summary>
 
-Registrovaná 12. októbra 2026; vo formovaní; nula registrovaných projektov a repozitárov. Vlastní postup hypotéza → experiment → kontrola → záznam → návrh aktualizácie modelu a spoločný formát benchmarku a správy. Doménové modely, hardvér a oprávnenie na vykonávanie zostávajú príslušným skupinám. Uzavretý vedecký cyklus sa nedeklaruje.
+Od 3. decembra 2026 sedem verejných repozitárových základov: Probantia, hlavný projekt skupiny, ktorý riadi cyklus objavovania s výslovným oprávnením, ďalej prijímanie dôkazov s vypočítaným stropom tvrdení, spoločný formát benchmarku a správy Congruentia, adaptéry experimentov, register záznamov, do ktorého sa len pridáva, kalibrácia agentov a most k laboratóriám len na čítanie. Všetky sú architektonické a repozitárové základy; žiadna schopnosť zatiaľ nie je vydaná. Doménové modely, hardvér a oprávnenie na vykonávanie zostávajú príslušným skupinám. Uzavretý vedecký cyklus sa nedeklaruje.
 
+| Projekt / komponent | Úloha a fáza vývoja | Repozitár / dostupnosť | Deklarovaná licencia | Dátum zdroja |
+|---|---|---|---|---|
+| [Probantia](https://github.com/anulum/probantia)<br><sub>Flagship of the group: runs the scientific discovery cycle under explicit authority, with a cycle state machine, requests and decisions, a run-journal client, spend accounting and replication bundles.</sub> | Prebieha · component · Public scaffold · architecture and contracts, capabilities planned | Verejný | AGPL-3.0-or-later | 2026-12-03 |
+| [Probantia Admission](https://github.com/anulum/probantia-admission)<br><sub>Record model and deterministic admission of scientific evidence with computed claim ceilings, receipts, the experiment adapter protocol and golden vectors.</sub> | Prebieha · component · Public scaffold · architecture and contracts, capabilities planned | Verejný | AGPL-3.0-or-later | 2026-12-03 |
+| [Congruentia Benchmark](https://github.com/anulum/congruentia-benchmark)<br><sub>Cross-domain scientific benchmark and report format with a reference validator, fixture pairs and bounded claim synthesis.</sub> | Prebieha · tool · Public scaffold · architecture and contracts, capabilities planned | Verejný | AGPL-3.0-or-later | 2026-12-03 |
+| [Probantia Experiments](https://github.com/anulum/probantia-experiments)<br><sub>Discovery-side experiment adapters, inspectors, planted challenges and forecast scorers; never a domain model or oracle.</sub> | Prebieha · component · Public scaffold · architecture and contracts, capabilities planned | Verejný | AGPL-3.0-or-later | 2026-12-03 |
+| [Probantia Registry](https://github.com/anulum/probantia-registry)<br><sub>Append-only, content-addressed scientific record graph with intake provenance and its generated public projection.</sub> | Prebieha · data repository · Public scaffold · architecture and contracts, capabilities planned | Verejný | AGPL-3.0-or-later | 2026-12-03 |
+| [Probantia Agent Calibration](https://github.com/anulum/probantia-agent-calibration)<br><sub>Measures agent calibration and reviewer independence on admitted outcomes, with scientific-method playbooks.</sub> | Prebieha · tool · Public scaffold · architecture and contracts, capabilities planned | Verejný | AGPL-3.0-or-later | 2026-12-03 |
+| [Probantia Laboratory Bridge](https://github.com/anulum/probantia-laboratory-bridge)<br><sub>Read-only bridge to partner laboratories: requests out; manifests, verdict references and receipts back. It never actuates.</sub> | Prebieha · component · Public scaffold · architecture and contracts, capabilities planned | Verejný | AGPL-3.0-or-later | 2026-12-03 |
 
 </details>
 <!-- profile-catalogue:inventory:end -->
@@ -628,14 +650,14 @@ evaluačné benchmarky a CI.
 [PyPI](https://pypi.org/user/anulum/)
 
 <!-- profile-catalogue:packages:start -->
-20 pomenovaných distribúcií bolo jednotlivo overených cez PyPI JSON API dňa 2026-12-01. Ide o overený zoznam, nie o úplný súpis celého účtu. Verzie sú metadáta balíkov, nie vedecká validácia ani zodpovedajúce historické DOI vydania.
+20 pomenovaných distribúcií bolo jednotlivo overených cez PyPI JSON API dňa 2026-12-04. Ide o overený zoznam, nie o úplný súpis celého účtu. Verzie sú metadáta balíkov, nie vedecká validácia ani zodpovedajúce historické DOI vydania.
 
 <details>
 <summary><strong>Publikované distribúcie</strong> · 20</summary>
 
 | PyPI | Verzia |
 |---|---|
-| [synapse-channel](https://pypi.org/project/synapse-channel/) | 0.99.70 |
+| [synapse-channel](https://pypi.org/project/synapse-channel/) | 0.99.71 |
 | [scpn-phase-orchestrator](https://pypi.org/project/scpn-phase-orchestrator/) | 1.5.0 |
 | [spo-kernel](https://pypi.org/project/spo-kernel/) | 0.5.11 |
 | [director-ai](https://pypi.org/project/director-ai/) | 3.21.0 |

@@ -54,7 +54,7 @@ GitHub 个人资料概览
   <a href="#engineering-practice">工程实践</a> · <a href="#collaboration">合作</a>
 </p>
 
-我是常驻瑞士的独立研究人员和系统工程师，以 Anulum 名义开发科学软件，并建设一个具有治理机制的研究组织。五个活跃的研究组分别负责反应堆系统、集成与控制、智能体协调与保障、神经形态计算和量子计算。第六个研究组 Scientific Discovery and Experimentation 正在组建，ANULUM Company Operations 负责公司层面的事务。已发布的软件、架构工作、世界模型开发和计划中的硬件产出各有其证据边界。最终目标是创建一所独立研究所；我们寻求与伙伴共同创建研究所和公司。
+我是常驻瑞士的独立研究人员和系统工程师，以 Anulum 名义开发科学软件，并建设一个具有治理机制的研究组织。六个活跃的研究组分别负责反应堆系统、集成与控制、智能体协调与保障、神经形态计算、量子计算以及科学发现与实验；ANULUM Company Operations 负责公司层面的事务。已发布的软件、架构工作、世界模型开发和计划中的硬件产出各有其证据边界。最终目标是创建一所独立研究所；我们寻求与伙伴共同创建研究所和公司。
 
 <table>
   <tr>
@@ -130,7 +130,7 @@ GitHub 个人资料概览
 <table>
   <tr>
     <td width="260" align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/agentic-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/agentic-light.png"><img src="assets/groups/agentic-light.png" width="170" alt="Agentic Coordination, Assurance and Continuity Systems"></picture></td>
-    <td valign="middle"><strong>03 · Agentic Coordination, Assurance and Continuity Systems</strong><br><sub><strong>10 个仓库 · 5 个公开 · 5 个私有</strong></sub><br><sub>让 AI 智能体作为可问责的工程参与者运行的独立项目：多个智能体在同一软件上工作而不发生重叠修改，检查智能体所说的话及其即将执行的操作，并对实际发生的事情保留可验证的记录。协调回答谁在做什么、谁可以修改；保障回答陈述是否有依据、操作是否被允许、仓库中的证据是否真实；连续性回答工作在会话之间记住了什么。这是构建并检查本页每个项目的引擎。</sub><br><sub><a href="https://github.com/anulum/synapse-channel/blob/main/docs/ecosystem.md">组地图</a></sub></td>
+    <td valign="middle"><strong>03 · Agentic Coordination, Assurance and Continuity Systems</strong><br><sub><strong>10 个仓库 · 5 个公开 · 5 个私有</strong></sub><br><sub>让 AI 智能体作为可问责的工程参与者运行的独立项目：多个智能体在同一软件上工作而不发生重叠修改，检查智能体所说的话及其即将执行的操作，并对实际发生的事情保留可验证的记录。协调回答谁在做什么、谁可以修改；保障回答陈述是否有依据、操作是否被允许、仓库中的证据是否真实；连续性回答工作在会话之间记住了什么。SYNAPSE CHANNEL 定位为面向 AI 智能体集群的关键任务协调：每个有后果的步骤在执行前先行认领，在策略要求时由授权操作员批准，记录在只可追加的日志中，并可在事后重建。这是构建并检查本页每个项目的引擎。</sub><br><sub><a href="https://github.com/anulum/synapse-channel/blob/main/docs/ecosystem.md">组地图</a></sub></td>
   </tr>
 </table>
 
@@ -156,7 +156,7 @@ GitHub 个人资料概览
 <table>
   <tr>
     <td width="260" align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/neuromorphic-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/neuromorphic-light.png"><img src="assets/groups/neuromorphic-light.png" width="240" alt="SC Neuromorphic Computing Systems"></picture></td>
-    <td valign="middle"><strong>04 · SC Neuromorphic Computing Systems</strong><br><sub><strong>58 个仓库 · 全部公开</strong></sub><br><sub>将脉冲神经元模型、电路设计与硬件测试连接起来，使团队能从设计实验得到可查验、可复现的结果。SC-NeuroCore 是永久公开的开发工作台；十三个 SC-NC 组件基础仓库、十八个 CIRCUIT 平台基础仓库和二十五个证据与见证工具，分别承接按组件的发布、通用电路工程，以及计划中的实验室与制造流程集成。</sub><br><sub><a href="https://github.com/anulum/sc-neurocore/blob/main/docs/ecosystem.md">组地图</a></sub></td>
+    <td valign="middle"><strong>04 · SC Neuromorphic Computing Systems</strong><br><sub><strong>62 个仓库 · 58 个公开 · 4 个尚未公开</strong></sub><br><sub>将脉冲神经元模型、电路设计与硬件测试连接起来，使团队能从设计实验得到可查验、可复现的结果。SC-NeuroCore 是永久公开的开发工作台；十三个 SC-NC 组件基础仓库、十八个 CIRCUIT 平台基础仓库和二十五个证据与见证工具，分别承接按组件的发布、通用电路工程，以及计划中的实验室与制造流程集成。另有四个 CIRCUIT 基础仓库于 2026 年 12 月 3 日在本地建立，尚未公开，承接电子流程：元器件、原理图、印刷电路板以及电源与联锁电路。</sub><br><sub><a href="https://github.com/anulum/sc-neurocore/blob/main/docs/ecosystem.md">组地图</a></sub></td>
   </tr>
 </table>
 
@@ -180,7 +180,7 @@ GitHub 个人资料概览
 <table>
   <tr>
     <td width="260" align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/quantum-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/quantum-light.png"><img src="assets/groups/quantum-light.png" width="170" alt="SCPN Quantum Computing Systems"></picture></td>
-    <td valign="middle"><strong>05 · SCPN Quantum Computing Systems</strong><br><sub><strong>24 个仓库 · 1 个公开 · 23 个尚未公开</strong></sub><br><sub>让研究人员、控制工程师和独立审阅者能够沿着耦合系统模型，从第一次模拟一直追溯到结果背后的确切证据：运行前提交的协议、带原始计数的硬件结果包、校准时段，并明确界定哪些结果不构成量子优势主张。按计划迁移至 10.0.0 后，十六个承接拆分工作的组件和八个证据工具将各有明确职责。</sub><br><sub><a href="https://github.com/anulum/scpn-quantum-control/blob/main/docs/ecosystem.md">组地图</a></sub></td>
+    <td valign="middle"><strong>05 · SCPN Quantum Computing Systems</strong><br><sub><strong>26 个仓库 · 1 个公开 · 25 个尚未公开</strong></sub><br><sub>让研究人员、控制工程师和独立审阅者能够沿着耦合系统模型，从第一次模拟一直追溯到结果背后的确切证据：运行前提交的协议、带原始计数的硬件结果包、校准时段，并明确界定哪些结果不构成量子优势主张。按计划迁移至 10.0.0 后，十六个承接拆分工作的组件和八个证据工具将各有明确职责。TRANSPILE-WITNESS 现已有自己的本地仓库；另一个针对跃迁频率的见证工具 QUANTIZATION-WITNESS 于 2026 年 12 月 2 日启动。</sub><br><sub><a href="https://github.com/anulum/scpn-quantum-control/blob/main/docs/ecosystem.md">组地图</a></sub></td>
   </tr>
 </table>
 
@@ -200,7 +200,14 @@ GitHub 个人资料概览
 <table>
   <tr>
     <td width="260" align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/discovery-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/discovery-light.png"><img src="assets/groups/discovery-light.png" width="170" alt="Scientific Discovery and Experimentation"></picture></td>
-    <td valign="middle"><strong>06 · Scientific Discovery and Experimentation</strong><br><sub><strong>筹建中 · 尚无公开仓库</strong></sub><br><sub>协调跨科学领域的实验，并记录每项结果的取得过程、判定依据和重放方式：从假设及其决策规则，到具体的一次运行、领域负责人的判定，再到基于保留数据的独立重放。模型、硬件和结论的权限仍归各领域团队所有。不声称已完成任何发现闭环。</sub></td>
+    <td valign="middle"><strong>06 · Scientific Discovery and Experimentation</strong><br><sub><strong>7 个仓库 · 全部公开</strong></sub><br><sub>协调跨科学领域的实验，并记录每项结果的取得过程、判定依据和重放方式：从假设及其决策规则，到具体的一次运行、领域负责人的判定，再到基于保留数据的独立重放。自 2026 年 12 月 3 日起，七个公开的仓库基础承担这项工作，尚无已发布的功能。模型、硬件和结论的权限仍归各领域团队所有。不声称已完成任何发现闭环。</sub></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><strong><a href="https://github.com/anulum/probantia">Probantia</a></strong> · <sub><strong>仓库基础</strong></sub><br><sub>研究组的旗舰项目：在明确授权下运行的科学发现循环，包括请求与决策、运行日志、开支记录和复现包。</sub></td>
+    <td width="50%" valign="top"><strong><a href="https://github.com/anulum/probantia-admission">Discovery 仓库基础</a></strong> · <sub><strong>仓库基础</strong></sub><br><sub>另外六个公开的仓库基础：计算声明上限的<a href="https://github.com/anulum/probantia-admission">证据准入</a>、<a href="https://github.com/anulum/congruentia-benchmark">Congruentia 基准测试</a>及其报告格式、<a href="https://github.com/anulum/probantia-experiments">实验适配器</a>、只可追加的<a href="https://github.com/anulum/probantia-registry">记录注册库</a>、<a href="https://github.com/anulum/probantia-agent-calibration">智能体校准</a>，以及只读的<a href="https://github.com/anulum/probantia-laboratory-bridge">实验室桥接</a>。</sub></td>
   </tr>
 </table>
 
@@ -235,14 +242,15 @@ GitHub 个人资料概览
 <a id="current-focus"></a>
 ## 当前重点
 
-<sub>项目组合状态于 <!-- verified-at -->2026-12-03<!-- /verified-at --> 验证。</sub>
+<sub>项目组合状态于 <!-- verified-at -->2026-12-04<!-- /verified-at --> 验证。</sub>
 
 <table>
   <tr>
-    <td width="25%"><strong>反应堆项目组合</strong><br><sub>在 26 个公开反应堆仓库中整合共享内核，并统一维护受治理的装置信息。</sub></td>
-    <td width="25%"><strong>智能体保障</strong><br><sub>在不打破各方职责边界的前提下，连接协调、记忆、响应保障、操作审查和仓库证据。</sub></td>
-    <td width="25%"><strong>从研究到硬件</strong><br><sub>让科学模型依次经过原生加速、形式化检查、RTL、硬件运行，形成可查验的结果包。</sub></td>
-    <td width="25%"><strong>开放芯片设计</strong><br><sub>AI 智能体在其无权修改的检查机制约束下设计并验证芯片。SC-NeuroCore 4.2.0 将受支持的神经元方程编译为逐位精确的 SystemVerilog；研究用版图可在开放的 IHP SG13G2 工艺上完成布线；十八个 CIRCUIT 平台基础仓库已公开。</sub></td>
+    <td width="20%"><strong>反应堆项目组合</strong><br><sub>在 26 个公开反应堆仓库中整合共享内核，并统一维护受治理的装置信息。</sub></td>
+    <td width="20%"><strong>智能体保障</strong><br><sub>面向 AI 智能体集群的关键任务协调，在不打破各方职责边界的前提下，连接响应依据检查、操作审查、记忆和仓库证据。</sub></td>
+    <td width="20%"><strong>从研究到硬件</strong><br><sub>让科学模型依次经过原生加速、形式化检查、RTL、硬件运行，形成可查验的结果包。</sub></td>
+    <td width="20%"><strong>开放芯片设计</strong><br><sub>AI 智能体在其无权修改的检查机制约束下设计并验证芯片。SC-NeuroCore 4.2.0 将受支持的神经元方程编译为逐位精确的 SystemVerilog；研究用版图可在开放的 IHP SG13G2 工艺上完成布线；十八个 CIRCUIT 平台基础仓库已公开，另有四个涵盖元器件、原理图、电路板与联锁电路的基础仓库于 2026 年 12 月 3 日在本地建立。</sub></td>
+    <td width="20%"><strong>科学发现</strong><br><sub>七个公开的仓库基础，服务于受治理的发现循环：计算声明上限的证据准入、共同的基准测试与报告格式，以及只可追加的记录注册库。不声称已完成任何发现闭环。</sub></td>
   </tr>
 </table>
 
@@ -257,7 +265,7 @@ GitHub 个人资料概览
 | 2026-11-25 | SYNAPSE CHANNEL | [v0.99.65](https://github.com/anulum/synapse-channel/tree/v0.99.65) | An owning hub authorises a federated peer for the request's namespace, and binds what it touches (core/federation_serving.py, core/handlers/operator_relay.py, core/handlers/multihub_claim.py, core/handlers/dead_letter_forwarding.py). |
 | 2026-11-24 | SYNAPSE CHANNEL | [v0.99.64](https://github.com/anulum/synapse-channel/tree/v0.99.64) | The tmux wait loop lives in one module. wait_and_wake and the wait command, backoff, first registration and bridge wait move to agent_tmux_wait. |
 
-<sub>根据 [anulum.li/news](https://anulum.li/news/)（各项目的 CHANGELOG 文件）和 [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) 于 2026-12-03 生成。</sub>
+<sub>根据 [anulum.li/news](https://anulum.li/news/)（各项目的 CHANGELOG 文件）和 [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) 于 2026-12-04 生成。</sub>
 <!-- profile-feeds:releases:end -->
 
 <!-- profile-feeds:publication:start -->
@@ -267,7 +275,7 @@ GitHub 个人资料概览
 |---|---|---|---|
 | 2026-10-11 | Preprint | The calibration epoch as the unit of evidence: preregistered parity-leakage and layout-transfer experiments on IQM Garnet | [10.5281/zenodo.23298119](https://doi.org/10.5281/zenodo.23298119) |
 
-<sub>根据 [anulum.li/news](https://anulum.li/news/)（各项目的 CHANGELOG 文件）和 [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) 于 2026-12-03 生成。</sub>
+<sub>根据 [anulum.li/news](https://anulum.li/news/)（各项目的 CHANGELOG 文件）和 [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) 于 2026-12-04 生成。</sub>
 <!-- profile-feeds:publication:end -->
 
 ## 时间线
@@ -303,11 +311,11 @@ flowchart LR
 ## 项目组合生态系统
 
 <!-- profile-catalogue:inventory:start -->
-**带日期的清单: 2026-12-01**
+**带日期的清单: 2026-12-04**
 
-项目组合共有 152 个仓库：93 个公开、7 个私有、52 个已在本地初始化但尚未公开。另有 6 个目录条目说明软件包、模块、工作区或架构目标。所有工作均在进行中。
+项目组合共有 165 个仓库：100 个公开、7 个私有、58 个已在本地初始化但尚未公开。另有 5 个目录条目说明软件包、模块、工作区或架构目标。所有工作均在进行中。
 
-每一行均注明其所属组的声明日期（2026 年 10 月 13 日至 12 月 1 日；日期为 11 月 28 日及以后的行依据当日的组地图）；公开状态于 2026 年 12 月 1 日检查。许可证信息是来源声明，并非法律审计。软件包发布与硬件资格验证各自独立。
+每一行均注明其所属组的声明日期（2026 年 10 月 13 日至 12 月 3 日；日期为 11 月 28 日的行依据当日的组地图，日期为 12 月 2 日或 3 日的行依据新仓库自身的声明）；公开状态于 2026 年 12 月 4 日检查。许可证信息是来源声明，并非法律审计。软件包发布与硬件资格验证各自独立。
 
 <p align="center">
   <img alt="Portfolio repositories" src="assets/badges/mapped-repositories.svg">
@@ -435,9 +443,9 @@ flowchart LR
 </details>
 
 <details>
-<summary><strong>04 · SC Neuromorphic Computing Systems</strong> · 58 个仓库 · 60 个目录条目</summary>
+<summary><strong>04 · SC Neuromorphic Computing Systems</strong> · 62 个仓库 · 64 个目录条目</summary>
 
-全部 58 个仓库均已公开：永久 SC-NeuroCore 工作台、Loop Timing Witness、三个共享证据工具、22 个证据与见证工具、从工作台拆分出的 13 个组件基础仓库（SC-NC-*）以及 18 个电路平台基础仓库（CIRCUIT-*）。两个模块/条件目标使目录总数达到 60。这些仓库大多是架构与仓库基础，并非已发布的功能。LOOP-TIMING-WITNESS 已有公开的主机端软件包；物理板卡资格验证仍待完成。
+共 62 个仓库，其中 58 个已公开：永久 SC-NeuroCore 工作台、Loop Timing Witness、三个共享证据工具、22 个证据与见证工具、从工作台拆分出的 13 个组件基础仓库（SC-NC-*）以及 18 个电路平台基础仓库（CIRCUIT-*）。另有四个 CIRCUIT-* 基础仓库于 2026 年 12 月 3 日在本地建立，涵盖元器件、原理图、印刷电路板以及电源与联锁电路，尚未公开。两个模块/条件目标使目录总数达到 64。这些仓库大多是架构与仓库基础，并非已发布的功能。LOOP-TIMING-WITNESS 已有公开的主机端软件包；物理板卡资格验证仍待完成。
 
 [各组架构图](https://github.com/anulum/sc-neurocore/blob/main/docs/ecosystem.md)
 
@@ -503,13 +511,17 @@ flowchart LR
 | [CIRCUIT-DEVICES](https://github.com/anulum/circuit-devices)<br><sub>Device/TCAD and compact-model work, with process-specific validation.</sub> | 进行中 · component · Public scaffold · repository foundation, no domain runtime | 公开 | AGPL-3.0-or-later | 2026-11-28 |
 | [CIRCUIT-LEARNING](https://github.com/anulum/circuit-learning)<br><sub>Governed learning of circuit design processes.</sub> | 进行中 · component · Public scaffold · repository foundation, no domain runtime | 公开 | AGPL-3.0-or-later | 2026-11-28 |
 | [CIRCUIT-PROTOTYPING](https://github.com/anulum/circuit-prototyping)<br><sub>Checkable FPGA emulation and prototype evidence.</sub> | 进行中 · component · Public scaffold · repository foundation, no domain runtime | 公开 | AGPL-3.0-or-later | 2026-11-28 |
+| CIRCUIT-COMPONENTS<br><sub>One checkable identity for every electronic part: manufacturer part number, approved vendors and parametric limits, decided deterministically without machine learning.</sub> | 进行中 · component · Local foundation · founded 2026-12-03, not yet published | 本地，尚未公开 | AGPL-3.0-or-later; hardware design files CERN-OHL-S-2.0 | 2026-12-03 |
+| CIRCUIT-SCHEMATICS<br><sub>Turns a board design into one checkable circuit: hierarchical schematic sheets, one compiled netlist that layout and fabrication test both follow, and a power tree with budgets and sequencing.</sub> | 进行中 · component · Local foundation · founded 2026-12-03, not yet published | 本地，尚未公开 | AGPL-3.0-or-later; hardware design files CERN-OHL-S-2.0 | 2026-12-03 |
+| CIRCUIT-PCB<br><sub>Printed circuit board design and checks: stackups with frequency- and temperature-dependent materials, board geometry, and design rules for clearance and creepage, RF, cryogenic stress and manufacturability.</sub> | 进行中 · component · Local foundation · founded 2026-12-03, not yet published | 本地，尚未公开 | AGPL-3.0-or-later; hardware design files CERN-OHL-S-2.0 | 2026-12-03 |
+| CIRCUIT-POWER-AND-INTERLOCKS<br><sub>Circuits where a fault can hurt people or destroy equipment: hardwired, fail-closed interlock and veto circuits with no software in the trip path, single-fault analyses and high-voltage pulsed-power drivers.</sub> | 进行中 · component · Local foundation · founded 2026-12-03, not yet published | 本地，尚未公开 | AGPL-3.0-or-later; hardware design files CERN-OHL-S-2.0 | 2026-12-03 |
 
 </details>
 
 <details>
-<summary><strong>05 · SCPN Quantum Computing Systems</strong> · 24 个仓库 · 28 个目录条目</summary>
+<summary><strong>05 · SCPN Quantum Computing Systems</strong> · 26 个仓库 · 29 个目录条目</summary>
 
-永久 SCPN-QUANTUM-CONTROL 工作台；oscillatools 与 SCPN-QUANTUM-ENGINE 是独立发行包，不是额外的工作台。16 个组件目标与 8 个工具目标正在开发；QUANTUM_LAB 是工作区。独立软件包的许可证及发布状态与父项目分开处理。
+永久 SCPN-QUANTUM-CONTROL 工作台；oscillatools 与 SCPN-QUANTUM-ENGINE 是独立发行包，不是额外的工作台。16 个组件目标与 8 个工具目标正在开发。TRANSPILE-WITNESS 现已有自己的本地仓库，QUANTIZATION-WITNESS 则于 2026 年 12 月 2 日作为又一个见证工具在本地启动。QUANTUM_LAB 是工作区。独立软件包的许可证及发布状态与父项目分开处理。
 
 [各组架构图](https://github.com/anulum/scpn-quantum-control/blob/main/docs/ecosystem.md)
 
@@ -519,7 +531,7 @@ flowchart LR
 | oscillatools<br><sub>Classical coupled-phase-oscillator dynamics, observables, sensitivities and control-oriented numerical tools.</sub> | 进行中 · package · Released software · ongoing development | 目标 / 模块 / 软件包 | AGPL-3.0-or-later | 2026-11-14 |
 | scpn-quantum-engine<br><sub>Optional Rust/PyO3 numerical acceleration and native computation used by supported workbench paths.</sub> | 进行中 · package · Released software · ongoing development | 目标 / 模块 / 软件包 | AGPL-3.0-or-later | 2026-11-14 |
 | QPU-RESULT-PACK<br><sub>Preserve raw results and their provenance, derivations and reviewable presentation.</sub> | 进行中 · tool · Implementation and integration | 本地，尚未公开 | AGPL-3.0-or-later by file headers; no licence field in packaging | 2026-11-14 |
-| TRANSPILE-WITNESS<br><sub>Retain scoped observations about compilation semantics, layout, global phase and replay.</sub> | 进行中 · tool · Implementation and integration | 目标 / 模块 / 软件包 | AGPL-3.0-or-later by file headers; no licence field in packaging | 2026-11-14 |
+| TRANSPILE-WITNESS<br><sub>Retains observations about quantum circuit compilation: equivalence checks in separate processes, actual compiler callbacks, complete QPY output bytes and explicit layout maps.</sub> | 进行中 · tool · Local repository initialised · source under development, no release | 本地，尚未公开 | AGPL-3.0-or-later | 2026-12-02 |
 | MITIGATION-WITNESS<br><sub>Evaluate mitigation on declared measurement panels with retained inputs and uncertainty.</sub> | 进行中 · tool · Implementation and integration | 本地，尚未公开 | AGPL-3.0-or-later | 2026-11-14 |
 | SCPN-QC-CONTRACTS<br><sub>Versioned parameter, result, semantic and evidence interface contracts shared by components.</sub> | 进行中 · component · In development · workbench transition, no domain package version | 本地，尚未公开 | AGPL-3.0-or-later by its LICENSE file and file headers; no licence field in packaging | 2026-11-28 |
 | SCPN-QC-CORE<br><sub>Configuration, logging, resource budgets and generic Kuramoto-XY problem foundations, separated from paper-specific research assumptions.</sub> | 进行中 · component · Planned name · workbench transition, no standalone version | 本地，尚未公开 | Undecided for independent release | 2026-11-28 |
@@ -543,16 +555,26 @@ flowchart LR
 | GRADIENT-WITNESS<br><sub>Check software derivatives against declared analytic, parameter-shift and finite-difference references, including complex, finite-shot and cross-framework cases.</sub> | 进行中 · tool · Planned name · no standalone version | 本地，尚未公开 | Undecided for independent release | 2026-11-28 |
 | CONFORMANCE-WITNESS<br><sub>Check versioned OpenQASM 3, adapter behaviour, provenance fields and repository-evidence criteria against their normative clauses and actual entry points.</sub> | 进行中 · tool · Planned name · no standalone version | 本地，尚未公开 | Undecided for independent release | 2026-11-28 |
 | QUANTUM_LAB<br><sub>Reserved research workspace name; implementation role is not assigned in the group map.</sub> | 进行中 · workspace · Planned name · reserved research workspace | 目标 / 模块 / 软件包 | Not stated | 2026-11-28 |
+| QUANTIZATION-WITNESS<br><sub>Independently verifies transition frequencies against a physical circuit model with explicit mode identity, units and design provenance; the local implementation checks a single lossless LC mode.</sub> | 进行中 · tool · Local construction preview · no release | 本地，尚未公开 | AGPL-3.0-or-later | 2026-12-02 |
 
 ↔ EVIDENCE-MANIFEST-TOOLKIT · RANDOMNESS-WITNESS · EXPERIMENT-LEDGER
 
 </details>
 
 <details>
-<summary><strong>06 · Scientific Discovery and Experimentation</strong> · 0 个仓库 · 0 个目录条目</summary>
+<summary><strong>06 · Scientific Discovery and Experimentation</strong> · 7 个仓库 · 7 个目录条目</summary>
 
-2026 年 10 月 12 日注册，正在组建；已注册项目及仓库均为零。负责假设 → 实验 → 检查 → 记录 → 模型更新建议，以及共同的基准测试与报告格式。领域模型、硬件及执行权限仍归所属组。未宣称已完成闭环科学发现。
+自 2026 年 12 月 3 日起有七个公开的仓库基础：旗舰项目 Probantia 在明确授权下运行科学发现循环；另有计算声明上限的证据准入、共同的 Congruentia 基准测试与报告格式、实验适配器、只可追加的记录注册库、智能体校准，以及只读的实验室桥接。它们都是架构与仓库基础，尚无已发布的功能。领域模型、硬件及执行权限仍归所属组。未宣称已完成闭环科学发现。
 
+| 项目 / 组件 | 职责与开发阶段 | 仓库 / 可用性 | 声明许可证 | 来源日期 |
+|---|---|---|---|---|
+| [Probantia](https://github.com/anulum/probantia)<br><sub>Flagship of the group: runs the scientific discovery cycle under explicit authority, with a cycle state machine, requests and decisions, a run-journal client, spend accounting and replication bundles.</sub> | 进行中 · component · Public scaffold · architecture and contracts, capabilities planned | 公开 | AGPL-3.0-or-later | 2026-12-03 |
+| [Probantia Admission](https://github.com/anulum/probantia-admission)<br><sub>Record model and deterministic admission of scientific evidence with computed claim ceilings, receipts, the experiment adapter protocol and golden vectors.</sub> | 进行中 · component · Public scaffold · architecture and contracts, capabilities planned | 公开 | AGPL-3.0-or-later | 2026-12-03 |
+| [Congruentia Benchmark](https://github.com/anulum/congruentia-benchmark)<br><sub>Cross-domain scientific benchmark and report format with a reference validator, fixture pairs and bounded claim synthesis.</sub> | 进行中 · tool · Public scaffold · architecture and contracts, capabilities planned | 公开 | AGPL-3.0-or-later | 2026-12-03 |
+| [Probantia Experiments](https://github.com/anulum/probantia-experiments)<br><sub>Discovery-side experiment adapters, inspectors, planted challenges and forecast scorers; never a domain model or oracle.</sub> | 进行中 · component · Public scaffold · architecture and contracts, capabilities planned | 公开 | AGPL-3.0-or-later | 2026-12-03 |
+| [Probantia Registry](https://github.com/anulum/probantia-registry)<br><sub>Append-only, content-addressed scientific record graph with intake provenance and its generated public projection.</sub> | 进行中 · data repository · Public scaffold · architecture and contracts, capabilities planned | 公开 | AGPL-3.0-or-later | 2026-12-03 |
+| [Probantia Agent Calibration](https://github.com/anulum/probantia-agent-calibration)<br><sub>Measures agent calibration and reviewer independence on admitted outcomes, with scientific-method playbooks.</sub> | 进行中 · tool · Public scaffold · architecture and contracts, capabilities planned | 公开 | AGPL-3.0-or-later | 2026-12-03 |
+| [Probantia Laboratory Bridge](https://github.com/anulum/probantia-laboratory-bridge)<br><sub>Read-only bridge to partner laboratories: requests out; manifests, verdict references and receipts back. It never actuates.</sub> | 进行中 · component · Public scaffold · architecture and contracts, capabilities planned | 公开 | AGPL-3.0-or-later | 2026-12-03 |
 
 </details>
 <!-- profile-catalogue:inventory:end -->
@@ -604,14 +626,14 @@ flowchart LR
 [PyPI](https://pypi.org/user/anulum/)
 
 <!-- profile-catalogue:packages:start -->
-于 2026-12-01 通过 PyPI JSON API 分别检查了 20 个具名发行包。这是经过核验的列表，并非整个账户的完整索引。版本属于软件包元数据，不代表科学验证，也不等于历史 DOI 发布版本。
+于 2026-12-04 通过 PyPI JSON API 分别检查了 20 个具名发行包。这是经过核验的列表，并非整个账户的完整索引。版本属于软件包元数据，不代表科学验证，也不等于历史 DOI 发布版本。
 
 <details>
 <summary><strong>已发布发行包</strong> · 20</summary>
 
 | PyPI | 版本 |
 |---|---|
-| [synapse-channel](https://pypi.org/project/synapse-channel/) | 0.99.70 |
+| [synapse-channel](https://pypi.org/project/synapse-channel/) | 0.99.71 |
 | [scpn-phase-orchestrator](https://pypi.org/project/scpn-phase-orchestrator/) | 1.5.0 |
 | [spo-kernel](https://pypi.org/project/spo-kernel/) | 0.5.11 |
 | [director-ai](https://pypi.org/project/director-ai/) | 3.21.0 |

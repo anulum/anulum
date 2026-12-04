@@ -407,11 +407,7 @@ def render_map(data: dict[str, Any], theme: str, typeset: Typesetter, counts: Co
                 typeset.run(title, x + 35, y + 44, size=title_size, weight=650, fill=palette["text"], display=True)
             )
             total = public + private + unpublished
-            line = (
-                "IN FORMATION · NO REGISTERED PROJECTS"
-                if key == "discovery"
-                else f"{_plural(total, 'repository')} · {portfolio['tagline']}"
-            )
+            line = f"{_plural(total, 'repository')} · {portfolio['tagline']}"
             line_size = min(17.0, (w - 70) / typeset.measure(line, 1, 400))
             parts.append(typeset.run(line, x + 35, y + 84, size=line_size, weight=400, fill=line_fill))
         cards.append("    <g>\n      " + "\n      ".join(parts) + "\n    </g>")
@@ -436,7 +432,7 @@ def render_map(data: dict[str, Any], theme: str, typeset: Typesetter, counts: Co
     licence = LICENCE_HEADER.format(purpose=f"Anulum portfolio ecosystem map, {theme} theme")
     intro = (
         f"{counts.portfolios} independent repository portfolios connected by integration, "
-        "declared optional software interfaces; Discovery is in formation."
+        "declared optional software interfaces."
     )
     return f"""{licence}<svg {SVG_NAMESPACES} width="1200" height="700" viewBox="0 0 1200 700"
      role="img" aria-labelledby="title description">

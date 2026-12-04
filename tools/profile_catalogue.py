@@ -84,7 +84,7 @@ def render_catalogue(data: dict[str, Any], language: str) -> str:
             f"<summary><strong>{title}</strong> · {len(group['repositories'])} {tr['repo_count']} · "
             f"{len(rows)} {tr['entry_count']}</summary>",
             "",
-            tr["formation"] if group["id"] == "discovery" else tr["descriptions"][index],
+            tr["descriptions"][index],
             "",
         ]
         if group["id"] in data["group_map_urls"]:

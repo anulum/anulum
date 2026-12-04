@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-03",
+  "fetched_at": "2026-12-04",
   "releases": [
     {
       "project": "SYNAPSE CHANNEL",
@@ -39,13 +39,13 @@
   ],
   "zenodo": [
     {
-      "id": 24713825,
-      "doi": "10.5281/zenodo.24713825",
+      "id": 24803757,
+      "doi": "10.5281/zenodo.24803757",
       "conceptdoi": "10.5281/zenodo.20801559",
       "title": "SYNAPSE CHANNEL: Local-first multi-agent coordination bus",
-      "date": "2026-12-01",
+      "date": "2026-12-04",
       "type": "software/",
-      "version": "0.99.70",
+      "version": "0.99.71",
       "license": "agpl-3.0-or-later"
     },
     {

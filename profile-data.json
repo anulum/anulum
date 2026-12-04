@@ -1,6 +1,6 @@
 {
   "schema_version": "1.3.0",
-  "verified_at": "2026-12-03",
+  "verified_at": "2026-12-04",
   "profile": {
     "name": "Miroslav Šotek",
     "github": "https://github.com/anulum",
@@ -11,15 +11,15 @@
     "subtitle": "Independent research and systems engineering"
   },
   "stats": {
-    "portfolio_repositories": 152,
-    "public_portfolio_repositories": 93,
+    "portfolio_repositories": 165,
+    "public_portfolio_repositories": 100,
     "private_portfolio_repositories": 7,
-    "unpublished_portfolio_repositories": 52,
+    "unpublished_portfolio_repositories": 58,
     "standalone_public_repositories": 0,
     "portfolios": 6,
-    "public_projects": 93,
+    "public_projects": 100,
     "pypi_projects": 20,
-    "catalogue_entries": 158
+    "catalogue_entries": 170
   },
   "translations": [
     "README.md",
@@ -829,6 +829,30 @@
           "name": "CIRCUIT-PROTOTYPING",
           "url": "https://github.com/anulum/circuit-prototyping",
           "access": "public"
+        },
+        {
+          "id": "CIRCUIT-COMPONENTS",
+          "name": "CIRCUIT-COMPONENTS",
+          "url": null,
+          "access": "unpublished"
+        },
+        {
+          "id": "CIRCUIT-SCHEMATICS",
+          "name": "CIRCUIT-SCHEMATICS",
+          "url": null,
+          "access": "unpublished"
+        },
+        {
+          "id": "CIRCUIT-PCB",
+          "name": "CIRCUIT-PCB",
+          "url": null,
+          "access": "unpublished"
+        },
+        {
+          "id": "CIRCUIT-POWER-AND-INTERLOCKS",
+          "name": "CIRCUIT-POWER-AND-INTERLOCKS",
+          "url": null,
+          "access": "unpublished"
         }
       ],
       "group_id": "SC-NEUROMORPHIC-COMPUTING-SYSTEMS"
@@ -982,6 +1006,18 @@
           "name": "CONFORMANCE-WITNESS",
           "url": null,
           "access": "unpublished"
+        },
+        {
+          "id": "QUANTIZATION-WITNESS",
+          "name": "QUANTIZATION-WITNESS",
+          "url": null,
+          "access": "unpublished"
+        },
+        {
+          "id": "TRANSPILE-WITNESS",
+          "name": "TRANSPILE-WITNESS",
+          "url": null,
+          "access": "unpublished"
         }
       ],
       "group_id": "SCPN-QUANTUM-COMPUTING-SYSTEMS"
@@ -990,8 +1026,51 @@
       "id": "discovery",
       "name": "Scientific Discovery and Experimentation",
       "short_name": "SCIENTIFIC DISCOVERY & EXPERIMENTATION",
-      "tagline": "formation · protocols · verification",
-      "repositories": [],
+      "tagline": "cycle · admission · benchmark · registry",
+      "repositories": [
+        {
+          "id": "PROBANTIA",
+          "name": "Probantia",
+          "url": "https://github.com/anulum/probantia",
+          "access": "public"
+        },
+        {
+          "id": "PROBANTIA-ADMISSION",
+          "name": "Probantia Admission",
+          "url": "https://github.com/anulum/probantia-admission",
+          "access": "public"
+        },
+        {
+          "id": "CONGRUENTIA-BENCHMARK",
+          "name": "Congruentia Benchmark",
+          "url": "https://github.com/anulum/congruentia-benchmark",
+          "access": "public"
+        },
+        {
+          "id": "PROBANTIA-EXPERIMENTS",
+          "name": "Probantia Experiments",
+          "url": "https://github.com/anulum/probantia-experiments",
+          "access": "public"
+        },
+        {
+          "id": "PROBANTIA-REGISTRY",
+          "name": "Probantia Registry",
+          "url": "https://github.com/anulum/probantia-registry",
+          "access": "public"
+        },
+        {
+          "id": "PROBANTIA-AGENT-CALIBRATION",
+          "name": "Probantia Agent Calibration",
+          "url": "https://github.com/anulum/probantia-agent-calibration",
+          "access": "public"
+        },
+        {
+          "id": "PROBANTIA-LABORATORY-BRIDGE",
+          "name": "Probantia Laboratory Bridge",
+          "url": "https://github.com/anulum/probantia-laboratory-bridge",
+          "access": "public"
+        }
+      ],
       "group_id": "SCIENTIFIC-DISCOVERY-AND-EXPERIMENTATION"
     }
   ],
@@ -1202,7 +1281,8 @@
     "24127012": "Synapse Channel",
     "24060751": "SC-NeuroCore",
     "23762895": "SCPN Quantum Control",
-    "23480093": "Fusion Equilibrium Challenge"
+    "23480093": "Fusion Equilibrium Challenge",
+    "24803757": "Synapse Channel"
   },
   "publication_notes": {
     "22113062": "Submitted to a journal and declined there without external review on 14 September 2026; the preprint stands as published",
@@ -1213,7 +1293,7 @@
     "17508894": "Preview edition",
     "17419678": "Public index edition"
   },
-  "catalogue_as_of": "2026-12-01",
+  "catalogue_as_of": "2026-12-04",
   "catalogue": [
     {
       "id": "ATLAS-REACTORUM",
@@ -3432,6 +3512,74 @@
       "shared_with": []
     },
     {
+      "id": "CIRCUIT-COMPONENTS",
+      "name": "CIRCUIT-COMPONENTS",
+      "group": "neuromorphic",
+      "kind": "component",
+      "scope": "One checkable identity for every electronic part: manufacturer part number, approved vendors and parametric limits, decided deterministically without machine learning.",
+      "work_status": "in-progress",
+      "stage": "Local foundation · founded 2026-12-03, not yet published",
+      "source_date": "2026-12-03",
+      "licence": "AGPL-3.0-or-later; hardware design files CERN-OHL-S-2.0",
+      "access": "unpublished",
+      "url": null,
+      "local_repository": true,
+      "repository": true,
+      "release": null,
+      "shared_with": []
+    },
+    {
+      "id": "CIRCUIT-SCHEMATICS",
+      "name": "CIRCUIT-SCHEMATICS",
+      "group": "neuromorphic",
+      "kind": "component",
+      "scope": "Turns a board design into one checkable circuit: hierarchical schematic sheets, one compiled netlist that layout and fabrication test both follow, and a power tree with budgets and sequencing.",
+      "work_status": "in-progress",
+      "stage": "Local foundation · founded 2026-12-03, not yet published",
+      "source_date": "2026-12-03",
+      "licence": "AGPL-3.0-or-later; hardware design files CERN-OHL-S-2.0",
+      "access": "unpublished",
+      "url": null,
+      "local_repository": true,
+      "repository": true,
+      "release": null,
+      "shared_with": []
+    },
+    {
+      "id": "CIRCUIT-PCB",
+      "name": "CIRCUIT-PCB",
+      "group": "neuromorphic",
+      "kind": "component",
+      "scope": "Printed circuit board design and checks: stackups with frequency- and temperature-dependent materials, board geometry, and design rules for clearance and creepage, RF, cryogenic stress and manufacturability.",
+      "work_status": "in-progress",
+      "stage": "Local foundation · founded 2026-12-03, not yet published",
+      "source_date": "2026-12-03",
+      "licence": "AGPL-3.0-or-later; hardware design files CERN-OHL-S-2.0",
+      "access": "unpublished",
+      "url": null,
+      "local_repository": true,
+      "repository": true,
+      "release": null,
+      "shared_with": []
+    },
+    {
+      "id": "CIRCUIT-POWER-AND-INTERLOCKS",
+      "name": "CIRCUIT-POWER-AND-INTERLOCKS",
+      "group": "neuromorphic",
+      "kind": "component",
+      "scope": "Circuits where a fault can hurt people or destroy equipment: hardwired, fail-closed interlock and veto circuits with no software in the trip path, single-fault analyses and high-voltage pulsed-power drivers.",
+      "work_status": "in-progress",
+      "stage": "Local foundation · founded 2026-12-03, not yet published",
+      "source_date": "2026-12-03",
+      "licence": "AGPL-3.0-or-later; hardware design files CERN-OHL-S-2.0",
+      "access": "unpublished",
+      "url": null,
+      "local_repository": true,
+      "repository": true,
+      "release": null,
+      "shared_with": []
+    },
+    {
       "id": "SCPN-QUANTUM-CONTROL",
       "name": "SCPN Quantum Control",
       "group": "quantum",
@@ -3504,15 +3652,15 @@
       "name": "TRANSPILE-WITNESS",
       "group": "quantum",
       "kind": "tool",
-      "scope": "Retain scoped observations about compilation semantics, layout, global phase and replay.",
+      "scope": "Retains observations about quantum circuit compilation: equivalence checks in separate processes, actual compiler callbacks, complete QPY output bytes and explicit layout maps.",
       "work_status": "in-progress",
-      "stage": "Implementation and integration",
-      "source_date": "2026-11-14",
-      "licence": "AGPL-3.0-or-later by file headers; no licence field in packaging",
+      "stage": "Local repository initialised · source under development, no release",
+      "source_date": "2026-12-02",
+      "licence": "AGPL-3.0-or-later",
       "access": "unpublished",
       "url": null,
-      "local_repository": false,
-      "repository": false,
+      "local_repository": true,
+      "repository": true,
       "release": null,
       "shared_with": []
     },
@@ -3906,148 +4054,284 @@
       "repository": false,
       "release": null,
       "shared_with": []
+    },
+    {
+      "id": "QUANTIZATION-WITNESS",
+      "name": "QUANTIZATION-WITNESS",
+      "group": "quantum",
+      "kind": "tool",
+      "scope": "Independently verifies transition frequencies against a physical circuit model with explicit mode identity, units and design provenance; the local implementation checks a single lossless LC mode.",
+      "work_status": "in-progress",
+      "stage": "Local construction preview · no release",
+      "source_date": "2026-12-02",
+      "licence": "AGPL-3.0-or-later",
+      "access": "unpublished",
+      "url": null,
+      "local_repository": true,
+      "repository": true,
+      "release": null,
+      "shared_with": []
+    },
+    {
+      "id": "PROBANTIA",
+      "name": "Probantia",
+      "group": "discovery",
+      "kind": "component",
+      "scope": "Flagship of the group: runs the scientific discovery cycle under explicit authority, with a cycle state machine, requests and decisions, a run-journal client, spend accounting and replication bundles.",
+      "work_status": "in-progress",
+      "stage": "Public scaffold · architecture and contracts, capabilities planned",
+      "source_date": "2026-12-03",
+      "licence": "AGPL-3.0-or-later",
+      "access": "public",
+      "url": "https://github.com/anulum/probantia",
+      "local_repository": true,
+      "repository": true,
+      "release": null,
+      "shared_with": []
+    },
+    {
+      "id": "PROBANTIA-ADMISSION",
+      "name": "Probantia Admission",
+      "group": "discovery",
+      "kind": "component",
+      "scope": "Record model and deterministic admission of scientific evidence with computed claim ceilings, receipts, the experiment adapter protocol and golden vectors.",
+      "work_status": "in-progress",
+      "stage": "Public scaffold · architecture and contracts, capabilities planned",
+      "source_date": "2026-12-03",
+      "licence": "AGPL-3.0-or-later",
+      "access": "public",
+      "url": "https://github.com/anulum/probantia-admission",
+      "local_repository": true,
+      "repository": true,
+      "release": null,
+      "shared_with": []
+    },
+    {
+      "id": "CONGRUENTIA-BENCHMARK",
+      "name": "Congruentia Benchmark",
+      "group": "discovery",
+      "kind": "tool",
+      "scope": "Cross-domain scientific benchmark and report format with a reference validator, fixture pairs and bounded claim synthesis.",
+      "work_status": "in-progress",
+      "stage": "Public scaffold · architecture and contracts, capabilities planned",
+      "source_date": "2026-12-03",
+      "licence": "AGPL-3.0-or-later",
+      "access": "public",
+      "url": "https://github.com/anulum/congruentia-benchmark",
+      "local_repository": true,
+      "repository": true,
+      "release": null,
+      "shared_with": []
+    },
+    {
+      "id": "PROBANTIA-EXPERIMENTS",
+      "name": "Probantia Experiments",
+      "group": "discovery",
+      "kind": "component",
+      "scope": "Discovery-side experiment adapters, inspectors, planted challenges and forecast scorers; never a domain model or oracle.",
+      "work_status": "in-progress",
+      "stage": "Public scaffold · architecture and contracts, capabilities planned",
+      "source_date": "2026-12-03",
+      "licence": "AGPL-3.0-or-later",
+      "access": "public",
+      "url": "https://github.com/anulum/probantia-experiments",
+      "local_repository": true,
+      "repository": true,
+      "release": null,
+      "shared_with": []
+    },
+    {
+      "id": "PROBANTIA-REGISTRY",
+      "name": "Probantia Registry",
+      "group": "discovery",
+      "kind": "data repository",
+      "scope": "Append-only, content-addressed scientific record graph with intake provenance and its generated public projection.",
+      "work_status": "in-progress",
+      "stage": "Public scaffold · architecture and contracts, capabilities planned",
+      "source_date": "2026-12-03",
+      "licence": "AGPL-3.0-or-later",
+      "access": "public",
+      "url": "https://github.com/anulum/probantia-registry",
+      "local_repository": true,
+      "repository": true,
+      "release": null,
+      "shared_with": []
+    },
+    {
+      "id": "PROBANTIA-AGENT-CALIBRATION",
+      "name": "Probantia Agent Calibration",
+      "group": "discovery",
+      "kind": "tool",
+      "scope": "Measures agent calibration and reviewer independence on admitted outcomes, with scientific-method playbooks.",
+      "work_status": "in-progress",
+      "stage": "Public scaffold · architecture and contracts, capabilities planned",
+      "source_date": "2026-12-03",
+      "licence": "AGPL-3.0-or-later",
+      "access": "public",
+      "url": "https://github.com/anulum/probantia-agent-calibration",
+      "local_repository": true,
+      "repository": true,
+      "release": null,
+      "shared_with": []
+    },
+    {
+      "id": "PROBANTIA-LABORATORY-BRIDGE",
+      "name": "Probantia Laboratory Bridge",
+      "group": "discovery",
+      "kind": "component",
+      "scope": "Read-only bridge to partner laboratories: requests out; manifests, verdict references and receipts back. It never actuates.",
+      "work_status": "in-progress",
+      "stage": "Public scaffold · architecture and contracts, capabilities planned",
+      "source_date": "2026-12-03",
+      "licence": "AGPL-3.0-or-later",
+      "access": "public",
+      "url": "https://github.com/anulum/probantia-laboratory-bridge",
+      "local_repository": true,
+      "repository": true,
+      "release": null,
+      "shared_with": []
     }
   ],
   "package_versions": [
     {
       "name": "synapse-channel",
-      "version": "0.99.70",
+      "version": "0.99.71",
       "source_url": "https://pypi.org/pypi/synapse-channel/json",
-      "source_sha256": "780b2e23aa1b6c4e87ee282b94b01f925a4bd21de185c903daaa81c9a2bd931b",
-      "retrieved_at_utc": "2026-11-13T11:34:26.141608+00:00"
+      "source_sha256": "b55f5022802c35ee8ec6b22e2cdc05c89f82bc2a8126b1863b0e6992d0c541a9",
+      "retrieved_at_utc": "2026-12-04T18:53:16.668058+00:00"
     },
     {
       "name": "scpn-phase-orchestrator",
       "version": "1.5.0",
       "source_url": "https://pypi.org/pypi/scpn-phase-orchestrator/json",
-      "source_sha256": "1bf72b756f2e3966b4af0dcda006e9bbce48dde5299ebee5bd6dd5ac1f34beb8",
-      "retrieved_at_utc": "2026-11-13T11:34:26.141608+00:00"
+      "source_sha256": "2c82d8fe34a58d715b8ac88e03e2fb1faad1d608152dc6eff8d2c11ca3b2af79",
+      "retrieved_at_utc": "2026-12-04T18:53:16.668058+00:00"
     },
     {
       "name": "spo-kernel",
       "version": "0.5.11",
       "source_url": "https://pypi.org/pypi/spo-kernel/json",
-      "source_sha256": "254c900b4d64621606f44192d1e6fc9a255dcc8a2503fbe4dc72b3194b330289",
-      "retrieved_at_utc": "2026-11-13T11:34:26.141608+00:00"
+      "source_sha256": "d6f209e05b49542fa90228dfd15f0af782af344f8a3d33a0986e0ad34bf01fc1",
+      "retrieved_at_utc": "2026-12-04T18:53:16.668058+00:00"
     },
     {
       "name": "director-ai",
       "version": "3.21.0",
       "source_url": "https://pypi.org/pypi/director-ai/json",
       "source_sha256": "e869892f78f5421f1b143849a8a01bc59b265d2aa788f8dee93cf59fe4ca278b",
-      "retrieved_at_utc": "2026-11-13T11:34:26.141608+00:00"
+      "retrieved_at_utc": "2026-12-04T18:53:16.668058+00:00"
     },
     {
       "name": "director-ai-lite",
       "version": "3.21.0",
       "source_url": "https://pypi.org/pypi/director-ai-lite/json",
       "source_sha256": "52867100081c35ab8c7295cfe8893d086bc2c6a8790b15fb2449f58188cfcae7",
-      "retrieved_at_utc": "2026-11-13T11:34:26.141608+00:00"
+      "retrieved_at_utc": "2026-12-04T18:53:16.668058+00:00"
     },
     {
       "name": "scpn-quantum-control",
       "version": "1.3.0",
       "source_url": "https://pypi.org/pypi/scpn-quantum-control/json",
       "source_sha256": "021c1ead83219ceb558f8c52f5c7a27015bc3d760d9421550c36c573af141ad3",
-      "retrieved_at_utc": "2026-11-13T11:34:26.141608+00:00"
+      "retrieved_at_utc": "2026-12-04T18:53:16.668058+00:00"
     },
     {
       "name": "scpn-fusion-rs",
       "version": "4.1.0",
       "source_url": "https://pypi.org/pypi/scpn-fusion-rs/json",
       "source_sha256": "3f98b561e2da56a3f9fa3c6ba9a2045af154392ef971cde9eccdf682eec93c97",
-      "retrieved_at_utc": "2026-11-13T11:34:26.141608+00:00"
+      "retrieved_at_utc": "2026-12-04T18:53:16.668058+00:00"
     },
     {
       "name": "scpn-fusion",
       "version": "4.1.0",
       "source_url": "https://pypi.org/pypi/scpn-fusion/json",
       "source_sha256": "7f1a89f02a66ce28fb65681dc85ef0d2a8bfe6312d80d2fed0c00a256f82b204",
-      "retrieved_at_utc": "2026-11-13T11:34:26.141608+00:00"
+      "retrieved_at_utc": "2026-12-04T18:53:16.668058+00:00"
     },
     {
       "name": "rigor-foundry",
       "version": "1.0.0",
       "source_url": "https://pypi.org/pypi/rigor-foundry/json",
       "source_sha256": "afa1a20e4a86e1be8346bd36528a2aeec83ffaffa87c81b20d9a25fc06332982",
-      "retrieved_at_utc": "2026-11-13T11:34:26.141608+00:00"
+      "retrieved_at_utc": "2026-12-04T18:53:16.668058+00:00"
     },
     {
       "name": "scpn-control",
       "version": "0.24.0",
       "source_url": "https://pypi.org/pypi/scpn-control/json",
-      "source_sha256": "d021dd646741a6cd2d10f95b52d98404ae9197e6bdb3830584a62962fe0e4617",
-      "retrieved_at_utc": "2026-11-13T11:34:26.141608+00:00"
+      "source_sha256": "16fae4f053067f56e9f732862077344774de8b5ad723decf21e1d86063958ca1",
+      "retrieved_at_utc": "2026-12-04T18:53:16.668058+00:00"
     },
     {
       "name": "oscillatools",
       "version": "0.1.1",
       "source_url": "https://pypi.org/pypi/oscillatools/json",
       "source_sha256": "faf3e45bc869eca8767d7c6adb315436e1a5e6b42493da7dd9945de7095e8154",
-      "retrieved_at_utc": "2026-11-13T11:34:26.141608+00:00"
+      "retrieved_at_utc": "2026-12-04T18:53:16.668058+00:00"
     },
     {
       "name": "scpn-quantum-engine",
       "version": "0.3.0",
       "source_url": "https://pypi.org/pypi/scpn-quantum-engine/json",
       "source_sha256": "2a38a89a3f0051ecf4c149acfccffc402251e2e36b84ec016ff07a82da350216",
-      "retrieved_at_utc": "2026-11-13T11:34:26.141608+00:00"
+      "retrieved_at_utc": "2026-12-04T18:53:16.668058+00:00"
     },
     {
       "name": "scpn-studio-platform",
       "version": "0.11.3",
       "source_url": "https://pypi.org/pypi/scpn-studio-platform/json",
       "source_sha256": "fb38f9f305d8bbb521d8b631500199f5cae0e229f1aa08ee7292c9d3a97a7fc3",
-      "retrieved_at_utc": "2026-11-13T11:34:26.141608+00:00"
+      "retrieved_at_utc": "2026-12-04T18:53:16.668058+00:00"
     },
     {
       "name": "sc-neurocore-engine",
       "version": "4.2.0",
       "source_url": "https://pypi.org/pypi/sc-neurocore-engine/json",
-      "source_sha256": "2f2787f159b53a66b487ff90629259b349f9ff129e50e6ade45eca29f9941456",
-      "retrieved_at_utc": "2026-11-13T11:34:26.141608+00:00"
+      "source_sha256": "a4755191f5aed30d2d999a14e70aa42932028adad2f15d72929c9aa7c5ed4eba",
+      "retrieved_at_utc": "2026-12-04T18:53:16.668058+00:00"
     },
     {
       "name": "sc-neurocore",
       "version": "4.2.0",
       "source_url": "https://pypi.org/pypi/sc-neurocore/json",
-      "source_sha256": "110224726ee0ca2f2dbb81da7c9edbca2fda6d8ac13499fee21c49353898b42d",
-      "retrieved_at_utc": "2026-11-13T11:34:26.141608+00:00"
+      "source_sha256": "0a9a7f2893d32b4593d7a2ce53bb8c32ea724fa686de4cf3c2db3d4922d5f85b",
+      "retrieved_at_utc": "2026-12-04T18:53:16.668058+00:00"
     },
     {
       "name": "scpn-mif-core",
       "version": "0.1.1",
       "source_url": "https://pypi.org/pypi/scpn-mif-core/json",
       "source_sha256": "94499dfa585a0e90df7b543787bc4ba00282d562f5ce51c674fad91cc517b35a",
-      "retrieved_at_utc": "2026-11-13T11:34:26.141608+00:00"
+      "retrieved_at_utc": "2026-12-04T18:53:16.668058+00:00"
     },
     {
       "name": "remanentia",
       "version": "0.5.0",
       "source_url": "https://pypi.org/pypi/remanentia/json",
       "source_sha256": "5aab766ba4dccb228581e3af0d74dbaa9b59ec01d1dab9aa20cc4fd380518960",
-      "retrieved_at_utc": "2026-11-13T11:34:26.141608+00:00"
+      "retrieved_at_utc": "2026-12-04T18:53:16.668058+00:00"
     },
     {
       "name": "backfire-kernel",
       "version": "0.1.3",
       "source_url": "https://pypi.org/pypi/backfire-kernel/json",
       "source_sha256": "cf7a4868c04e2face981c9c4874ba98cea9fa02f56765f45ce231f2413c11eaa",
-      "retrieved_at_utc": "2026-11-13T11:34:26.141608+00:00"
+      "retrieved_at_utc": "2026-12-04T18:53:16.668058+00:00"
     },
     {
       "name": "hushline",
       "version": "0.1.5",
       "source_url": "https://pypi.org/pypi/hushline/json",
       "source_sha256": "03623b88a0699bb28081ba823139ba0db672d9ce75edf45b688ee8bc9ec7ce94",
-      "retrieved_at_utc": "2026-11-13T11:34:26.141608+00:00"
+      "retrieved_at_utc": "2026-12-04T18:53:16.668058+00:00"
     },
     {
       "name": "loop-timing-witness",
       "version": "0.4.0",
       "source_url": "https://pypi.org/pypi/loop-timing-witness/json",
-      "source_sha256": "cd2f473589418c95c8b9ba9479b928fea0964588a74c6c51ef64085225943543",
-      "retrieved_at_utc": "2026-11-13T11:34:26.141608+00:00"
+      "source_sha256": "e1ee78e5d568367fff6b2ded07205cfdd0e7c85d1a4d4ffdb66cece8f0a0553e",
+      "retrieved_at_utc": "2026-12-04T18:53:16.668058+00:00"
     }
   ],
   "inventory_sources": [
@@ -4058,7 +4342,7 @@
     },
     {
       "url": "https://api.github.com/users/anulum/repos?per_page=100&sort=full_name",
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-04",
       "scope": "Public non-fork repositories matched by canonical repository name; account totals are not portfolio totals."
     },
     {
@@ -4090,6 +4374,23 @@
       "sha256": "70f4bdf62ca128ec70ca438ef3d2280aa639495e6a6f71baa59dec55f88baf2f",
       "as_of": "2026-12-01",
       "scope": "Group-declared status, version and membership; rows dated 2026-12-01 follow this map. Not an independent runtime or licence audit."
+    },
+    {
+      "name": "Discovery repository architecture v0.4",
+      "sha256": "1b47a92a81b8f2435d96af95e1a3614de22719c0058501f152d52d9ea56e7aa7",
+      "as_of": "2026-12-03",
+      "scope": "Owner-approved names and roles of the seven Discovery repositories; scope rows also quote each repository's own GitHub description. Not a runtime audit."
+    },
+    {
+      "name": "SC-NCS electronics founding brief v1",
+      "sha256": "350a2a0f7a6dba9a5a28db328bb40ac37448275c976c30597b7106a33c7128f8",
+      "as_of": "2026-12-03",
+      "scope": "Group record of the four CIRCUIT electronics foundations; scope rows quote each repository's own README and licence statement."
+    },
+    {
+      "name": "Quantum repository READMEs (QUANTIZATION-WITNESS, TRANSPILE-WITNESS)",
+      "as_of": "2026-12-02",
+      "scope": "Each local repository's own README and SPDX declaration, read 2026-12-04; not a group-map row."
     }
   ],
   "reactor_expansion": [
@@ -4152,17 +4453,16 @@
       "maps": "Group architecture maps",
       "catalogue": "Detailed atlas source and local preview",
       "atlas": "The detailed atlas is integrated in this repository. Its 196 entries also include programmes, company needs, partner roles and funding routes; they are not 196 repositories. Use the atlas preview instructions for the interactive view. The existing website portfolio is maintained separately.",
-      "source": "Each row carries the date of its group's declaration (13 October to 1 December 2026; rows dated 28 November or later follow the group maps of that date); public visibility was checked on 1 December 2026. Licence statements are source declarations, not a legal audit. Package publication and hardware qualification are separate.",
+      "source": "Each row carries the date of its group's declaration (13 October to 3 December 2026; rows dated 28 November follow the group maps of that date, and rows dated 2 or 3 December follow the new repositories' own declarations); public visibility was checked on 4 December 2026. Licence statements are source declarations, not a legal audit. Package publication and hardware qualification are separate.",
       "repo_count": "repositories",
       "entry_count": "catalogue entries",
-      "formation": "Registered 12 October 2026; in formation; zero registered projects and repositories. Owns hypothesis → experiment → check → record → model-update proposals and the shared benchmark/report format. Domain models, hardware and execution authority remain with the owning groups. No completed discovery loop is claimed.",
       "descriptions": [
         "56 owning repositories, including ATLAS-REACTORUM: 27 public and 29 locally initialised but unpublished. Fusion, fission, chemical and hybrid models, shared kernels, geometry and reactor evidence. World models, 3D simulations and device designs are programme outputs under development; a design is not a validated reactor.",
         "Four products of equal standing. Control and Phase Orchestrator are public; Studio Hub and the Studio Platform repository are private. The public scpn-studio-platform package is available separately. Declared Studio interfaces do not prove tested federation.",
         "Ten repositories covering coordination, assurance, memory and governed action. HushLine is a group tool; SYNAPSE-POLICY-CHECK-ACTION is included. Each product keeps its own licence and capability boundary.",
-        "All 58 repositories are public: the permanent SC-NeuroCore workbench, Loop Timing Witness, three shared evidence tools, 22 evidence and witness tools, 13 SC-NC-* component foundations split out of the workbench and 18 CIRCUIT-* circuit-platform foundations. Two module/conditional destinations bring the catalogue to 60 entries. Most of these repositories are architecture and repository foundations, not released capabilities. LOOP-TIMING-WITNESS has a public host package; physical board qualification remains pending.",
-        "Permanent SCPN-QUANTUM-CONTROL workbench; oscillatools and SCPN-QUANTUM-ENGINE are separate distributions, not extra workbenches. Sixteen component destinations and eight tool destinations are being developed; QUANTUM_LAB is a workspace. Independent package licences and releases remain separate from the parent.",
-        ""
+        "62 repositories, 58 of them public: the permanent SC-NeuroCore workbench, Loop Timing Witness, three shared evidence tools, 22 evidence and witness tools, 13 SC-NC-* component foundations split out of the workbench and 18 CIRCUIT-* circuit-platform foundations. Four further CIRCUIT-* foundations for components, schematics, printed circuit boards, and power and interlock circuits were founded locally on 3 December 2026 and are not yet published. Two module/conditional destinations bring the catalogue to 64 entries. Most of these repositories are architecture and repository foundations, not released capabilities. LOOP-TIMING-WITNESS has a public host package; physical board qualification remains pending.",
+        "Permanent SCPN-QUANTUM-CONTROL workbench; oscillatools and SCPN-QUANTUM-ENGINE are separate distributions, not extra workbenches. Sixteen component destinations and eight tool destinations are being developed. TRANSPILE-WITNESS now has its own local repository, and QUANTIZATION-WITNESS was started locally on 2 December 2026 as a further witness tool. QUANTUM_LAB is a workspace. Independent package licences and releases remain separate from the parent.",
+        "Seven public repository foundations since 3 December 2026: Probantia, the flagship that runs the discovery cycle under explicit authority, with evidence admission and computed claim ceilings, the shared Congruentia benchmark and report format, experiment adapters, an append-only record registry, agent calibration and a read-only laboratory bridge. Each is an architecture and repository foundation; no capability is released yet. Domain models, hardware and execution authority remain with the owning groups. No completed discovery loop is claimed."
       ],
       "partner_title": "Founding and research partners",
       "partner": "Founding an independent research institute is the programme's ultimate aim. We seek pre-seed backing and partners to found it together with a company, which carries the products and the commercial work, and a non-profit research company. The programme currently belongs to one individual; these vehicles and sites are proposals, not established institutions. The initial geographic picture is Switzerland or Liechtenstein, Czechia or Slovakia, and a third site in the Middle East whose location is open. We bring the software, research programme and governed agent organisation. Partners can bring capital, independent replication, measured domain data, chip design and fabrication, laboratories, instrumentation or hardware-in-the-loop facilities. A first engagement should specify one problem, one deliverable and the evidence that will decide success. No partner commitment or funding award is implied.",
@@ -4192,17 +4492,16 @@
       "maps": "Architektonické mapy skupín",
       "catalogue": "Zdroj detailného atlasu a lokálny náhľad",
       "atlas": "Detailný atlas je integrovaný v tomto repozitári. Jeho 196 položiek zahŕňa aj programy, potreby spoločnosti, partnerské úlohy a možnosti financovania; nejde o 196 repozitárov. Interaktívne zobrazenie otvoríte podľa návodu k náhľadu atlasu. Existujúce webové portfólio sa spravuje samostatne.",
-      "source": "Každý riadok nesie dátum deklarácie svojej skupiny (13. októbra až 1. decembra 2026; riadky s dátumom od 28. novembra vychádzajú z máp skupín z toho dňa); verejnosť repozitárov bola overená 1. decembra 2026. Licencie sú deklarácie zdrojov, nie právny audit. Vydanie balíka a kvalifikácia hardvéru sú samostatné veci.",
+      "source": "Každý riadok nesie dátum deklarácie svojej skupiny (13. októbra až 3. decembra 2026; riadky s dátumom 28. novembra vychádzajú z máp skupín z toho dňa a riadky z 2. alebo 3. decembra z vlastných deklarácií nových repozitárov); verejnosť repozitárov bola overená 4. decembra 2026. Licencie sú deklarácie zdrojov, nie právny audit. Vydanie balíka a kvalifikácia hardvéru sú samostatné veci.",
       "repo_count": "repozitárov",
       "entry_count": "položiek katalógu",
-      "formation": "Registrovaná 12. októbra 2026; vo formovaní; nula registrovaných projektov a repozitárov. Vlastní postup hypotéza → experiment → kontrola → záznam → návrh aktualizácie modelu a spoločný formát benchmarku a správy. Doménové modely, hardvér a oprávnenie na vykonávanie zostávajú príslušným skupinám. Uzavretý vedecký cyklus sa nedeklaruje.",
       "descriptions": [
         "56 vlastnených repozitárov vrátane ATLAS-REACTORUM: 27 verejných a 29 lokálne inicializovaných, nezverejnených. Modely fúzie, štiepenia, chemických a hybridných systémov, spoločné jadrá, geometria a dôkazy o reaktoroch. World models, 3D simulácie a návrhy zariadení sú vyvíjané výstupy programu; návrh nie je overený reaktor.",
         "Štyri rovnocenné produkty. Control a Phase Orchestrator sú verejné; Studio Hub aj repozitár Studio Platform sú súkromné. Verejný balík scpn-studio-platform je dostupný samostatne. Deklarované rozhrania Studio nedokazujú otestovanú federáciu.",
         "Desať repozitárov pre koordináciu, kontrolu, pamäť a riadené akcie. HushLine patrí medzi nástroje skupiny; zahrnutý je aj SYNAPSE-POLICY-CHECK-ACTION. Každý produkt má vlastnú licenciu a hranice schopností.",
-        "Všetkých 58 repozitárov je verejných: trvalé pracovisko SC-NeuroCore, Loop Timing Witness, tri spoločné nástroje pre dôkazy, 22 nástrojov pre dôkazy a overovanie, 13 základov komponentov SC-NC-* vyčlenených z pracoviska a 18 základov obvodovej platformy CIRCUIT-*. Dva modulové/podmienené ciele tvoria spolu 60 položiek katalógu. Väčšina týchto repozitárov sú architektonické a repozitárové základy, nie vydané schopnosti. LOOP-TIMING-WITNESS má verejný hostiteľský balík; kvalifikácia fyzickej dosky čaká.",
-        "Trvalé pracovisko SCPN-QUANTUM-CONTROL; oscillatools a SCPN-QUANTUM-ENGINE sú samostatné distribúcie, nie ďalšie pracoviská. Vyvíja sa šestnásť komponentových a osem nástrojových cieľov; QUANTUM_LAB je pracovný priestor. Licencie a vydania samostatných balíkov sa odlišujú od rodičovského projektu.",
-        ""
+        "62 repozitárov, z toho 58 verejných: trvalé pracovisko SC-NeuroCore, Loop Timing Witness, tri spoločné nástroje pre dôkazy, 22 nástrojov pre dôkazy a overovanie, 13 základov komponentov SC-NC-* vyčlenených z pracoviska a 18 základov obvodovej platformy CIRCUIT-*. Štyri ďalšie základy CIRCUIT-* pre súčiastky, schémy, dosky plošných spojov a obvody napájania a blokovania vznikli lokálne 3. decembra 2026 a zatiaľ nie sú zverejnené. Dva modulové/podmienené ciele tvoria spolu 64 položiek katalógu. Väčšina týchto repozitárov sú architektonické a repozitárové základy, nie vydané schopnosti. LOOP-TIMING-WITNESS má verejný hostiteľský balík; kvalifikácia fyzickej dosky čaká.",
+        "Trvalé pracovisko SCPN-QUANTUM-CONTROL; oscillatools a SCPN-QUANTUM-ENGINE sú samostatné distribúcie, nie ďalšie pracoviská. Vyvíja sa šestnásť komponentových a osem nástrojových cieľov. TRANSPILE-WITNESS má už vlastný lokálny repozitár a QUANTIZATION-WITNESS vznikol lokálne 2. decembra 2026 ako ďalší overovací nástroj. QUANTUM_LAB je pracovný priestor. Licencie a vydania samostatných balíkov sa odlišujú od rodičovského projektu.",
+        "Od 3. decembra 2026 sedem verejných repozitárových základov: Probantia, hlavný projekt skupiny, ktorý riadi cyklus objavovania s výslovným oprávnením, ďalej prijímanie dôkazov s vypočítaným stropom tvrdení, spoločný formát benchmarku a správy Congruentia, adaptéry experimentov, register záznamov, do ktorého sa len pridáva, kalibrácia agentov a most k laboratóriám len na čítanie. Všetky sú architektonické a repozitárové základy; žiadna schopnosť zatiaľ nie je vydaná. Doménové modely, hardvér a oprávnenie na vykonávanie zostávajú príslušným skupinám. Uzavretý vedecký cyklus sa nedeklaruje."
       ],
       "partner_title": "Zakladajúci a výskumní partneri",
       "partner": "Založenie nezávislého výskumného inštitútu je najvyšším cieľom programu. Hľadáme pre-seed financovanie a partnerov, aby sme ho založili spolu so spoločnosťou, ktorá ponesie produkty a komerčnú prácu, a s neziskovou výskumnou spoločnosťou. Program dnes patrí jednej fyzickej osobe; tieto subjekty a pracoviská sú návrhmi, nie už založenými inštitúciami. Počiatočná geografická predstava zahŕňa Švajčiarsko alebo Lichtenštajnsko, Česko alebo Slovensko a tretie pracovisko na Blízkom východe, ktorého miesto zostáva otvorené. Prinášame softvér, výskumný program a riadenú organizáciu agentov. Partneri môžu priniesť kapitál, nezávislú replikáciu, merané doménové dáta, návrh a výrobu čipov, laboratóriá, prístroje či pracoviská hardware-in-the-loop. Prvá spolupráca má určiť jeden problém, jeden výstup a dôkazy úspechu. Nedeklarujeme záväzok partnera ani udelené financovanie.",
@@ -4232,17 +4531,16 @@
       "maps": "Architekturkarten der Gruppen",
       "catalogue": "Quelle des detaillierten Atlas und lokale Vorschau",
       "atlas": "Der detaillierte Atlas ist in dieses Repository integriert. Seine 196 Einträge enthalten auch Programme, Unternehmensbedarf, Partnerrollen und Finanzierungswege; es sind keine 196 Repositories. Die Vorschauanleitung öffnet die interaktive Ansicht. Das bestehende Website-Portfolio wird separat gepflegt.",
-      "source": "Jede Zeile trägt das Datum der Deklaration ihrer Gruppe (13. Oktober bis 1. Dezember 2026; Zeilen ab dem 28. November folgen den Gruppenkarten dieses Datums); die öffentliche Sichtbarkeit wurde am 1. Dezember 2026 geprüft. Lizenzangaben sind Quelldeklarationen, kein Rechtsaudit. Paketveröffentlichung und Hardwarequalifikation bleiben getrennt.",
+      "source": "Jede Zeile trägt das Datum der Deklaration ihrer Gruppe (13. Oktober bis 3. Dezember 2026; Zeilen vom 28. November folgen den Gruppenkarten dieses Datums, Zeilen vom 2. oder 3. Dezember den eigenen Angaben der neuen Repositorien); die öffentliche Sichtbarkeit wurde am 4. Dezember 2026 geprüft. Lizenzangaben sind Quelldeklarationen, kein Rechtsaudit. Paketveröffentlichung und Hardwarequalifikation bleiben getrennt.",
       "repo_count": "Repositories",
       "entry_count": "Katalogeinträge",
-      "formation": "Registriert am 12. Oktober 2026; im Aufbau; null registrierte Projekte und Repositories. Zuständig für Hypothese → Experiment → Prüfung → Protokoll → Modelländerungsvorschlag und das gemeinsame Benchmark-/Berichtsformat. Domänenmodelle, Hardware und Ausführungsbefugnisse verbleiben bei den zuständigen Gruppen. Kein geschlossener wissenschaftlicher Zyklus wird behauptet.",
       "descriptions": [
         "56 zugeordnete Repositories einschliesslich ATLAS-REACTORUM: 27 öffentlich und 29 lokal initialisiert, unveröffentlicht. Fusions-, Spaltungs-, chemische und hybride Modelle, gemeinsame Kerne, Geometrie und Reaktornachweise. World Models, 3D-Simulationen und Geräteentwürfe sind laufende Programmziele; ein Entwurf ist kein validierter Reaktor.",
         "Vier gleichrangige Produkte. Control und Phase Orchestrator sind öffentlich; Studio Hub und das Studio-Platform-Repository sind privat. Das öffentliche Paket scpn-studio-platform ist separat verfügbar. Deklarierte Studio-Schnittstellen belegen keine getestete Föderation.",
         "Zehn Repositories für Koordination, Absicherung, Gedächtnis und geregelte Aktionen. HushLine gehört zu den Gruppenwerkzeugen; SYNAPSE-POLICY-CHECK-ACTION ist enthalten. Jedes Produkt behält seine Lizenz und Fähigkeitsgrenzen.",
-        "Alle 58 Repositorien sind öffentlich: die permanente SC-NeuroCore-Werkbank, Loop Timing Witness, drei gemeinsame Evidenzwerkzeuge, 22 Evidenz- und Witness-Werkzeuge, 13 aus der Werkbank ausgelagerte Komponentengrundlagen (SC-NC-*) und 18 Grundlagen der Schaltungsplattform (CIRCUIT-*). Zwei Modul-/bedingte Ziele ergeben 60 Katalogeinträge. Die meisten dieser Repositorien sind Architektur- und Repository-Grundlagen, keine veröffentlichten Fähigkeiten. LOOP-TIMING-WITNESS besitzt ein öffentliches Host-Paket; die physische Boardqualifikation steht aus.",
-        "Permanente SCPN-QUANTUM-CONTROL-Werkbank; oscillatools und SCPN-QUANTUM-ENGINE sind separate Distributionen, keine zusätzlichen Werkbänke. Sechzehn Komponentenziele und acht Werkzeugziele entstehen; QUANTUM_LAB ist ein Arbeitsbereich. Unabhängige Paketlizenzen und Veröffentlichungen bleiben vom Elternprojekt getrennt.",
-        ""
+        "62 Repositorien, davon 58 öffentlich: die permanente SC-NeuroCore-Werkbank, Loop Timing Witness, drei gemeinsame Evidenzwerkzeuge, 22 Evidenz- und Witness-Werkzeuge, 13 aus der Werkbank ausgelagerte Komponentengrundlagen (SC-NC-*) und 18 Grundlagen der Schaltungsplattform (CIRCUIT-*). Vier weitere CIRCUIT-*-Grundlagen für Bauteile, Schaltpläne, Leiterplatten sowie Stromversorgungs- und Verriegelungsschaltungen wurden am 3. Dezember 2026 lokal gegründet und sind noch nicht veröffentlicht. Zwei Modul-/bedingte Ziele ergeben 64 Katalogeinträge. Die meisten dieser Repositorien sind Architektur- und Repository-Grundlagen, keine veröffentlichten Fähigkeiten. LOOP-TIMING-WITNESS besitzt ein öffentliches Host-Paket; die physische Boardqualifikation steht aus.",
+        "Permanente SCPN-QUANTUM-CONTROL-Werkbank; oscillatools und SCPN-QUANTUM-ENGINE sind separate Distributionen, keine zusätzlichen Werkbänke. Sechzehn Komponentenziele und acht Werkzeugziele entstehen. TRANSPILE-WITNESS hat nun ein eigenes lokales Repository, und QUANTIZATION-WITNESS wurde am 2. Dezember 2026 als weiteres Witness-Werkzeug lokal begonnen. QUANTUM_LAB ist ein Arbeitsbereich. Unabhängige Paketlizenzen und Veröffentlichungen bleiben vom Elternprojekt getrennt.",
+        "Sieben öffentliche Repository-Grundlagen seit dem 3. Dezember 2026: Probantia, das Leitprojekt, das den Entdeckungszyklus unter ausdrücklicher Befugnis ausführt, dazu die Zulassung von Evidenz mit berechneten Obergrenzen für Aussagen, das gemeinsame Benchmark- und Berichtsformat Congruentia, Experimentadapter, ein nur erweiterbares Register der Aufzeichnungen, die Kalibrierung von Agenten und eine nur lesende Brücke zu Laboren. Alle sind Architektur- und Repository-Grundlagen; noch keine Fähigkeit ist veröffentlicht. Domänenmodelle, Hardware und Ausführungsbefugnisse verbleiben bei den zuständigen Gruppen. Kein geschlossener wissenschaftlicher Zyklus wird behauptet."
       ],
       "partner_title": "Gründungs- und Forschungspartner",
       "partner": "Die Gründung eines unabhängigen Forschungsinstituts ist das eigentliche Ziel des Programms. Wir suchen Pre-Seed-Kapital und Partner, um es gemeinsam mit einem Unternehmen, das die Produkte und die kommerzielle Arbeit trägt, und einer gemeinnützigen Forschungsgesellschaft zu gründen. Das Programm gehört derzeit einer Einzelperson; Rechtsträger und Standorte sind Vorschläge, keine bereits gegründeten Institutionen. Das anfängliche geografische Bild umfasst die Schweiz oder Liechtenstein, Tschechien oder die Slowakei sowie einen noch offenen dritten Standort im Nahen Osten. Wir bringen Software, Forschungsprogramm und eine geregelte Agentenorganisation ein. Partner können Kapital, unabhängige Replikation, gemessene Domänendaten, Chipentwurf und Fertigung, Labore, Instrumente oder Hardware-in-the-Loop-Einrichtungen beitragen. Eine erste Zusammenarbeit sollte ein Problem, ein Ergebnis und die Erfolgskriterien festlegen. Weder eine Partnerzusage noch eine bewilligte Finanzierung wird behauptet.",
@@ -4272,17 +4570,16 @@
       "maps": "各组架构图",
       "catalogue": "详细图谱源码与本地预览",
       "atlas": "详细图谱已集成到本仓库。其 196 个条目还包括研究计划、公司需求、伙伴角色和融资路径，并非 196 个仓库。交互视图的打开方式见图谱预览说明。现有网站项目组合单独维护。",
-      "source": "每一行均注明其所属组的声明日期（2026 年 10 月 13 日至 12 月 1 日；日期为 11 月 28 日及以后的行依据当日的组地图）；公开状态于 2026 年 12 月 1 日检查。许可证信息是来源声明，并非法律审计。软件包发布与硬件资格验证各自独立。",
+      "source": "每一行均注明其所属组的声明日期（2026 年 10 月 13 日至 12 月 3 日；日期为 11 月 28 日的行依据当日的组地图，日期为 12 月 2 日或 3 日的行依据新仓库自身的声明）；公开状态于 2026 年 12 月 4 日检查。许可证信息是来源声明，并非法律审计。软件包发布与硬件资格验证各自独立。",
       "repo_count": "个仓库",
       "entry_count": "个目录条目",
-      "formation": "2026 年 10 月 12 日注册，正在组建；已注册项目及仓库均为零。负责假设 → 实验 → 检查 → 记录 → 模型更新建议，以及共同的基准测试与报告格式。领域模型、硬件及执行权限仍归所属组。未宣称已完成闭环科学发现。",
       "descriptions": [
         "56 个所属仓库，包括 ATLAS-REACTORUM：27 个公开，29 个在本地初始化且尚未公开。涵盖聚变、裂变、化学及混合模型、共享内核、几何和反应堆证据。世界模型、3D 仿真和装置设计属于正在开发的计划产出；设计不等于已验证的反应堆。",
         "四个同等地位的产品。Control 与 Phase Orchestrator 公开；Studio Hub 和 Studio Platform 仓库私有。公开的 scpn-studio-platform 软件包可单独获取。已声明的 Studio 接口不等于已测试的联邦集成。",
         "十个仓库，涵盖协调、保障、记忆及受治理的行动。HushLine 是组内工具，清单也包括 SYNAPSE-POLICY-CHECK-ACTION。各产品保留各自的许可证及能力边界。",
-        "全部 58 个仓库均已公开：永久 SC-NeuroCore 工作台、Loop Timing Witness、三个共享证据工具、22 个证据与见证工具、从工作台拆分出的 13 个组件基础仓库（SC-NC-*）以及 18 个电路平台基础仓库（CIRCUIT-*）。两个模块/条件目标使目录总数达到 60。这些仓库大多是架构与仓库基础，并非已发布的功能。LOOP-TIMING-WITNESS 已有公开的主机端软件包；物理板卡资格验证仍待完成。",
-        "永久 SCPN-QUANTUM-CONTROL 工作台；oscillatools 与 SCPN-QUANTUM-ENGINE 是独立发行包，不是额外的工作台。16 个组件目标与 8 个工具目标正在开发；QUANTUM_LAB 是工作区。独立软件包的许可证及发布状态与父项目分开处理。",
-        ""
+        "共 62 个仓库，其中 58 个已公开：永久 SC-NeuroCore 工作台、Loop Timing Witness、三个共享证据工具、22 个证据与见证工具、从工作台拆分出的 13 个组件基础仓库（SC-NC-*）以及 18 个电路平台基础仓库（CIRCUIT-*）。另有四个 CIRCUIT-* 基础仓库于 2026 年 12 月 3 日在本地建立，涵盖元器件、原理图、印刷电路板以及电源与联锁电路，尚未公开。两个模块/条件目标使目录总数达到 64。这些仓库大多是架构与仓库基础，并非已发布的功能。LOOP-TIMING-WITNESS 已有公开的主机端软件包；物理板卡资格验证仍待完成。",
+        "永久 SCPN-QUANTUM-CONTROL 工作台；oscillatools 与 SCPN-QUANTUM-ENGINE 是独立发行包，不是额外的工作台。16 个组件目标与 8 个工具目标正在开发。TRANSPILE-WITNESS 现已有自己的本地仓库，QUANTIZATION-WITNESS 则于 2026 年 12 月 2 日作为又一个见证工具在本地启动。QUANTUM_LAB 是工作区。独立软件包的许可证及发布状态与父项目分开处理。",
+        "自 2026 年 12 月 3 日起有七个公开的仓库基础：旗舰项目 Probantia 在明确授权下运行科学发现循环；另有计算声明上限的证据准入、共同的 Congruentia 基准测试与报告格式、实验适配器、只可追加的记录注册库、智能体校准，以及只读的实验室桥接。它们都是架构与仓库基础，尚无已发布的功能。领域模型、硬件及执行权限仍归所属组。未宣称已完成闭环科学发现。"
       ],
       "partner_title": "创始与研究伙伴",
       "partner": "创建一所独立研究所是本计划的最终目标。我们寻求种子前融资与伙伴，与承担产品和商业工作的公司以及一家非营利研究公司一起创建它。目前研究计划属于一名自然人；这些实体与站点仍为提议，尚非已成立机构。初步地域构想包括瑞士或列支敦士登、捷克或斯洛伐克，以及地点尚未确定的中东第三站点。我们提供软件、研究计划与受治理的智能体组织。伙伴可提供资本、独立复现、实测领域数据、芯片设计与制造、实验室、仪器或硬件在环设施。首次合作应明确一个问题、一个产出及判定成功的证据。不暗示已有伙伴承诺或获得融资。",
@@ -4312,17 +4609,16 @@
       "maps": "グループ別の設計図",
       "catalogue": "詳細アトラスのソースとローカルプレビュー",
       "atlas": "詳細アトラスをこのリポジトリに統合しました。196 件の項目には、研究計画、組織の需要、パートナーの役割、資金調達経路も含まれ、196 件のリポジトリではありません。対話表示はアトラスのプレビュー手順から開けます。既存の Web ポートフォリオは別途管理されています。",
-      "source": "各行には所属グループの申告日（2026 年 10 月 13 日～12 月 1 日。11 月 28 日以降の日付の行は、その日のグループマップに基づきます）を記載しています。公開状態は 2026 年 12 月 1 日に確認しました。ライセンスは資料上の申告であり、法的監査ではありません。パッケージの公開とハードウェア適格性は別の事項です。",
+      "source": "各行には所属グループの申告日（2026 年 10 月 13 日～12 月 3 日。11 月 28 日の行はその日のグループマップに、12 月 2 日または 3 日の行は新しいリポジトリ自身の申告に基づきます）を記載しています。公開状態は 2026 年 12 月 4 日に確認しました。ライセンスは資料上の申告であり、法的監査ではありません。パッケージの公開とハードウェア適格性は別の事項です。",
       "repo_count": "リポジトリ",
       "entry_count": "カタログ項目",
-      "formation": "2026 年 10 月 12 日登録、組成中。登録済みプロジェクトとリポジトリはいずれもゼロです。仮説 → 実験 → 検査 → 記録 → モデル更新提案と、共通のベンチマーク・報告形式を担当します。領域モデル、ハードウェア、実行権限は各担当グループに残ります。完結した科学的発見ループは主張しません。",
       "descriptions": [
         "ATLAS-REACTORUM を含む 56 件の所属リポジトリ。27 件が公開、29 件がローカルで初期化済み・未公開です。核融合、核分裂、化学・ハイブリッドモデル、共通カーネル、形状、炉システムのエビデンスを扱います。ワールドモデル、3D シミュレーション、装置設計は開発中の成果目標であり、設計は検証済みの炉を意味しません。",
         "同等の立場にある四つの製品です。Control と Phase Orchestrator は公開、Studio Hub と Studio Platform のリポジトリは非公開です。公開パッケージ scpn-studio-platform は別に入手できます。申告された Studio インターフェースは、連携試験済みであることを意味しません。",
         "協調、保証、記憶、統制された行動を扱う十件のリポジトリです。HushLine はグループのツールであり、SYNAPSE-POLICY-CHECK-ACTION も含まれます。各製品のライセンスと機能境界は独立しています。",
-        "58 件のリポジトリはすべて公開されています。恒久的な SC-NeuroCore ワークベンチ、Loop Timing Witness、共有エビデンスツール 3 件、エビデンス・ウィットネスツール 22 件、ワークベンチから切り出したコンポーネント基盤 13 件（SC-NC-*）、回路プラットフォーム基盤 18 件（CIRCUIT-*）です。二つのモジュール/条件付き移行先を合わせて計 60 件です。これらの多くはアーキテクチャとリポジトリの基盤であり、公開済みの機能ではありません。LOOP-TIMING-WITNESS には公開ホスト用パッケージがありますが、実機ボードの適格性確認は未完了です。",
-        "恒久的な SCPN-QUANTUM-CONTROL ワークベンチを維持します。oscillatools と SCPN-QUANTUM-ENGINE は独立した配布物であり、追加のワークベンチではありません。16 件のコンポーネント移行先と 8 件のツール移行先を開発中です。QUANTUM_LAB は作業領域です。独立パッケージのライセンスとリリースは親プロジェクトから区別します。",
-        ""
+        "リポジトリは 62 件で、うち 58 件が公開されています。恒久的な SC-NeuroCore ワークベンチ、Loop Timing Witness、共有エビデンスツール 3 件、エビデンス・ウィットネスツール 22 件、ワークベンチから切り出したコンポーネント基盤 13 件（SC-NC-*）、回路プラットフォーム基盤 18 件（CIRCUIT-*）です。さらに、部品、回路図、プリント基板、電源・インターロック回路を扱う CIRCUIT-* 基盤 4 件を 2026 年 12 月 3 日にローカルで設立しました。これらはまだ公開していません。二つのモジュール/条件付き移行先を合わせて計 64 件です。これらの多くはアーキテクチャとリポジトリの基盤であり、公開済みの機能ではありません。LOOP-TIMING-WITNESS には公開ホスト用パッケージがありますが、実機ボードの適格性確認は未完了です。",
+        "恒久的な SCPN-QUANTUM-CONTROL ワークベンチを維持します。oscillatools と SCPN-QUANTUM-ENGINE は独立した配布物であり、追加のワークベンチではありません。16 件のコンポーネント移行先と 8 件のツール移行先を開発中です。TRANSPILE-WITNESS には専用のローカルリポジトリができ、QUANTIZATION-WITNESS は 2026 年 12 月 2 日に追加のウィットネスツールとしてローカルで開始しました。QUANTUM_LAB は作業領域です。独立パッケージのライセンスとリリースは親プロジェクトから区別します。",
+        "2026 年 12 月 3 日から七つの公開リポジトリ基盤があります。明示的な権限のもとで科学的発見のサイクルを実行する旗艦プロジェクト Probantia、主張の上限を計算するエビデンス受け入れ、共通のベンチマーク・報告形式 Congruentia、実験アダプター、追記のみの記録レジストリ、エージェントの較正、読み取り専用の研究所ブリッジです。いずれもアーキテクチャとリポジトリの基盤であり、公開済みの機能はまだありません。領域モデル、ハードウェア、実行権限は各担当グループに残ります。完結した科学的発見ループは主張しません。"
       ],
       "partner_title": "共同設立・研究パートナー",
       "partner": "独立した研究所の設立が、このプログラムの最終的な目標です。製品と商業活動を担う会社、そして非営利研究会社とともに研究所を設立するため、プレシード資金とパートナーを求めています。現在の計画は一人の個人に属しており、法人や拠点は提案段階で、設立済み機関ではありません。初期の地理的構想は、スイスまたはリヒテンシュタイン、チェコまたはスロバキア、そして場所未定の中東の第三拠点です。私たちはソフトウェア、研究計画、統制されたエージェント組織を提供します。パートナーには資金、独立再現、実測データ、半導体設計・製造、研究室、計測器、ハードウェア・イン・ザ・ループ設備などを期待します。最初の協力では、一つの課題、一つの成果、成功を判定する証拠を定めます。既存の参加確約や資金獲得は示唆しません。",

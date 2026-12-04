@@ -54,7 +54,7 @@ GitHub 個人プロフィール概要
   <a href="#engineering-practice">エンジニアリング実践</a> · <a href="#collaboration">協力</a>
 </p>
 
-スイスを拠点とする独立研究者・システムエンジニアとして、Anulum の名で科学技術ソフトウェアを開発し、運営ルールを備えた研究組織を構築しています。活動中の 5 つのグループが、炉システム、統合と制御、エージェントの協調と保証、ニューロモーフィック計算、量子計算を担当します。6 番目のグループである Scientific Discovery and Experimentation は立ち上げ準備中で、ANULUM Company Operations が事業運営を担います。リリース済みソフトウェア、アーキテクチャ設計、ワールドモデル開発、計画段階のハードウェア成果では、エビデンスが裏付ける範囲がそれぞれ異なります。最終的な目標は独立した研究所の設立であり、研究所と会社の共同設立をパートナーに提案しています。
+スイスを拠点とする独立研究者・システムエンジニアとして、Anulum の名で科学技術ソフトウェアを開発し、運営ルールを備えた研究組織を構築しています。活動中の 6 つのグループが、炉システム、統合と制御、エージェントの協調と保証、ニューロモーフィック計算、量子計算、科学的発見と実験を担当し、ANULUM Company Operations が事業運営を担います。リリース済みソフトウェア、アーキテクチャ設計、ワールドモデル開発、計画段階のハードウェア成果では、エビデンスが裏付ける範囲がそれぞれ異なります。最終的な目標は独立した研究所の設立であり、研究所と会社の共同設立をパートナーに提案しています。
 
 <table>
   <tr>
@@ -130,7 +130,7 @@ GitHub 個人プロフィール概要
 <table>
   <tr>
     <td width="260" align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/agentic-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/agentic-light.png"><img src="assets/groups/agentic-light.png" width="170" alt="Agentic Coordination, Assurance and Continuity Systems"></picture></td>
-    <td valign="middle"><strong>03 · Agentic Coordination, Assurance and Continuity Systems</strong><br><sub><strong>リポジトリ 10 件 · 公開 5 件 · 非公開 5 件</strong></sub><br><sub>AI エージェントを説明責任のある開発参加者として運用するための独立したプロジェクトです。複数のエージェントが変更を重ねずに同じソフトウェアに取り組み、エージェントの発言とこれから行う操作を確認し、実際に起きたことを検証可能な記録として残します。協調は誰が何に取り組み誰が変更してよいかを、保証は主張に根拠があるか、操作が許可されているか、リポジトリのエビデンスが本物かを、継続性はセッション間で作業が何を覚えているかを問います。これが本ページのすべてのプロジェクトを構築し検証するエンジンです。</sub><br><sub><a href="https://github.com/anulum/synapse-channel/blob/main/docs/ecosystem.md">グループマップ</a></sub></td>
+    <td valign="middle"><strong>03 · Agentic Coordination, Assurance and Continuity Systems</strong><br><sub><strong>リポジトリ 10 件 · 公開 5 件 · 非公開 5 件</strong></sub><br><sub>AI エージェントを説明責任のある開発参加者として運用するための独立したプロジェクトです。複数のエージェントが変更を重ねずに同じソフトウェアに取り組み、エージェントの発言とこれから行う操作を確認し、実際に起きたことを検証可能な記録として残します。協調は誰が何に取り組み誰が変更してよいかを、保証は主張に根拠があるか、操作が許可されているか、リポジトリのエビデンスが本物かを、継続性はセッション間で作業が何を覚えているかを問います。SYNAPSE CHANNEL は、AI エージェント群のためのミッションクリティカルな協調基盤です。影響の大きい各ステップは実行前に予約され、ポリシーが求める場合は権限を持つオペレーターが承認し、追記専用のジャーナルに記録され、事後に再構成できます。これが本ページのすべてのプロジェクトを構築し検証するエンジンです。</sub><br><sub><a href="https://github.com/anulum/synapse-channel/blob/main/docs/ecosystem.md">グループマップ</a></sub></td>
   </tr>
 </table>
 
@@ -156,7 +156,7 @@ GitHub 個人プロフィール概要
 <table>
   <tr>
     <td width="260" align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/neuromorphic-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/neuromorphic-light.png"><img src="assets/groups/neuromorphic-light.png" width="240" alt="SC Neuromorphic Computing Systems"></picture></td>
-    <td valign="middle"><strong>04 · SC Neuromorphic Computing Systems</strong><br><sub><strong>リポジトリ 58 件 · すべて公開</strong></sub><br><sub>スパイキングニューロンのモデル、回路設計、ハードウェア試験を結び付け、チームが実験段階の設計を進め、検証・再現できる結果を得られるようにします。SC-NeuroCore は恒久的な公開開発ワークベンチです。13 件の SC-NC コンポーネント基盤、18 件の CIRCUIT プラットフォーム基盤、25 件のエビデンス・ウィットネスツールが、その役割を個別のリリース、汎用回路工学、計画中のラボ・製造との統合へと広げます。</sub><br><sub><a href="https://github.com/anulum/sc-neurocore/blob/main/docs/ecosystem.md">グループマップ</a></sub></td>
+    <td valign="middle"><strong>04 · SC Neuromorphic Computing Systems</strong><br><sub><strong>リポジトリ 62 件 · 公開 58 件 · 未公開 4 件</strong></sub><br><sub>スパイキングニューロンのモデル、回路設計、ハードウェア試験を結び付け、チームが実験段階の設計を進め、検証・再現できる結果を得られるようにします。SC-NeuroCore は恒久的な公開開発ワークベンチです。13 件の SC-NC コンポーネント基盤、18 件の CIRCUIT プラットフォーム基盤、25 件のエビデンス・ウィットネスツールが、その役割を個別のリリース、汎用回路工学、計画中のラボ・製造との統合へと広げます。さらに 2026 年 12 月 3 日にローカルで設立した未公開の CIRCUIT 基盤 4 件が、部品、回路図、プリント基板、電源・インターロック回路という電子回路の工程を担います。</sub><br><sub><a href="https://github.com/anulum/sc-neurocore/blob/main/docs/ecosystem.md">グループマップ</a></sub></td>
   </tr>
 </table>
 
@@ -180,7 +180,7 @@ GitHub 個人プロフィール概要
 <table>
   <tr>
     <td width="260" align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/quantum-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/quantum-light.png"><img src="assets/groups/quantum-light.png" width="170" alt="SCPN Quantum Computing Systems"></picture></td>
-    <td valign="middle"><strong>05 · SCPN Quantum Computing Systems</strong><br><sub><strong>リポジトリ 24 件 · 公開 1 件 · 未公開 23 件</strong></sub><br><sub>研究者、制御エンジニア、独立したレビュー担当者が、結合システムのモデルを最初のシミュレーションから結果の背後にある正確なエビデンスまでたどれるようにします。実行前にコミットしたプロトコル、生の測定カウント付きのハードウェア結果パック、較正エポックを備え、量子優位性を主張しないことを明記しています。計画中の 10.0.0 への移行では、16 件のコンポーネント移行先と 8 件のエビデンスツールにそれぞれの役割を与えます。</sub><br><sub><a href="https://github.com/anulum/scpn-quantum-control/blob/main/docs/ecosystem.md">グループマップ</a></sub></td>
+    <td valign="middle"><strong>05 · SCPN Quantum Computing Systems</strong><br><sub><strong>リポジトリ 26 件 · 公開 1 件 · 未公開 25 件</strong></sub><br><sub>研究者、制御エンジニア、独立したレビュー担当者が、結合システムのモデルを最初のシミュレーションから結果の背後にある正確なエビデンスまでたどれるようにします。実行前にコミットしたプロトコル、生の測定カウント付きのハードウェア結果パック、較正エポックを備え、量子優位性を主張しないことを明記しています。計画中の 10.0.0 への移行では、16 件のコンポーネント移行先と 8 件のエビデンスツールにそれぞれの役割を与えます。TRANSPILE-WITNESS には専用のローカルリポジトリができ、遷移周波数を検証する追加のウィットネスツール QUANTIZATION-WITNESS を 2026 年 12 月 2 日に開始しました。</sub><br><sub><a href="https://github.com/anulum/scpn-quantum-control/blob/main/docs/ecosystem.md">グループマップ</a></sub></td>
   </tr>
 </table>
 
@@ -200,7 +200,14 @@ GitHub 個人プロフィール概要
 <table>
   <tr>
     <td width="260" align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/discovery-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/discovery-light.png"><img src="assets/groups/discovery-light.png" width="170" alt="Scientific Discovery and Experimentation"></picture></td>
-    <td valign="middle"><strong>06 · Scientific Discovery and Experimentation</strong><br><sub><strong>設立準備中 · 公開リポジトリはまだありません</strong></sub><br><sub>科学分野をまたいで実験を調整し、各結果がどのように得られ、判定され、再実行されたかを記録します。仮説とその判断ルールから、特定の実行、分野責任者の判定、保持データでの独立した再実行までをたどれます。モデル、ハードウェア、判定の権限は各分野のチームに残ります。発見のループが完了したとは主張しません。</sub></td>
+    <td valign="middle"><strong>06 · Scientific Discovery and Experimentation</strong><br><sub><strong>リポジトリ 7 件 · すべて公開</strong></sub><br><sub>科学分野をまたいで実験を調整し、各結果がどのように得られ、判定され、再実行されたかを記録します。仮説とその判断ルールから、特定の実行、分野責任者の判定、保持データでの独立した再実行までをたどれます。2026 年 12 月 3 日から七つの公開リポジトリ基盤がこの作業を担っていますが、公開済みの機能はまだありません。モデル、ハードウェア、判定の権限は各分野のチームに残ります。発見のループが完了したとは主張しません。</sub></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><strong><a href="https://github.com/anulum/probantia">Probantia</a></strong> · <sub><strong>リポジトリ基盤</strong></sub><br><sub>グループの旗艦プロジェクトです。明示的な権限のもとで科学的発見のサイクルを実行し、依頼と決定、実行ジャーナル、支出の記録、再現用パッケージを扱います。</sub></td>
+    <td width="50%" valign="top"><strong><a href="https://github.com/anulum/probantia-admission">Discovery の基盤</a></strong> · <sub><strong>リポジトリ基盤</strong></sub><br><sub>ほかに六つの公開基盤があります。主張の上限を計算する<a href="https://github.com/anulum/probantia-admission">エビデンス受け入れ</a>、<a href="https://github.com/anulum/congruentia-benchmark">Congruentia ベンチマーク</a>と報告形式、<a href="https://github.com/anulum/probantia-experiments">実験アダプター</a>、追記のみの<a href="https://github.com/anulum/probantia-registry">記録レジストリ</a>、<a href="https://github.com/anulum/probantia-agent-calibration">エージェントの較正</a>、読み取り専用の<a href="https://github.com/anulum/probantia-laboratory-bridge">研究所ブリッジ</a>です。</sub></td>
   </tr>
 </table>
 
@@ -235,14 +242,15 @@ GitHub 個人プロフィール概要
 <a id="current-focus"></a>
 ## 現在の重点
 
-<sub>ポートフォリオの状況は <!-- verified-at -->2026-12-03<!-- /verified-at --> に確認しました。</sub>
+<sub>ポートフォリオの状況は <!-- verified-at -->2026-12-04<!-- /verified-at --> に確認しました。</sub>
 
 <table>
   <tr>
-    <td width="25%"><strong>炉システムのポートフォリオ</strong><br><sub>26 件の公開炉システムリポジトリにまたがる共有カーネルと、管理手順に沿って整備した装置情報を集約しています。</sub></td>
-    <td width="25%"><strong>エージェントの保証</strong><br><sub>各者の責任範囲を崩さずに、協調、記憶、応答の保証、操作レビュー、リポジトリのエビデンスをつなげています。</sub></td>
-    <td width="25%"><strong>研究からハードウェアへ</strong><br><sub>科学モデルを、ネイティブ高速化、形式的なチェック、RTL、実機での実行、検証可能な結果パックへとつなげています。</sub></td>
-    <td width="25%"><strong>オープンなチップ設計</strong><br><sub>AI エージェントは、自ら変更できない検査のもとでチップを設計・検証します。SC-NeuroCore 4.2.0 は、対応するニューロン方程式をビット単位で一致する SystemVerilog 実装に変換します。研究用レイアウトはオープンな IHP SG13G2 プロセス向けに配線できます。CIRCUIT プラットフォームの基盤 18 件を公開しています。</sub></td>
+    <td width="20%"><strong>炉システムのポートフォリオ</strong><br><sub>26 件の公開炉システムリポジトリにまたがる共有カーネルと、管理手順に沿って整備した装置情報を集約しています。</sub></td>
+    <td width="20%"><strong>エージェントの保証</strong><br><sub>AI エージェント群のためのミッションクリティカルな協調を、各者の責任範囲を崩さずに、応答の根拠確認、操作レビュー、記憶、リポジトリのエビデンスとつなげています。</sub></td>
+    <td width="20%"><strong>研究からハードウェアへ</strong><br><sub>科学モデルを、ネイティブ高速化、形式的なチェック、RTL、実機での実行、検証可能な結果パックへとつなげています。</sub></td>
+    <td width="20%"><strong>オープンなチップ設計</strong><br><sub>AI エージェントは、自ら変更できない検査のもとでチップを設計・検証します。SC-NeuroCore 4.2.0 は、対応するニューロン方程式をビット単位で一致する SystemVerilog 実装に変換します。研究用レイアウトはオープンな IHP SG13G2 プロセス向けに配線できます。CIRCUIT プラットフォームの基盤 18 件を公開しており、部品、回路図、基板、インターロック回路を扱う基盤 4 件を 2026 年 12 月 3 日にローカルで設立しました。</sub></td>
+    <td width="20%"><strong>科学的発見</strong><br><sub>統制された発見サイクルのための七つの公開リポジトリ基盤です。主張の上限を計算するエビデンス受け入れ、共通のベンチマーク・報告形式、追記のみの記録レジストリを含みます。発見のループが完了したとは主張しません。</sub></td>
   </tr>
 </table>
 
@@ -257,7 +265,7 @@ GitHub 個人プロフィール概要
 | 2026-11-25 | SYNAPSE CHANNEL | [v0.99.65](https://github.com/anulum/synapse-channel/tree/v0.99.65) | An owning hub authorises a federated peer for the request's namespace, and binds what it touches (core/federation_serving.py, core/handlers/operator_relay.py, core/handlers/multihub_claim.py, core/handlers/dead_letter_forwarding.py). |
 | 2026-11-24 | SYNAPSE CHANNEL | [v0.99.64](https://github.com/anulum/synapse-channel/tree/v0.99.64) | The tmux wait loop lives in one module. wait_and_wake and the wait command, backoff, first registration and bridge wait move to agent_tmux_wait. |
 
-<sub>[anulum.li/news](https://anulum.li/news/)（各プロジェクトの CHANGELOG）と [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) から 2026-12-03 に生成。</sub>
+<sub>[anulum.li/news](https://anulum.li/news/)（各プロジェクトの CHANGELOG）と [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) から 2026-12-04 に生成。</sub>
 <!-- profile-feeds:releases:end -->
 
 <!-- profile-feeds:publication:start -->
@@ -267,7 +275,7 @@ GitHub 個人プロフィール概要
 |---|---|---|---|
 | 2026-10-11 | Preprint | The calibration epoch as the unit of evidence: preregistered parity-leakage and layout-transfer experiments on IQM Garnet | [10.5281/zenodo.23298119](https://doi.org/10.5281/zenodo.23298119) |
 
-<sub>[anulum.li/news](https://anulum.li/news/)（各プロジェクトの CHANGELOG）と [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) から 2026-12-03 に生成。</sub>
+<sub>[anulum.li/news](https://anulum.li/news/)（各プロジェクトの CHANGELOG）と [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) から 2026-12-04 に生成。</sub>
 <!-- profile-feeds:publication:end -->
 
 ## タイムライン
@@ -303,11 +311,11 @@ flowchart LR
 ## ポートフォリオ・エコシステム
 
 <!-- profile-catalogue:inventory:start -->
-**日付付き一覧: 2026-12-01**
+**日付付き一覧: 2026-12-04**
 
-ポートフォリオのリポジトリは 152 件で、公開 93 件、非公開 7 件、ローカルで初期化済み・未公開 52 件です。別に 6 件のカタログ項目が、パッケージ、モジュール、作業領域、設計上の移行先を示します。すべての作業が進行中です。
+ポートフォリオのリポジトリは 165 件で、公開 100 件、非公開 7 件、ローカルで初期化済み・未公開 58 件です。別に 5 件のカタログ項目が、パッケージ、モジュール、作業領域、設計上の移行先を示します。すべての作業が進行中です。
 
-各行には所属グループの申告日（2026 年 10 月 13 日～12 月 1 日。11 月 28 日以降の日付の行は、その日のグループマップに基づきます）を記載しています。公開状態は 2026 年 12 月 1 日に確認しました。ライセンスは資料上の申告であり、法的監査ではありません。パッケージの公開とハードウェア適格性は別の事項です。
+各行には所属グループの申告日（2026 年 10 月 13 日～12 月 3 日。11 月 28 日の行はその日のグループマップに、12 月 2 日または 3 日の行は新しいリポジトリ自身の申告に基づきます）を記載しています。公開状態は 2026 年 12 月 4 日に確認しました。ライセンスは資料上の申告であり、法的監査ではありません。パッケージの公開とハードウェア適格性は別の事項です。
 
 <p align="center">
   <img alt="Portfolio repositories" src="assets/badges/mapped-repositories.svg">
@@ -435,9 +443,9 @@ ATLAS-REACTORUM を含む 56 件の所属リポジトリ。27 件が公開、29 
 </details>
 
 <details>
-<summary><strong>04 · SC Neuromorphic Computing Systems</strong> · 58 リポジトリ · 60 カタログ項目</summary>
+<summary><strong>04 · SC Neuromorphic Computing Systems</strong> · 62 リポジトリ · 64 カタログ項目</summary>
 
-58 件のリポジトリはすべて公開されています。恒久的な SC-NeuroCore ワークベンチ、Loop Timing Witness、共有エビデンスツール 3 件、エビデンス・ウィットネスツール 22 件、ワークベンチから切り出したコンポーネント基盤 13 件（SC-NC-*）、回路プラットフォーム基盤 18 件（CIRCUIT-*）です。二つのモジュール/条件付き移行先を合わせて計 60 件です。これらの多くはアーキテクチャとリポジトリの基盤であり、公開済みの機能ではありません。LOOP-TIMING-WITNESS には公開ホスト用パッケージがありますが、実機ボードの適格性確認は未完了です。
+リポジトリは 62 件で、うち 58 件が公開されています。恒久的な SC-NeuroCore ワークベンチ、Loop Timing Witness、共有エビデンスツール 3 件、エビデンス・ウィットネスツール 22 件、ワークベンチから切り出したコンポーネント基盤 13 件（SC-NC-*）、回路プラットフォーム基盤 18 件（CIRCUIT-*）です。さらに、部品、回路図、プリント基板、電源・インターロック回路を扱う CIRCUIT-* 基盤 4 件を 2026 年 12 月 3 日にローカルで設立しました。これらはまだ公開していません。二つのモジュール/条件付き移行先を合わせて計 64 件です。これらの多くはアーキテクチャとリポジトリの基盤であり、公開済みの機能ではありません。LOOP-TIMING-WITNESS には公開ホスト用パッケージがありますが、実機ボードの適格性確認は未完了です。
 
 [グループ別の設計図](https://github.com/anulum/sc-neurocore/blob/main/docs/ecosystem.md)
 
@@ -503,13 +511,17 @@ ATLAS-REACTORUM を含む 56 件の所属リポジトリ。27 件が公開、29 
 | [CIRCUIT-DEVICES](https://github.com/anulum/circuit-devices)<br><sub>Device/TCAD and compact-model work, with process-specific validation.</sub> | 進行中 · component · Public scaffold · repository foundation, no domain runtime | 公開 | AGPL-3.0-or-later | 2026-11-28 |
 | [CIRCUIT-LEARNING](https://github.com/anulum/circuit-learning)<br><sub>Governed learning of circuit design processes.</sub> | 進行中 · component · Public scaffold · repository foundation, no domain runtime | 公開 | AGPL-3.0-or-later | 2026-11-28 |
 | [CIRCUIT-PROTOTYPING](https://github.com/anulum/circuit-prototyping)<br><sub>Checkable FPGA emulation and prototype evidence.</sub> | 進行中 · component · Public scaffold · repository foundation, no domain runtime | 公開 | AGPL-3.0-or-later | 2026-11-28 |
+| CIRCUIT-COMPONENTS<br><sub>One checkable identity for every electronic part: manufacturer part number, approved vendors and parametric limits, decided deterministically without machine learning.</sub> | 進行中 · component · Local foundation · founded 2026-12-03, not yet published | ローカル、未公開 | AGPL-3.0-or-later; hardware design files CERN-OHL-S-2.0 | 2026-12-03 |
+| CIRCUIT-SCHEMATICS<br><sub>Turns a board design into one checkable circuit: hierarchical schematic sheets, one compiled netlist that layout and fabrication test both follow, and a power tree with budgets and sequencing.</sub> | 進行中 · component · Local foundation · founded 2026-12-03, not yet published | ローカル、未公開 | AGPL-3.0-or-later; hardware design files CERN-OHL-S-2.0 | 2026-12-03 |
+| CIRCUIT-PCB<br><sub>Printed circuit board design and checks: stackups with frequency- and temperature-dependent materials, board geometry, and design rules for clearance and creepage, RF, cryogenic stress and manufacturability.</sub> | 進行中 · component · Local foundation · founded 2026-12-03, not yet published | ローカル、未公開 | AGPL-3.0-or-later; hardware design files CERN-OHL-S-2.0 | 2026-12-03 |
+| CIRCUIT-POWER-AND-INTERLOCKS<br><sub>Circuits where a fault can hurt people or destroy equipment: hardwired, fail-closed interlock and veto circuits with no software in the trip path, single-fault analyses and high-voltage pulsed-power drivers.</sub> | 進行中 · component · Local foundation · founded 2026-12-03, not yet published | ローカル、未公開 | AGPL-3.0-or-later; hardware design files CERN-OHL-S-2.0 | 2026-12-03 |
 
 </details>
 
 <details>
-<summary><strong>05 · SCPN Quantum Computing Systems</strong> · 24 リポジトリ · 28 カタログ項目</summary>
+<summary><strong>05 · SCPN Quantum Computing Systems</strong> · 26 リポジトリ · 29 カタログ項目</summary>
 
-恒久的な SCPN-QUANTUM-CONTROL ワークベンチを維持します。oscillatools と SCPN-QUANTUM-ENGINE は独立した配布物であり、追加のワークベンチではありません。16 件のコンポーネント移行先と 8 件のツール移行先を開発中です。QUANTUM_LAB は作業領域です。独立パッケージのライセンスとリリースは親プロジェクトから区別します。
+恒久的な SCPN-QUANTUM-CONTROL ワークベンチを維持します。oscillatools と SCPN-QUANTUM-ENGINE は独立した配布物であり、追加のワークベンチではありません。16 件のコンポーネント移行先と 8 件のツール移行先を開発中です。TRANSPILE-WITNESS には専用のローカルリポジトリができ、QUANTIZATION-WITNESS は 2026 年 12 月 2 日に追加のウィットネスツールとしてローカルで開始しました。QUANTUM_LAB は作業領域です。独立パッケージのライセンスとリリースは親プロジェクトから区別します。
 
 [グループ別の設計図](https://github.com/anulum/scpn-quantum-control/blob/main/docs/ecosystem.md)
 
@@ -519,7 +531,7 @@ ATLAS-REACTORUM を含む 56 件の所属リポジトリ。27 件が公開、29 
 | oscillatools<br><sub>Classical coupled-phase-oscillator dynamics, observables, sensitivities and control-oriented numerical tools.</sub> | 進行中 · package · Released software · ongoing development | 移行先 / モジュール / パッケージ | AGPL-3.0-or-later | 2026-11-14 |
 | scpn-quantum-engine<br><sub>Optional Rust/PyO3 numerical acceleration and native computation used by supported workbench paths.</sub> | 進行中 · package · Released software · ongoing development | 移行先 / モジュール / パッケージ | AGPL-3.0-or-later | 2026-11-14 |
 | QPU-RESULT-PACK<br><sub>Preserve raw results and their provenance, derivations and reviewable presentation.</sub> | 進行中 · tool · Implementation and integration | ローカル、未公開 | AGPL-3.0-or-later by file headers; no licence field in packaging | 2026-11-14 |
-| TRANSPILE-WITNESS<br><sub>Retain scoped observations about compilation semantics, layout, global phase and replay.</sub> | 進行中 · tool · Implementation and integration | 移行先 / モジュール / パッケージ | AGPL-3.0-or-later by file headers; no licence field in packaging | 2026-11-14 |
+| TRANSPILE-WITNESS<br><sub>Retains observations about quantum circuit compilation: equivalence checks in separate processes, actual compiler callbacks, complete QPY output bytes and explicit layout maps.</sub> | 進行中 · tool · Local repository initialised · source under development, no release | ローカル、未公開 | AGPL-3.0-or-later | 2026-12-02 |
 | MITIGATION-WITNESS<br><sub>Evaluate mitigation on declared measurement panels with retained inputs and uncertainty.</sub> | 進行中 · tool · Implementation and integration | ローカル、未公開 | AGPL-3.0-or-later | 2026-11-14 |
 | SCPN-QC-CONTRACTS<br><sub>Versioned parameter, result, semantic and evidence interface contracts shared by components.</sub> | 進行中 · component · In development · workbench transition, no domain package version | ローカル、未公開 | AGPL-3.0-or-later by its LICENSE file and file headers; no licence field in packaging | 2026-11-28 |
 | SCPN-QC-CORE<br><sub>Configuration, logging, resource budgets and generic Kuramoto-XY problem foundations, separated from paper-specific research assumptions.</sub> | 進行中 · component · Planned name · workbench transition, no standalone version | ローカル、未公開 | Undecided for independent release | 2026-11-28 |
@@ -543,16 +555,26 @@ ATLAS-REACTORUM を含む 56 件の所属リポジトリ。27 件が公開、29 
 | GRADIENT-WITNESS<br><sub>Check software derivatives against declared analytic, parameter-shift and finite-difference references, including complex, finite-shot and cross-framework cases.</sub> | 進行中 · tool · Planned name · no standalone version | ローカル、未公開 | Undecided for independent release | 2026-11-28 |
 | CONFORMANCE-WITNESS<br><sub>Check versioned OpenQASM 3, adapter behaviour, provenance fields and repository-evidence criteria against their normative clauses and actual entry points.</sub> | 進行中 · tool · Planned name · no standalone version | ローカル、未公開 | Undecided for independent release | 2026-11-28 |
 | QUANTUM_LAB<br><sub>Reserved research workspace name; implementation role is not assigned in the group map.</sub> | 進行中 · workspace · Planned name · reserved research workspace | 移行先 / モジュール / パッケージ | Not stated | 2026-11-28 |
+| QUANTIZATION-WITNESS<br><sub>Independently verifies transition frequencies against a physical circuit model with explicit mode identity, units and design provenance; the local implementation checks a single lossless LC mode.</sub> | 進行中 · tool · Local construction preview · no release | ローカル、未公開 | AGPL-3.0-or-later | 2026-12-02 |
 
 ↔ EVIDENCE-MANIFEST-TOOLKIT · RANDOMNESS-WITNESS · EXPERIMENT-LEDGER
 
 </details>
 
 <details>
-<summary><strong>06 · Scientific Discovery and Experimentation</strong> · 0 リポジトリ · 0 カタログ項目</summary>
+<summary><strong>06 · Scientific Discovery and Experimentation</strong> · 7 リポジトリ · 7 カタログ項目</summary>
 
-2026 年 10 月 12 日登録、組成中。登録済みプロジェクトとリポジトリはいずれもゼロです。仮説 → 実験 → 検査 → 記録 → モデル更新提案と、共通のベンチマーク・報告形式を担当します。領域モデル、ハードウェア、実行権限は各担当グループに残ります。完結した科学的発見ループは主張しません。
+2026 年 12 月 3 日から七つの公開リポジトリ基盤があります。明示的な権限のもとで科学的発見のサイクルを実行する旗艦プロジェクト Probantia、主張の上限を計算するエビデンス受け入れ、共通のベンチマーク・報告形式 Congruentia、実験アダプター、追記のみの記録レジストリ、エージェントの較正、読み取り専用の研究所ブリッジです。いずれもアーキテクチャとリポジトリの基盤であり、公開済みの機能はまだありません。領域モデル、ハードウェア、実行権限は各担当グループに残ります。完結した科学的発見ループは主張しません。
 
+| プロジェクト / コンポーネント | 役割と開発段階 | リポジトリ / 公開状況 | 申告ライセンス | 資料日付 |
+|---|---|---|---|---|
+| [Probantia](https://github.com/anulum/probantia)<br><sub>Flagship of the group: runs the scientific discovery cycle under explicit authority, with a cycle state machine, requests and decisions, a run-journal client, spend accounting and replication bundles.</sub> | 進行中 · component · Public scaffold · architecture and contracts, capabilities planned | 公開 | AGPL-3.0-or-later | 2026-12-03 |
+| [Probantia Admission](https://github.com/anulum/probantia-admission)<br><sub>Record model and deterministic admission of scientific evidence with computed claim ceilings, receipts, the experiment adapter protocol and golden vectors.</sub> | 進行中 · component · Public scaffold · architecture and contracts, capabilities planned | 公開 | AGPL-3.0-or-later | 2026-12-03 |
+| [Congruentia Benchmark](https://github.com/anulum/congruentia-benchmark)<br><sub>Cross-domain scientific benchmark and report format with a reference validator, fixture pairs and bounded claim synthesis.</sub> | 進行中 · tool · Public scaffold · architecture and contracts, capabilities planned | 公開 | AGPL-3.0-or-later | 2026-12-03 |
+| [Probantia Experiments](https://github.com/anulum/probantia-experiments)<br><sub>Discovery-side experiment adapters, inspectors, planted challenges and forecast scorers; never a domain model or oracle.</sub> | 進行中 · component · Public scaffold · architecture and contracts, capabilities planned | 公開 | AGPL-3.0-or-later | 2026-12-03 |
+| [Probantia Registry](https://github.com/anulum/probantia-registry)<br><sub>Append-only, content-addressed scientific record graph with intake provenance and its generated public projection.</sub> | 進行中 · data repository · Public scaffold · architecture and contracts, capabilities planned | 公開 | AGPL-3.0-or-later | 2026-12-03 |
+| [Probantia Agent Calibration](https://github.com/anulum/probantia-agent-calibration)<br><sub>Measures agent calibration and reviewer independence on admitted outcomes, with scientific-method playbooks.</sub> | 進行中 · tool · Public scaffold · architecture and contracts, capabilities planned | 公開 | AGPL-3.0-or-later | 2026-12-03 |
+| [Probantia Laboratory Bridge](https://github.com/anulum/probantia-laboratory-bridge)<br><sub>Read-only bridge to partner laboratories: requests out; manifests, verdict references and receipts back. It never actuates.</sub> | 進行中 · component · Public scaffold · architecture and contracts, capabilities planned | 公開 | AGPL-3.0-or-later | 2026-12-03 |
 
 </details>
 <!-- profile-catalogue:inventory:end -->
@@ -604,14 +626,14 @@ ATLAS-REACTORUM を含む 56 件の所属リポジトリ。27 件が公開、29 
 [PyPI](https://pypi.org/user/anulum/)
 
 <!-- profile-catalogue:packages:start -->
-2026-12-01 に PyPI JSON API で 20 件の名称付き配布物を個別確認しました。確認済み一覧であり、アカウント全体の網羅的な索引ではありません。バージョンはパッケージのメタデータで、科学的検証や過去の DOI 版との一致を意味しません。
+2026-12-04 に PyPI JSON API で 20 件の名称付き配布物を個別確認しました。確認済み一覧であり、アカウント全体の網羅的な索引ではありません。バージョンはパッケージのメタデータで、科学的検証や過去の DOI 版との一致を意味しません。
 
 <details>
 <summary><strong>公開配布物</strong> · 20</summary>
 
 | PyPI | バージョン |
 |---|---|
-| [synapse-channel](https://pypi.org/project/synapse-channel/) | 0.99.70 |
+| [synapse-channel](https://pypi.org/project/synapse-channel/) | 0.99.71 |
 | [scpn-phase-orchestrator](https://pypi.org/project/scpn-phase-orchestrator/) | 1.5.0 |
 | [spo-kernel](https://pypi.org/project/spo-kernel/) | 0.5.11 |
 | [director-ai](https://pypi.org/project/director-ai/) | 3.21.0 |

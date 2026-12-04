@@ -57,7 +57,7 @@ Persönliche GitHub-Profilübersicht
   <a href="#zusammenarbeit">Zusammenarbeit</a>
 </p>
 
-Unabhängiger Forscher und Systemingenieur mit Sitz in der Schweiz. Unter dem Namen Anulum entwickle ich wissenschaftliche Software und eine geregelte Forschungsorganisation. Fünf aktive Gruppen arbeiten an Reaktorsystemen, Integration und Regelung, Agentenkoordination und Absicherung, neuromorphem Rechnen und Quantencomputing. Eine sechste Gruppe, Scientific Discovery and Experimentation, befindet sich im Aufbau, und ANULUM Company Operations trägt die Unternehmensebene. Veröffentlichte Software, Architekturarbeit, World Models und angestrebte Hardwareergebnisse haben getrennte Evidenzgrenzen. Die Gründung eines unabhängigen Forschungsinstituts ist das eigentliche Ziel; Institut und Unternehmen werden zur gemeinsamen Gründung mit Partnern angeboten.
+Unabhängiger Forscher und Systemingenieur mit Sitz in der Schweiz. Unter dem Namen Anulum entwickle ich wissenschaftliche Software und eine geregelte Forschungsorganisation. Sechs aktive Gruppen arbeiten an Reaktorsystemen, Integration und Regelung, Agentenkoordination und Absicherung, neuromorphem Rechnen, Quantencomputing sowie wissenschaftlicher Entdeckung und Experimentation; ANULUM Company Operations trägt die Unternehmensebene. Veröffentlichte Software, Architekturarbeit, World Models und angestrebte Hardwareergebnisse haben getrennte Evidenzgrenzen. Die Gründung eines unabhängigen Forschungsinstituts ist das eigentliche Ziel; Institut und Unternehmen werden zur gemeinsamen Gründung mit Partnern angeboten.
 
 <table>
   <tr>
@@ -134,7 +134,7 @@ Die Projekte sind nach der Forschungsgruppe geordnet, der sie gehören; jede Gru
 <table>
   <tr>
     <td width="260" align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/agentic-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/agentic-light.png"><img src="assets/groups/agentic-light.png" width="170" alt="Agentic Coordination, Assurance and Continuity Systems"></picture></td>
-    <td valign="middle"><strong>03 · Agentic Coordination, Assurance and Continuity Systems</strong><br><sub><strong>10 Repositorien · 5 öffentlich · 5 privat</strong></sub><br><sub>Unabhängige Projekte, um KI-Agenten als verantwortliche Beteiligte der Entwicklung zu betreiben: mehrere Agenten arbeiten an derselben Software ohne überlappende Änderungen, was ein Agent sagt und was er gleich tun will, wird geprüft, und es entsteht ein überprüfbarer Nachweis dessen, was tatsächlich geschah. Koordination fragt, wer woran arbeitet und wer es ändern darf; Absicherung fragt, ob eine Aussage verankert, eine Handlung erlaubt und die Evidenz eines Repositoriums echt ist; Kontinuität fragt, was die Arbeit zwischen Sitzungen behält. Dies ist der Motor, der jedes Projekt auf dieser Seite baut und prüft.</sub><br><sub><a href="https://github.com/anulum/synapse-channel/blob/main/docs/ecosystem.md">Gruppenkarte</a></sub></td>
+    <td valign="middle"><strong>03 · Agentic Coordination, Assurance and Continuity Systems</strong><br><sub><strong>10 Repositorien · 5 öffentlich · 5 privat</strong></sub><br><sub>Unabhängige Projekte, um KI-Agenten als verantwortliche Beteiligte der Entwicklung zu betreiben: mehrere Agenten arbeiten an derselben Software ohne überlappende Änderungen, was ein Agent sagt und was er gleich tun will, wird geprüft, und es entsteht ein überprüfbarer Nachweis dessen, was tatsächlich geschah. Koordination fragt, wer woran arbeitet und wer es ändern darf; Absicherung fragt, ob eine Aussage verankert, eine Handlung erlaubt und die Evidenz eines Repositoriums echt ist; Kontinuität fragt, was die Arbeit zwischen Sitzungen behält. SYNAPSE CHANNEL versteht sich als einsatzkritische Koordination für Flotten von KI-Agenten: folgenreiche Schritte werden vor ihrer Ausführung beansprucht, wenn eine Richtlinie es verlangt, von einer berechtigten Person freigegeben, in einem nur erweiterbaren Journal festgehalten und lassen sich danach rekonstruieren. Dies ist der Motor, der jedes Projekt auf dieser Seite baut und prüft.</sub><br><sub><a href="https://github.com/anulum/synapse-channel/blob/main/docs/ecosystem.md">Gruppenkarte</a></sub></td>
   </tr>
 </table>
 
@@ -160,7 +160,7 @@ Die Projekte sind nach der Forschungsgruppe geordnet, der sie gehören; jede Gru
 <table>
   <tr>
     <td width="260" align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/neuromorphic-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/neuromorphic-light.png"><img src="assets/groups/neuromorphic-light.png" width="240" alt="SC Neuromorphic Computing Systems"></picture></td>
-    <td valign="middle"><strong>04 · SC Neuromorphic Computing Systems</strong><br><sub><strong>58 Repositorien · alle öffentlich</strong></sub><br><sub>Verbindet Modelle spikender Neuronen, Schaltungsentwurf und Hardwaretests, damit Teams einen Entwurf vom Experiment bis zu einem Ergebnis führen können, das sie prüfen und reproduzieren können. SC-NeuroCore ist die permanente öffentliche Entwicklungswerkbank; dreizehn SC-NC-Komponentengrundlagen, achtzehn Grundlagen der CIRCUIT-Plattform und fünfundzwanzig Evidenz- und Witness-Werkzeuge tragen ihre Aufgaben weiter zu fokussierten Releases, allgemeiner Schaltungstechnik und geplanter Labor- und Fertigungsintegration.</sub><br><sub><a href="https://github.com/anulum/sc-neurocore/blob/main/docs/ecosystem.md">Gruppenkarte</a></sub></td>
+    <td valign="middle"><strong>04 · SC Neuromorphic Computing Systems</strong><br><sub><strong>62 Repositorien · 58 öffentlich · 4 noch unveröffentlicht</strong></sub><br><sub>Verbindet Modelle spikender Neuronen, Schaltungsentwurf und Hardwaretests, damit Teams einen Entwurf vom Experiment bis zu einem Ergebnis führen können, das sie prüfen und reproduzieren können. SC-NeuroCore ist die permanente öffentliche Entwicklungswerkbank; dreizehn SC-NC-Komponentengrundlagen, achtzehn Grundlagen der CIRCUIT-Plattform und fünfundzwanzig Evidenz- und Witness-Werkzeuge tragen ihre Aufgaben weiter zu fokussierten Releases, allgemeiner Schaltungstechnik und geplanter Labor- und Fertigungsintegration. Vier weitere CIRCUIT-Grundlagen, am 3. Dezember 2026 lokal gegründet und noch unveröffentlicht, tragen den Elektronikprozess: Bauteile, Schaltpläne, Leiterplatten sowie Stromversorgungs- und Verriegelungsschaltungen.</sub><br><sub><a href="https://github.com/anulum/sc-neurocore/blob/main/docs/ecosystem.md">Gruppenkarte</a></sub></td>
   </tr>
 </table>
 
@@ -184,7 +184,7 @@ Die Projekte sind nach der Forschungsgruppe geordnet, der sie gehören; jede Gru
 <table>
   <tr>
     <td width="260" align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/quantum-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/quantum-light.png"><img src="assets/groups/quantum-light.png" width="170" alt="SCPN Quantum Computing Systems"></picture></td>
-    <td valign="middle"><strong>05 · SCPN Quantum Computing Systems</strong><br><sub><strong>24 Repositorien · 1 öffentlich · 23 noch unveröffentlicht</strong></sub><br><sub>Ein Weg für Forschende, Regelungstechniker und unabhängige Prüfende, ein Modell gekoppelter Systeme von seiner ersten Simulation bis zur genauen Evidenz hinter einem Ergebnis zu verfolgen: vor dem Lauf festgeschriebene Protokolle, Hardware-Ergebnispakete mit Rohzählungen, Kalibrierepochen und ausdrückliche Grenzen ohne Vorteilsbehauptung. Der geplante Übergang zu 10.0.0 gibt sechzehn Komponentenzielen und acht Evidenzwerkzeugen eigene Zuständigkeiten.</sub><br><sub><a href="https://github.com/anulum/scpn-quantum-control/blob/main/docs/ecosystem.md">Gruppenkarte</a></sub></td>
+    <td valign="middle"><strong>05 · SCPN Quantum Computing Systems</strong><br><sub><strong>26 Repositorien · 1 öffentlich · 25 noch unveröffentlicht</strong></sub><br><sub>Ein Weg für Forschende, Regelungstechniker und unabhängige Prüfende, ein Modell gekoppelter Systeme von seiner ersten Simulation bis zur genauen Evidenz hinter einem Ergebnis zu verfolgen: vor dem Lauf festgeschriebene Protokolle, Hardware-Ergebnispakete mit Rohzählungen, Kalibrierepochen und ausdrückliche Grenzen ohne Vorteilsbehauptung. Der geplante Übergang zu 10.0.0 gibt sechzehn Komponentenzielen und acht Evidenzwerkzeugen eigene Zuständigkeiten. TRANSPILE-WITNESS hat nun ein eigenes lokales Repository, und QUANTIZATION-WITNESS, ein weiteres Witness-Werkzeug für Übergangsfrequenzen, wurde am 2. Dezember 2026 begonnen.</sub><br><sub><a href="https://github.com/anulum/scpn-quantum-control/blob/main/docs/ecosystem.md">Gruppenkarte</a></sub></td>
   </tr>
 </table>
 
@@ -204,7 +204,14 @@ Die Projekte sind nach der Forschungsgruppe geordnet, der sie gehören; jede Gru
 <table>
   <tr>
     <td width="260" align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/discovery-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/discovery-light.png"><img src="assets/groups/discovery-light.png" width="170" alt="Scientific Discovery and Experimentation"></picture></td>
-    <td valign="middle"><strong>06 · Scientific Discovery and Experimentation</strong><br><sub><strong>Im Aufbau · noch kein öffentliches Repositorium</strong></sub><br><sub>Koordiniert Experimente über wissenschaftliche Domänen hinweg und hält fest, wie jedes Ergebnis gewonnen, beurteilt und wiederholt wurde: von einer Hypothese und ihrer Entscheidungsregel über einen bestimmten Lauf und das Urteil des Domäneninhabers bis zu einer unabhängigen Wiederholung auf den aufbewahrten Daten. Die Domänenteams behalten die Hoheit über Modelle, Hardware und Urteile. Ein abgeschlossener Entdeckungszyklus wird nicht behauptet.</sub></td>
+    <td valign="middle"><strong>06 · Scientific Discovery and Experimentation</strong><br><sub><strong>7 Repositorien · alle öffentlich</strong></sub><br><sub>Koordiniert Experimente über wissenschaftliche Domänen hinweg und hält fest, wie jedes Ergebnis gewonnen, beurteilt und wiederholt wurde: von einer Hypothese und ihrer Entscheidungsregel über einen bestimmten Lauf und das Urteil des Domäneninhabers bis zu einer unabhängigen Wiederholung auf den aufbewahrten Daten. Seit dem 3. Dezember 2026 tragen sieben öffentliche Repository-Grundlagen diese Arbeit; noch keine Fähigkeit ist veröffentlicht. Die Domänenteams behalten die Hoheit über Modelle, Hardware und Urteile. Ein abgeschlossener Entdeckungszyklus wird nicht behauptet.</sub></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><strong><a href="https://github.com/anulum/probantia">Probantia</a></strong> · <sub><strong>Grundlage</strong></sub><br><sub>Das Leitprojekt der Gruppe: der wissenschaftliche Entdeckungszyklus unter ausdrücklicher Befugnis, mit Anfragen und Entscheidungen, einem Laufjournal, Kostenerfassung und Replikationspaketen.</sub></td>
+    <td width="50%" valign="top"><strong><a href="https://github.com/anulum/probantia-admission">Discovery-Grundlagen</a></strong> · <sub><strong>Grundlage</strong></sub><br><sub>Sechs weitere öffentliche Grundlagen: <a href="https://github.com/anulum/probantia-admission">Zulassung von Evidenz</a> mit berechneten Obergrenzen für Aussagen, das <a href="https://github.com/anulum/congruentia-benchmark">Benchmark Congruentia</a> mit seinem Berichtsformat, <a href="https://github.com/anulum/probantia-experiments">Experimentadapter</a>, ein nur erweiterbares <a href="https://github.com/anulum/probantia-registry">Register der Aufzeichnungen</a>, die <a href="https://github.com/anulum/probantia-agent-calibration">Kalibrierung von Agenten</a> und eine nur lesende <a href="https://github.com/anulum/probantia-laboratory-bridge">Brücke zu Laboren</a>.</sub></td>
   </tr>
 </table>
 
@@ -238,14 +245,15 @@ Die Projekte sind nach der Forschungsgruppe geordnet, der sie gehören; jede Gru
 
 ## Aktueller Fokus
 
-<sub>Portfoliostand verifiziert am <!-- verified-at -->2026-12-03<!-- /verified-at -->.</sub>
+<sub>Portfoliostand verifiziert am <!-- verified-at -->2026-12-04<!-- /verified-at -->.</sub>
 
 <table>
   <tr>
-    <td width="25%"><strong>Reaktorportfolio</strong><br><sub>Konsolidierung gemeinsamer Kerne und kontrollierter Gerätedaten in 26 öffentlichen Reaktor-Repositories.</sub></td>
-    <td width="25%"><strong>Agentensicherung</strong><br><sub>Verbindung von Koordination, Gedächtnis, Antwortsicherung, Aktionsprüfung und Repository-Evidenz ohne Auflösung der Eigentumsgrenzen.</sub></td>
-    <td width="25%"><strong>Von der Forschung zur Hardware</strong><br><sub>Wissenschaftliche Modelle bis zu nativer Beschleunigung, formalen Prüfungen, RTL, Hardwareläufen und prüfbaren Ergebnispaketen.</sub></td>
-    <td width="25%"><strong>Offenes Chipdesign</strong><br><sub>KI-Agenten, die Chips unter Prüfungen entwerfen und verifizieren, die sie nicht verändern können. SC-NeuroCore 4.2.0 übersetzt unterstützte Neuronengleichungen in bitgenaues SystemVerilog; Studienlayouts werden auf dem offenen Prozess IHP SG13G2 geroutet; achtzehn Grundlagen der CIRCUIT-Plattform sind öffentlich.</sub></td>
+    <td width="20%"><strong>Reaktorportfolio</strong><br><sub>Konsolidierung gemeinsamer Kerne und kontrollierter Gerätedaten in 26 öffentlichen Reaktor-Repositories.</sub></td>
+    <td width="20%"><strong>Agentensicherung</strong><br><sub>Einsatzkritische Koordination für Flotten von KI-Agenten, verbunden mit Antwortverankerung, Aktionsprüfung, Gedächtnis und Repository-Evidenz, ohne Eigentumsgrenzen aufzulösen.</sub></td>
+    <td width="20%"><strong>Von der Forschung zur Hardware</strong><br><sub>Wissenschaftliche Modelle bis zu nativer Beschleunigung, formalen Prüfungen, RTL, Hardwareläufen und prüfbaren Ergebnispaketen.</sub></td>
+    <td width="20%"><strong>Offenes Chipdesign</strong><br><sub>KI-Agenten, die Chips unter Prüfungen entwerfen und verifizieren, die sie nicht verändern können. SC-NeuroCore 4.2.0 übersetzt unterstützte Neuronengleichungen in bitgenaues SystemVerilog; Studienlayouts werden auf dem offenen Prozess IHP SG13G2 geroutet; achtzehn Grundlagen der CIRCUIT-Plattform sind öffentlich, vier weitere für Bauteile, Schaltpläne, Leiterplatten und Verriegelungen wurden am 3. Dezember 2026 lokal gegründet.</sub></td>
+    <td width="20%"><strong>Wissenschaftliche Entdeckung</strong><br><sub>Sieben öffentliche Repository-Grundlagen für einen geregelten Entdeckungszyklus: Zulassung von Evidenz mit berechneten Obergrenzen für Aussagen, ein gemeinsames Benchmark- und Berichtsformat und ein nur erweiterbares Register der Aufzeichnungen. Ein abgeschlossener Entdeckungszyklus wird nicht behauptet.</sub></td>
   </tr>
 </table>
 
@@ -260,7 +268,7 @@ Die Projekte sind nach der Forschungsgruppe geordnet, der sie gehören; jede Gru
 | 2026-11-25 | SYNAPSE CHANNEL | [v0.99.65](https://github.com/anulum/synapse-channel/tree/v0.99.65) | An owning hub authorises a federated peer for the request's namespace, and binds what it touches (core/federation_serving.py, core/handlers/operator_relay.py, core/handlers/multihub_claim.py, core/handlers/dead_letter_forwarding.py). |
 | 2026-11-24 | SYNAPSE CHANNEL | [v0.99.64](https://github.com/anulum/synapse-channel/tree/v0.99.64) | The tmux wait loop lives in one module. wait_and_wake and the wait command, backoff, first registration and bridge wait move to agent_tmux_wait. |
 
-<sub>Gerendert aus [anulum.li/news](https://anulum.li/news/) (den CHANGELOG-Dateien der Projekte) und [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) am 2026-12-03.</sub>
+<sub>Gerendert aus [anulum.li/news](https://anulum.li/news/) (den CHANGELOG-Dateien der Projekte) und [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) am 2026-12-04.</sub>
 <!-- profile-feeds:releases:end -->
 
 <!-- profile-feeds:publication:start -->
@@ -270,7 +278,7 @@ Die Projekte sind nach der Forschungsgruppe geordnet, der sie gehören; jede Gru
 |---|---|---|---|
 | 2026-10-11 | Preprint | The calibration epoch as the unit of evidence: preregistered parity-leakage and layout-transfer experiments on IQM Garnet | [10.5281/zenodo.23298119](https://doi.org/10.5281/zenodo.23298119) |
 
-<sub>Gerendert aus [anulum.li/news](https://anulum.li/news/) (den CHANGELOG-Dateien der Projekte) und [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) am 2026-12-03.</sub>
+<sub>Gerendert aus [anulum.li/news](https://anulum.li/news/) (den CHANGELOG-Dateien der Projekte) und [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) am 2026-12-04.</sub>
 <!-- profile-feeds:publication:end -->
 
 ## Zeitleiste
@@ -307,11 +315,11 @@ Die Pfeile zeigen deklarierte optionale Softwareschnittstellen aus den Architekt
 ## Ökosystemkarte
 
 <!-- profile-catalogue:inventory:start -->
-**Datierter Bestand: 2026-12-01**
+**Datierter Bestand: 2026-12-04**
 
-152 Portfolio-Repositories: 93 öffentlich, 7 privat, 52 lokal initialisiert und unveröffentlicht. Weitere 6 Katalogeinträge beschreiben Pakete, Module, Arbeitsbereiche oder Architekturziele. Sämtliche Arbeiten laufen.
+165 Portfolio-Repositories: 100 öffentlich, 7 privat, 58 lokal initialisiert und unveröffentlicht. Weitere 5 Katalogeinträge beschreiben Pakete, Module, Arbeitsbereiche oder Architekturziele. Sämtliche Arbeiten laufen.
 
-Jede Zeile trägt das Datum der Deklaration ihrer Gruppe (13. Oktober bis 1. Dezember 2026; Zeilen ab dem 28. November folgen den Gruppenkarten dieses Datums); die öffentliche Sichtbarkeit wurde am 1. Dezember 2026 geprüft. Lizenzangaben sind Quelldeklarationen, kein Rechtsaudit. Paketveröffentlichung und Hardwarequalifikation bleiben getrennt.
+Jede Zeile trägt das Datum der Deklaration ihrer Gruppe (13. Oktober bis 3. Dezember 2026; Zeilen vom 28. November folgen den Gruppenkarten dieses Datums, Zeilen vom 2. oder 3. Dezember den eigenen Angaben der neuen Repositorien); die öffentliche Sichtbarkeit wurde am 4. Dezember 2026 geprüft. Lizenzangaben sind Quelldeklarationen, kein Rechtsaudit. Paketveröffentlichung und Hardwarequalifikation bleiben getrennt.
 
 <p align="center">
   <img alt="Portfolio repositories" src="assets/badges/mapped-repositories.svg">
@@ -439,9 +447,9 @@ Zehn Repositories für Koordination, Absicherung, Gedächtnis und geregelte Akti
 </details>
 
 <details>
-<summary><strong>04 · SC Neuromorphic Computing Systems</strong> · 58 Repositories · 60 Katalogeinträge</summary>
+<summary><strong>04 · SC Neuromorphic Computing Systems</strong> · 62 Repositories · 64 Katalogeinträge</summary>
 
-Alle 58 Repositorien sind öffentlich: die permanente SC-NeuroCore-Werkbank, Loop Timing Witness, drei gemeinsame Evidenzwerkzeuge, 22 Evidenz- und Witness-Werkzeuge, 13 aus der Werkbank ausgelagerte Komponentengrundlagen (SC-NC-*) und 18 Grundlagen der Schaltungsplattform (CIRCUIT-*). Zwei Modul-/bedingte Ziele ergeben 60 Katalogeinträge. Die meisten dieser Repositorien sind Architektur- und Repository-Grundlagen, keine veröffentlichten Fähigkeiten. LOOP-TIMING-WITNESS besitzt ein öffentliches Host-Paket; die physische Boardqualifikation steht aus.
+62 Repositorien, davon 58 öffentlich: die permanente SC-NeuroCore-Werkbank, Loop Timing Witness, drei gemeinsame Evidenzwerkzeuge, 22 Evidenz- und Witness-Werkzeuge, 13 aus der Werkbank ausgelagerte Komponentengrundlagen (SC-NC-*) und 18 Grundlagen der Schaltungsplattform (CIRCUIT-*). Vier weitere CIRCUIT-*-Grundlagen für Bauteile, Schaltpläne, Leiterplatten sowie Stromversorgungs- und Verriegelungsschaltungen wurden am 3. Dezember 2026 lokal gegründet und sind noch nicht veröffentlicht. Zwei Modul-/bedingte Ziele ergeben 64 Katalogeinträge. Die meisten dieser Repositorien sind Architektur- und Repository-Grundlagen, keine veröffentlichten Fähigkeiten. LOOP-TIMING-WITNESS besitzt ein öffentliches Host-Paket; die physische Boardqualifikation steht aus.
 
 [Architekturkarten der Gruppen](https://github.com/anulum/sc-neurocore/blob/main/docs/ecosystem.md)
 
@@ -507,13 +515,17 @@ Alle 58 Repositorien sind öffentlich: die permanente SC-NeuroCore-Werkbank, Loo
 | [CIRCUIT-DEVICES](https://github.com/anulum/circuit-devices)<br><sub>Device/TCAD and compact-model work, with process-specific validation.</sub> | In Arbeit · component · Public scaffold · repository foundation, no domain runtime | Öffentlich | AGPL-3.0-or-later | 2026-11-28 |
 | [CIRCUIT-LEARNING](https://github.com/anulum/circuit-learning)<br><sub>Governed learning of circuit design processes.</sub> | In Arbeit · component · Public scaffold · repository foundation, no domain runtime | Öffentlich | AGPL-3.0-or-later | 2026-11-28 |
 | [CIRCUIT-PROTOTYPING](https://github.com/anulum/circuit-prototyping)<br><sub>Checkable FPGA emulation and prototype evidence.</sub> | In Arbeit · component · Public scaffold · repository foundation, no domain runtime | Öffentlich | AGPL-3.0-or-later | 2026-11-28 |
+| CIRCUIT-COMPONENTS<br><sub>One checkable identity for every electronic part: manufacturer part number, approved vendors and parametric limits, decided deterministically without machine learning.</sub> | In Arbeit · component · Local foundation · founded 2026-12-03, not yet published | Lokal, unveröffentlicht | AGPL-3.0-or-later; hardware design files CERN-OHL-S-2.0 | 2026-12-03 |
+| CIRCUIT-SCHEMATICS<br><sub>Turns a board design into one checkable circuit: hierarchical schematic sheets, one compiled netlist that layout and fabrication test both follow, and a power tree with budgets and sequencing.</sub> | In Arbeit · component · Local foundation · founded 2026-12-03, not yet published | Lokal, unveröffentlicht | AGPL-3.0-or-later; hardware design files CERN-OHL-S-2.0 | 2026-12-03 |
+| CIRCUIT-PCB<br><sub>Printed circuit board design and checks: stackups with frequency- and temperature-dependent materials, board geometry, and design rules for clearance and creepage, RF, cryogenic stress and manufacturability.</sub> | In Arbeit · component · Local foundation · founded 2026-12-03, not yet published | Lokal, unveröffentlicht | AGPL-3.0-or-later; hardware design files CERN-OHL-S-2.0 | 2026-12-03 |
+| CIRCUIT-POWER-AND-INTERLOCKS<br><sub>Circuits where a fault can hurt people or destroy equipment: hardwired, fail-closed interlock and veto circuits with no software in the trip path, single-fault analyses and high-voltage pulsed-power drivers.</sub> | In Arbeit · component · Local foundation · founded 2026-12-03, not yet published | Lokal, unveröffentlicht | AGPL-3.0-or-later; hardware design files CERN-OHL-S-2.0 | 2026-12-03 |
 
 </details>
 
 <details>
-<summary><strong>05 · SCPN Quantum Computing Systems</strong> · 24 Repositories · 28 Katalogeinträge</summary>
+<summary><strong>05 · SCPN Quantum Computing Systems</strong> · 26 Repositories · 29 Katalogeinträge</summary>
 
-Permanente SCPN-QUANTUM-CONTROL-Werkbank; oscillatools und SCPN-QUANTUM-ENGINE sind separate Distributionen, keine zusätzlichen Werkbänke. Sechzehn Komponentenziele und acht Werkzeugziele entstehen; QUANTUM_LAB ist ein Arbeitsbereich. Unabhängige Paketlizenzen und Veröffentlichungen bleiben vom Elternprojekt getrennt.
+Permanente SCPN-QUANTUM-CONTROL-Werkbank; oscillatools und SCPN-QUANTUM-ENGINE sind separate Distributionen, keine zusätzlichen Werkbänke. Sechzehn Komponentenziele und acht Werkzeugziele entstehen. TRANSPILE-WITNESS hat nun ein eigenes lokales Repository, und QUANTIZATION-WITNESS wurde am 2. Dezember 2026 als weiteres Witness-Werkzeug lokal begonnen. QUANTUM_LAB ist ein Arbeitsbereich. Unabhängige Paketlizenzen und Veröffentlichungen bleiben vom Elternprojekt getrennt.
 
 [Architekturkarten der Gruppen](https://github.com/anulum/scpn-quantum-control/blob/main/docs/ecosystem.md)
 
@@ -523,7 +535,7 @@ Permanente SCPN-QUANTUM-CONTROL-Werkbank; oscillatools und SCPN-QUANTUM-ENGINE s
 | oscillatools<br><sub>Classical coupled-phase-oscillator dynamics, observables, sensitivities and control-oriented numerical tools.</sub> | In Arbeit · package · Released software · ongoing development | Ziel / Modul / Paket | AGPL-3.0-or-later | 2026-11-14 |
 | scpn-quantum-engine<br><sub>Optional Rust/PyO3 numerical acceleration and native computation used by supported workbench paths.</sub> | In Arbeit · package · Released software · ongoing development | Ziel / Modul / Paket | AGPL-3.0-or-later | 2026-11-14 |
 | QPU-RESULT-PACK<br><sub>Preserve raw results and their provenance, derivations and reviewable presentation.</sub> | In Arbeit · tool · Implementation and integration | Lokal, unveröffentlicht | AGPL-3.0-or-later by file headers; no licence field in packaging | 2026-11-14 |
-| TRANSPILE-WITNESS<br><sub>Retain scoped observations about compilation semantics, layout, global phase and replay.</sub> | In Arbeit · tool · Implementation and integration | Ziel / Modul / Paket | AGPL-3.0-or-later by file headers; no licence field in packaging | 2026-11-14 |
+| TRANSPILE-WITNESS<br><sub>Retains observations about quantum circuit compilation: equivalence checks in separate processes, actual compiler callbacks, complete QPY output bytes and explicit layout maps.</sub> | In Arbeit · tool · Local repository initialised · source under development, no release | Lokal, unveröffentlicht | AGPL-3.0-or-later | 2026-12-02 |
 | MITIGATION-WITNESS<br><sub>Evaluate mitigation on declared measurement panels with retained inputs and uncertainty.</sub> | In Arbeit · tool · Implementation and integration | Lokal, unveröffentlicht | AGPL-3.0-or-later | 2026-11-14 |
 | SCPN-QC-CONTRACTS<br><sub>Versioned parameter, result, semantic and evidence interface contracts shared by components.</sub> | In Arbeit · component · In development · workbench transition, no domain package version | Lokal, unveröffentlicht | AGPL-3.0-or-later by its LICENSE file and file headers; no licence field in packaging | 2026-11-28 |
 | SCPN-QC-CORE<br><sub>Configuration, logging, resource budgets and generic Kuramoto-XY problem foundations, separated from paper-specific research assumptions.</sub> | In Arbeit · component · Planned name · workbench transition, no standalone version | Lokal, unveröffentlicht | Undecided for independent release | 2026-11-28 |
@@ -547,16 +559,26 @@ Permanente SCPN-QUANTUM-CONTROL-Werkbank; oscillatools und SCPN-QUANTUM-ENGINE s
 | GRADIENT-WITNESS<br><sub>Check software derivatives against declared analytic, parameter-shift and finite-difference references, including complex, finite-shot and cross-framework cases.</sub> | In Arbeit · tool · Planned name · no standalone version | Lokal, unveröffentlicht | Undecided for independent release | 2026-11-28 |
 | CONFORMANCE-WITNESS<br><sub>Check versioned OpenQASM 3, adapter behaviour, provenance fields and repository-evidence criteria against their normative clauses and actual entry points.</sub> | In Arbeit · tool · Planned name · no standalone version | Lokal, unveröffentlicht | Undecided for independent release | 2026-11-28 |
 | QUANTUM_LAB<br><sub>Reserved research workspace name; implementation role is not assigned in the group map.</sub> | In Arbeit · workspace · Planned name · reserved research workspace | Ziel / Modul / Paket | Not stated | 2026-11-28 |
+| QUANTIZATION-WITNESS<br><sub>Independently verifies transition frequencies against a physical circuit model with explicit mode identity, units and design provenance; the local implementation checks a single lossless LC mode.</sub> | In Arbeit · tool · Local construction preview · no release | Lokal, unveröffentlicht | AGPL-3.0-or-later | 2026-12-02 |
 
 ↔ EVIDENCE-MANIFEST-TOOLKIT · RANDOMNESS-WITNESS · EXPERIMENT-LEDGER
 
 </details>
 
 <details>
-<summary><strong>06 · Scientific Discovery and Experimentation</strong> · 0 Repositories · 0 Katalogeinträge</summary>
+<summary><strong>06 · Scientific Discovery and Experimentation</strong> · 7 Repositories · 7 Katalogeinträge</summary>
 
-Registriert am 12. Oktober 2026; im Aufbau; null registrierte Projekte und Repositories. Zuständig für Hypothese → Experiment → Prüfung → Protokoll → Modelländerungsvorschlag und das gemeinsame Benchmark-/Berichtsformat. Domänenmodelle, Hardware und Ausführungsbefugnisse verbleiben bei den zuständigen Gruppen. Kein geschlossener wissenschaftlicher Zyklus wird behauptet.
+Sieben öffentliche Repository-Grundlagen seit dem 3. Dezember 2026: Probantia, das Leitprojekt, das den Entdeckungszyklus unter ausdrücklicher Befugnis ausführt, dazu die Zulassung von Evidenz mit berechneten Obergrenzen für Aussagen, das gemeinsame Benchmark- und Berichtsformat Congruentia, Experimentadapter, ein nur erweiterbares Register der Aufzeichnungen, die Kalibrierung von Agenten und eine nur lesende Brücke zu Laboren. Alle sind Architektur- und Repository-Grundlagen; noch keine Fähigkeit ist veröffentlicht. Domänenmodelle, Hardware und Ausführungsbefugnisse verbleiben bei den zuständigen Gruppen. Kein geschlossener wissenschaftlicher Zyklus wird behauptet.
 
+| Projekt / Komponente | Aufgabe und Entwicklungsstand | Repository / Verfügbarkeit | Deklarierte Lizenz | Quelldatum |
+|---|---|---|---|---|
+| [Probantia](https://github.com/anulum/probantia)<br><sub>Flagship of the group: runs the scientific discovery cycle under explicit authority, with a cycle state machine, requests and decisions, a run-journal client, spend accounting and replication bundles.</sub> | In Arbeit · component · Public scaffold · architecture and contracts, capabilities planned | Öffentlich | AGPL-3.0-or-later | 2026-12-03 |
+| [Probantia Admission](https://github.com/anulum/probantia-admission)<br><sub>Record model and deterministic admission of scientific evidence with computed claim ceilings, receipts, the experiment adapter protocol and golden vectors.</sub> | In Arbeit · component · Public scaffold · architecture and contracts, capabilities planned | Öffentlich | AGPL-3.0-or-later | 2026-12-03 |
+| [Congruentia Benchmark](https://github.com/anulum/congruentia-benchmark)<br><sub>Cross-domain scientific benchmark and report format with a reference validator, fixture pairs and bounded claim synthesis.</sub> | In Arbeit · tool · Public scaffold · architecture and contracts, capabilities planned | Öffentlich | AGPL-3.0-or-later | 2026-12-03 |
+| [Probantia Experiments](https://github.com/anulum/probantia-experiments)<br><sub>Discovery-side experiment adapters, inspectors, planted challenges and forecast scorers; never a domain model or oracle.</sub> | In Arbeit · component · Public scaffold · architecture and contracts, capabilities planned | Öffentlich | AGPL-3.0-or-later | 2026-12-03 |
+| [Probantia Registry](https://github.com/anulum/probantia-registry)<br><sub>Append-only, content-addressed scientific record graph with intake provenance and its generated public projection.</sub> | In Arbeit · data repository · Public scaffold · architecture and contracts, capabilities planned | Öffentlich | AGPL-3.0-or-later | 2026-12-03 |
+| [Probantia Agent Calibration](https://github.com/anulum/probantia-agent-calibration)<br><sub>Measures agent calibration and reviewer independence on admitted outcomes, with scientific-method playbooks.</sub> | In Arbeit · tool · Public scaffold · architecture and contracts, capabilities planned | Öffentlich | AGPL-3.0-or-later | 2026-12-03 |
+| [Probantia Laboratory Bridge](https://github.com/anulum/probantia-laboratory-bridge)<br><sub>Read-only bridge to partner laboratories: requests out; manifests, verdict references and receipts back. It never actuates.</sub> | In Arbeit · component · Public scaffold · architecture and contracts, capabilities planned | Öffentlich | AGPL-3.0-or-later | 2026-12-03 |
 
 </details>
 <!-- profile-catalogue:inventory:end -->
@@ -633,14 +655,14 @@ Evaluations-Benchmarks und CI.
 [PyPI](https://pypi.org/user/anulum/)
 
 <!-- profile-catalogue:packages:start -->
-20 benannte Distributionen wurden am 2026-12-01 einzeln über die PyPI-JSON-API geprüft. Dies ist eine geprüfte Liste, kein vollständiger Kontoindex. Versionen sind Paketmetadaten, keine wissenschaftliche Validierung oder Zuordnung zu historischen DOI-Versionen.
+20 benannte Distributionen wurden am 2026-12-04 einzeln über die PyPI-JSON-API geprüft. Dies ist eine geprüfte Liste, kein vollständiger Kontoindex. Versionen sind Paketmetadaten, keine wissenschaftliche Validierung oder Zuordnung zu historischen DOI-Versionen.
 
 <details>
 <summary><strong>Veröffentlichte Distributionen</strong> · 20</summary>
 
 | PyPI | Version |
 |---|---|
-| [synapse-channel](https://pypi.org/project/synapse-channel/) | 0.99.70 |
+| [synapse-channel](https://pypi.org/project/synapse-channel/) | 0.99.71 |
 | [scpn-phase-orchestrator](https://pypi.org/project/scpn-phase-orchestrator/) | 1.5.0 |
 | [spo-kernel](https://pypi.org/project/spo-kernel/) | 0.5.11 |
 | [director-ai](https://pypi.org/project/director-ai/) | 3.21.0 |
