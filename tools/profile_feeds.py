@@ -39,13 +39,14 @@ USER_AGENT = "anulum-profile/1 (+https://github.com/anulum/anulum)"
 TIMEOUT = 20.0
 ZENODO_PAGE = 25  # the search API rejects larger pages for this query
 BLOCKS = ("releases", "publication")
+NO_BREAK_HYPHEN = "\u2011"  # keeps a date on one line in a narrow table column
 
 HEADINGS: dict[str, dict[str, str]] = {
-    "README.md": {"releases": "Latest releases", "publication": "Latest publication"},
-    "README.de.md": {"releases": "Neueste Releases", "publication": "Neueste Publikation"},
-    "README.sk.md": {"releases": "Najnovšie vydania", "publication": "Najnovšia publikácia"},
-    "README.zh-CN.md": {"releases": "最新发布", "publication": "最新出版物"},
-    "README.ja.md": {"releases": "最新リリース", "publication": "最新の出版物"},
+    "README.md": {"releases": "Latest release of each project", "publication": "Latest publication"},
+    "README.de.md": {"releases": "Neuestes Release je Projekt", "publication": "Neueste Publikation"},
+    "README.sk.md": {"releases": "Posledné vydanie každého projektu", "publication": "Najnovšia publikácia"},
+    "README.zh-CN.md": {"releases": "各项目最新发布", "publication": "最新出版物"},
+    "README.ja.md": {"releases": "プロジェクトごとの最新リリース", "publication": "最新の出版物"},
 }
 COLUMNS: dict[str, dict[str, str]] = {
     "README.md": {
@@ -181,13 +182,46 @@ def fetch_zenodo(orcid: str) -> list[dict[str, Any]]:
     return records
 
 
+# The news feed spells some project names in more than one way; the key is the name in lower case with spaces.
+PROJECT_NAMES = {
+    "synapse channel": "SYNAPSE CHANNEL",
+    "scpn phase orchestrator": "SCPN Phase Orchestrator",
+    "scpn control": "SCPN Control",
+    "loop timing witness": "Loop Timing Witness",
+    "sc neurocore": "SC-NeuroCore",
+    "scpn fusion core": "SCPN Fusion Core",
+    "quantum control": "SCPN Quantum Control",
+    "scpn quantum control": "SCPN Quantum Control",
+    "director ai": "Director-AI",
+    "rigorfoundry": "Rigor Foundry",
+    "rigor foundry": "Rigor Foundry",
+}
+
+
+def project_name(raw: str) -> str:
+    """Return one display name for a project however the feed spells it."""
+    key = re.sub(r"[\s_-]+", " ", raw).strip().lower()
+    return PROJECT_NAMES.get(key, raw.strip())
+
+
+def latest_per_project(items: list[dict[str, str]], limit: int) -> list[dict[str, str]]:
+    """Keep the newest release of each project, newest project first, at most ``limit`` projects."""
+    seen: dict[str, dict[str, str]] = {}
+    for item in sorted(items, key=lambda entry: entry["date"], reverse=True):
+        name = project_name(item["project"])
+        if name not in seen:
+            seen[name] = item | {"project": name}
+    return list(seen.values())[:limit]
+
+
 def refresh(data: dict[str, Any]) -> dict[str, Any]:
     """Fetch both sources and write the cache."""
     feeds = data["feeds"]
     cache = {
         "fetched_at": dt.datetime.now(dt.UTC).date().isoformat(),
-        "releases": parse_feed(
-            fetch(feeds["news_feed"], "application/rss+xml, application/xml"), feeds["releases_shown"]
+        "releases": latest_per_project(
+            parse_feed(fetch(feeds["news_feed"], "application/rss+xml, application/xml"), 10_000),
+            feeds["releases_shown"],
         ),
         "zenodo": fetch_zenodo(data["profile"]["orcid"].rsplit("/", 1)[-1]),
     }
@@ -218,8 +252,8 @@ def render_block(name: str, readme: str, cache: dict[str, Any], data: dict[str, 
     columns = COLUMNS[readme]
     if name == "releases":
         rows = [
-            f"| {entry['date']} | {plain(entry['project'])} | [{entry['version']}]({entry['link']}) | "
-            f"{headline_cell(entry['headline'])} |"
+            f"| {entry['date'].replace('-', NO_BREAK_HYPHEN)} | {plain(entry['project'])} | "
+            f"[{entry['version']}]({entry['link']}) | {headline_cell(entry['headline'])} |"
             for entry in cache["releases"]
         ]
         table = (
@@ -233,7 +267,8 @@ def render_block(name: str, readme: str, cache: dict[str, Any], data: dict[str, 
         table = (
             f"| {columns['date']} | {columns['type']} | {columns['output']} | {columns['doi']} |\n"
             "|---|---|---|---|\n"
-            f"| {latest['date']} | {resource_label(latest)} | {plain(latest['title'])} | {doi} |"
+            f"| {latest['date'].replace('-', NO_BREAK_HYPHEN)} | {resource_label(latest)} | "
+            f"{plain(latest['title'])} | {doi} |"
         )
     note = SOURCE_NOTE[readme].format(date=cache["fetched_at"])
     return f"### {heading}\n\n{table}\n\n<sub>{note}</sub>"

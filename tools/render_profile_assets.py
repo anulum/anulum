@@ -574,6 +574,102 @@ def render_map(data: dict[str, Any], theme: str, typeset: Typesetter, counts: Co
 """
 
 
+STACK_OUTPUTS = {
+    "dark": ROOT / "assets" / "stack-diagram-dark.svg",
+    "light": ROOT / "assets" / "stack-diagram-light.svg",
+}
+# Declared optional software interfaces from the group architecture records (each extra checked in the
+# projects' canonical pyproject files); boxes: id -> (name, subtitle, accent, x, y, w, h).
+STACK_NODES = {
+    "Q": ("SCPN Quantum Control", "quantum", "slate", 60, 80, 250, 64),
+    "N": ("SC-NeuroCore", "neuromorphic", "slate", 500, 80, 250, 64),
+    "D": ("Director-AI", "agentic", "teal", 500, 190, 250, 64),
+    "C": ("SCPN Control", "integration and control", "gold2", 60, 300, 250, 64),
+    "F": ("SCPN Fusion Core", "reactor", "gold", 500, 300, 250, 64),
+    "S": ("Studio Platform", "published package", "gold2", 920, 80, 220, 174),
+    "R": ("Rigor Foundry", "repository analysis", "teal", 920, 300, 220, 64),
+}
+# edge: (from, to, label, path through the canvas, label anchor x, label baseline y)
+STACK_EDGES = (
+    ("Q", "N", "optional SNN adapter", "M310 112H500", 405, 102),
+    ("N", "S", "optional federation", "M750 112H920", 835, 102),
+    ("Q", "S", "optional studio", "M185 144V167H920", 625, 160),
+    ("D", "S", "optional honesty extra", "M750 222H920", 835, 212),
+    ("C", "F", "optional fusion extra", "M310 332H500", 405, 322),
+)
+
+
+def render_stack(theme: str, typeset: Typesetter) -> str:
+    """Render the declared optional interfaces between the projects as a 1200x400 diagram.
+
+    The arrows are optional software extras, not a tested end-to-end loop. Rigor Foundry stands alone because it
+    analyses repositories without a runtime dependency. Dashes flow along the arrows; reduced motion stops them.
+    """
+    palette = THEMES[theme]
+    typeset.reset()
+    boxes: list[str] = []
+    for name, subtitle, accent, x, y, w, h in STACK_NODES.values():
+        dash = ' stroke-dasharray="6 5"' if name == "Rigor Foundry" else ""
+        boxes.append(
+            f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="14" fill="{palette["card"]}" '
+            f'stroke="{palette[accent]}" stroke-opacity="0.75" stroke-width="1.5"{dash}/>'
+            f'<rect x="{x}" y="{y}" width="6" height="{h}" rx="3" fill="{palette[accent]}"/>'
+        )
+        top = y + h / 2 - 2 if h < 100 else y + 40
+        size = min(19.0, (w - 40) / typeset.measure(name, 1, 650, display=True))
+        boxes.append(typeset.run(name, x + 22, top, size=size, weight=650, fill=palette["text"], display=True))
+        boxes.append(
+            typeset.run(subtitle, x + 22, top + 22, size=13, weight=400, fill=palette["faint"], letter_spacing=0.6)
+        )
+    edges: list[str] = []
+    for _, _, label, path, lx, ly in STACK_EDGES:
+        edges.append(
+            f'<path class="flow" d="{path}" stroke="url(#stackSignal)" stroke-width="2" fill="none" '
+            'marker-end="url(#arrow)"/>'
+        )
+        edges.append(typeset.run(label, lx, ly, size=12.5, weight=400, fill=palette["label"], anchor="middle"))
+    licence = LICENCE_HEADER.format(purpose=f"Declared optional interfaces between the projects, {theme} theme")
+    described = "; ".join(f"{STACK_NODES[a][0]} to {STACK_NODES[b][0]}: {label}" for a, b, label, *_ in STACK_EDGES)
+    motion = (
+        "@keyframes flow{to{stroke-dashoffset:-22}}.flow{stroke-dasharray:7 4;animation:flow 1.4s linear infinite}"
+        "@media (prefers-reduced-motion:reduce){.flow{animation:none}}"
+    )
+    description = (
+        f"Declared optional software interfaces, not a tested end-to-end loop. {described}. "
+        "Rigor Foundry analyses repositories and has no runtime dependency."
+    )
+    marker = (
+        '<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" '
+        'orient="auto-start-reverse">'
+    )
+    return f"""{licence}<svg {SVG_NAMESPACES} width="1200" height="400" viewBox="0 0 1200 400"
+     role="img" aria-labelledby="title description">
+  <style>{motion}</style>
+  <title id="title">How the stack is used</title>
+  <desc id="description">{description}</desc>
+  <defs>
+    {typeset.defs()}
+    <linearGradient id="stackSignal" gradientUnits="userSpaceOnUse" x1="60" y1="0" x2="1140" y2="0">
+      <stop offset="0" stop-color="{palette["gold"]}"/>
+      <stop offset="1" stop-color="{palette["teal"]}"/>
+    </linearGradient>
+    {marker}
+      <path d="M0 0L10 5L0 10Z" fill="{palette["teal"]}"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="400" rx="24" fill="{palette["bg0"]}" stroke="{palette["grid"]}" stroke-opacity="0.3"/>
+  {"".join(edges)}
+  {"".join(boxes)}
+</svg>
+"""
+
+
+def render_stack_all() -> dict[Path, str]:
+    """Render the stack diagram in both themes."""
+    typeset = Typesetter(FONT_FILES, DISPLAY_FONT_FILES)
+    return {path: render_stack(theme, typeset) for theme, path in STACK_OUTPUTS.items()}
+
+
 def render_all(data: dict[str, Any]) -> dict[Path, str]:
     """Render every output file into memory."""
     typeset = Typesetter(FONT_FILES, DISPLAY_FONT_FILES)
@@ -592,7 +688,7 @@ def main(argv: list[str] | None = None) -> int:
     args = parser.parse_args(argv)
 
     data = json.loads(MANIFEST.read_text(encoding="utf-8"))
-    rendered = render_all(data) | protoscience_gateway.render_all()
+    rendered = render_all(data) | render_stack_all() | protoscience_gateway.render_all()
     if args.check:
         stale = [
             path for path, text in rendered.items() if not path.is_file() or path.read_text(encoding="utf-8") != text

@@ -60,6 +60,32 @@ class FeedParsingTests(unittest.TestCase):
     def test_parse_feed_honours_the_limit(self) -> None:
         self.assertEqual(len(feeds.parse_feed(FEED, 1)), 1)
 
+    def test_project_names_are_unified_however_the_feed_spells_them(self) -> None:
+        for raw in ("SCPN-Fusion-Core", "SCPN Fusion Core", "scpn_fusion_core"):
+            self.assertEqual(feeds.project_name(raw), "SCPN Fusion Core", raw)
+        self.assertEqual(feeds.project_name("Quantum Control"), "SCPN Quantum Control")
+        self.assertEqual(feeds.project_name("SYNAPSE CHANNEL"), feeds.project_name("Synapse Channel"))
+        self.assertEqual(feeds.project_name("RigorFoundry"), "Rigor Foundry")
+        self.assertEqual(feeds.project_name(" Unlisted Project "), "Unlisted Project")
+
+    def test_latest_per_project_keeps_the_newest_release_of_each_project(self) -> None:
+        def item(project: str, version: str, date: str) -> dict[str, str]:
+            return {"project": project, "version": version, "date": date, "link": "", "headline": ""}
+
+        items = [
+            item("Synapse Channel", "v0.99.67", "2026-11-20"),
+            item("SYNAPSE CHANNEL", "v0.99.68", "2026-11-26"),
+            item("SCPN-Control", "v0.24.0", "2026-11-24"),
+            item("SCPN Control", "v0.23.0", "2026-11-01"),
+            item("RigorFoundry", "v1.0.0", "2026-07-21"),
+        ]
+        latest = feeds.latest_per_project(items, 9)
+        self.assertEqual(
+            [(entry["project"], entry["version"]) for entry in latest],
+            [("SYNAPSE CHANNEL", "v0.99.68"), ("SCPN Control", "v0.24.0"), ("Rigor Foundry", "v1.0.0")],
+        )
+        self.assertEqual(len(feeds.latest_per_project(items, 2)), 2)
+
     def test_fetched_prose_is_made_table_safe(self) -> None:
         self.assertEqual(feeds.plain(" A \u2014 B | C "), "A - B / C")
         cache = {
@@ -115,7 +141,11 @@ class CheckedInStateTests(unittest.TestCase):
 
     def test_cache_shape(self) -> None:
         self.assertRegex(self.cache["fetched_at"], r"^\d{4}-\d{2}-\d{2}$")
-        self.assertEqual(len(self.cache["releases"]), self.data["feeds"]["releases_shown"])
+        releases = self.cache["releases"]
+        self.assertLessEqual(len(releases), self.data["feeds"]["releases_shown"])
+        projects = [entry["project"] for entry in releases]
+        self.assertEqual(len(projects), len(set(projects)))
+        self.assertEqual(projects, [feeds.project_name(project) for project in projects])
         self.assertGreater(len(self.cache["zenodo"]), 20)
         dates = [record["date"] for record in self.cache["zenodo"]]
         self.assertEqual(dates, sorted(dates, reverse=True))
@@ -134,6 +164,18 @@ class CheckedInStateTests(unittest.TestCase):
                 self.assertEqual(text.count(feeds.marker(name, "end")), 1, readme)
                 self.assertIn(f"### {feeds.HEADINGS[readme][name]}", text, readme)
             self.assertIn(f"<!-- verified-at -->{self.data['verified_at']}<!-- /verified-at -->", text, readme)
+
+    def test_dates_in_the_live_blocks_keep_to_one_line(self) -> None:
+        expected = {"releases": len(self.cache["releases"]), "publication": 1}
+        for readme in self.data["translations"]:
+            text = (ROOT / readme).read_text(encoding="utf-8")
+            for name, count in expected.items():
+                block = text.split(feeds.marker(name, "start"))[1].split(feeds.marker(name, "end"))[0]
+                rows = [line for line in block.splitlines() if line.startswith("| 2")]
+                self.assertEqual(len(rows), count, (readme, name))
+                for row in rows:
+                    date = row.split(" | ")[0].removeprefix("| ")
+                    self.assertRegex(date, "^\\d{4}\u2011\\d{2}\u2011\\d{2}$", (readme, name))
 
     def test_publications_page_is_current_and_lists_every_record(self) -> None:
         text = publications.render(self.data, self.cache)

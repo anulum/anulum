@@ -124,8 +124,7 @@ Die Projekte sind nach der Forschungsgruppe geordnet, der sie gehören; jede Gru
     <td width="50%" valign="top"><strong><a href="https://github.com/anulum/scpn-phase-orchestrator">SCPN Phase Orchestrator</a></strong> · <sub><strong>Aktive Forschung</strong></sub><br><sub>Evidenzgeführte Synchronisationsanalyse und ausschliesslich zur Prüfung bestimmte Regelungsvorschläge für gekoppelte rhythmische Systeme; Bewertung mit angeglichener Fehlalarmrate, negative Ergebnisse und begrenzte Übertragungsaussagen.</sub><br><sub><a href="https://anulum.github.io/scpn-phase-orchestrator/">Dokumentation</a> · <a href="https://github.com/anulum/scpn-phase-orchestrator/blob/1e9eea39fa6681dde2cfbdf074c08ff03a528b58/papers/submissions/README.md">Einreichungsindex</a> · <a href="https://doi.org/10.5281/zenodo.22113062">Preprint mit Negativergebnis</a> · <a href="https://doi.org/10.5281/zenodo.22113116">Preprint zur Netz-Regimekarte</a></sub><br><a href="https://pypi.org/project/scpn-phase-orchestrator/"><img alt="PyPI" src="https://img.shields.io/pypi/v/scpn-phase-orchestrator?style=flat-square"></a> <a href="https://pypi.org/project/spo-kernel/"><img alt="PyPI" src="https://img.shields.io/pypi/v/spo-kernel?style=flat-square"></a> <a href="https://github.com/anulum/scpn-phase-orchestrator/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/anulum/scpn-phase-orchestrator/actions/workflows/ci.yml/badge.svg?branch=main"></a></td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><strong>SCPN Studio Platform</strong> · <sub><strong>Aktive Forschung</strong></sub><br><sub>Domänenneutrales SDK für die Studios aller Gruppen: Evidenzbündel, Fähigkeitsmanifeste, begrenzte Jobs und mandantenfähige Identität. Das Paket ist öffentlich; sein Repositorium und der Studio Hub, der die Studios föderiert, sind privat.</sub><br><sub><a href="https://pypi.org/project/scpn-studio-platform/">PyPI-Paket</a></sub><br><a href="https://pypi.org/project/scpn-studio-platform/"><img alt="PyPI" src="https://img.shields.io/pypi/v/scpn-studio-platform?style=flat-square"></a></td>
-    <td width="50%" valign="top"></td>
+    <td colspan="2" valign="top"><strong>SCPN Studio Platform</strong> · <sub><strong>Aktive Forschung</strong></sub><br><sub>Domänenneutrales SDK für die Studios aller Gruppen: Evidenzbündel, Fähigkeitsmanifeste, begrenzte Jobs und mandantenfähige Identität. Das Paket ist öffentlich; sein Repositorium und der Studio Hub, der die Studios föderiert, sind privat.</sub><br><sub><a href="https://pypi.org/project/scpn-studio-platform/">PyPI-Paket</a></sub><br><a href="https://pypi.org/project/scpn-studio-platform/"><img alt="PyPI" src="https://img.shields.io/pypi/v/scpn-studio-platform?style=flat-square"></a></td>
   </tr>
 </table>
 
@@ -174,8 +173,7 @@ Die Projekte sind nach der Forschungsgruppe geordnet, der sie gehören; jede Gru
     <td width="50%" valign="top"><strong><a href="https://github.com/anulum/sc-nc-core">SC-NC-Komponenten</a></strong> · <sub><strong>Grundlage</strong></sub><br><sub>Dreizehn aus der Werkbank ausgelagerte Komponentengrundlagen für fokussierte Releases: Core, Catalogue, Engine, Bridges, Learn, Data, Analysis, Compiler, Hardware, Verify, Studio, Research und Bench.</sub></td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><strong><a href="https://github.com/anulum/evidence-manifest-toolkit">Evidenz- und Witness-Werkzeuge</a></strong> · <sub><strong>Grundlage</strong></sub><br><sub>Fünfundzwanzig Werkzeuge, die neuromorphe Evidenz prüfbar machen: Evidenzmanifeste, Bewertung von Zufallsquellen und Experiment-Herkunft (gemeinsam mit der Quantengruppe), Spike-Logs und Formatbrücken, Codec-, Encoder- und Kalibrierbänke, NIR-Konformität, Divergenz- und Mutationsprüfstände, Witnesses für Plastizität, Zuverlässigkeit und Simulation-zu-Realität, Deployment-Pakete, ein Flugschreiber und ein Sicherheitsnachweis.</sub><br><sub><a href="https://github.com/anulum/evidence-manifest-toolkit">EVIDENCE-MANIFEST-TOOLKIT</a> · <a href="https://github.com/anulum/spike-log">SPIKE-LOG</a> · <a href="https://github.com/anulum/nir-conformance">NIR-CONFORMANCE</a> · <a href="https://github.com/anulum/sim-real-witness">SIM-REAL-WITNESS</a></sub></td>
-    <td width="50%" valign="top"></td>
+    <td colspan="2" valign="top"><strong><a href="https://github.com/anulum/evidence-manifest-toolkit">Evidenz- und Witness-Werkzeuge</a></strong> · <sub><strong>Grundlage</strong></sub><br><sub>Fünfundzwanzig Werkzeuge, die neuromorphe Evidenz prüfbar machen: Evidenzmanifeste, Bewertung von Zufallsquellen und Experiment-Herkunft (gemeinsam mit der Quantengruppe), Spike-Logs und Formatbrücken, Codec-, Encoder- und Kalibrierbänke, NIR-Konformität, Divergenz- und Mutationsprüfstände, Witnesses für Plastizität, Zuverlässigkeit und Simulation-zu-Realität, Deployment-Pakete, ein Flugschreiber und ein Sicherheitsnachweis.</sub><br><sub><a href="https://github.com/anulum/evidence-manifest-toolkit">EVIDENCE-MANIFEST-TOOLKIT</a> · <a href="https://github.com/anulum/spike-log">SPIKE-LOG</a> · <a href="https://github.com/anulum/nir-conformance">NIR-CONFORMANCE</a> · <a href="https://github.com/anulum/sim-real-witness">SIM-REAL-WITNESS</a></sub></td>
   </tr>
 </table>
 
@@ -194,8 +192,7 @@ Die Projekte sind nach der Forschungsgruppe geordnet, der sie gehören; jede Gru
     <td width="50%" valign="top"><strong>oscillatools</strong> · <sub><strong>Aktive Forschung</strong></sub><br><sub>Klassische Dynamik gekoppelter Phasenoszillatoren, Integratoren, Observablen, Sensitivitäten und regelungsorientierte Numerik; eine unabhängige Distribution, die neben der Werkbank gepflegt wird.</sub><br><sub><a href="https://pypi.org/project/oscillatools/">PyPI-Paket</a></sub><br><a href="https://pypi.org/project/oscillatools/"><img alt="PyPI" src="https://img.shields.io/pypi/v/oscillatools?style=flat-square"></a></td>
   </tr>
   <tr>
-    <td width="50%" valign="top"><strong>scpn-quantum-engine</strong> · <sub><strong>Aktive Forschung</strong></sub><br><sub>Optionale Rust-Implementierung numerischer Kernel für unterstützte Werkbankpfade, mit Python-Referenzpfaden.</sub><br><sub><a href="https://pypi.org/project/scpn-quantum-engine/">PyPI-Paket</a></sub><br><a href="https://pypi.org/project/scpn-quantum-engine/"><img alt="PyPI" src="https://img.shields.io/pypi/v/scpn-quantum-engine?style=flat-square"></a></td>
-    <td width="50%" valign="top"></td>
+    <td colspan="2" valign="top"><strong>scpn-quantum-engine</strong> · <sub><strong>Aktive Forschung</strong></sub><br><sub>Optionale Rust-Implementierung numerischer Kernel für unterstützte Werkbankpfade, mit Python-Referenzpfaden.</sub><br><sub><a href="https://pypi.org/project/scpn-quantum-engine/">PyPI-Paket</a></sub><br><a href="https://pypi.org/project/scpn-quantum-engine/"><img alt="PyPI" src="https://img.shields.io/pypi/v/scpn-quantum-engine?style=flat-square"></a></td>
   </tr>
 </table>
 
@@ -259,17 +256,21 @@ Die Projekte sind nach der Forschungsgruppe geordnet, der sie gehören; jede Gru
 </table>
 
 <!-- profile-feeds:releases:start -->
-### Neueste Releases
+### Neuestes Release je Projekt
 
 | Datum | Projekt | Release | Änderung |
 |---|---|---|---|
-| 2026-11-26 | SYNAPSE CHANNEL | [v0.99.68](https://github.com/anulum/synapse-channel/tree/v0.99.68) | A level is raised only through a judged count under --ladder on, and never above the ratified cap (core/handlers/operation_levels.py, core/handlers/operation_level_raise.py, core/operation_levels.py). |
-| 2026-11-26 | SYNAPSE CHANNEL | [v0.99.67](https://github.com/anulum/synapse-channel/tree/v0.99.67) | The multi-hub log serves only what followers consume (core/multihub_public_view.py). |
-| 2026-11-26 | SYNAPSE CHANNEL | [v0.99.66](https://github.com/anulum/synapse-channel/tree/v0.99.66) | A multi-hub follower stops when a peer's journal instance changes under its cursor (core/multihub_follower.py, core/multihub_equivocation.py, core/journal.py). |
-| 2026-11-25 | SYNAPSE CHANNEL | [v0.99.65](https://github.com/anulum/synapse-channel/tree/v0.99.65) | An owning hub authorises a federated peer for the request's namespace, and binds what it touches (core/federation_serving.py, core/handlers/operator_relay.py, core/handlers/multihub_claim.py, core/handlers/dead_letter_forwarding.py). |
-| 2026-11-24 | SYNAPSE CHANNEL | [v0.99.64](https://github.com/anulum/synapse-channel/tree/v0.99.64) | The tmux wait loop lives in one module. wait_and_wake and the wait command, backoff, first registration and bridge wait move to agent_tmux_wait. |
+| 2026‑11‑26 | SYNAPSE CHANNEL | [v0.99.68](https://github.com/anulum/synapse-channel/tree/v0.99.68) | A level is raised only through a judged count under --ladder on, and never above the ratified cap (core/handlers/operation_levels.py, core/handlers/operation_level_raise.py, core/operation_levels.py). |
+| 2026‑11‑24 | SCPN Phase Orchestrator | [v1.5.0](https://github.com/anulum/scpn-phase-orchestrator/tree/v1.5.0) | The early-warning results (SynchronisationWarning, CriticalSlowingDownWarning, ExplosiveSyncWarning, EnsembleWarning) expose evaluated_windows and evaluable. |
+| 2026‑11‑24 | SCPN Control | [v0.24.0](https://github.com/anulum/scpn-control/tree/v0.24.0) | Security: url 2.5.8 and earlier overflow the stack in Url::origin() on nested blob. |
+| 2026‑11‑21 | Loop Timing Witness | [v0.4.0](https://doi.org/10.5281/zenodo.24405489) | published software archive |
+| 2026‑11‑17 | SC-NeuroCore | [v4.2.0](https://github.com/anulum/sc-neurocore/tree/v4.2.0) | The toolchain manifest's apt install pattern now reads each option one way only (-o with its value, or another word that starts with a dash). |
+| 2026‑11‑12 | SCPN Fusion Core | [v4.1.0](https://doi.org/10.5281/zenodo.24166616) | published software archive |
+| 2026‑10‑29 | SCPN Quantum Control | [v1.3.0](https://pypi.org/project/scpn-quantum-control/1.3.0/) | published package |
+| 2026‑07‑29 | Director-AI | [v3.21.0](https://github.com/anulum/director-ai/tree/v3.21.0) | RFC 3161 anchor verification now accepts repeatable, operator-supplied CRL and OCSP files alongside pinned TSA roots. |
+| 2026‑07‑21 | Rigor Foundry | [v1.0.0](https://github.com/anulum/rigor-foundry/tree/v1.0.0) | An internal release-quorum certificate binds one exact release candidate to its historical-tree replay resolution and temporary-rollback proof, its attestation-campaign run and model-witness quorum, an independent reviewer quorum of unique trusted signatures,… |
 
-<sub>Gerendert aus [anulum.li/news](https://anulum.li/news/) (den CHANGELOG-Dateien der Projekte) und [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) am 2026-12-04.</sub>
+<sub>Gerendert aus [anulum.li/news](https://anulum.li/news/) (den CHANGELOG-Dateien der Projekte) und [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) am 2026-12-05.</sub>
 <!-- profile-feeds:releases:end -->
 
 <!-- profile-feeds:publication:start -->
@@ -277,9 +278,9 @@ Die Projekte sind nach der Forschungsgruppe geordnet, der sie gehören; jede Gru
 
 | Datum | Typ | Ergebnis | DOI |
 |---|---|---|---|
-| 2026-10-11 | Preprint | The calibration epoch as the unit of evidence: preregistered parity-leakage and layout-transfer experiments on IQM Garnet | [10.5281/zenodo.23298119](https://doi.org/10.5281/zenodo.23298119) |
+| 2026‑10‑11 | Preprint | The calibration epoch as the unit of evidence: preregistered parity-leakage and layout-transfer experiments on IQM Garnet | [10.5281/zenodo.23298119](https://doi.org/10.5281/zenodo.23298119) |
 
-<sub>Gerendert aus [anulum.li/news](https://anulum.li/news/) (den CHANGELOG-Dateien der Projekte) und [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) am 2026-12-04.</sub>
+<sub>Gerendert aus [anulum.li/news](https://anulum.li/news/) (den CHANGELOG-Dateien der Projekte) und [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) am 2026-12-05.</sub>
 <!-- profile-feeds:publication:end -->
 
 ## Zeitleiste
@@ -301,15 +302,13 @@ noch externe Validierung, Förderung oder Auszeichnungen.
 
 ## Wie der Stack genutzt wird
 
-```mermaid
-flowchart LR
-    Q["SCPN Quantum Control"] -. "optional SNN adapter" .-> N["SC-NeuroCore"]
-    Q -. "optional studio" .-> S["Studio Platform package"]
-    N -. "optional federation" .-> S
-    D["Director-AI"] -. "optional honesty extra" .-> S
-    C["SCPN Control"] -. "optional fusion extra" .-> F["SCPN Fusion Core"]
-    R["Rigor Foundry · repository analysis"]
-```
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack-diagram-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/stack-diagram-light.svg">
+    <img src="assets/stack-diagram-dark.svg" width="1200" alt="Declared optional interfaces: SCPN Quantum Control to SC-NeuroCore and to Studio Platform; SC-NeuroCore and Director-AI to Studio Platform; SCPN Control to SCPN Fusion Core. Rigor Foundry analyses repositories without a runtime dependency.">
+  </picture>
+</p>
 
 Die Pfeile zeigen deklarierte optionale Softwareschnittstellen aus den Architekturunterlagen, keinen getesteten wissenschaftlichen Gesamtzyklus. Rigor Foundry analysiert Repositories und erhält hier keine erfundene Runtime-Abhängigkeit. Jede Domäne behält Modelle und Hardwarebefugnisse. Studio Platform ist ein veröffentlichtes Paket mit privatem Repository. Der Netz-Dämpfungsbenchmark des Phase Orchestrator wurde am 12. Oktober 2026 zurückgezogen; weder ein Ergebnis an einem realen Stromnetz noch ein Quantenvorteil wird behauptet.
 
@@ -853,5 +852,5 @@ in diesem Repository angegebene Kontaktadresse an den Rechteinhaber.
 <p align="center"><em>I AM THAT</em></p>
 
 <p align="center">
-  <img src="assets/anulum-logo-footer.jpg" width="100%" alt="Anulum">
+  <img src="assets/anulum-logo-footer.jpg" width="440" alt="Anulum">
 </p>

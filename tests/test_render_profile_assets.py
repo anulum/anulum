@@ -165,6 +165,52 @@ class RenderProfileAssetsTests(unittest.TestCase):
             self.assertIn("animation:none!important", block)
             self.assertIn(".w{opacity:0}", block)
 
+    def test_stack_diagram_names_every_project_and_interface(self) -> None:
+        rendered = renderer.render_stack_all()
+        self.assertEqual(set(rendered), set(renderer.STACK_OUTPUTS.values()))
+        for path, text in rendered.items():
+            self.assertNotIn("<text", text, path.name)
+            self.assertEqual(ET.fromstring(text).tag, "{http://www.w3.org/2000/svg}svg", path.name)
+            for name, subtitle, *_ in renderer.STACK_NODES.values():
+                self.assertIn(f'aria-label="{name}"', text, path.name)
+                self.assertIn(f'aria-label="{subtitle}"', text, path.name)
+            self.assertEqual(text.count('class="flow"'), len(renderer.STACK_EDGES), path.name)
+            for source, target, label, *_ in renderer.STACK_EDGES:
+                self.assertIn(f'aria-label="{label}"', text, path.name)
+                pair = f"{renderer.STACK_NODES[source][0]} to {renderer.STACK_NODES[target][0]}: {label}"
+                self.assertIn(pair, text, path.name)
+            self.assertIn("not a tested end-to-end loop", text, path.name)
+            block = text.split("@media (prefers-reduced-motion:reduce)", 1)[1]
+            self.assertIn(".flow{animation:none}", block, path.name)
+
+    def test_stack_arrows_leave_and_reach_the_boxes_they_name(self) -> None:
+        def on_edge(point: tuple[float, float], node: str) -> bool:
+            x, y = point
+            _, _, _, left, top, width, height = renderer.STACK_NODES[node]
+            on_side = x in (left, left + width) and top <= y <= top + height
+            on_cap = y in (top, top + height) and left <= x <= left + width
+            return on_side or on_cap
+
+        for source, target, label, path, *_ in renderer.STACK_EDGES:
+            steps = re.findall(r"([MHV])(\d+)(?: (\d+))?", path)
+            x, y = float(steps[0][1]), float(steps[0][2])
+            start = (x, y)
+            for command, value, _ in steps[1:]:
+                x, y = (float(value), y) if command == "H" else (x, float(value))
+            self.assertTrue(on_edge(start, source), label)
+            self.assertTrue(on_edge((x, y), target), label)
+
+    def test_stack_themes_differ_only_in_palette(self) -> None:
+        rendered = renderer.render_stack_all()
+        dark = rendered[renderer.STACK_OUTPUTS["dark"]]
+        light = rendered[renderer.STACK_OUTPUTS["light"]]
+        self.assertNotEqual(dark, light)
+
+        def strip(text: str) -> str:
+            return re.sub(r"#[0-9a-fA-F]{6}", "#", text.replace("dark theme", "").replace("light theme", ""))
+
+        self.assertEqual(strip(dark), strip(light))
+
 
 if __name__ == "__main__":
     unittest.main()

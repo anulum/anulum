@@ -45,7 +45,7 @@ LICENCE = (
     "ANULUM badges generated from tools/badges.json; do not edit by hand\n-->\n"
 )
 
-LABEL_BACKGROUND = "#555555"
+LABEL_BACKGROUND = "#111d32"  # the navy of the header and the ecosystem map
 LIGHT_TEXT = "#ffffff"
 DARK_TEXT = "#222222"
 

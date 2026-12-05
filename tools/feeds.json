@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-04",
+  "fetched_at": "2026-12-05",
   "releases": [
     {
       "project": "SYNAPSE CHANNEL",
@@ -9,35 +9,73 @@
       "date": "2026-11-26"
     },
     {
-      "project": "SYNAPSE CHANNEL",
-      "version": "v0.99.67",
-      "headline": "The multi-hub log serves only what followers consume (core/multihub_public_view.py).",
-      "link": "https://github.com/anulum/synapse-channel/tree/v0.99.67",
-      "date": "2026-11-26"
-    },
-    {
-      "project": "SYNAPSE CHANNEL",
-      "version": "v0.99.66",
-      "headline": "A multi-hub follower stops when a peer's journal instance changes under its cursor (core/multihub_follower.py, core/multihub_equivocation.py, core/journal.py).",
-      "link": "https://github.com/anulum/synapse-channel/tree/v0.99.66",
-      "date": "2026-11-26"
-    },
-    {
-      "project": "SYNAPSE CHANNEL",
-      "version": "v0.99.65",
-      "headline": "An owning hub authorises a federated peer for the request's namespace, and binds what it touches (core/federation_serving.py, core/handlers/operator_relay.py, core/handlers/multihub_claim.py, core/handlers/dead_letter_forwarding.py).",
-      "link": "https://github.com/anulum/synapse-channel/tree/v0.99.65",
-      "date": "2026-11-25"
-    },
-    {
-      "project": "SYNAPSE CHANNEL",
-      "version": "v0.99.64",
-      "headline": "The tmux wait loop lives in one module. wait_and_wake and the wait command, backoff, first registration and bridge wait move to agent_tmux_wait.",
-      "link": "https://github.com/anulum/synapse-channel/tree/v0.99.64",
+      "project": "SCPN Phase Orchestrator",
+      "version": "v1.5.0",
+      "headline": "The early-warning results (SynchronisationWarning, CriticalSlowingDownWarning, ExplosiveSyncWarning, EnsembleWarning) expose evaluated_windows and evaluable.",
+      "link": "https://github.com/anulum/scpn-phase-orchestrator/tree/v1.5.0",
       "date": "2026-11-24"
+    },
+    {
+      "project": "SCPN Control",
+      "version": "v0.24.0",
+      "headline": "Security: url 2.5.8 and earlier overflow the stack in Url::origin() on nested blob:",
+      "link": "https://github.com/anulum/scpn-control/tree/v0.24.0",
+      "date": "2026-11-24"
+    },
+    {
+      "project": "Loop Timing Witness",
+      "version": "v0.4.0",
+      "headline": "published software archive",
+      "link": "https://doi.org/10.5281/zenodo.24405489",
+      "date": "2026-11-21"
+    },
+    {
+      "project": "SC-NeuroCore",
+      "version": "v4.2.0",
+      "headline": "The toolchain manifest's apt install pattern now reads each option one way only (-o with its value, or another word that starts with a dash).",
+      "link": "https://github.com/anulum/sc-neurocore/tree/v4.2.0",
+      "date": "2026-11-17"
+    },
+    {
+      "project": "SCPN Fusion Core",
+      "version": "v4.1.0",
+      "headline": "published software archive",
+      "link": "https://doi.org/10.5281/zenodo.24166616",
+      "date": "2026-11-12"
+    },
+    {
+      "project": "SCPN Quantum Control",
+      "version": "v1.3.0",
+      "headline": "published package",
+      "link": "https://pypi.org/project/scpn-quantum-control/1.3.0/",
+      "date": "2026-10-29"
+    },
+    {
+      "project": "Director-AI",
+      "version": "v3.21.0",
+      "headline": "RFC 3161 anchor verification now accepts repeatable, operator-supplied CRL and OCSP files alongside pinned TSA roots.",
+      "link": "https://github.com/anulum/director-ai/tree/v3.21.0",
+      "date": "2026-07-29"
+    },
+    {
+      "project": "Rigor Foundry",
+      "version": "v1.0.0",
+      "headline": "An internal release-quorum certificate binds one exact release candidate to its historical-tree replay resolution and temporary-rollback proof, its attestation-campaign run and model-witness quorum, an independent reviewer quorum of unique trusted signatures,…",
+      "link": "https://github.com/anulum/rigor-foundry/tree/v1.0.0",
+      "date": "2026-07-21"
     }
   ],
   "zenodo": [
+    {
+      "id": 24852439,
+      "doi": "10.5281/zenodo.24852439",
+      "conceptdoi": "10.5281/zenodo.24852438",
+      "title": "Remanentia: Persistent AI Memory with SNN-Orchestrated Consolidation",
+      "date": "2026-12-05",
+      "type": "software/",
+      "version": "0.6.0",
+      "license": "agpl-3.0-or-later"
+    },
     {
       "id": 24803757,
       "doi": "10.5281/zenodo.24803757",

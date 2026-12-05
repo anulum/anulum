@@ -1149,7 +1149,7 @@
   ],
   "feeds": {
     "news_feed": "https://anulum.li/news/feed.xml",
-    "releases_shown": 5,
+    "releases_shown": 9,
     "cache": "tools/feeds.json"
   },
   "citation_file": "CITATION.cff",
@@ -1282,7 +1282,8 @@
     "24060751": "SC-NeuroCore",
     "23762895": "SCPN Quantum Control",
     "23480093": "Fusion Equilibrium Challenge",
-    "24803757": "Synapse Channel"
+    "24803757": "Synapse Channel",
+    "24852439": "Remanentia"
   },
   "publication_notes": {
     "22113062": "Submitted to a journal and declined there without external review on 14 September 2026; the preprint stands as published",

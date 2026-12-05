@@ -117,7 +117,7 @@ def check_live_surfaces(data: dict[str, Any], readmes: dict[str, str]) -> list[s
 
 
 def check_static_surfaces(data: dict[str, Any], readmes: dict[str, str]) -> list[str]:
-    """Verify local badges, the Mermaid diagram and the footer logo in every README."""
+    """Verify local badges, the rendered stack diagram and the footer logo in every README."""
     errors: list[str] = []
     footer = ROOT / data["footer_logo"]
     if not footer.is_file():
@@ -130,8 +130,16 @@ def check_static_surfaces(data: dict[str, Any], readmes: dict[str, str]) -> list
         for badge in re.findall(r'src="(assets/badges/[^"]+)"', text):
             if not (ROOT / badge).is_file():
                 errors.append(f"{relative}: missing badge file {badge}")
-        if text.count("```mermaid") != 1 or "Rigor Foundry" not in text.split("```mermaid", 1)[-1].split("```", 1)[0]:
-            errors.append(f"{relative}: expected exactly one Mermaid stack diagram naming Rigor Foundry")
+        if "```mermaid" in text:
+            errors.append(
+                f"{relative}: Mermaid diagram left; GitHub truncates its labels, use the rendered stack diagram"
+            )
+        for theme in ("dark", "light"):
+            if text.count(f'srcset="assets/stack-diagram-{theme}.svg"') != 1:
+                errors.append(f"{relative}: expected exactly one {theme} stack diagram")
+        stack_alt = re.search(r'<img src="assets/stack-diagram-dark\.svg"[^>]*alt="([^"]*)"', text)
+        if stack_alt is None or "Rigor Foundry" not in stack_alt.group(1):
+            errors.append(f"{relative}: the stack diagram's alt text must name Rigor Foundry")
         if text.count(f'src="{data["footer_logo"]}"') != 1:
             errors.append(f"{relative}: footer logo must be referenced exactly once")
     return errors

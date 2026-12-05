@@ -9,21 +9,21 @@
  {
   "slug": "lang-de",
   "style": "for-the-badge",
-  "colour": "4dd6c8",
+  "colour": "d9a441",
   "label": "DE",
   "message": "Deutsch"
  },
  {
   "slug": "lang-sk",
   "style": "for-the-badge",
-  "colour": "2f81f7",
+  "colour": "d9a441",
   "label": "SK",
   "message": "Slovenčina"
  },
  {
   "slug": "lang-zh",
   "style": "for-the-badge",
-  "colour": "c62828",
+  "colour": "d9a441",
   "label": "ZH",
   "message": "中文",
   "script": "zh"
@@ -31,7 +31,7 @@
  {
   "slug": "lang-ja",
   "style": "for-the-badge",
-  "colour": "8e44ad",
+  "colour": "d9a441",
   "label": "JA",
   "message": "日本語",
   "script": "ja"
@@ -40,7 +40,7 @@
   "slug": "website",
   "lang": "en",
   "style": "flat-square",
-  "colour": "09111f",
+  "colour": "7992b5",
   "label": "anulum.li",
   "message": "Website"
  },
@@ -48,7 +48,7 @@
   "slug": "website",
   "lang": "de",
   "style": "flat-square",
-  "colour": "09111f",
+  "colour": "7992b5",
   "label": "anulum.li",
   "message": "Website"
  },
@@ -56,7 +56,7 @@
   "slug": "website",
   "lang": "sk",
   "style": "flat-square",
-  "colour": "09111f",
+  "colour": "7992b5",
   "label": "anulum.li",
   "message": "Web"
  },
@@ -64,7 +64,7 @@
   "slug": "website",
   "lang": "zh",
   "style": "flat-square",
-  "colour": "09111f",
+  "colour": "7992b5",
   "label": "anulum.li",
   "message": "网站"
  },
@@ -72,7 +72,7 @@
   "slug": "website",
   "lang": "ja",
   "style": "flat-square",
-  "colour": "09111f",
+  "colour": "7992b5",
   "label": "anulum.li",
   "message": "Website"
  },
@@ -426,21 +426,21 @@
  {
   "slug": "portfolios",
   "style": "for-the-badge",
-  "colour": "4dd6c8",
+  "colour": "f1d28a",
   "label": "{stats.portfolios}",
   "message": "Research groups"
  },
  {
   "slug": "public-projects",
   "style": "for-the-badge",
-  "colour": "2f81f7",
+  "colour": "4dd6c8",
   "label": "{stats.public_projects}",
   "message": "Public repositories"
  },
  {
   "slug": "private-systems",
   "style": "for-the-badge",
-  "colour": "8e44ad",
+  "colour": "7992b5",
   "label": "{stats.private_portfolio_repositories}",
   "message": "Private repositories"
  },
@@ -717,7 +717,7 @@
   "slug": "portfolios",
   "lang": "sk",
   "style": "for-the-badge",
-  "colour": "4dd6c8",
+  "colour": "f1d28a",
   "label": "{stats.portfolios}",
   "message": "Nezávislé portfóliá"
  },
@@ -725,7 +725,7 @@
   "slug": "public-projects",
   "lang": "sk",
   "style": "for-the-badge",
-  "colour": "2f81f7",
+  "colour": "4dd6c8",
   "label": "{stats.public_projects}",
   "message": "Verejné projekty"
  },
@@ -733,7 +733,7 @@
   "slug": "private-systems",
   "lang": "sk",
   "style": "for-the-badge",
-  "colour": "8e44ad",
+  "colour": "7992b5",
   "label": "{stats.private_portfolio_repositories}",
   "message": "Súkromné systémy"
  },
@@ -749,7 +749,7 @@
   "slug": "portfolios",
   "lang": "de",
   "style": "for-the-badge",
-  "colour": "4dd6c8",
+  "colour": "f1d28a",
   "label": "{stats.portfolios}",
   "message": "Unabhängige Portfolios"
  },
@@ -757,7 +757,7 @@
   "slug": "public-projects",
   "lang": "de",
   "style": "for-the-badge",
-  "colour": "2f81f7",
+  "colour": "4dd6c8",
   "label": "{stats.public_projects}",
   "message": "Öffentliche Projekte"
  },
@@ -765,7 +765,7 @@
   "slug": "private-systems",
   "lang": "de",
   "style": "for-the-badge",
-  "colour": "8e44ad",
+  "colour": "7992b5",
   "label": "{stats.private_portfolio_repositories}",
   "message": "Private Systeme"
  }
