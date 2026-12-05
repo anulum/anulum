@@ -19,9 +19,9 @@ GitHub 個人プロフィール概要
 <p align="center">
   <a href="https://protoscience.eu">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/protoscience-logo-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="assets/protoscience-logo-light.svg">
-      <img src="assets/protoscience-logo-light.svg" width="440" alt="PROTOSCIENCE">
+      <source media="(prefers-color-scheme: dark)" srcset="assets/protoscience-logo-animated-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="assets/protoscience-logo-animated-light.svg">
+      <img src="assets/protoscience-logo-animated-light.svg" width="440" alt="PROTOSCIENCE: the future is now">
     </picture>
   </a>
 </p>

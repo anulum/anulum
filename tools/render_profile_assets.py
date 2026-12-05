@@ -35,6 +35,7 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Any
 
+import protoscience_gateway
 from fontTools.pens.svgPathPen import SVGPathPen
 from fontTools.ttLib import TTFont
 from fontTools.varLib import instancer
@@ -279,6 +280,89 @@ class Typesetter:
         return f'<g fill="{fill}" aria-label="{label}">{"".join(parts)}</g>'
 
 
+HEADER_WORD_CYCLE = 9.0  # seconds: each tagline word is lit for three
+HEADER_EMBLEM_CYCLE = 12.0  # seconds: the nodes drift, then lock in phase at 8 s
+# emblem node (cx, cy) -> (class, degrees reached at 5 s, degrees at the lock); every node ends on a whole turn
+EMBLEM_NODES = {
+    (64, 139): ("nA", 300, 360),
+    (181, 85): ("nB", 200, 360),
+    (119, 164): ("nC", 120, 360),
+    (120, 56): ("nD", 540, 720),
+}
+
+
+def _pc(seconds: float, cycle: float) -> str:
+    return f"{100 * seconds / cycle:.2f}%"
+
+
+def header_motion(palette: dict[str, str], typeset: Typesetter, tagline: str) -> tuple[str, str]:
+    """Return the header's CSS animation and the word overlays that light up in turn.
+
+    The tagline's words light up one after another with a gradient underline; the emblem's nodes drift round its
+    centre at different rates and lock in phase, a pulse leaves the centre and the signal path draws again; the
+    accent bar draws in once. Reduced motion shows the still header.
+    """
+    words = tagline.split(" · ")
+    css: list[str] = []
+    overlays: list[str] = []
+    w, e = HEADER_WORD_CYCLE, HEADER_EMBLEM_CYCLE
+    for i, word in enumerate(words):
+        prefix = " · ".join(words[:i]) + (" · " if i else "")
+        x = 75 + (typeset.measure(prefix, 22, 450, 5) + 5 if prefix else 0)
+        width = typeset.measure(word, 22, 450, 5)
+        run = typeset.run(word, x, 189, size=22, weight=450, fill=palette["text"], letter_spacing=5)
+        overlays.append(f'  <g class="w w{i}">{run}</g>')
+        overlays.append(
+            f'  <rect class="u u{i}" x="{x:.1f}" y="198" width="{width:.1f}" height="2.5" rx="1.2" '
+            'fill="url(#signal)"/>'
+        )
+        a = 3.0 * i
+        css.append(
+            f"@keyframes w{i}{{0%,{_pc(a, w)}{{opacity:0}}{_pc(a + 0.35, w)},{_pc(a + 2.4, w)}{{opacity:1}}"
+            f"{_pc(a + 2.8, w)},100%{{opacity:0}}}}.w{i}{{animation:w{i} {w}s infinite ease-in-out}}"
+        )
+        css.append(
+            f"@keyframes u{i}{{0%,{_pc(a + 0.1, w)}{{transform:scaleX(0)}}"
+            f"{_pc(a + 0.7, w)},{_pc(a + 2.3, w)}{{transform:scaleX(1)}}"
+            f"{_pc(a + 2.8, w)},100%{{transform:scaleX(0)}}}}"
+            f".u{i}{{animation:u{i} {w}s infinite cubic-bezier(.2,.7,.2,1)}}"
+        )
+    for cls, drift, lock in EMBLEM_NODES.values():
+        css.append(
+            f"@keyframes {cls}{{0%{{transform:rotate(0deg)}}{_pc(5, e)}{{transform:rotate({drift}deg)}}"
+            f"{_pc(8, e)},100%{{transform:rotate({lock}deg)}}}}"
+            f".{cls}{{animation:{cls} {e}s infinite cubic-bezier(.45,.05,.35,1)}}"
+        )
+    css.append(
+        f"@keyframes sig{{0%{{stroke-dashoffset:0;opacity:1}}{_pc(0.6, e)},{_pc(8, e)}{{stroke-dashoffset:1;opacity:0}}"
+        f"{_pc(8.05, e)}{{stroke-dashoffset:1;opacity:1}}{_pc(9.3, e)},100%{{stroke-dashoffset:0;opacity:1}}}}"
+        f".sig{{stroke-dasharray:1;animation:sig {e}s infinite cubic-bezier(.2,.7,.2,1)}}"
+    )
+    css.append(
+        f"@keyframes pulse{{0%,{_pc(8, e)}{{transform:scale(1);opacity:0}}"
+        f"{_pc(8.1, e)}{{transform:scale(1);opacity:.7}}"
+        f"{_pc(9.6, e)},100%{{transform:scale(3.1);opacity:0}}}}"
+        f".pulse{{transform-box:fill-box;transform-origin:center;opacity:0;animation:pulse {e}s infinite ease-out}}"
+    )
+    css.append(
+        "@keyframes bar{0%{transform:scaleX(0)}100%{transform:scaleX(1)}}"
+        ".bar{transform-box:fill-box;transform-origin:left center;animation:bar 1.1s cubic-bezier(.2,.7,.2,1) .3s both}"
+        ".w{opacity:0}.u{transform-box:fill-box;transform-origin:left center;transform:scaleX(0)}"
+        "@media (prefers-reduced-motion:reduce){*{animation:none!important}.w{opacity:0}.u{transform:scaleX(0)}"
+        ".sig{stroke-dasharray:none}}"
+    )
+    return "".join(css), "\n".join(overlays)
+
+
+def _node(cx: int, cy: int, r: int, stroke: str) -> str:
+    """Return one emblem node, placed so that it rotates about the emblem's centre (120, 105)."""
+    cls = EMBLEM_NODES[(cx, cy)][0]
+    return (
+        f'<g transform="translate(120 105)"><g class="{cls}">'
+        f'<circle cx="{cx - 120}" cy="{cy - 105}" r="{r}" stroke="{stroke}"/></g></g>'
+    )
+
+
 def render_header(data: dict[str, Any], theme: str, typeset: Typesetter, counts: Counts) -> str:
     """Render the 1200x320 profile header."""
     palette = THEMES[theme]
@@ -294,9 +378,11 @@ def render_header(data: dict[str, Any], theme: str, typeset: Typesetter, counts:
             typeset.run(subtitle, 75, 236, size=17, weight=400, fill=palette["faint"], letter_spacing=1.2),
         ]
     )
+    motion, overlays = header_motion(palette, typeset, tagline)
     licence = LICENCE_HEADER.format(purpose=f"Personal GitHub profile header, {theme} theme")
     return f"""{licence}<svg {SVG_NAMESPACES} width="1200" height="320" viewBox="0 0 1200 320"
      role="img" aria-labelledby="title description">
+  <style>{motion}</style>
   <title id="title">{profile["name"]}</title>
   <desc id="description">{tagline.title()}. {counts.desc()}</desc>
   <defs>
@@ -337,17 +423,19 @@ def render_header(data: dict[str, Any], theme: str, typeset: Typesetter, counts:
     <circle cx="120" cy="105" r="51" stroke="{palette["gold"]}" stroke-opacity="0.36" stroke-width="1.5"/>
     <path d="M38 105H202M120 23V187M62 47L178 163M178 47L62 163" stroke="{palette["slate"]}" stroke-opacity="0.27"/>
     <path d="M64 139C86 72 129 57 181 85C148 95 130 127 119 164C101 143 83 135 64 139Z"
-          stroke="url(#signal)" stroke-width="3"/>
+          stroke="url(#signal)" stroke-width="3" pathLength="1" class="sig"/>
+    <circle class="pulse" cx="120" cy="105" r="30" stroke="{palette["teal"]}" stroke-width="2"/>
     <g fill="{palette["node"]}" stroke-width="3" filter="url(#softGlow)">
-      <circle cx="64" cy="139" r="7" stroke="{palette["gold"]}"/>
-      <circle cx="181" cy="85" r="7" stroke="{palette["teal"]}"/>
-      <circle cx="119" cy="164" r="7" stroke="{palette["gold2"]}"/>
-      <circle cx="120" cy="56" r="5" stroke="{palette["slate"]}"/>
+      {_node(64, 139, 7, palette["gold"])}
+      {_node(181, 85, 7, palette["teal"])}
+      {_node(119, 164, 7, palette["gold2"])}
+      {_node(120, 56, 5, palette["slate"])}
     </g>
   </g>
 
-  <rect x="72" y="66" width="84" height="4" rx="2" fill="url(#signal)"/>
+  <rect class="bar" x="72" y="66" width="84" height="4" rx="2" fill="url(#signal)"/>
 {text_runs}
+{overlays}
 </svg>
 """
 
@@ -504,7 +592,7 @@ def main(argv: list[str] | None = None) -> int:
     args = parser.parse_args(argv)
 
     data = json.loads(MANIFEST.read_text(encoding="utf-8"))
-    rendered = render_all(data)
+    rendered = render_all(data) | protoscience_gateway.render_all()
     if args.check:
         stale = [
             path for path, text in rendered.items() if not path.is_file() or path.read_text(encoding="utf-8") != text

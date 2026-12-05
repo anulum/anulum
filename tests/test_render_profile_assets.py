@@ -1,6 +1,7 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
 
 import json
+import re
 import subprocess
 import sys
 import unittest
@@ -113,6 +114,56 @@ class RenderProfileAssetsTests(unittest.TestCase):
             check=False,
         )
         self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+
+    def test_header_lights_each_tagline_word_with_an_underline_of_its_width(self) -> None:
+        typeset = renderer.Typesetter(renderer.FONT_FILES, renderer.DISPLAY_FONT_FILES)
+        words = self.data["profile"]["tagline"].split(" · ")
+        for theme in ("dark", "light"):
+            header = self.rendered[ROOT / "assets" / f"profile-header-{theme}.svg"]
+            for i, word in enumerate(words):
+                self.assertIn(
+                    f'<g class="w w{i}"><g fill="{renderer.THEMES[theme]["text"]}" aria-label="{word}">', header
+                )
+                width = typeset.measure(word, 22, 450, 5)
+                self.assertIn(f'class="u u{i}"', header)
+                self.assertIn(f'width="{width:.1f}" height="2.5"', header)
+                self.assertIn(f"@keyframes w{i}{{", header)
+                self.assertIn(f"@keyframes u{i}{{", header)
+
+    def test_header_word_overlay_sits_exactly_over_the_tagline(self) -> None:
+        """Each lit word starts where the same word starts inside the still tagline."""
+        header = self.rendered[ROOT / "assets" / "profile-header-dark.svg"]
+        tagline = self.data["profile"]["tagline"]
+        base = re.search(rf'aria-label="{re.escape(tagline)}">(.*?)</g>', header, re.S)
+        assert base is not None
+        starts = [float(x) for x in re.findall(r"translate\(([\d.]+) 189\.0\)", base.group(1))]
+        prefix_len = 0
+        for i, word in enumerate(tagline.split(" · ")):
+            overlay = re.search(rf'<g class="w w{i}">.*?translate\(([\d.]+) 189\.0\)', header, re.S)
+            assert overlay is not None
+            glyph_index = len(tagline[:prefix_len].replace(" ", ""))
+            self.assertAlmostEqual(float(overlay.group(1)), starts[glyph_index], places=1)
+            prefix_len += len(word) + 3
+
+    def test_emblem_nodes_turn_about_the_centre_and_lock_on_whole_turns(self) -> None:
+        header = self.rendered[ROOT / "assets" / "profile-header-light.svg"]
+        for (cx, cy), (cls, drift, lock) in renderer.EMBLEM_NODES.items():
+            self.assertEqual(lock % 360, 0, cls)
+            self.assertNotEqual(drift % 360, 0, cls)
+            self.assertIn(
+                f'<g transform="translate(120 105)"><g class="{cls}"><circle cx="{cx - 120}" cy="{cy - 105}"', header
+            )
+            self.assertIn(f"@keyframes {cls}{{", header)
+        self.assertIn('pathLength="1" class="sig"', header)
+        self.assertIn('<circle class="pulse"', header)
+        self.assertIn('<rect class="bar"', header)
+
+    def test_header_stands_still_for_reduced_motion(self) -> None:
+        for theme in ("dark", "light"):
+            header = self.rendered[ROOT / "assets" / f"profile-header-{theme}.svg"]
+            block = header.split("@media (prefers-reduced-motion:reduce)", 1)[1]
+            self.assertIn("animation:none!important", block)
+            self.assertIn(".w{opacity:0}", block)
 
 
 if __name__ == "__main__":
