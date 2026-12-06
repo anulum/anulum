@@ -40,6 +40,17 @@ if [[ -n "$(git status --porcelain)" ]]; then
   exit 2
 fi
 
+REFRESH_PATHS=(tools/feeds.json PUBLICATIONS.md profile-data.json README.md README.de.md README.sk.md README.zh-CN.md README.ja.md)
+
+# A step that fails before the commit (a fetch, a render, a validator or a test) must not leave regenerated
+# files behind: the clean-tree guard above would then refuse every later run. On 5 Dec 2026 a refused
+# render left tools/feeds.json modified and the 6 Dec run stopped on it.
+restore_after_failure() {
+  echo "step failed; restoring the regenerated files so the next run starts clean"
+  git restore --worktree -- "${REFRESH_PATHS[@]}"
+}
+trap restore_after_failure ERR
+
 python3 tools/profile_feeds.py --refresh
 python3 tools/render_publications.py
 
@@ -64,12 +75,12 @@ for test_pattern in 'test_profile_*.py' 'test_render_*.py' 'test_validate_profil
   python3 -m unittest discover -s tests -p "$test_pattern"
 done
 
+trap - ERR
+
 if git diff --quiet; then
   echo "nothing changed"
   exit 0
 fi
-
-REFRESH_PATHS=(tools/feeds.json PUBLICATIONS.md profile-data.json README.md README.de.md README.sk.md README.zh-CN.md README.ja.md)
 
 # The pre-commit hook admits only staged paths covered by a SYNAPSE claim of
 # $SYN_IDENTITY. The systemd user manager can inherit a stale terminal identity,

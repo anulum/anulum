@@ -190,6 +190,7 @@ class CheckedInStateTests(unittest.TestCase):
         for record in self.cache["zenodo"]:
             if record.get("conceptdoi") == concept:
                 mutated["record_projects"].pop(str(record["id"]), None)
+        mutated["concept_projects"].pop(concept, None)
         with self.assertRaises(ValueError):
             publications.render(mutated, self.cache)
 
@@ -198,9 +199,35 @@ class CheckedInStateTests(unittest.TestCase):
         project = self.data["record_projects"][str(listed["id"])]
         new = dict(listed, id=999999999, doi="10.5281/zenodo.999999999", version="9.9.9")
         cache = dict(self.cache, zenodo=[*self.cache["zenodo"], new])
-        resolved = publications.resolve_projects(self.data["record_projects"], cache["zenodo"])
+        resolved = publications.resolve_projects(self.data["record_projects"], [listed, new])
         self.assertEqual(resolved["999999999"], project)
         self.assertIn(f"| {project} | 9.9.9 |", publications.render(self.data, cache))
+
+    def test_new_version_resolves_after_its_listed_predecessor_left_the_inventory(self) -> None:
+        """Zenodo lists only the newest version of a concept; the declared concept still names the project."""
+        listed = next(r for r in self.cache["zenodo"] if str(r["id"]) in self.data["record_projects"])
+        project = self.data["record_projects"][str(listed["id"])]
+        new = dict(listed, id=999999997, doi="10.5281/zenodo.999999997", version="9.9.10")
+        records = [record for record in self.cache["zenodo"] if record is not listed] + [new]
+        concepts = self.data["concept_projects"]
+        self.assertEqual(concepts[listed["conceptdoi"]], project)
+        self.assertEqual(
+            publications.resolve_projects(self.data["record_projects"], records, concepts)["999999997"], project
+        )
+        with self.assertRaises(ValueError):
+            publications.resolve_projects(
+                {k: v for k, v in self.data["record_projects"].items() if k != str(listed["id"])}, records
+            )
+
+    def test_every_record_of_the_inventory_has_its_concept_declared(self) -> None:
+        for record in self.cache["zenodo"]:
+            self.assertIn(record["conceptdoi"], self.data["concept_projects"], record["id"])
+
+    def test_concept_map_disagreeing_with_a_listed_record_is_refused(self) -> None:
+        listed = next(r for r in self.cache["zenodo"] if str(r["id"]) in self.data["record_projects"])
+        concepts = dict(self.data["concept_projects"], **{listed["conceptdoi"]: "Another project"})
+        with self.assertRaisesRegex(ValueError, "more than one project"):
+            publications.resolve_projects(self.data["record_projects"], self.cache["zenodo"], concepts)
 
     def test_concept_with_conflicting_projects_is_refused(self) -> None:
         first, second = self.cache["zenodo"][0], self.cache["zenodo"][1]

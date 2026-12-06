@@ -75,20 +75,27 @@ def doi_link(doi: str) -> str:
     return f"[{doi}](https://doi.org/{doi})"
 
 
-def resolve_projects(mapped: dict[str, str], records: list[dict[str, Any]]) -> dict[str, str]:
+def resolve_projects(
+    mapped: dict[str, str], records: list[dict[str, Any]], concepts: dict[str, str] | None = None
+) -> dict[str, str]:
     """Return the project of every record, deriving new versions from their concept.
 
     A record listed in ``record_projects`` keeps that project. A record that is not
-    listed belongs to the project of another listed record with the same Zenodo
-    concept DOI, because Zenodo links every version of one deposit through it; a new
-    release of a known project therefore no longer stops the daily refresh. A record
-    whose concept has no listed version, or whose listed versions disagree, is refused.
+    listed takes the project of its Zenodo concept DOI, which links every version of
+    one deposit: from ``concept_projects`` when the concept is declared there, else
+    from another listed record of the same concept. The Zenodo search returns only the
+    newest version of a concept, so the declared concept is what still resolves a new
+    release after its listed predecessor has left the inventory. A record whose
+    concept has no project is refused, and so is a concept whose sources disagree.
     """
-    by_concept: dict[str, set[str]] = {}
+    by_concept: dict[str, set[str]] = {concept: {project} for concept, project in (concepts or {}).items()}
     for record in records:
         project = mapped.get(str(record["id"]))
         if project is not None and record.get("conceptdoi"):
             by_concept.setdefault(record["conceptdoi"], set()).add(project)
+    conflicting = sorted(concept for concept, projects in by_concept.items() if len(projects) > 1)
+    if conflicting:
+        raise ValueError(f"concepts mapped to more than one project in the manifest: {conflicting}")
     resolved = dict(mapped)
     unknown = []
     for record in records:
@@ -108,7 +115,7 @@ def resolve_projects(mapped: dict[str, str], records: list[dict[str, Any]]) -> d
 def render(data: dict[str, Any], cache: dict[str, Any]) -> str:
     """Return the complete Markdown page."""
     records = cache["zenodo"]
-    projects = resolve_projects(data["record_projects"], records)
+    projects = resolve_projects(data["record_projects"], records, data["concept_projects"])
     notes = data["publication_notes"]
     publications = [record for record in records if record["type"].startswith("publication/")]
     software = [record for record in records if record["type"].startswith("software/")]
