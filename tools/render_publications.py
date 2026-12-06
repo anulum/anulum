@@ -75,8 +75,28 @@ def doi_link(doi: str) -> str:
     return f"[{doi}](https://doi.org/{doi})"
 
 
+def manifest_repositories(data: dict[str, Any]) -> dict[str, str]:
+    """Map each manifest repository to its project name, by its URL and by the GitHub name its identifier spells.
+
+    The identifier spelling also covers a repository whose URL the manifest does not list yet (still private).
+    """
+    entries = [entry for portfolio in data["portfolios"] for entry in portfolio["repositories"]]
+    entries += list(data.get("standalone_repositories", []))
+    names: dict[str, str] = {}
+    for entry in entries:
+        keys = {f"https://github.com/anulum/{entry['id'].lower()}"}
+        if entry.get("url"):
+            keys.add(entry["url"].lower())
+        for key in keys:
+            names.setdefault(key, entry["name"])
+    return names
+
+
 def resolve_projects(
-    mapped: dict[str, str], records: list[dict[str, Any]], concepts: dict[str, str] | None = None
+    mapped: dict[str, str],
+    records: list[dict[str, Any]],
+    concepts: dict[str, str] | None = None,
+    repositories: dict[str, str] | None = None,
 ) -> dict[str, str]:
     """Return the project of every record, deriving new versions from their concept.
 
@@ -85,8 +105,11 @@ def resolve_projects(
     one deposit: from ``concept_projects`` when the concept is declared there, else
     from another listed record of the same concept. The Zenodo search returns only the
     newest version of a concept, so the declared concept is what still resolves a new
-    release after its listed predecessor has left the inventory. A record whose
-    concept has no project is refused, and so is a concept whose sources disagree.
+    release after its listed predecessor has left the inventory. A record of a concept
+    that is not known yet takes the manifest project of the GitHub repository it
+    supplements (``repositories``), so a first DOI minted for a catalogued repository
+    does not stop the refresh. A record that none of these name is refused, and so is
+    a concept whose declared sources disagree.
     """
     by_concept: dict[str, set[str]] = {concept: {project} for concept, project in (concepts or {}).items()}
     for record in records:
@@ -103,10 +126,13 @@ def resolve_projects(
         if key in resolved:
             continue
         candidates = by_concept.get(record.get("conceptdoi") or "", set())
+        repository = (record.get("repository") or "").lower()
         if len(candidates) == 1:
             resolved[key] = next(iter(candidates))
+        elif not candidates and repository in (repositories or {}):
+            resolved[key] = (repositories or {})[repository]
         else:
-            unknown.append(record["id"])
+            unknown.append(f"{record['id']} ({record.get('repository') or 'no repository link'})")
     if unknown:
         raise ValueError(f"records without a project in the manifest: {unknown}")
     return resolved
@@ -115,7 +141,7 @@ def resolve_projects(
 def render(data: dict[str, Any], cache: dict[str, Any]) -> str:
     """Return the complete Markdown page."""
     records = cache["zenodo"]
-    projects = resolve_projects(data["record_projects"], records, data["concept_projects"])
+    projects = resolve_projects(data["record_projects"], records, data["concept_projects"], manifest_repositories(data))
     notes = data["publication_notes"]
     publications = [record for record in records if record["type"].startswith("publication/")]
     software = [record for record in records if record["type"].startswith("software/")]

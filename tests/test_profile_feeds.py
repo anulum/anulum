@@ -60,6 +60,22 @@ class FeedParsingTests(unittest.TestCase):
     def test_parse_feed_honours_the_limit(self) -> None:
         self.assertEqual(len(feeds.parse_feed(FEED, 1)), 1)
 
+    def test_repository_of_reads_the_github_link_of_a_deposit(self) -> None:
+        def meta(identifier: str, relation: str = "isSupplementTo") -> dict[str, Any]:
+            return {"related_identifiers": [{"identifier": identifier, "relation": relation, "scheme": "url"}]}
+
+        expected = "https://github.com/anulum/synapse-channel"
+        for link in (
+            "https://github.com/anulum/synapse-channel",
+            "https://github.com/anulum/SYNAPSE-CHANNEL/tree/v0.99.72",
+            "https://github.com/anulum/synapse-channel.git",
+            "https://github.com/anulum/synapse-channel/releases/tag/v0.99.72",
+        ):
+            self.assertEqual(feeds.repository_of(meta(link)), expected, link)
+        self.assertEqual(feeds.repository_of(meta("https://github.com/someone/else")), "")
+        self.assertEqual(feeds.repository_of(meta(expected, relation="references")), "")
+        self.assertEqual(feeds.repository_of({}), "")
+
     def test_project_names_are_unified_however_the_feed_spells_them(self) -> None:
         for raw in ("SCPN-Fusion-Core", "SCPN Fusion Core", "scpn_fusion_core"):
             self.assertEqual(feeds.project_name(raw), "SCPN Fusion Core", raw)
@@ -191,8 +207,12 @@ class CheckedInStateTests(unittest.TestCase):
             if record.get("conceptdoi") == concept:
                 mutated["record_projects"].pop(str(record["id"]), None)
         mutated["concept_projects"].pop(concept, None)
+        cache = dict(
+            self.cache,
+            zenodo=[dict(r, repository="") if r.get("conceptdoi") == concept else r for r in self.cache["zenodo"]],
+        )
         with self.assertRaises(ValueError):
-            publications.render(mutated, self.cache)
+            publications.render(mutated, cache)
 
     def test_new_version_takes_the_project_of_its_concept(self) -> None:
         listed = next(r for r in self.cache["zenodo"] if str(r["id"]) in self.data["record_projects"])
@@ -218,6 +238,27 @@ class CheckedInStateTests(unittest.TestCase):
             publications.resolve_projects(
                 {k: v for k, v in self.data["record_projects"].items() if k != str(listed["id"])}, records
             )
+
+    def test_a_first_doi_of_a_catalogued_repository_takes_its_manifest_project(self) -> None:
+        repositories = publications.manifest_repositories(self.data)
+        template = self.cache["zenodo"][0]
+        first = dict(template, id=999999996, conceptdoi="10.5281/zenodo.999999995", repository="")
+        listed = dict(first, repository="https://github.com/anulum/synapse-channel")
+        private = dict(first, id=999999994, repository="https://github.com/anulum/remanentia")
+        resolved = publications.resolve_projects({}, [listed], {}, repositories)
+        self.assertEqual(resolved["999999996"], "Synapse Channel")
+        self.assertEqual(publications.resolve_projects({}, [private], {}, repositories)["999999994"], "Remanentia")
+        for record in (first, dict(first, repository="https://github.com/anulum/not-in-the-manifest")):
+            with self.assertRaisesRegex(ValueError, "records without a project"):
+                publications.resolve_projects({}, [record], {}, repositories)
+
+    def test_manifest_repositories_name_every_catalogued_repository(self) -> None:
+        repositories = publications.manifest_repositories(self.data)
+        for portfolio in self.data["portfolios"]:
+            for entry in portfolio["repositories"]:
+                self.assertEqual(repositories[f"https://github.com/anulum/{entry['id'].lower()}"], entry["name"])
+                if entry.get("url"):
+                    self.assertEqual(repositories[entry["url"].lower()], entry["name"])
 
     def test_every_record_of_the_inventory_has_its_concept_declared(self) -> None:
         for record in self.cache["zenodo"]:

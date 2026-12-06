@@ -148,6 +148,23 @@ def parse_feed(xml_bytes: bytes, limit: int) -> list[dict[str, str]]:
     return items[:limit]
 
 
+# A deposit made by the GitHub integration names its repository as a related identifier, often with a tag path.
+GITHUB_REPOSITORY = re.compile(
+    r"^https?://github\.com/(anulum/[A-Za-z0-9._-]+?)(?:\.git)?(?:/(?:tree|releases/tag)/[^\s]*)?/?$", re.IGNORECASE
+)
+
+
+def repository_of(meta: dict[str, Any]) -> str:
+    """Return the anulum GitHub repository a Zenodo record supplements, as a lower-case URL, or ``""``."""
+    for related in meta.get("related_identifiers", []):
+        if related.get("relation") not in ("isSupplementTo", "isDerivedFrom"):
+            continue
+        match = GITHUB_REPOSITORY.match(str(related.get("identifier", "")).strip())
+        if match:
+            return f"https://github.com/{match.group(1).lower()}"
+    return ""
+
+
 def fetch_zenodo(orcid: str) -> list[dict[str, Any]]:
     """Return every Zenodo record (latest version each) whose creators carry ``orcid``."""
     query = urllib.parse.quote(f'creators.orcid:"{orcid}"')
@@ -173,6 +190,7 @@ def fetch_zenodo(orcid: str) -> list[dict[str, Any]]:
                     "type": f"{kind.get('type', '')}/{kind.get('subtype', '')}",
                     "version": str(meta.get("version", "") or ""),
                     "license": (meta.get("license") or {}).get("id", ""),
+                    "repository": repository_of(meta),
                 }
             )
         if len(hits) < ZENODO_PAGE:
