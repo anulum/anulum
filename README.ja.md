@@ -48,6 +48,8 @@ GitHub 個人プロフィール概要
   <a href="mailto:protoscience@anulum.li"><img alt="メール" src="assets/badges/email.ja.svg"></a>
 </p>
 
+<p align="center"><sub>ウェブサイト： <a href="https://anulum.li">anulum.li</a> 研究と技術 · <a href="https://protoscience.eu">protoscience.eu</a> AI ネイティブなチップと世界モデルの設計ラボ · <a href="https://www.anulum.org">anulum.org</a> 来歴を重視した科学計算 · <a href="https://www.anulum.ch">anulum.ch</a> スイスとリヒテンシュタイン向けのプライベート AI · <a href="https://remanentia.com">remanentia.com</a> AI システムのためのエビデンス記憶 · <a href="https://fluctara.com">fluctara.com</a> 生成・測定される構造化オーディオ</sub></p>
+
 <p align="center">
   <a href="#projects">プロジェクト</a> · <a href="#current-focus">現在の重点</a> ·
   <a href="#portfolio-ecosystem">ポートフォリオ・エコシステム</a> · <a href="#research-output">研究成果</a> ·
@@ -86,7 +88,7 @@ GitHub 個人プロフィール概要
 <table>
   <tr>
     <td width="260" align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/reactor-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/reactor-light.png"><img src="assets/groups/reactor-light.png" width="170" alt="SCPN Reactor Systems"></picture></td>
-    <td valign="middle"><strong>01 · SCPN Reactor Systems</strong><br><sub><strong>リポジトリ 56 件 · 公開 27 件 · 未公開 29 件</strong></sub><br><sub>原子炉とプロセスシステムを研究するためのソフトウェアとエビデンスです。核融合、核分裂、化学、ハイブリッドのモデル、共有カーネル、形状、原子炉のエビデンスを扱います。研究者がモデルやデータセットを、ソフトウェアチームが安定したインターフェースを見つけ、レビュー担当者が実行可能な計算と物理的主張を支えるエビデンスを区別できるようにします。設計は検証済みの原子炉ではありません。</sub><br><sub><a href="https://github.com/anulum/atlas-reactorum/blob/main/docs/ecosystem.md">グループマップ</a> · <a href="https://anulum.li/reactor-systems/">炉型別ポータル</a></sub></td>
+    <td valign="middle"><strong>01 · SCPN Reactor Systems</strong><br><sub><strong><!-- profile-catalogue:counts-reactor:start -->リポジトリ 56 件 · 公開 27 件 · 未公開 29 件<!-- profile-catalogue:counts-reactor:end --></strong></sub><br><sub>原子炉とプロセスシステムを研究するためのソフトウェアとエビデンスです。核融合、核分裂、化学、ハイブリッドのモデル、共有カーネル、形状、原子炉のエビデンスを扱います。研究者がモデルやデータセットを、ソフトウェアチームが安定したインターフェースを見つけ、レビュー担当者が実行可能な計算と物理的主張を支えるエビデンスを区別できるようにします。設計は検証済みの原子炉ではありません。2026 年 12 月 6 日から、各炉型のコアが DOI 付きの最初のリリース（0.1.0）を公開しており、下のカタログで個別に示します。</sub><br><sub><a href="https://github.com/anulum/atlas-reactorum/blob/main/docs/ecosystem.md">グループマップ</a> · <a href="https://anulum.li/reactor-systems/">炉型別ポータル</a></sub></td>
   </tr>
 </table>
 
@@ -110,7 +112,7 @@ GitHub 個人プロフィール概要
 <table>
   <tr>
     <td width="260" align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/integration-control-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/integration-control-light.png"><img src="assets/groups/integration-control-light.png" width="170" alt="SCPN Systems Integration and Control"></picture></td>
-    <td valign="middle"><strong>02 · SCPN Systems Integration and Control</strong><br><sub><strong>リポジトリ 4 件 · 公開 2 件 · 非公開 2 件</strong></sub><br><sub>多数の結合したリズムから成るシステム、すなわち電力網、プラズマ、振動子ネットワーク、脳や気候の信号を扱います。リズムが同期に向かうのか外れていくのか、システムがレジーム変化からどれだけ離れているのか、制御ループが限界を明示したうえでその挙動にどう働きかけられるのか、出力されるすべての数値をどう再確認できるのかを問います。共通の Studio 契約はプラットフォーム全体で使われています。</sub><br><sub><a href="https://github.com/anulum/scpn-phase-orchestrator/blob/main/docs/ecosystem.md">グループマップ</a></sub></td>
+    <td valign="middle"><strong>02 · SCPN Systems Integration and Control</strong><br><sub><strong><!-- profile-catalogue:counts-integration-control:start -->リポジトリ 4 件 · 公開 2 件 · 非公開 2 件<!-- profile-catalogue:counts-integration-control:end --></strong></sub><br><sub>多数の結合したリズムから成るシステム、すなわち電力網、プラズマ、振動子ネットワーク、脳や気候の信号を扱います。リズムが同期に向かうのか外れていくのか、システムがレジーム変化からどれだけ離れているのか、制御ループが限界を明示したうえでその挙動にどう働きかけられるのか、出力されるすべての数値をどう再確認できるのかを問います。共通の Studio 契約はプラットフォーム全体で使われています。</sub><br><sub><a href="https://github.com/anulum/scpn-phase-orchestrator/blob/main/docs/ecosystem.md">グループマップ</a> · <a href="https://www.anulum.org/">anulum.org</a></sub></td>
   </tr>
 </table>
 
@@ -129,7 +131,7 @@ GitHub 個人プロフィール概要
 <table>
   <tr>
     <td width="260" align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/agentic-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/agentic-light.png"><img src="assets/groups/agentic-light.png" width="170" alt="Agentic Coordination, Assurance and Continuity Systems"></picture></td>
-    <td valign="middle"><strong>03 · Agentic Coordination, Assurance and Continuity Systems</strong><br><sub><strong>リポジトリ 10 件 · 公開 5 件 · 非公開 5 件</strong></sub><br><sub>AI エージェントを説明責任のある開発参加者として運用するための独立したプロジェクトです。複数のエージェントが変更を重ねずに同じソフトウェアに取り組み、エージェントの発言とこれから行う操作を確認し、実際に起きたことを検証可能な記録として残します。協調は誰が何に取り組み誰が変更してよいかを、保証は主張に根拠があるか、操作が許可されているか、リポジトリのエビデンスが本物かを、継続性はセッション間で作業が何を覚えているかを問います。SYNAPSE CHANNEL は、AI エージェント群のためのミッションクリティカルな協調基盤です。影響の大きい各ステップは実行前に予約され、ポリシーが求める場合は権限を持つオペレーターが承認し、追記専用のジャーナルに記録され、事後に再構成できます。グループが文書化した目標状態は、エージェントの作業を囲む変更完全性のプレーンです。人は使命、エビデンス、停止の権限を保持します。これはアーキテクチャであり、まだ構築済みの製品ではありません。これが本ページのすべてのプロジェクトを構築し検証するエンジンです。</sub><br><sub><a href="https://github.com/anulum/synapse-channel/blob/main/docs/ecosystem.md">グループマップ</a></sub></td>
+    <td valign="middle"><strong>03 · Agentic Coordination, Assurance and Continuity Systems</strong><br><sub><strong><!-- profile-catalogue:counts-agentic:start -->リポジトリ 11 件 · 公開 5 件 · 非公開 5 件 · 未公開 1 件<!-- profile-catalogue:counts-agentic:end --></strong></sub><br><sub>AI エージェントを説明責任のある開発参加者として運用するための独立したプロジェクトです。複数のエージェントが変更を重ねずに同じソフトウェアに取り組み、エージェントの発言とこれから行う操作を確認し、実際に起きたことを検証可能な記録として残します。協調は誰が何に取り組み誰が変更してよいかを、保証は主張に根拠があるか、操作が許可されているか、リポジトリのエビデンスが本物かを、継続性はセッション間で作業が何を覚えているかを問います。SYNAPSE CHANNEL は、AI エージェント群のためのミッションクリティカルな協調基盤です。影響の大きい各ステップは実行前に予約され、ポリシーが求める場合は権限を持つオペレーターが承認し、追記専用のジャーナルに記録され、事後に再構成できます。グループが文書化した目標状態は、エージェントの作業を囲む変更完全性のプレーンです。人は使命、エビデンス、停止の権限を保持します。これはアーキテクチャであり、まだ構築済みの製品ではありません。Unified Work Graph と実行ガバナンスのローカル基盤 Ordinantia を 2026 年 12 月 7 日に開始しました。これが本ページのすべてのプロジェクトを構築し検証するエンジンです。</sub><br><sub><a href="https://github.com/anulum/synapse-channel/blob/main/docs/ecosystem.md">グループマップ</a> · <a href="https://www.anulum.ch/">anulum.ch</a> · <a href="https://remanentia.com/">remanentia.com</a></sub></td>
   </tr>
 </table>
 
@@ -155,7 +157,7 @@ GitHub 個人プロフィール概要
 <table>
   <tr>
     <td width="260" align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/neuromorphic-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/neuromorphic-light.png"><img src="assets/groups/neuromorphic-light.png" width="240" alt="SC Neuromorphic Computing Systems"></picture></td>
-    <td valign="middle"><strong>04 · SC Neuromorphic Computing Systems</strong><br><sub><strong>正本リポジトリ 62 件 · CIRCUIT 基盤 22 件</strong></sub><br><sub>このグループには、SC-NeuroCore ワークベンチ、SC-NC コンポーネント基盤 13 件、測定・エビデンスプロジェクト 26 件、CIRCUIT 基盤 22 件の計 62 件の正本リポジトリがあります。CIRCUIT は部品、回路図、プリント基板、電源およびインターロックを扱います。技術的な状態は正本の main ブランチに基づき、ミラーの同期状態は別に記録します。LOOP-TIMING-WITNESS には公開済みのホストパッケージとシミュレーションおよび配置配線の証拠があります。実機ボードの適格性確認は未完了です。</sub><br><sub><a href="https://github.com/anulum/sc-neurocore/blob/main/docs/ecosystem.md">グループマップ</a></sub></td>
+    <td valign="middle"><strong>04 · SC Neuromorphic Computing Systems</strong><br><sub><strong><!-- profile-catalogue:counts-neuromorphic:start -->リポジトリ 62 件 · すべて公開<!-- profile-catalogue:counts-neuromorphic:end --></strong></sub><br><sub>このグループには、SC-NeuroCore ワークベンチ、SC-NC コンポーネント基盤 13 件、測定・エビデンスプロジェクト 26 件、CIRCUIT 基盤 22 件の計 62 件の正本リポジトリがあります。CIRCUIT は部品、回路図、プリント基板、電源およびインターロックを扱います。技術的な状態は正本の main ブランチに基づき、ミラーの同期状態は別に記録します。LOOP-TIMING-WITNESS には公開済みのホストパッケージとシミュレーションおよび配置配線の証拠があります。実機ボードの適格性確認は未完了です。</sub><br><sub><a href="https://github.com/anulum/sc-neurocore/blob/main/docs/ecosystem.md">グループマップ</a></sub></td>
   </tr>
 </table>
 
@@ -178,7 +180,7 @@ GitHub 個人プロフィール概要
 <table>
   <tr>
     <td width="260" align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/quantum-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/quantum-light.png"><img src="assets/groups/quantum-light.png" width="170" alt="SCPN Quantum Computing Systems"></picture></td>
-    <td valign="middle"><strong>05 · SCPN Quantum Computing Systems</strong><br><sub><strong>リポジトリ 26 件 · 公開 1 件 · 未公開 25 件</strong></sub><br><sub>研究者、制御エンジニア、独立したレビュー担当者が、結合システムのモデルを最初のシミュレーションから結果の背後にある正確なエビデンスまでたどれるようにします。実行前にコミットしたプロトコル、生の測定カウント付きのハードウェア結果パック、較正エポックを備え、量子優位性を主張しないことを明記しています。計画中の 10.0.0 への移行では、16 件のコンポーネント移行先と 8 件のエビデンスツールにそれぞれの役割を与えます。TRANSPILE-WITNESS には専用のローカルリポジトリができ、遷移周波数を検証する追加のウィットネスツール QUANTIZATION-WITNESS を 2026 年 12 月 2 日に開始しました。</sub><br><sub><a href="https://github.com/anulum/scpn-quantum-control/blob/main/docs/ecosystem.md">グループマップ</a></sub></td>
+    <td valign="middle"><strong>05 · SCPN Quantum Computing Systems</strong><br><sub><strong><!-- profile-catalogue:counts-quantum:start -->リポジトリ 26 件 · 公開 14 件 · 未公開 12 件<!-- profile-catalogue:counts-quantum:end --></strong></sub><br><sub>研究者、制御エンジニア、独立したレビュー担当者が、結合システムのモデルを最初のシミュレーションから結果の背後にある正確なエビデンスまでたどれるようにします。実行前にコミットしたプロトコル、生の測定カウント付きのハードウェア結果パック、較正エポックを備え、量子優位性を主張しないことを明記しています。計画中の 10.0.0 への移行では、16 件のコンポーネント移行先と 8 件のエビデンスツールにそれぞれの役割を与えます。TRANSPILE-WITNESS には専用のローカルリポジトリができ、遷移周波数を検証する追加のウィットネスツール QUANTIZATION-WITNESS を 2026 年 12 月 2 日に開始しました。2026 年 12 月 6 日に、SCPN QC の 9 件のコンポーネントと、独立したウィットネス・再計算ツール 4 件の計 13 件のリポジトリ基盤を公開しました。</sub><br><sub><a href="https://github.com/anulum/scpn-quantum-control/blob/main/docs/ecosystem.md">グループマップ</a></sub></td>
   </tr>
 </table>
 
@@ -197,7 +199,7 @@ GitHub 個人プロフィール概要
 <table>
   <tr>
     <td width="260" align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/discovery-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/discovery-light.png"><img src="assets/groups/discovery-light.png" width="170" alt="Scientific Discovery and Experimentation"></picture></td>
-    <td valign="middle"><strong>06 · Scientific Discovery and Experimentation</strong><br><sub><strong>リポジトリ 7 件 · すべて公開</strong></sub><br><sub>科学分野をまたいで実験を調整し、各結果がどのように得られ、判定され、再実行されたかを記録します。仮説とその判断ルールから、特定の実行、分野責任者の判定、保持データでの独立した再実行までをたどれます。2026 年 12 月 3 日から七つの公開リポジトリ基盤がこの作業を担っていますが、公開済みの機能はまだありません。モデル、ハードウェア、判定の権限は各分野のチームに残ります。発見のループが完了したとは主張しません。</sub><br><sub><a href="https://github.com/anulum/probantia/blob/main/docs/ecosystem.md">グループマップ</a></sub></td>
+    <td valign="middle"><strong>06 · Scientific Discovery and Experimentation</strong><br><sub><strong><!-- profile-catalogue:counts-discovery:start -->リポジトリ 7 件 · すべて公開<!-- profile-catalogue:counts-discovery:end --></strong></sub><br><sub>科学分野をまたいで実験を調整し、各結果がどのように得られ、判定され、再実行されたかを記録します。仮説とその判断ルールから、特定の実行、分野責任者の判定、保持データでの独立した再実行までをたどれます。2026 年 12 月 3 日から七つの公開リポジトリ基盤がこの作業を担っています。12 月 5 日と 6 日に DOI 付きの最初のリリースが続きました。アーキテクチャ段階の PROBANTIA 基盤 6 件と、最初に実装された機能である単位・時間窓カタログの検証ツールを備え、PyPI でも公開されている Congruentia Benchmark です。モデル、ハードウェア、判定の権限は各分野のチームに残ります。発見のループが完了したとは主張しません。</sub><br><sub><a href="https://github.com/anulum/probantia/blob/main/docs/ecosystem.md">グループマップ</a></sub></td>
   </tr>
 </table>
 
@@ -244,30 +246,32 @@ GitHub 個人プロフィール概要
 
 <table>
   <tr>
-    <td width="20%"><strong>炉システムのポートフォリオ</strong><br><sub>26 件の公開炉システムリポジトリにまたがる共有カーネルと、管理手順に沿って整備した装置情報を集約しています。</sub></td>
+    <td width="20%"><strong>炉システムのポートフォリオ</strong><br><sub>公開炉システムリポジトリにまたがる共有カーネルと、管理手順に沿って整備した装置情報を集約しています。2026 年 12 月 6 日から、各炉型のコアが DOI 付きの最初のリリースを順次公開しています。</sub></td>
     <td width="20%"><strong>エージェントの保証</strong><br><sub>AI エージェント群のためのミッションクリティカルな協調を、各者の責任範囲を崩さずに、応答の根拠確認、操作レビュー、記憶、リポジトリのエビデンスとつなげています。</sub></td>
     <td width="20%"><strong>研究からハードウェアへ</strong><br><sub>科学モデルを、ネイティブ高速化、形式的なチェック、RTL、実機での実行、検証可能な結果パックへとつなげています。</sub></td>
-    <td width="20%"><strong>オープンなチップ設計</strong><br><sub>AI エージェントは、自ら変更できない検査のもとでチップを設計・検証します。SC-NeuroCore 4.2.0 は、対応するニューロン方程式をビット単位で一致する SystemVerilog 実装に変換します。研究用レイアウトはオープンな IHP SG13G2 プロセス向けに配線できます。CIRCUIT の正本基盤は、部品、回路図、PCB、電源・インターロックとチップ設計、ラボ作業を結びます。</sub></td>
-    <td width="20%"><strong>科学的発見</strong><br><sub>統制された発見サイクルのための七つの公開リポジトリ基盤です。主張の上限を計算するエビデンス受け入れ、共通のベンチマーク・報告形式、追記のみの記録レジストリを含みます。発見のループが完了したとは主張しません。</sub></td>
+    <td width="20%"><strong>オープンなチップ設計</strong><br><sub>AI エージェントは、自ら変更できない検査のもとでチップを設計・検証します。SC-NeuroCore は、対応するニューロン方程式をビット単位で一致する SystemVerilog 実装に変換します。研究用レイアウトはオープンな IHP SG13G2 プロセス向けに配線できます。CIRCUIT の正本基盤は、部品、回路図、PCB、電源・インターロックとチップ設計、ラボ作業を結びます。</sub></td>
+    <td width="20%"><strong>科学的発見</strong><br><sub>統制された発見サイクルのための七つの公開リポジトリ基盤です。主張の上限を計算するエビデンス受け入れ、共通のベンチマーク・報告形式、追記のみの記録レジストリを含みます。2026 年 12 月 5 日と 6 日に DOI 付きの最初のリリースが続きました。発見のループが完了したとは主張しません。</sub></td>
   </tr>
 </table>
 
 <!-- profile-feeds:releases:start -->
-### プロジェクトごとの最新リリース
+### 最新リリース（プロジェクトごとに 1 件）
 
 | 日付 | プロジェクト | リリース | 変更 |
 |---|---|---|---|
-| 2026‑11‑26 | SYNAPSE CHANNEL | [v0.99.68](https://github.com/anulum/synapse-channel/tree/v0.99.68) | A level is raised only through a judged count under --ladder on, and never above the ratified cap (core/handlers/operation_levels.py, core/handlers/operation_level_raise.py, core/operation_levels.py). |
-| 2026‑11‑24 | SCPN Phase Orchestrator | [v1.5.0](https://github.com/anulum/scpn-phase-orchestrator/tree/v1.5.0) | The early-warning results (SynchronisationWarning, CriticalSlowingDownWarning, ExplosiveSyncWarning, EnsembleWarning) expose evaluated_windows and evaluable. |
-| 2026‑11‑24 | SCPN Control | [v0.24.0](https://github.com/anulum/scpn-control/tree/v0.24.0) | Security: url 2.5.8 and earlier overflow the stack in Url::origin() on nested blob. |
-| 2026‑11‑21 | Loop Timing Witness | [v0.4.0](https://doi.org/10.5281/zenodo.24405489) | published software archive |
-| 2026‑11‑17 | SC-NeuroCore | [v4.2.0](https://github.com/anulum/sc-neurocore/tree/v4.2.0) | The toolchain manifest's apt install pattern now reads each option one way only (-o with its value, or another word that starts with a dash). |
-| 2026‑11‑12 | SCPN Fusion Core | [v4.1.0](https://doi.org/10.5281/zenodo.24166616) | published software archive |
-| 2026‑10‑29 | SCPN Quantum Control | [v1.3.0](https://pypi.org/project/scpn-quantum-control/1.3.0/) | published package |
-| 2026‑07‑29 | Director-AI | [v3.21.0](https://github.com/anulum/director-ai/tree/v3.21.0) | RFC 3161 anchor verification now accepts repeatable, operator-supplied CRL and OCSP files alongside pinned TSA roots. |
-| 2026‑07‑21 | Rigor Foundry | [v1.0.0](https://github.com/anulum/rigor-foundry/tree/v1.0.0) | An internal release-quorum certificate binds one exact release candidate to its historical-tree replay resolution and temporary-rollback proof, its attestation-campaign run and model-witness quorum, an independent reviewer quorum of unique trusted signatures,… |
+| 2026‑12‑08 | SCPN Lattice Fusion Core | [v0.1.0](https://github.com/anulum/scpn-lattice-fusion-core/releases/tag/v0.1.0) | tools/check_commit_trailers.py --audit-range REV_RANGE checks the messages of existing commits read-only with the commit-msg rules; exit 2 when the range cannot be read. |
+| 2026‑12‑08 | SCPN MIF MagLIF Core | [v0.1.0](https://github.com/anulum/scpn-mif-maglif-core/releases/tag/v0.1.0) | Installation and quick-start sections in the README; a test runs the example, compares its output with the README text, checks that every install command names the… |
+| 2026‑12‑06 | Congruentia Benchmark | [v0.1.1](https://github.com/anulum/congruentia-benchmark/releases/tag/v0.1.1) | The README shows the PyPI release with its badge and install command, and VALIDATION states the published release. |
+| 2026‑12‑06 | Probantia | [v0.0.1](https://github.com/anulum/probantia/releases/tag/v0.0.1) | Repository foundation at architecture-only maturity: identity and legal texts, governance, architecture and threat model, native documentation, the seven repository… |
+| 2026‑12‑06 | SYNAPSE CHANNEL | [v0.99.74](https://github.com/anulum/synapse-channel/releases/tag/v0.99.74) | Synapse Channel 0.99.74 fixes the session ledger of synapse seat-hold on Python 3.11, mailbox dormancy for seats that send through -tx, and several input checks. |
+| 2026‑12‑05 | Director-AI | [v4.0.0](https://github.com/anulum/director-ai/releases/tag/v4.0.0) | Director-AI 4.0 binds gateway tenant identity to the authenticated API key, refuses to forward unscored output by default, and improves managed credentials and audit… |
+| 2026‑12‑05 | SCPN Control | [v0.25.0](https://github.com/anulum/scpn-control/releases/tag/v0.25.0) | The owner's brand kit in docs/assets/brand |
+| 2026‑12‑05 | SCPN Phase Orchestrator | [v1.6.0](https://github.com/anulum/scpn-phase-orchestrator/releases/tag/v1.6.0) | receive_target_compilation_receipt() (scpn_phase_orchestrator.adapters.quantum_target_receipt) reads a scpn.quantum.target-compilation-receipt.v1 receipt beside the… |
+| 2026‑11‑21 | Loop Timing Witness | [v0.4.0](https://github.com/anulum/loop-timing-witness/releases/tag/v0.4.0) | published software archive |
+| 2026‑11‑17 | SC-NeuroCore | [v4.2.0](https://github.com/anulum/sc-neurocore/releases/tag/v4.2.0) | The toolchain manifest's apt install pattern now reads each option one way only (-o with its value, or another word that starts with a dash). |
+| 2026‑10‑29 | SCPN Quantum Control | [v1.3.0](https://github.com/anulum/scpn-quantum-control/releases/tag/v1.3.0) | published package |
 
-<sub>[anulum.li/news](https://anulum.li/news/)（各プロジェクトの CHANGELOG）と [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) から 2026-12-05 に生成。</sub>
+<sub>公開リポジトリのリリースタグと CHANGELOG、[anulum.li/news](https://anulum.li/news/)、[Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) から 2026-12-08 に生成。</sub>
 <!-- profile-feeds:releases:end -->
 
 <!-- profile-feeds:publication:start -->
@@ -277,7 +281,7 @@ GitHub 個人プロフィール概要
 |---|---|---|---|
 | 2026‑10‑11 | Preprint | The calibration epoch as the unit of evidence: preregistered parity-leakage and layout-transfer experiments on IQM Garnet | [10.5281/zenodo.23298119](https://doi.org/10.5281/zenodo.23298119) |
 
-<sub>[anulum.li/news](https://anulum.li/news/)（各プロジェクトの CHANGELOG）と [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) から 2026-12-05 に生成。</sub>
+<sub>公開リポジトリのリリースタグと CHANGELOG、[anulum.li/news](https://anulum.li/news/)、[Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) から 2026-12-08 に生成。</sub>
 <!-- profile-feeds:publication:end -->
 
 ## タイムライン
@@ -311,9 +315,9 @@ GitHub 個人プロフィール概要
 ## ポートフォリオ・エコシステム
 
 <!-- profile-catalogue:inventory:start -->
-**日付付き一覧: 2026-12-04**
+**日付付き一覧: 2026-12-08**
 
-ポートフォリオのリポジトリは 165 件で、公開 104 件、非公開 7 件、ローカルで初期化済み・未公開 54 件です。別に 3 件のカタログ項目が、パッケージ、モジュール、作業領域、設計上の移行先を示します。すべての作業が進行中です。
+ポートフォリオのリポジトリは 166 件で、公開 117 件、非公開 7 件、ローカルで初期化済み・未公開 42 件です。別に 3 件のカタログ項目が、パッケージ、モジュール、作業領域、設計上の移行先を示します。すべての作業が進行中です。
 
 各行には所属グループの申告日（2026 年 10 月 13 日～12 月 4 日）を記載しています。11 月 28 日～12 月 4 日の日付の行は、ローカルの正規メインブランチにある各グループのマップに基づきます。公開ミラーへの反映は遅れます。公開状態は 2026 年 12 月 4 日に確認しました。ライセンスは資料上の申告であり、法的監査ではありません。パッケージの公開とハードウェア適格性は別の事項です。
 
@@ -345,62 +349,62 @@ ATLAS-REACTORUM を含む 56 件の所属リポジトリ。27 件が公開、29 
 
 | プロジェクト / コンポーネント | 役割と開発段階 | リポジトリ / 公開状況 | 申告ライセンス | 資料日付 |
 |---|---|---|---|---|
-| [ATLAS-REACTORUM](https://github.com/anulum/atlas-reactorum)<br><sub>Evidence-bounded atlas and research library of reactor technology.</sub> | 進行中 · tool · In development · source 0.1.0 | 公開 | AGPL-3.0-or-later | 2026-11-28 |
-| SCPN-ADS-CORE<br><sub>Subcritical blanket design and a typed beam-target interface. Accelerator ownership remains separate.</sub> | 進行中 · component · Scaffold · version unstated | ローカル、未公開 | AGPL-3.0-or-later | 2026-11-28 |
-| [SCPN Beam Target Core](https://github.com/anulum/scpn-beam-target-core)<br><sub>Beam–target concepts. Configurations include beam target, colliding beam.</sub> | 進行中 · component · In development · source 0.1.0.dev0 | 公開 | AGPL-3.0-or-later | 2026-11-28 |
-| SCPN-BIOCHEM-CORE<br><sub>Biochemical reaction engineering design, fermentation and enzymatic-kinetics boundaries.</sub> | 進行中 · component · Scaffold · version unstated | ローカル、未公開 | AGPL-3.0-or-later | 2026-11-28 |
-| SCPN-BREED-BURN-CORE<br><sub>Breed-and-burn fuel-management concepts and evidence limitations. No moving burn-wave claim.</sub> | 進行中 · component · Scaffold · version unstated | ローカル、未公開 | AGPL-3.0-or-later | 2026-11-28 |
-| SCPN-BWR-CORE<br><sub>Boiling-channel fission design and void-feedback evidence. No two-phase solver is implemented.</sub> | 進行中 · component · Scaffold · version unstated | ローカル、未公開 | AGPL-3.0-or-later | 2026-11-28 |
-| SCPN-CATALYTIC-BED-CORE<br><sub>Fixed-bed catalysis design, effectiveness and pressure-drop interfaces.</sub> | 進行中 · component · Scaffold · version unstated | ローカル、未公開 | AGPL-3.0-or-later | 2026-11-28 |
-| SCPN-CHANNEL-CORE<br><sub>Graphite-moderated channel reactor geometry and physics. SCPN-PHWR-CORE exclusively owns heavy-water pressure tubes.</sub> | 進行中 · component · Scaffold · version unstated | ローカル、未公開 | AGPL-3.0-or-later | 2026-11-28 |
-| SCPN-CHEM-KINETICS-CORE<br><sub>Ideal gas-phase reactor kinetics and CSTR/PFR design. Shared kinetics belongs in the kernel library.</sub> | 進行中 · component · Scaffold · version unstated | ローカル、未公開 | AGPL-3.0-or-later | 2026-11-28 |
-| SCPN-CHEM-PROCESS-HYBRID-CORE<br><sub>Typed composition of chemical process families and carbon-capture interfaces.</sub> | 進行中 · component · Scaffold · version unstated | ローカル、未公開 | AGPL-3.0-or-later | 2026-11-28 |
-| [SCPN Dense Plasma Focus Core](https://github.com/anulum/scpn-dense-plasma-focus-core)<br><sub>Self-magnetic confinement. Configurations include dense plasma focus.</sub> | 進行中 · component · In development · source 0.1.0.dev0 | 公開 | AGPL-3.0-or-later | 2026-11-28 |
-| SCPN-ELECTROCHEM-CORE<br><sub>Electrochemical reactor design for electrolyser and fuel-cell process boundaries.</sub> | 進行中 · component · Scaffold · version unstated | ローカル、未公開 | AGPL-3.0-or-later | 2026-11-28 |
-| [SCPN FRC Core](https://github.com/anulum/scpn-frc-core)<br><sub>Closed magnetic confinement. Configurations include field reversed configuration.</sub> | 進行中 · component · In development · source 0.1.0.dev0 | 公開 | AGPL-3.0-or-later | 2026-11-28 |
-| [SCPN Fusion Core](https://github.com/anulum/scpn-fusion-core)<br><sub>Canonical plasma solver mathematics, transport/equilibrium and existing research pipeline.</sub> | 進行中 · package · Released · PyPI scpn-fusion 4.1.0 (beta) | 公開 | AGPL-3.0-or-later | 2026-11-28 |
-| [SCPN Fusion-Fission Hybrid Core](https://github.com/anulum/scpn-fusion-fission-hybrid-core)<br><sub>Hybrid confinement. Configurations include fusion fission hybrid.</sub> | 進行中 · component · In development · source 0.1.0.dev0 | 公開 | AGPL-3.0-or-later | 2026-11-28 |
-| SCPN-FUSION-PROCESS-HEAT-CORE<br><sub>Typed fusion-to-chemical-process heat and material coupling records.</sub> | 進行中 · component · Scaffold · version unstated | ローカル、未公開 | AGPL-3.0-or-later | 2026-11-28 |
-| SCPN-GFR-CORE<br><sub>Fast-spectrum gas-cooled reactor design and heat-removal boundaries.</sub> | 進行中 · component · Scaffold · version unstated | ローカル、未公開 | AGPL-3.0-or-later | 2026-11-28 |
-| SCPN-HEAT-PIPE-CORE<br><sub>Solid-core heat-pipe microreactor design and heat-transport interfaces.</sub> | 進行中 · component · Scaffold · version unstated | ローカル、未公開 | AGPL-3.0-or-later | 2026-11-28 |
-| SCPN-HTGR-CORE<br><sub>Graphite-moderated, gas-cooled and TRISO design evidence with a declared process-heat interface.</sub> | 進行中 · component · Scaffold · version unstated | ローカル、未公開 | AGPL-3.0-or-later | 2026-11-28 |
-| SCPN-HYBRID-ENERGY-CORE<br><sub>Typed fission, renewable and storage energy-flow coupling records.</sub> | 進行中 · component · Scaffold · version unstated | ローカル、未公開 | AGPL-3.0-or-later | 2026-11-28 |
-| SCPN-HYDROGEN-PROCESS-CORE<br><sub>Hydrogen production process designs for thermal and electrical feed interfaces.</sub> | 進行中 · component · Scaffold · version unstated | ローカル、未公開 | AGPL-3.0-or-later | 2026-11-28 |
-| [SCPN ICF Beam Core](https://github.com/anulum/scpn-icf-beam-core)<br><sub>Inertial confinement. Configurations include ion beam icf, pulsed electron beam icf.</sub> | 進行中 · component · In development · source 0.1.0.dev0 | 公開 | AGPL-3.0-or-later | 2026-11-28 |
-| [SCPN ICF Impact Core](https://github.com/anulum/scpn-icf-impact-core)<br><sub>Inertial confinement. Configurations include projectile or impact icf.</sub> | 進行中 · component · In development · source 0.1.0.dev0 | 公開 | AGPL-3.0-or-later | 2026-11-28 |
-| [SCPN ICF Laser Core](https://github.com/anulum/scpn-icf-laser-core)<br><sub>Inertial confinement. Configurations include laser icf direct drive, laser icf fast or shock ignition, laser icf indirect drive.</sub> | 進行中 · component · In development · source 0.1.0.dev0 | 公開 | AGPL-3.0-or-later | 2026-11-28 |
-| [SCPN IEC Core](https://github.com/anulum/scpn-iec-core)<br><sub>Electrostatic confinement. Configurations include gridded iec, polywell.</sub> | 進行中 · component · In development · source 0.1.0.dev0 | 公開 | AGPL-3.0-or-later | 2026-11-28 |
-| [SCPN Lattice Fusion Core](https://github.com/anulum/scpn-lattice-fusion-core)<br><sub>Other fusion concepts. Configurations include scpn.reactor systems:lattice confinement fusion.</sub> | 進行中 · component · Scaffold · version unstated | 公開 | AGPL-3.0-or-later | 2026-11-28 |
-| [SCPN Levitated Dipole Core](https://github.com/anulum/scpn-levitated-dipole-core)<br><sub>Open magnetic confinement. Configurations include levitated dipole.</sub> | 進行中 · component · In development · source 0.1.0.dev0 | 公開 | AGPL-3.0-or-later | 2026-11-28 |
-| SCPN-LFR-CORE<br><sub>Fast-spectrum lead or lead-bismuth cooled system design and corrosion boundary.</sub> | 進行中 · component · Scaffold · version unstated | ローカル、未公開 | AGPL-3.0-or-later | 2026-11-28 |
-| [SCPN Magnetic Cusp Core](https://github.com/anulum/scpn-magnetic-cusp-core)<br><sub>Cusp coil/configuration ownership and source-specific field/particle-loss model proposal.</sub> | 進行中 · component · In development · source 0.1.0.dev0 | 公開 | AGPL-3.0-or-later | 2026-11-28 |
-| SCPN-MEMBRANE-CORE<br><sub>Coupled reaction-and-separation design and transport interfaces.</sub> | 進行中 · component · Scaffold · version unstated | ローカル、未公開 | AGPL-3.0-or-later | 2026-11-28 |
-| SCPN-METHANE-REFORMER-CORE<br><sub>Steam-methane reforming process design and hydrogen stream interfaces.</sub> | 進行中 · component · Scaffold · version unstated | ローカル、未公開 | AGPL-3.0-or-later | 2026-11-28 |
-| [SCPN MIF Core](https://github.com/anulum/scpn-mif-core)<br><sub>Deterministic phase synchronisation and hardware synthesis for high-beta pulsed magneto-inertial fusion plasmas.</sub> | 進行中 · package · Released · PyPI scpn-mif-core 0.1.1 (pre-alpha) | 公開 | AGPL-3.0-or-later | 2026-11-28 |
-| [SCPN MIF Liner Core](https://github.com/anulum/scpn-mif-liner-core)<br><sub>Magneto-inertial confinement. Configurations include mechanical or liquid liner mif.</sub> | 進行中 · component · In development · source 0.1.0.dev0 | 公開 | AGPL-3.0-or-later | 2026-11-28 |
-| [SCPN MIF MagLIF Core](https://github.com/anulum/scpn-mif-maglif-core)<br><sub>Magneto-inertial confinement. Configurations include maglif.</sub> | 進行中 · component · In development · source 0.1.0.dev0 | 公開 | AGPL-3.0-or-later | 2026-11-28 |
-| [SCPN MIF Plasma Jet Core](https://github.com/anulum/scpn-mif-plasma-jet-core)<br><sub>Magneto-inertial confinement. Configurations include plasma jet mif.</sub> | 進行中 · component · In development · source 0.1.0.dev0 | 公開 | AGPL-3.0-or-later | 2026-11-28 |
-| [SCPN Mirror Core](https://github.com/anulum/scpn-mirror-core)<br><sub>Open magnetic confinement. Configurations include gas dynamic mirror, simple magnetic mirror, tandem mirror.</sub> | 進行中 · component · In development · source 0.1.0.dev0 | 公開 | AGPL-3.0-or-later | 2026-11-28 |
-| SCPN-MSR-CORE<br><sub>Liquid-fuel molten-salt design with chemistry and depletion interfaces. Thermal and fast variants remain facets.</sub> | 進行中 · component · Scaffold · version unstated | ローカル、未公開 | AGPL-3.0-or-later | 2026-11-28 |
-| [SCPN Muon Fusion Core](https://github.com/anulum/scpn-muon-fusion-core)<br><sub>Other fusion concepts. Configurations include scpn.reactor systems:muon catalysed fusion.</sub> | 進行中 · component · Scaffold · version unstated | 公開 | AGPL-3.0-or-later | 2026-11-28 |
-| SCPN-NTP-CORE<br><sub>Reactor-side nuclear thermal propulsion design. No verified source anchor or thrust result yet.</sub> | 進行中 · component · Scaffold · version unstated | ローカル、未公開 | AGPL-3.0-or-later | 2026-11-28 |
-| SCPN-NUCLEAR-DESALINATION-CORE<br><sub>Typed fission-to-desalination thermal and material coupling records.</sub> | 進行中 · component · Scaffold · version unstated | ローカル、未公開 | AGPL-3.0-or-later | 2026-11-28 |
-| SCPN-NUCLEAR-HYDROGEN-CORE<br><sub>Typed fission-to-hydrogen thermal, electrical and material coupling records.</sub> | 進行中 · component · Scaffold · version unstated | ローカル、未公開 | AGPL-3.0-or-later | 2026-11-28 |
-| SCPN-PHOTOCATALYTIC-CORE<br><sub>Photon-driven chemical reaction design with source and optical-flux interfaces.</sub> | 進行中 · component · Scaffold · version unstated | ローカル、未公開 | AGPL-3.0-or-later | 2026-11-28 |
-| SCPN-PHWR-CORE<br><sub>Heavy-water pressure-tube design and on-power refuelling interfaces. Graphite channel physics belongs to SCPN-CHANNEL-CORE.</sub> | 進行中 · component · Scaffold · version unstated | ローカル、未公開 | AGPL-3.0-or-later | 2026-11-28 |
-| SCPN-PWR-CORE<br><sub>Light-water moderated and cooled fission-system design records. Pressure vessel and primary circuit are in scope.</sub> | 進行中 · component · Scaffold · version unstated | ローカル、未公開 | AGPL-3.0-or-later | 2026-11-28 |
-| SCPN-REACTOR-CATALOGUE<br><sub>Evidence-labelled catalogue of reactor-family records. Inclusion does not validate a device or approve a candidate.</sub> | 進行中 · component · Scaffold · version unstated | ローカル、未公開 | AGPL-3.0-or-later | 2026-11-28 |
-| [SCPN Reactor Kernels](https://github.com/anulum/scpn-reactor-kernels)<br><sub>Shared physics and geometry kernels of the SCPN Reactor Systems Research Group.</sub> | 進行中 · package · In development · source 3.0.0.dev0 | 公開 | AGPL-3.0-or-later | 2026-11-28 |
-| SCPN-RESEARCH-REACTOR-CORE<br><sub>Research and isotope-production reactor design, including pulse-operation boundaries.</sub> | 進行中 · component · Scaffold · version unstated | ローカル、未公開 | AGPL-3.0-or-later | 2026-11-28 |
-| [SCPN RFP Core](https://github.com/anulum/scpn-rfp-core)<br><sub>Closed magnetic confinement. Configurations include reversed field pinch.</sub> | 進行中 · component · In development · source 0.1.0.dev0 | 公開 | AGPL-3.0-or-later | 2026-11-28 |
-| SCPN-SCWR-CORE<br><sub>Supercritical-water reactor design and thermal-hydraulic applicability boundaries.</sub> | 進行中 · component · Scaffold · version unstated | ローカル、未公開 | AGPL-3.0-or-later | 2026-11-28 |
-| SCPN-SFR-CORE<br><sub>Fast-spectrum sodium-cooled system design, coolant and materials boundaries.</sub> | 進行中 · component · Scaffold · version unstated | ローカル、未公開 | AGPL-3.0-or-later | 2026-11-28 |
-| [SCPN Spheromak Core](https://github.com/anulum/scpn-spheromak-core)<br><sub>Closed magnetic confinement. Configurations include spheromak.</sub> | 進行中 · component · In development · source 0.1.0.dev0 | 公開 | AGPL-3.0-or-later | 2026-11-28 |
-| [SCPN Stellarator Core](https://github.com/anulum/scpn-stellarator-core)<br><sub>Closed magnetic confinement. Configurations include heliotron, stellarator, torsatron.</sub> | 進行中 · component · In development · source 0.1.0.dev0 | 公開 | AGPL-3.0-or-later | 2026-11-28 |
-| [SCPN Theta Pinch Core](https://github.com/anulum/scpn-theta-pinch-core)<br><sub>Self-magnetic confinement. Configurations include theta pinch.</sub> | 進行中 · component · In development · source 0.1.0.dev0 | 公開 | AGPL-3.0-or-later | 2026-11-28 |
-| [SCPN Tokamak Core](https://github.com/anulum/scpn-tokamak-core)<br><sub>Closed magnetic confinement. Configurations include conventional tokamak, spherical tokamak.</sub> | 進行中 · component · In development · source 0.1.0.dev0 | 公開 | AGPL-3.0-or-later | 2026-11-28 |
-| [SCPN Z-Pinch Core](https://github.com/anulum/scpn-z-pinch-core)<br><sub>Self-magnetic confinement. Configurations include sheared flow z pinch, z pinch.</sub> | 進行中 · component · In development · source 0.1.0.dev0 | 公開 | AGPL-3.0-or-later | 2026-11-28 |
-| [Fusion Equilibrium Challenge](https://github.com/anulum/fusion-equilibrium-challenge)<br><sub>Public tokamak equilibrium reconstruction challenge entry, evaluation and reproducibility package.</sub> | 進行中 · tool · Released research archive · v1.0.0 with DOI 10.5281/zenodo.23480092 | 公開 | AGPL-3.0-or-later | 2026-11-28 |
+| [ATLAS-REACTORUM](https://github.com/anulum/atlas-reactorum)<br><sub>Evidence-bounded atlas and research library of reactor technology.</sub> | 進行中 · tool · In development · リリース 0.1.0 | 公開 | AGPL-3.0-or-later | 2026-11-28 |
+| SCPN-ADS-CORE<br><sub>Subcritical blanket design and a typed beam-target interface. Accelerator ownership remains separate.</sub> | 進行中 · component · Scaffold | ローカル、未公開 | AGPL-3.0-or-later | 2026-11-28 |
+| [SCPN Beam Target Core](https://github.com/anulum/scpn-beam-target-core)<br><sub>Beam–target concepts. Configurations include beam target, colliding beam.</sub> | 進行中 · component · In development · リリース 0.1.0 | 公開 | AGPL-3.0-or-later | 2026-11-28 |
+| SCPN-BIOCHEM-CORE<br><sub>Biochemical reaction engineering design, fermentation and enzymatic-kinetics boundaries.</sub> | 進行中 · component · Scaffold | ローカル、未公開 | AGPL-3.0-or-later | 2026-11-28 |
+| SCPN-BREED-BURN-CORE<br><sub>Breed-and-burn fuel-management concepts and evidence limitations. No moving burn-wave claim.</sub> | 進行中 · component · Scaffold | ローカル、未公開 | AGPL-3.0-or-later | 2026-11-28 |
+| SCPN-BWR-CORE<br><sub>Boiling-channel fission design and void-feedback evidence. No two-phase solver is implemented.</sub> | 進行中 · component · Scaffold | ローカル、未公開 | AGPL-3.0-or-later | 2026-11-28 |
+| SCPN-CATALYTIC-BED-CORE<br><sub>Fixed-bed catalysis design, effectiveness and pressure-drop interfaces.</sub> | 進行中 · component · Scaffold | ローカル、未公開 | AGPL-3.0-or-later | 2026-11-28 |
+| SCPN-CHANNEL-CORE<br><sub>Graphite-moderated channel reactor geometry and physics. SCPN-PHWR-CORE exclusively owns heavy-water pressure tubes.</sub> | 進行中 · component · Scaffold | ローカル、未公開 | AGPL-3.0-or-later | 2026-11-28 |
+| SCPN-CHEM-KINETICS-CORE<br><sub>Ideal gas-phase reactor kinetics and CSTR/PFR design. Shared kinetics belongs in the kernel library.</sub> | 進行中 · component · Scaffold | ローカル、未公開 | AGPL-3.0-or-later | 2026-11-28 |
+| SCPN-CHEM-PROCESS-HYBRID-CORE<br><sub>Typed composition of chemical process families and carbon-capture interfaces.</sub> | 進行中 · component · Scaffold | ローカル、未公開 | AGPL-3.0-or-later | 2026-11-28 |
+| [SCPN Dense Plasma Focus Core](https://github.com/anulum/scpn-dense-plasma-focus-core)<br><sub>Self-magnetic confinement. Configurations include dense plasma focus.</sub> | 進行中 · component · In development · リリース 0.1.0 | 公開 | AGPL-3.0-or-later | 2026-11-28 |
+| SCPN-ELECTROCHEM-CORE<br><sub>Electrochemical reactor design for electrolyser and fuel-cell process boundaries.</sub> | 進行中 · component · Scaffold | ローカル、未公開 | AGPL-3.0-or-later | 2026-11-28 |
+| [SCPN FRC Core](https://github.com/anulum/scpn-frc-core)<br><sub>Closed magnetic confinement. Configurations include field reversed configuration.</sub> | 進行中 · component · In development · リリース 0.1.0 | 公開 | AGPL-3.0-or-later | 2026-11-28 |
+| [SCPN Fusion Core](https://github.com/anulum/scpn-fusion-core)<br><sub>Canonical plasma solver mathematics, transport/equilibrium and existing research pipeline.</sub> | 進行中 · package · Released · PyPI scpn-fusion (beta) · リリース 4.1.0 | 公開 | AGPL-3.0-or-later | 2026-11-28 |
+| [SCPN Fusion-Fission Hybrid Core](https://github.com/anulum/scpn-fusion-fission-hybrid-core)<br><sub>Hybrid confinement. Configurations include fusion fission hybrid.</sub> | 進行中 · component · In development | 公開 | AGPL-3.0-or-later | 2026-11-28 |
+| SCPN-FUSION-PROCESS-HEAT-CORE<br><sub>Typed fusion-to-chemical-process heat and material coupling records.</sub> | 進行中 · component · Scaffold | ローカル、未公開 | AGPL-3.0-or-later | 2026-11-28 |
+| SCPN-GFR-CORE<br><sub>Fast-spectrum gas-cooled reactor design and heat-removal boundaries.</sub> | 進行中 · component · Scaffold | ローカル、未公開 | AGPL-3.0-or-later | 2026-11-28 |
+| SCPN-HEAT-PIPE-CORE<br><sub>Solid-core heat-pipe microreactor design and heat-transport interfaces.</sub> | 進行中 · component · Scaffold | ローカル、未公開 | AGPL-3.0-or-later | 2026-11-28 |
+| SCPN-HTGR-CORE<br><sub>Graphite-moderated, gas-cooled and TRISO design evidence with a declared process-heat interface.</sub> | 進行中 · component · Scaffold | ローカル、未公開 | AGPL-3.0-or-later | 2026-11-28 |
+| SCPN-HYBRID-ENERGY-CORE<br><sub>Typed fission, renewable and storage energy-flow coupling records.</sub> | 進行中 · component · Scaffold | ローカル、未公開 | AGPL-3.0-or-later | 2026-11-28 |
+| SCPN-HYDROGEN-PROCESS-CORE<br><sub>Hydrogen production process designs for thermal and electrical feed interfaces.</sub> | 進行中 · component · Scaffold | ローカル、未公開 | AGPL-3.0-or-later | 2026-11-28 |
+| [SCPN ICF Beam Core](https://github.com/anulum/scpn-icf-beam-core)<br><sub>Inertial confinement. Configurations include ion beam icf, pulsed electron beam icf.</sub> | 進行中 · component · In development · リリース 0.1.0 | 公開 | AGPL-3.0-or-later | 2026-11-28 |
+| [SCPN ICF Impact Core](https://github.com/anulum/scpn-icf-impact-core)<br><sub>Inertial confinement. Configurations include projectile or impact icf.</sub> | 進行中 · component · In development · リリース 0.1.0 | 公開 | AGPL-3.0-or-later | 2026-11-28 |
+| [SCPN ICF Laser Core](https://github.com/anulum/scpn-icf-laser-core)<br><sub>Inertial confinement. Configurations include laser icf direct drive, laser icf fast or shock ignition, laser icf indirect drive.</sub> | 進行中 · component · In development · リリース 0.1.0 | 公開 | AGPL-3.0-or-later | 2026-11-28 |
+| [SCPN IEC Core](https://github.com/anulum/scpn-iec-core)<br><sub>Electrostatic confinement. Configurations include gridded iec, polywell.</sub> | 進行中 · component · In development · リリース 0.1.0 | 公開 | AGPL-3.0-or-later | 2026-11-28 |
+| [SCPN Lattice Fusion Core](https://github.com/anulum/scpn-lattice-fusion-core)<br><sub>Other fusion concepts. Configurations include scpn.reactor systems:lattice confinement fusion.</sub> | 進行中 · component · Scaffold · リリース 0.1.0 | 公開 | AGPL-3.0-or-later | 2026-11-28 |
+| [SCPN Levitated Dipole Core](https://github.com/anulum/scpn-levitated-dipole-core)<br><sub>Open magnetic confinement. Configurations include levitated dipole.</sub> | 進行中 · component · In development · リリース 0.1.0 | 公開 | AGPL-3.0-or-later | 2026-11-28 |
+| SCPN-LFR-CORE<br><sub>Fast-spectrum lead or lead-bismuth cooled system design and corrosion boundary.</sub> | 進行中 · component · Scaffold | ローカル、未公開 | AGPL-3.0-or-later | 2026-11-28 |
+| [SCPN Magnetic Cusp Core](https://github.com/anulum/scpn-magnetic-cusp-core)<br><sub>Cusp coil/configuration ownership and source-specific field/particle-loss model proposal.</sub> | 進行中 · component · In development · リリース 0.1.0 | 公開 | AGPL-3.0-or-later | 2026-11-28 |
+| SCPN-MEMBRANE-CORE<br><sub>Coupled reaction-and-separation design and transport interfaces.</sub> | 進行中 · component · Scaffold | ローカル、未公開 | AGPL-3.0-or-later | 2026-11-28 |
+| SCPN-METHANE-REFORMER-CORE<br><sub>Steam-methane reforming process design and hydrogen stream interfaces.</sub> | 進行中 · component · Scaffold | ローカル、未公開 | AGPL-3.0-or-later | 2026-11-28 |
+| [SCPN MIF Core](https://github.com/anulum/scpn-mif-core)<br><sub>Deterministic phase synchronisation and hardware synthesis for high-beta pulsed magneto-inertial fusion plasmas.</sub> | 進行中 · package · Released · PyPI scpn-mif-core (pre-alpha) · リリース 0.1.1 | 公開 | AGPL-3.0-or-later | 2026-11-28 |
+| [SCPN MIF Liner Core](https://github.com/anulum/scpn-mif-liner-core)<br><sub>Magneto-inertial confinement. Configurations include mechanical or liquid liner mif.</sub> | 進行中 · component · In development · リリース 0.1.0 | 公開 | AGPL-3.0-or-later | 2026-11-28 |
+| [SCPN MIF MagLIF Core](https://github.com/anulum/scpn-mif-maglif-core)<br><sub>Magneto-inertial confinement. Configurations include maglif.</sub> | 進行中 · component · In development · リリース 0.1.0 | 公開 | AGPL-3.0-or-later | 2026-11-28 |
+| [SCPN MIF Plasma Jet Core](https://github.com/anulum/scpn-mif-plasma-jet-core)<br><sub>Magneto-inertial confinement. Configurations include plasma jet mif.</sub> | 進行中 · component · In development · リリース 0.1.0 | 公開 | AGPL-3.0-or-later | 2026-11-28 |
+| [SCPN Mirror Core](https://github.com/anulum/scpn-mirror-core)<br><sub>Open magnetic confinement. Configurations include gas dynamic mirror, simple magnetic mirror, tandem mirror.</sub> | 進行中 · component · In development | 公開 | AGPL-3.0-or-later | 2026-11-28 |
+| SCPN-MSR-CORE<br><sub>Liquid-fuel molten-salt design with chemistry and depletion interfaces. Thermal and fast variants remain facets.</sub> | 進行中 · component · Scaffold | ローカル、未公開 | AGPL-3.0-or-later | 2026-11-28 |
+| [SCPN Muon Fusion Core](https://github.com/anulum/scpn-muon-fusion-core)<br><sub>Other fusion concepts. Configurations include scpn.reactor systems:muon catalysed fusion.</sub> | 進行中 · component · Scaffold · リリース 0.1.0 | 公開 | AGPL-3.0-or-later | 2026-11-28 |
+| SCPN-NTP-CORE<br><sub>Reactor-side nuclear thermal propulsion design. No verified source anchor or thrust result yet.</sub> | 進行中 · component · Scaffold | ローカル、未公開 | AGPL-3.0-or-later | 2026-11-28 |
+| SCPN-NUCLEAR-DESALINATION-CORE<br><sub>Typed fission-to-desalination thermal and material coupling records.</sub> | 進行中 · component · Scaffold | ローカル、未公開 | AGPL-3.0-or-later | 2026-11-28 |
+| SCPN-NUCLEAR-HYDROGEN-CORE<br><sub>Typed fission-to-hydrogen thermal, electrical and material coupling records.</sub> | 進行中 · component · Scaffold | ローカル、未公開 | AGPL-3.0-or-later | 2026-11-28 |
+| SCPN-PHOTOCATALYTIC-CORE<br><sub>Photon-driven chemical reaction design with source and optical-flux interfaces.</sub> | 進行中 · component · Scaffold | ローカル、未公開 | AGPL-3.0-or-later | 2026-11-28 |
+| SCPN-PHWR-CORE<br><sub>Heavy-water pressure-tube design and on-power refuelling interfaces. Graphite channel physics belongs to SCPN-CHANNEL-CORE.</sub> | 進行中 · component · Scaffold | ローカル、未公開 | AGPL-3.0-or-later | 2026-11-28 |
+| SCPN-PWR-CORE<br><sub>Light-water moderated and cooled fission-system design records. Pressure vessel and primary circuit are in scope.</sub> | 進行中 · component · Scaffold | ローカル、未公開 | AGPL-3.0-or-later | 2026-11-28 |
+| SCPN-REACTOR-CATALOGUE<br><sub>Evidence-labelled catalogue of reactor-family records. Inclusion does not validate a device or approve a candidate.</sub> | 進行中 · component · Scaffold | ローカル、未公開 | AGPL-3.0-or-later | 2026-11-28 |
+| [SCPN Reactor Kernels](https://github.com/anulum/scpn-reactor-kernels)<br><sub>Shared physics and geometry kernels of the SCPN Reactor Systems Research Group.</sub> | 進行中 · package · In development | 公開 | AGPL-3.0-or-later | 2026-11-28 |
+| SCPN-RESEARCH-REACTOR-CORE<br><sub>Research and isotope-production reactor design, including pulse-operation boundaries.</sub> | 進行中 · component · Scaffold | ローカル、未公開 | AGPL-3.0-or-later | 2026-11-28 |
+| [SCPN RFP Core](https://github.com/anulum/scpn-rfp-core)<br><sub>Closed magnetic confinement. Configurations include reversed field pinch.</sub> | 進行中 · component · In development · リリース 0.1.0 | 公開 | AGPL-3.0-or-later | 2026-11-28 |
+| SCPN-SCWR-CORE<br><sub>Supercritical-water reactor design and thermal-hydraulic applicability boundaries.</sub> | 進行中 · component · Scaffold | ローカル、未公開 | AGPL-3.0-or-later | 2026-11-28 |
+| SCPN-SFR-CORE<br><sub>Fast-spectrum sodium-cooled system design, coolant and materials boundaries.</sub> | 進行中 · component · Scaffold | ローカル、未公開 | AGPL-3.0-or-later | 2026-11-28 |
+| [SCPN Spheromak Core](https://github.com/anulum/scpn-spheromak-core)<br><sub>Closed magnetic confinement. Configurations include spheromak.</sub> | 進行中 · component · In development · リリース 0.1.0 | 公開 | AGPL-3.0-or-later | 2026-11-28 |
+| [SCPN Stellarator Core](https://github.com/anulum/scpn-stellarator-core)<br><sub>Closed magnetic confinement. Configurations include heliotron, stellarator, torsatron.</sub> | 進行中 · component · In development · リリース 0.1.0 | 公開 | AGPL-3.0-or-later | 2026-11-28 |
+| [SCPN Theta Pinch Core](https://github.com/anulum/scpn-theta-pinch-core)<br><sub>Self-magnetic confinement. Configurations include theta pinch.</sub> | 進行中 · component · In development | 公開 | AGPL-3.0-or-later | 2026-11-28 |
+| [SCPN Tokamak Core](https://github.com/anulum/scpn-tokamak-core)<br><sub>Closed magnetic confinement. Configurations include conventional tokamak, spherical tokamak.</sub> | 進行中 · component · In development · リリース 0.1.0 | 公開 | AGPL-3.0-or-later | 2026-11-28 |
+| [SCPN Z-Pinch Core](https://github.com/anulum/scpn-z-pinch-core)<br><sub>Self-magnetic confinement. Configurations include sheared flow z pinch, z pinch.</sub> | 進行中 · component · In development | 公開 | AGPL-3.0-or-later | 2026-11-28 |
+| [Fusion Equilibrium Challenge](https://github.com/anulum/fusion-equilibrium-challenge)<br><sub>Public tokamak equilibrium reconstruction challenge entry, evaluation and reproducibility package.</sub> | 進行中 · tool · Released research archive with DOI 10.5281/zenodo.23480092 · リリース 1.0.0 | 公開 | AGPL-3.0-or-later | 2026-11-28 |
 
 **原子炉ファミリーのポータル**: [reactor-systems](https://anulum.li/reactor-systems/) · [compare.html](https://anulum.li/reactor-systems/compare.html) · [closed-magnetic](https://anulum.li/reactor-systems/closed-magnetic/) · [open-magnetic](https://anulum.li/reactor-systems/open-magnetic/) · [pinches](https://anulum.li/reactor-systems/pinches/) · [inertial](https://anulum.li/reactor-systems/inertial/) · [magneto-inertial](https://anulum.li/reactor-systems/magneto-inertial/) · [electrostatic-hybrid](https://anulum.li/reactor-systems/electrostatic-hybrid/)
 
@@ -415,15 +419,15 @@ ATLAS-REACTORUM を含む 56 件の所属リポジトリ。27 件が公開、29 
 
 | プロジェクト / コンポーネント | 役割と開発段階 | リポジトリ / 公開状況 | 申告ライセンス | 資料日付 |
 |---|---|---|---|---|
-| [SCPN Phase Orchestrator](https://github.com/anulum/scpn-phase-orchestrator)<br><sub>Python library and CLI that maps waveforms, event streams and state changes to phase, measures synchrony and drift, and seals the results as replayable evidence with false-alarm-controlled claim boundaries. Rust kernel (spo-kernel) with optional Go, Julia and Mojo backends.</sub> | 進行中 · package · Released on PyPI as 1.5.0; the native kernel spo-kernel 0.5.11 ships binary wheels for Linux, macOS and Windows · public repository | 公開 | AGPL-3.0-or-later | 2026-11-28 |
-| [SCPN Control](https://github.com/anulum/scpn-control)<br><sub>Research-grade control and validation for fusion plasma control loops: stochastic Petri-net controllers with runtime contracts, connected to equilibrium, transport, disruption, digital-twin and hardware-in-the-loop evidence gates.</sub> | 進行中 · package · Released on PyPI as 0.24.0, alpha · public repository | 公開 | AGPL-3.0-or-later | 2026-11-28 |
-| SCPN Studio Platform<br><sub>Domain-neutral SDK for standalone scientific studios: evidence bundles, capability manifests, claim boundaries, verification paths and the federation gate.</sub> | 進行中 · package · Released, source not public: PyPI 0.11.3 | 非公開 | AGPL-3.0-or-later | 2026-11-28 |
-| SCPN Studio<br><sub>Federating Hub for the studios: catalogue, cross-studio evidence audit, honesty-preserving rendering and execution gating, with a web shell that hosts studio panels.</sub> | 進行中 · service · In development (0.1.0, alpha) · not publicly released | 非公開 | AGPL-3.0-or-later | 2026-11-28 |
+| [SCPN Phase Orchestrator](https://github.com/anulum/scpn-phase-orchestrator)<br><sub>Python library and CLI that maps waveforms, event streams and state changes to phase, measures synchrony and drift, and seals the results as replayable evidence with false-alarm-controlled claim boundaries. Rust kernel (spo-kernel) with optional Go, Julia and Mojo backends.</sub> | 進行中 · package · Released on PyPI; the native kernel spo-kernel ships binary wheels for Linux, macOS and Windows · public repository · リリース 1.6.0 | 公開 | AGPL-3.0-or-later | 2026-11-28 |
+| [SCPN Control](https://github.com/anulum/scpn-control)<br><sub>Research-grade control and validation for fusion plasma control loops: stochastic Petri-net controllers with runtime contracts, connected to equilibrium, transport, disruption, digital-twin and hardware-in-the-loop evidence gates.</sub> | 進行中 · package · Released on PyPI, alpha · public repository · リリース 0.25.0 | 公開 | AGPL-3.0-or-later | 2026-11-28 |
+| SCPN Studio Platform<br><sub>Domain-neutral SDK for standalone scientific studios: evidence bundles, capability manifests, claim boundaries, verification paths and the federation gate.</sub> | 進行中 · package · Released on PyPI, source not public · リリース 0.11.4 | 非公開 | AGPL-3.0-or-later | 2026-11-28 |
+| SCPN Studio<br><sub>Federating Hub for the studios: catalogue, cross-studio evidence audit, honesty-preserving rendering and execution gating, with a web shell that hosts studio panels.</sub> | 進行中 · service · In development (alpha) · not publicly released | 非公開 | AGPL-3.0-or-later | 2026-11-28 |
 
 </details>
 
 <details>
-<summary><strong>03 · Agentic Coordination, Assurance and Continuity Systems</strong> · 10 リポジトリ · 10 カタログ項目</summary>
+<summary><strong>03 · Agentic Coordination, Assurance and Continuity Systems</strong> · 11 リポジトリ · 11 カタログ項目</summary>
 
 協調、保証、記憶、統制された行動を扱う十件のリポジトリです。HushLine はグループのツールであり、SYNAPSE-POLICY-CHECK-ACTION も含まれます。各製品のライセンスと機能境界は独立しています。
 
@@ -431,16 +435,17 @@ ATLAS-REACTORUM を含む 56 件の所属リポジトリ。27 件が公開、29 
 
 | プロジェクト / コンポーネント | 役割と開発段階 | リポジトリ / 公開状況 | 申告ライセンス | 資料日付 |
 |---|---|---|---|---|
-| [Synapse Channel](https://github.com/anulum/synapse-channel)<br><sub>Local-first coordination bus for AI agents: presence, file-scope work claims, messages, task status, receipts and an audit journal on one hub.</sub> | 進行中 · package · Released on PyPI and GitHub · AGPL-3.0-or-later with a commercial licence · beta, before 1.0 · Per-capability stages are in the guarantee register | 公開 | AGPL-3.0-or-later | 2026-12-02 |
-| Synapse Channel Fleet<br><sub>Multi-machine operation of the bus: durable follower daemon, per-peer trust and configuration, claim forwarding and diagnostics.</sub> | 進行中 · package · Private delivery as a wheel under agreement; proprietary licence · alpha | 非公開 | LicenseRef-SYNAPSE-Enterprise | 2026-12-02 |
+| [Synapse Channel](https://github.com/anulum/synapse-channel)<br><sub>Local-first coordination bus for AI agents: presence, file-scope work claims, messages, task status, receipts and an audit journal on one hub.</sub> | 進行中 · package · Released on PyPI and GitHub · AGPL-3.0-or-later with a commercial licence · beta, before 1.0 · Per-capability stages are in the guarantee register · リリース 0.99.74 | 公開 | AGPL-3.0-or-later | 2026-12-02 |
+| Synapse Channel Fleet<br><sub>Multi-machine operation of the bus: durable follower daemon, per-peer trust and configuration, claim forwarding and diagnostics.</sub> | 進行中 · package · Private delivery as a wheel under agreement; proprietary licence · alpha · リリース 0.14.0 | 非公開 | LicenseRef-SYNAPSE-Enterprise | 2026-12-02 |
 | [SYNAPSE-POLICY-CHECK-ACTION](https://github.com/anulum/synapse-policy-check-action)<br><sub>GitHub Action that checks a SYNAPSE CHANNEL release receipt against a policy file in CI.</sub> | 進行中 · tool · Public, AGPL-3.0-or-later · no tagged release; used by commit pin | 公開 | AGPL-3.0-or-later | 2026-12-02 |
-| [Director-AI](https://github.com/anulum/director-ai)<br><sub>Response-level guardrail for LLM output: NLI and retrieval grounding, sealed evidence packets and an optional streaming contradiction halt.</sub> | 進行中 · package · Released on PyPI and GitHub · Apache-2.0 open core; advanced tiers are source-available under BUSL-1.1 with a text-and-data-mining reservation, from a private index · beta | 公開 | Apache-2.0 AND LicenseRef-BUSL-1.1-ANULUM-TDM | 2026-12-02 |
-| Director Class AI<br><sub>Action control between an autonomous agent and its effectors: action-policy checks, human approvals, gateway enforcement and tamper-evident action evidence.</sub> | 進行中 · package · Private delivery by commercial engagement · BUSL-1.1 with a text-and-data-mining reservation · alpha | 非公開 | LicenseRef-BUSL-1.1-ANULUM-TDM | 2026-12-02 |
+| [Director-AI](https://github.com/anulum/director-ai)<br><sub>Response-level guardrail for LLM output: NLI and retrieval grounding, sealed evidence packets and an optional streaming contradiction halt.</sub> | 進行中 · package · Released on PyPI and GitHub · Apache-2.0 open core; advanced tiers are source-available under BUSL-1.1 with a text-and-data-mining reservation, from a private index · beta · リリース 4.0.0 | 公開 | Apache-2.0 AND LicenseRef-BUSL-1.1-ANULUM-TDM | 2026-12-02 |
+| Director Class AI<br><sub>Action control between an autonomous agent and its effectors: action-policy checks, human approvals, gateway enforcement and tamper-evident action evidence.</sub> | 進行中 · package · Private delivery by commercial engagement · BUSL-1.1 with a text-and-data-mining reservation · alpha · リリース 0.1.0 | 非公開 | LicenseRef-BUSL-1.1-ANULUM-TDM | 2026-12-02 |
 | Director AI Cloud<br><sub>Control plane for a hosted Director-AI API: accounts, API-key lifecycle, usage metering, plan quotas and operator exports.</sub> | 進行中 · service · Unreleased; private, BUSL-1.1 with a text-and-data-mining reservation · no production hosted service, billing or rate enforcement is claimed | 非公開 | LicenseRef-BUSL-1.1-ANULUM-TDM | 2026-12-02 |
-| [Rigor Foundry](https://github.com/anulum/rigor-foundry)<br><sub>Evidence-bound repository auditing: inventories Git-tracked content, emits reproducible audit candidates, binds review decisions to exact evidence and prepares remediation inputs.</sub> | 進行中 · package · Released 1.0 on PyPI and GitHub · Apache-2.0 | 公開 | Apache-2.0 | 2026-12-02 |
-| Remanentia<br><sub>Local-first, auditable memory for AI agents and knowledge-intensive software: project-file indexing, hybrid retrieval, consolidation and an entity graph, through a CLI, an MCP server and an HTTP API.</sub> | 進行中 · package · Released on PyPI · AGPL-3.0-or-later with a commercial licence · alpha, in active development | 非公開 | AGPL-3.0-or-later | 2026-12-02 |
+| [Rigor Foundry](https://github.com/anulum/rigor-foundry)<br><sub>Evidence-bound repository auditing: inventories Git-tracked content, emits reproducible audit candidates, binds review decisions to exact evidence and prepares remediation inputs.</sub> | 進行中 · package · Released on PyPI and GitHub · Apache-2.0 · リリース 1.0.0 | 公開 | Apache-2.0 | 2026-12-02 |
+| Remanentia<br><sub>Local-first, auditable memory for AI agents and knowledge-intensive software: project-file indexing, hybrid retrieval, consolidation and an entity graph, through a CLI, an MCP server and an HTTP API.</sub> | 進行中 · package · Released on PyPI · AGPL-3.0-or-later with a commercial licence · alpha, in active development · リリース 0.6.0 | 非公開 | AGPL-3.0-or-later | 2026-12-02 |
 | Remanentia Portal<br><sub>Account and billing or licence-request portal for the product family. It runs no customer workload.</sub> | 進行中 · service · Unreleased; private, AGPL-3.0-or-later · Self-service entitlement issuance, refunds and live billing are not claimed | 非公開 | AGPL-3.0-or-later | 2026-12-02 |
-| [HushLine](https://github.com/anulum/HushLine)<br><sub>Local command-output filter: runs a command, then limits, shapes and redacts its output before it reaches a caller. Four independent cores: Go, Rust, Python and Node.</sub> | 進行中 · tool · Released on GitHub, PyPI, crates.io and npm · AGPL-3.0-or-later · works on its own; it has no interface to the other projects | 公開 | AGPL-3.0-or-later | 2026-12-02 |
+| [HushLine](https://github.com/anulum/HushLine)<br><sub>Local command-output filter: runs a command, then limits, shapes and redacts its output before it reaches a caller. Four independent cores: Go, Rust, Python and Node.</sub> | 進行中 · tool · Released on GitHub, PyPI, crates.io and npm · AGPL-3.0-or-later · works on its own; it has no interface to the other projects · リリース 0.1.7 | 公開 | AGPL-3.0-or-later | 2026-12-02 |
+| Ordinantia<br><sub>Standalone package for the Unified Work Graph, task architecture, workflow compilation and execution governance; it registers the optional synapse work commands and needs no synapse-channel at run time.</sub> | 進行中 · package · Foundation · command-line skeleton · work-graph schemas and offline validation planned | ローカル、未公開 | AGPL-3.0-or-later | 2026-12-07 |
 
 </details>
 
@@ -453,9 +458,9 @@ ATLAS-REACTORUM を含む 56 件の所属リポジトリ。27 件が公開、29 
 
 | プロジェクト / コンポーネント | 役割と開発段階 | リポジトリ / 公開状況 | 申告ライセンス | 資料日付 |
 |---|---|---|---|---|
-| [SC-NeuroCore](https://github.com/anulum/sc-neurocore)<br><sub>Permanent public development, composition and integration workbench for stochastic and spiking neural modelling, encoding, learning, simulation, selected hardware compilation and evidence inspection.</sub> | 進行中 · workbench · v4.2.0 is released · main carries fixed-point quantisation hardening, dense-matrix RTL induction, a long-stream 32-bit AXI counter, and scoped ECP5 and Zynq routed evidence | 公開 | AGPL-3.0-or-later | 2026-12-04 |
-| [Loop Timing Witness](https://github.com/anulum/loop-timing-witness)<br><sub>Timing instrument for loop and accelerator latency, jitter, deadlines, fault response and energy measurements.</sub> | 進行中 · tool · Implemented and tested in simulation · board qualification needs hardware | 公開 | AGPL-3.0-or-later | 2026-12-04 |
-| [EVIDENCE-MANIFEST-TOOLKIT](https://github.com/anulum/evidence-manifest-toolkit)<br><sub>Shared evidence schemas, canonical bytes, hashing, sealing, signatures and validation.</sub> | 進行中 · shared · Architecture stage · offline runtime, canonical evidence-core v2 and exact-number conformance vectors · development version 0.0.0.dev1 · operational qualification open | 公開 | AGPL-3.0-or-later | 2026-12-04 |
+| [SC-NeuroCore](https://github.com/anulum/sc-neurocore)<br><sub>Permanent public development, composition and integration workbench for stochastic and spiking neural modelling, encoding, learning, simulation, selected hardware compilation and evidence inspection.</sub> | 進行中 · workbench · Released · main carries fixed-point quantisation hardening, dense-matrix RTL induction, a long-stream 32-bit AXI counter, and scoped ECP5 and Zynq routed evidence · リリース 4.2.0 | 公開 | AGPL-3.0-or-later | 2026-12-04 |
+| [Loop Timing Witness](https://github.com/anulum/loop-timing-witness)<br><sub>Timing instrument for loop and accelerator latency, jitter, deadlines, fault response and energy measurements.</sub> | 進行中 · tool · Implemented and tested in simulation · board qualification needs hardware · リリース 0.4.0 | 公開 | AGPL-3.0-or-later | 2026-12-04 |
+| [EVIDENCE-MANIFEST-TOOLKIT](https://github.com/anulum/evidence-manifest-toolkit)<br><sub>Shared evidence schemas, canonical bytes, hashing, sealing, signatures and validation.</sub> | 進行中 · shared · Architecture stage · offline runtime, canonical evidence-core v2 and exact-number conformance vectors · operational qualification open | 公開 | AGPL-3.0-or-later | 2026-12-04 |
 | [RANDOMNESS-WITNESS](https://github.com/anulum/randomness-witness)<br><sub>Random and low-discrepancy source qualification for a declared use.</sub> | 進行中 · shared · Architecture documented · scaffold · implementation planned | 公開 | AGPL-3.0-or-later | 2026-12-04 |
 | [EXPERIMENT-LEDGER](https://github.com/anulum/experiment-ledger)<br><sub>Queryable experiment configurations and evidence lineage.</sub> | 進行中 · shared · Architecture documented · scaffold · implementation planned | 公開 | AGPL-3.0-or-later | 2026-12-04 |
 | [SC-NC-CORE](https://github.com/anulum/sc-nc-core)<br><sub>Neutral population, graph, state, event, seed and numerical protocols, and the protocol by which a computational backend is dispatched. Concrete model selection stays with the catalogue or compatibility facade.</sub> | 進行中 · component · Architecture documented · scaffold · extraction planned | 公開 | AGPL-3.0-or-later | 2026-12-04 |
@@ -527,33 +532,33 @@ ATLAS-REACTORUM を含む 56 件の所属リポジトリ。27 件が公開、29 
 
 | プロジェクト / コンポーネント | 役割と開発段階 | リポジトリ / 公開状況 | 申告ライセンス | 資料日付 |
 |---|---|---|---|---|
-| [SCPN Quantum Control](https://github.com/anulum/scpn-quantum-control)<br><sub>Integrated modelling, classical and quantum simulation, compilation, gradients, provider workflows, analysis and Quantum Studio.</sub> | 進行中 · workbench · Released, 1.3.0 · active development continues after this release | 公開 | AGPL-3.0-or-later | 2026-12-02 |
-| oscillatools<br><sub>Classical oscillator dynamics, integrators, observables, sensitivities and control-oriented numerics.</sub> | 進行中 · package · Released, 0.1.1 · independent distribution maintained alongside the workbench | 移行先 / モジュール / パッケージ | AGPL-3.0-or-later | 2026-12-02 |
-| scpn-quantum-engine<br><sub>Optional Rust implementation of numerical kernels, with Python reference paths in the supported workbench profiles.</sub> | 進行中 · package · Released, 0.3.0 · independent distribution maintained alongside the workbench | 移行先 / モジュール / パッケージ | AGPL-3.0-or-later | 2026-12-02 |
-| QPU-RESULT-PACK<br><sub>Capture or import raw outcomes, retain provenance and derive reviewable summaries.</sub> | 進行中 · tool · In development · repository foundations and scoped development surfaces exist · no standalone release version | ローカル、未公開 | AGPL-3.0-or-later by file headers; no licence field in packaging | 2026-12-02 |
-| TRANSPILE-WITNESS<br><sub>Compare circuit semantics, layout and global phase against scoped verification engines.</sub> | 進行中 · tool · In development · source paths exercise QCEC and PyZX · the full certificate workflow has no standalone release version | ローカル、未公開 | AGPL-3.0-or-later | 2026-12-02 |
-| MITIGATION-WITNESS<br><sub>Assess declared mitigation panels against independent known answers, uncertainty and a matching calibration window.</sub> | 進行中 · tool · In development · development metadata is 0.1.0.dev0 · the complete witness operations and command-line release are pending | ローカル、未公開 | AGPL-3.0-or-later | 2026-12-02 |
+| [SCPN Quantum Control](https://github.com/anulum/scpn-quantum-control)<br><sub>Integrated modelling, classical and quantum simulation, compilation, gradients, provider workflows, analysis and Quantum Studio.</sub> | 進行中 · workbench · Released · active development continues after the latest release · リリース 1.3.0 | 公開 | AGPL-3.0-or-later | 2026-12-02 |
+| oscillatools<br><sub>Classical oscillator dynamics, integrators, observables, sensitivities and control-oriented numerics.</sub> | 進行中 · package · Released · independent distribution maintained alongside the workbench · リリース 0.1.1 | 移行先 / モジュール / パッケージ | AGPL-3.0-or-later | 2026-12-02 |
+| scpn-quantum-engine<br><sub>Optional Rust implementation of numerical kernels, with Python reference paths in the supported workbench profiles.</sub> | 進行中 · package · Released · independent distribution maintained alongside the workbench · リリース 0.3.0 | 移行先 / モジュール / パッケージ | AGPL-3.0-or-later | 2026-12-02 |
+| QPU-RESULT-PACK<br><sub>Capture or import raw outcomes, retain provenance and derive reviewable summaries.</sub> | 進行中 · tool · In development · repository foundations and scoped development surfaces exist | ローカル、未公開 | AGPL-3.0-or-later by file headers; no licence field in packaging | 2026-12-02 |
+| TRANSPILE-WITNESS<br><sub>Compare circuit semantics, layout and global phase against scoped verification engines.</sub> | 進行中 · tool · In development · source paths exercise QCEC and PyZX · the full certificate workflow is pending | ローカル、未公開 | AGPL-3.0-or-later | 2026-12-02 |
+| MITIGATION-WITNESS<br><sub>Assess declared mitigation panels against independent known answers, uncertainty and a matching calibration window.</sub> | 進行中 · tool · In development · the complete witness operations and command-line release are pending | ローカル、未公開 | AGPL-3.0-or-later | 2026-12-02 |
 | SCPN-QC-CONTRACTS<br><sub>Versioned parameter, result, semantic and evidence contracts.</sub> | 進行中 · component · In development · development tooling and an interface inventory exist · no domain package version | ローカル、未公開 | AGPL-3.0-or-later by its LICENSE file and file headers; no licence field in packaging | 2026-12-02 |
-| SCPN-QC-CORE<br><sub>Generic Kuramoto-XY model and Hamiltonian computation, configuration and resource budgets.</sub> | 進行中 · component · Local scaffold · domain implementation planned · no standalone version | ローカル、未公開 | Undecided for independent release | 2026-12-02 |
-| SCPN-QC-AD<br><sub>Automatic differentiation, transform contracts, batching and optimisation.</sub> | 進行中 · component · Local scaffold · domain implementation planned · no standalone version | ローカル、未公開 | Undecided for independent release | 2026-12-02 |
+| [SCPN-QC-CORE](https://github.com/anulum/scpn-qc-core)<br><sub>Generic Kuramoto-XY model and Hamiltonian computation, configuration and resource budgets.</sub> | 進行中 · component · Scaffold · domain implementation planned | 公開 | Undecided for independent release | 2026-12-02 |
+| [SCPN-QC-AD](https://github.com/anulum/scpn-qc-ad)<br><sub>Automatic differentiation, transform contracts, batching and optimisation.</sub> | 進行中 · component · Scaffold · domain implementation planned | 公開 | Undecided for independent release | 2026-12-02 |
 | SCPN-QC-SIM<br><sub>Classical and quantum dynamics, open systems, tensor networks and co-simulation.</sub> | 進行中 · component · In development · a local passive thermal-line model predicts photon occupation · standalone packaging is planned | ローカル、未公開 | Undecided for independent release | 2026-12-02 |
-| SCPN-QC-COMPILER<br><sub>Model and circuit frontends, intermediate representations, interchange and code generation.</sub> | 進行中 · component · Local scaffold · domain implementation planned · no standalone version | ローカル、未公開 | Undecided for independent release | 2026-12-02 |
-| SCPN-QC-QNODE<br><sub>Quantum tapes, gradient execution and interfaces to numerical and machine-learning frameworks.</sub> | 進行中 · component · Local scaffold · domain implementation planned · no standalone version | ローカル、未公開 | Undecided for independent release | 2026-12-02 |
+| [SCPN-QC-COMPILER](https://github.com/anulum/scpn-qc-compiler)<br><sub>Model and circuit frontends, intermediate representations, interchange and code generation.</sub> | 進行中 · component · Scaffold · domain implementation planned | 公開 | Undecided for independent release | 2026-12-02 |
+| [SCPN-QC-QNODE](https://github.com/anulum/scpn-qc-qnode)<br><sub>Quantum tapes, gradient execution and interfaces to numerical and machine-learning frameworks.</sub> | 進行中 · component · Scaffold · domain implementation planned | 公開 | Undecided for independent release | 2026-12-02 |
 | SCPN-QC-HAL<br><sub>Provider-neutral workloads, capabilities, jobs, results and optional provider adapters.</sub> | 進行中 · component · In development · local capture validation preserves raw or integrated I/Q with its identity and scope | ローカル、未公開 | Undecided for independent release | 2026-12-02 |
-| SCPN-QC-MITIGATION<br><sub>Methods for reducing specified noise effects and reporting their limits.</sub> | 進行中 · component · Local scaffold · domain implementation planned · no standalone version | ローカル、未公開 | Undecided for independent release | 2026-12-02 |
-| SCPN-QC-QEC<br><sub>Quantum error correction and fault-tolerant resource reporting.</sub> | 進行中 · component · Local scaffold · domain implementation planned · no standalone version | ローカル、未公開 | Undecided for independent release | 2026-12-02 |
+| [SCPN-QC-MITIGATION](https://github.com/anulum/scpn-qc-mitigation)<br><sub>Methods for reducing specified noise effects and reporting their limits.</sub> | 進行中 · component · Scaffold · domain implementation planned | 公開 | Undecided for independent release | 2026-12-02 |
+| [SCPN-QC-QEC](https://github.com/anulum/scpn-qc-qec)<br><sub>Quantum error correction and fault-tolerant resource reporting.</sub> | 進行中 · component · Scaffold · domain implementation planned | 公開 | Undecided for independent release | 2026-12-02 |
 | SCPN-QC-CONTROL<br><sub>Feedback, co-design, chimera and topology-aware control.</sub> | 進行中 · component · In development · a local pair-spacing check screens a supplied coupling map and transition intervals | ローカル、未公開 | Undecided for independent release | 2026-12-02 |
 | SCPN-QC-ANALYSIS<br><sub>Observables, synchronisation, topology and result interpretation.</sub> | 進行中 · component · In development · local parity and held-out I/Q interpretation use the HAL source profile | ローカル、未公開 | Undecided for independent release | 2026-12-02 |
 | SCPN-QC-LEARN<br><sub>Forecasting, kernels, surrogates and quantum variational learning.</sub> | 進行中 · component · In development · local forecast previews use explicit data availability and held-out outcome records | ローカル、未公開 | Undecided for independent release | 2026-12-02 |
-| SCPN-QC-APPS<br><sub>Domain application adapters, quantum randomness, cryptography and sensing.</sub> | 進行中 · component · Local scaffold · domain implementation planned · no standalone version | ローカル、未公開 | Undecided for independent release | 2026-12-02 |
+| [SCPN-QC-APPS](https://github.com/anulum/scpn-qc-apps)<br><sub>Domain application adapters, quantum randomness, cryptography and sensing.</sub> | 進行中 · component · Scaffold · domain implementation planned | 公開 | Undecided for independent release | 2026-12-02 |
 | SCPN-QC-BENCH<br><sub>Benchmark workloads, comparison harnesses and run reproduction.</sub> | 進行中 · component · In development · local scoring records denominators, replay and timing for defined benchmarks | ローカル、未公開 | Undecided for independent release | 2026-12-02 |
-| SCPN-QC-STUDIO<br><sub>Visual model, circuit, result and evidence workflows through the shared Studio platform.</sub> | 進行中 · component · Local scaffold · domain implementation planned · no standalone version · quantum Studio is available in the workbench | ローカル、未公開 | Undecided for independent release | 2026-12-02 |
-| SCPN-QC-RESEARCH<br><sub>Paper-specific models, data and experimental SCPN adapters.</sub> | 進行中 · component · Local scaffold · domain implementation planned · no standalone version | ローカル、未公開 | Undecided for independent release | 2026-12-02 |
-| NOISE-MODEL-WITNESS<br><sub>Compare model predictions and replay observations for matched circuits and shot identities, with uncertainty and calibration scope.</sub> | 進行中 · tool · Local scaffold · domain implementation planned · no standalone version | ローカル、未公開 | Undecided for independent release | 2026-12-02 |
-| VENDOR-CLAIM-RECOMPUTER<br><sub>Recompute a published benchmark claim such as quantum volume or logical error from declared definitions and original data.</sub> | 進行中 · tool · Local scaffold · domain implementation planned · no standalone version | ローカル、未公開 | Undecided for independent release | 2026-12-02 |
+| [SCPN-QC-STUDIO](https://github.com/anulum/scpn-qc-studio)<br><sub>Visual model, circuit, result and evidence workflows through the shared Studio platform.</sub> | 進行中 · component · Scaffold · domain implementation planned · quantum Studio is available in the workbench | 公開 | Undecided for independent release | 2026-12-02 |
+| [SCPN-QC-RESEARCH](https://github.com/anulum/scpn-qc-research)<br><sub>Paper-specific models, data and experimental SCPN adapters.</sub> | 進行中 · component · Scaffold · domain implementation planned | 公開 | Undecided for independent release | 2026-12-02 |
+| [NOISE-MODEL-WITNESS](https://github.com/anulum/noise-model-witness)<br><sub>Compare model predictions and replay observations for matched circuits and shot identities, with uncertainty and calibration scope.</sub> | 進行中 · tool · Scaffold · domain implementation planned | 公開 | Undecided for independent release | 2026-12-02 |
+| [VENDOR-CLAIM-RECOMPUTER](https://github.com/anulum/vendor-claim-recomputer)<br><sub>Recompute a published benchmark claim such as quantum volume or logical error from declared definitions and original data.</sub> | 進行中 · tool · Scaffold · domain implementation planned | 公開 | Undecided for independent release | 2026-12-02 |
 | DECODER-WITNESS<br><sub>Compare decoder results on released shot data with stated noise conditions, lossless adapters and uncertainty.</sub> | 進行中 · tool · In development · a local reader produces per-trial logical outcome records for downstream timing and benchmarking | ローカル、未公開 | Undecided for independent release | 2026-12-02 |
-| GRADIENT-WITNESS<br><sub>Compare software derivatives with analytic, parameter-shift and finite-difference references over declared cases.</sub> | 進行中 · tool · Local scaffold · domain implementation planned · no standalone version | ローカル、未公開 | Undecided for independent release | 2026-12-02 |
-| CONFORMANCE-WITNESS<br><sub>Check specific interchange, adapter and provenance clauses against their normative definitions and actual entry points.</sub> | 進行中 · tool · Local scaffold · domain implementation planned · no standalone version | ローカル、未公開 | Undecided for independent release | 2026-12-02 |
+| [GRADIENT-WITNESS](https://github.com/anulum/gradient-witness)<br><sub>Compare software derivatives with analytic, parameter-shift and finite-difference references over declared cases.</sub> | 進行中 · tool · Scaffold · domain implementation planned | 公開 | Undecided for independent release | 2026-12-02 |
+| [CONFORMANCE-WITNESS](https://github.com/anulum/conformance-witness)<br><sub>Check specific interchange, adapter and provenance clauses against their normative definitions and actual entry points.</sub> | 進行中 · tool · Scaffold · domain implementation planned | 公開 | Undecided for independent release | 2026-12-02 |
 | QUANTUM_LAB<br><sub>Reserved workspace for quantum research.</sub> | 進行中 · workspace · Planned name · no assigned product version | 移行先 / モジュール / パッケージ | Not stated | 2026-12-02 |
 | QUANTIZATION-WITNESS<br><sub>Independently recompute a circuit design’s transition frequency from identified physical parameters and compare it with a supplied spectrum.</sub> | 進行中 · tool · Installed preview · the local command compares one lossless LC mode against an independently supplied candidate frequency | ローカル、未公開 | AGPL-3.0-or-later | 2026-12-02 |
 
@@ -570,13 +575,13 @@ ATLAS-REACTORUM を含む 56 件の所属リポジトリ。27 件が公開、29 
 
 | プロジェクト / コンポーネント | 役割と開発段階 | リポジトリ / 公開状況 | 申告ライセンス | 資料日付 |
 |---|---|---|---|---|
-| [Probantia](https://github.com/anulum/probantia)<br><sub>The discovery cycle: state machine under the autonomy ladder, experiment requests, routed blockers, run-journal client, stage launcher, spend accounting, replication bundles, replay capsules</sub> | 進行中 · component · Foundation; autonomy ladder reviewed cross-vendor | 公開 | AGPL-3.0-or-later | 2026-12-03 |
-| [Probantia Admission](https://github.com/anulum/probantia-admission)<br><sub>Record identity and canonical form; ordered admission gates; computed claim ceilings; receipts; the experiment adapter protocol; golden vectors</sub> | 進行中 · component · Foundation; build plan reviewed | 公開 | AGPL-3.0-or-later | 2026-12-03 |
-| [Congruentia Benchmark](https://github.com/anulum/congruentia-benchmark)<br><sub>Cross-domain benchmark case and report format; reference validator; loss fixtures; units-and-windows catalogue; claim-synthesis reducer</sub> | 進行中 · tool · Foundation; format and synthesis rule reviewed by four domains | 公開 | AGPL-3.0-or-later | 2026-12-03 |
-| [Probantia Experiments](https://github.com/anulum/probantia-experiments)<br><sub>Discovery-side experiment adapters: inspectors that never recompute domain decisions, planted challenges, intake validators, independent scorers</sub> | 進行中 · component · Foundation | 公開 | AGPL-3.0-or-later | 2026-12-03 |
-| [Probantia Registry](https://github.com/anulum/probantia-registry)<br><sub>The append-only, content-addressed record graph; signed dispositions; intake provenance; rosters; the generated public projection</sub> | 進行中 · data repository · Foundation | 公開 | AGPL-3.0-or-later | 2026-12-03 |
-| [Probantia Agent Calibration](https://github.com/anulum/probantia-agent-calibration)<br><sub>The agent fleet measured as a scientific instrument: forecast bindings, cohorts, calibration reports, playbooks, reviewer independence</sub> | 進行中 · tool · Foundation | 公開 | AGPL-3.0-or-later | 2026-12-03 |
-| [Probantia Laboratory Bridge](https://github.com/anulum/probantia-laboratory-bridge)<br><sub>Read-only bridge to partner laboratories: requests out; manifests, verdict references and receipts back; typed unavailability; the action boundary</sub> | 進行中 · component · Foundation | 公開 | AGPL-3.0-or-later | 2026-12-03 |
+| [Probantia](https://github.com/anulum/probantia)<br><sub>The discovery cycle: state machine under the autonomy ladder, experiment requests, routed blockers, run-journal client, stage launcher, spend accounting, replication bundles, replay capsules</sub> | 進行中 · component · Foundation; autonomy ladder reviewed cross-vendor · リリース 0.0.1 | 公開 | AGPL-3.0-or-later | 2026-12-03 |
+| [Probantia Admission](https://github.com/anulum/probantia-admission)<br><sub>Record identity and canonical form; ordered admission gates; computed claim ceilings; receipts; the experiment adapter protocol; golden vectors</sub> | 進行中 · component · Foundation; build plan reviewed · リリース 0.0.1 | 公開 | AGPL-3.0-or-later | 2026-12-03 |
+| [Congruentia Benchmark](https://github.com/anulum/congruentia-benchmark)<br><sub>Cross-domain benchmark case and report format; reference validator; loss fixtures; units-and-windows catalogue; claim-synthesis reducer</sub> | 進行中 · tool · Foundation; format and synthesis rule reviewed by four domains · リリース 0.1.1 | 公開 | AGPL-3.0-or-later | 2026-12-03 |
+| [Probantia Experiments](https://github.com/anulum/probantia-experiments)<br><sub>Discovery-side experiment adapters: inspectors that never recompute domain decisions, planted challenges, intake validators, independent scorers</sub> | 進行中 · component · Foundation · リリース 0.0.1 | 公開 | AGPL-3.0-or-later | 2026-12-03 |
+| [Probantia Registry](https://github.com/anulum/probantia-registry)<br><sub>The append-only, content-addressed record graph; signed dispositions; intake provenance; rosters; the generated public projection</sub> | 進行中 · data repository · Foundation · リリース 0.0.1 | 公開 | AGPL-3.0-or-later | 2026-12-03 |
+| [Probantia Agent Calibration](https://github.com/anulum/probantia-agent-calibration)<br><sub>The agent fleet measured as a scientific instrument: forecast bindings, cohorts, calibration reports, playbooks, reviewer independence</sub> | 進行中 · tool · Foundation · リリース 0.0.1 | 公開 | AGPL-3.0-or-later | 2026-12-03 |
+| [Probantia Laboratory Bridge](https://github.com/anulum/probantia-laboratory-bridge)<br><sub>Read-only bridge to partner laboratories: requests out; manifests, verdict references and receipts back; typed unavailability; the action boundary</sub> | 進行中 · component · Foundation · リリース 0.0.1 | 公開 | AGPL-3.0-or-later | 2026-12-03 |
 
 </details>
 <!-- profile-catalogue:inventory:end -->
@@ -629,33 +634,34 @@ ATLAS-REACTORUM を含む 56 件の所属リポジトリ。27 件が公開、29 
 [PyPI](https://pypi.org/user/anulum/)
 
 <!-- profile-catalogue:packages:start -->
-2026-12-04 に PyPI JSON API で 20 件の名称付き配布物を個別確認しました。確認済み一覧であり、アカウント全体の網羅的な索引ではありません。バージョンはパッケージのメタデータで、科学的検証や過去の DOI 版との一致を意味しません。
+2026-12-08 に PyPI JSON API で 21 件の名称付き配布物を個別確認しました。確認済み一覧であり、アカウント全体の網羅的な索引ではありません。バージョンはパッケージのメタデータで、科学的検証や過去の DOI 版との一致を意味しません。
 
 <details>
-<summary><strong>公開配布物</strong> · 20</summary>
+<summary><strong>公開配布物</strong> · 21</summary>
 
 | PyPI | バージョン |
 |---|---|
-| [synapse-channel](https://pypi.org/project/synapse-channel/) | 0.99.71 |
-| [scpn-phase-orchestrator](https://pypi.org/project/scpn-phase-orchestrator/) | 1.5.0 |
+| [synapse-channel](https://pypi.org/project/synapse-channel/) | 0.99.74 |
+| [scpn-phase-orchestrator](https://pypi.org/project/scpn-phase-orchestrator/) | 1.6.0 |
 | [spo-kernel](https://pypi.org/project/spo-kernel/) | 0.5.11 |
-| [director-ai](https://pypi.org/project/director-ai/) | 3.21.0 |
-| [director-ai-lite](https://pypi.org/project/director-ai-lite/) | 3.21.0 |
+| [director-ai](https://pypi.org/project/director-ai/) | 4.0.0 |
+| [director-ai-lite](https://pypi.org/project/director-ai-lite/) | 4.0.0 |
 | [scpn-quantum-control](https://pypi.org/project/scpn-quantum-control/) | 1.3.0 |
 | [scpn-fusion-rs](https://pypi.org/project/scpn-fusion-rs/) | 4.1.0 |
 | [scpn-fusion](https://pypi.org/project/scpn-fusion/) | 4.1.0 |
 | [rigor-foundry](https://pypi.org/project/rigor-foundry/) | 1.0.0 |
-| [scpn-control](https://pypi.org/project/scpn-control/) | 0.24.0 |
+| [scpn-control](https://pypi.org/project/scpn-control/) | 0.25.0 |
 | [oscillatools](https://pypi.org/project/oscillatools/) | 0.1.1 |
 | [scpn-quantum-engine](https://pypi.org/project/scpn-quantum-engine/) | 0.3.0 |
-| [scpn-studio-platform](https://pypi.org/project/scpn-studio-platform/) | 0.11.3 |
+| [scpn-studio-platform](https://pypi.org/project/scpn-studio-platform/) | 0.11.4 |
 | [sc-neurocore-engine](https://pypi.org/project/sc-neurocore-engine/) | 4.2.0 |
 | [sc-neurocore](https://pypi.org/project/sc-neurocore/) | 4.2.0 |
 | [scpn-mif-core](https://pypi.org/project/scpn-mif-core/) | 0.1.1 |
-| [remanentia](https://pypi.org/project/remanentia/) | 0.5.0 |
+| [remanentia](https://pypi.org/project/remanentia/) | 0.6.0 |
 | [backfire-kernel](https://pypi.org/project/backfire-kernel/) | 0.1.3 |
 | [hushline](https://pypi.org/project/hushline/) | 0.1.5 |
 | [loop-timing-witness](https://pypi.org/project/loop-timing-witness/) | 0.4.0 |
+| [congruentia-benchmark](https://pypi.org/project/congruentia-benchmark/) | 0.1.1 |
 
 </details>
 <!-- profile-catalogue:packages:end -->

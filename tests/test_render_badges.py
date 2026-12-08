@@ -60,7 +60,7 @@ class RenderBadgesTests(unittest.TestCase):
 
     def test_manifest_change_changes_the_badge(self) -> None:
         mutated = json.loads(json.dumps(self.data))
-        mutated["stats"]["pypi_projects"] = 21
+        mutated["stats"]["pypi_projects"] = self.data["stats"]["pypi_projects"] + 1
         changed = badges.render_all(mutated, self.spec)
         self.assertNotEqual(
             changed[badges.OUT_DIR / "pypi-count.en.svg"], self.rendered[badges.OUT_DIR / "pypi-count.en.svg"]

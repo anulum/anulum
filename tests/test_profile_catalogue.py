@@ -20,6 +20,10 @@ from pathlib import Path
 from typing import Any
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "tools"))
+
+import profile_catalogue  # noqa: E402
+
 CATALOGUE_BLOCK = re.compile(
     r"(<!-- profile-catalogue:(\w+):start -->).*?(<!-- profile-catalogue:\2:end -->)", re.DOTALL
 )
@@ -135,6 +139,66 @@ class ProfileCatalogueTests(unittest.TestCase):
         result = self.cli()
         self.assertNotEqual(result.returncode, 0)
         self.assertIn("package versions and publication inventory differ", result.stdout)
+
+    def test_group_counts_follow_the_manifest_in_every_language(self) -> None:
+        quantum = next(group for group in self.data["portfolios"] if group["id"] == "quantum")
+        hidden = next(entry for entry in quantum["repositories"] if entry["access"] == "unpublished")
+        hidden["access"], hidden["url"] = "public", "https://github.com/anulum/review-fixture"
+        row = next(row for row in self.data["catalogue"] if row["id"] == hidden["id"])
+        row["access"], row["url"] = "public", "https://github.com/anulum/review-fixture"
+        public = sum(entry["access"] == "public" for entry in quantum["repositories"])
+        total = len(quantum["repositories"])
+        result = self.cli(check=False)
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+        english = (self.root / "README.md").read_text()
+        block = english.split("<!-- profile-catalogue:counts-quantum:start -->")[1].split("<!-- profile")[0]
+        self.assertEqual(block, f"{total} repositories · {public} public · {total - public} not yet published")
+        for filename in self.data["translations"]:
+            text = (self.root / filename).read_text()
+            self.assertEqual(text.count("<!-- profile-catalogue:counts-quantum:start -->"), 1, filename)
+            self.assertIn(f"{public}", text.split("counts-quantum:start -->")[1].split("<!--")[0], filename)
+
+    def test_count_wording_in_five_languages_and_slovak_plurals(self) -> None:
+        def group(public: int, private: int, unpublished: int) -> dict[str, Any]:
+            states = ["public"] * public + ["private"] * private + ["unpublished"] * unpublished
+            return {"repositories": [{"access": state} for state in states]}
+
+        mixed = group(1, 3, 5)
+        expected = {
+            "en": "9 repositories · 1 public · 3 private · 5 not yet published",
+            "de": "9 Repositorien · 1 öffentlich · 3 privat · 5 noch unveröffentlicht",
+            "sk": "9 repozitárov · 1 verejný · 3 súkromné · 5 zatiaľ nezverejnených",
+            "zh": "9 个仓库 · 1 个公开 · 3 个私有 · 5 个尚未公开",
+            "ja": "リポジトリ 9 件 · 公開 1 件 · 非公開 3 件 · 未公開 5 件",
+        }
+        for language, text in expected.items():
+            self.assertEqual(profile_catalogue.render_counts(mixed, language), text, language)
+        self.assertEqual(profile_catalogue.render_counts(group(4, 0, 0), "sk"), "4 repozitáre · všetky verejné")
+        self.assertEqual(profile_catalogue.render_counts(group(1, 0, 0), "en"), "1 repository · all public")
+        self.assertEqual(
+            profile_catalogue.render_counts(group(2, 0, 2), "sk"), "4 repozitáre · 2 verejné · 2 zatiaľ nezverejnené"
+        )
+
+    def test_stage_that_names_a_version_or_access_is_refused(self) -> None:
+        for stage in (
+            "Released on PyPI as 1.2.3",
+            "Scaffold · version unstated",
+            "Local scaffold",
+            "In development · source 0.1.0.dev0",
+        ):
+            self.data["catalogue"][0]["stage"] = stage
+            result = self.cli()
+            self.assertNotEqual(result.returncode, 0, stage)
+            self.assertIn("the stage names a version or the access", result.stdout, stage)
+
+    def test_release_is_shown_beside_the_stage_in_each_language(self) -> None:
+        row = next(row for row in self.data["catalogue"] if row["repository"])
+        row["release"] = "9.8.7"
+        result = self.cli(check=False)
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+        labels = {"README.md": "release", "README.sk.md": "vydanie", "README.ja.md": "リリース"}
+        for filename, label in labels.items():
+            self.assertIn(f"{row['stage']} · {label} 9.8.7", (self.root / filename).read_text(), filename)
 
 
 if __name__ == "__main__":

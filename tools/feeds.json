@@ -1,6 +1,85 @@
 {
-  "fetched_at": "2026-12-05",
+  "fetched_at": "2026-12-08",
   "releases": [
+    {
+      "date": "2026-12-08",
+      "project": "SCPN Lattice Fusion Core",
+      "version": "v0.1.0",
+      "link": "https://github.com/anulum/scpn-lattice-fusion-core/releases/tag/v0.1.0",
+      "headline": "tools/check_commit_trailers.py --audit-range REV_RANGE checks the messages of existing commits read-only with the commit-msg rules; exit 2 when the range cannot be read."
+    },
+    {
+      "date": "2026-12-08",
+      "project": "SCPN MIF MagLIF Core",
+      "version": "v0.1.0",
+      "link": "https://github.com/anulum/scpn-mif-maglif-core/releases/tag/v0.1.0",
+      "headline": "Installation and quick-start sections in the README; a test runs the example, compares its output with the README text, checks that every install command names the…"
+    },
+    {
+      "date": "2026-12-06",
+      "project": "Congruentia Benchmark",
+      "version": "v0.1.1",
+      "link": "https://github.com/anulum/congruentia-benchmark/releases/tag/v0.1.1",
+      "headline": "The README shows the PyPI release with its badge and install command, and VALIDATION states the published release."
+    },
+    {
+      "date": "2026-12-06",
+      "project": "Probantia",
+      "version": "v0.0.1",
+      "link": "https://github.com/anulum/probantia/releases/tag/v0.0.1",
+      "headline": "Repository foundation at architecture-only maturity: identity and legal texts, governance, architecture and threat model, native documentation, the seven repository…"
+    },
+    {
+      "date": "2026-12-06",
+      "project": "SYNAPSE CHANNEL",
+      "version": "v0.99.74",
+      "link": "https://github.com/anulum/synapse-channel/releases/tag/v0.99.74",
+      "headline": "Synapse Channel 0.99.74 fixes the session ledger of synapse seat-hold on Python 3.11, mailbox dormancy for seats that send through -tx, and several input checks."
+    },
+    {
+      "date": "2026-12-05",
+      "project": "Director-AI",
+      "version": "v4.0.0",
+      "link": "https://github.com/anulum/director-ai/releases/tag/v4.0.0",
+      "headline": "Director-AI 4.0 binds gateway tenant identity to the authenticated API key, refuses to forward unscored output by default, and improves managed credentials and audit…"
+    },
+    {
+      "date": "2026-12-05",
+      "project": "SCPN Control",
+      "version": "v0.25.0",
+      "link": "https://github.com/anulum/scpn-control/releases/tag/v0.25.0",
+      "headline": "The owner's brand kit in docs/assets/brand"
+    },
+    {
+      "date": "2026-12-05",
+      "project": "SCPN Phase Orchestrator",
+      "version": "v1.6.0",
+      "link": "https://github.com/anulum/scpn-phase-orchestrator/releases/tag/v1.6.0",
+      "headline": "receive_target_compilation_receipt() (scpn_phase_orchestrator.adapters.quantum_target_receipt) reads a scpn.quantum.target-compilation-receipt.v1 receipt beside the…"
+    },
+    {
+      "date": "2026-11-21",
+      "project": "Loop Timing Witness",
+      "version": "v0.4.0",
+      "link": "https://github.com/anulum/loop-timing-witness/releases/tag/v0.4.0",
+      "headline": "published software archive"
+    },
+    {
+      "date": "2026-11-17",
+      "project": "SC-NeuroCore",
+      "version": "v4.2.0",
+      "link": "https://github.com/anulum/sc-neurocore/releases/tag/v4.2.0",
+      "headline": "The toolchain manifest's apt install pattern now reads each option one way only (-o with its value, or another word that starts with a dash)."
+    },
+    {
+      "date": "2026-10-29",
+      "project": "SCPN Quantum Control",
+      "version": "v1.3.0",
+      "link": "https://github.com/anulum/scpn-quantum-control/releases/tag/v1.3.0",
+      "headline": "published package"
+    }
+  ],
+  "news": [
     {
       "project": "SYNAPSE CHANNEL",
       "version": "v0.99.68",
@@ -67,6 +146,314 @@
   ],
   "zenodo": [
     {
+      "id": 24958975,
+      "doi": "10.5281/zenodo.24958975",
+      "conceptdoi": "10.5281/zenodo.24958974",
+      "title": "SCPN Spheromak Core",
+      "date": "2026-12-08",
+      "type": "software/",
+      "version": "0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/scpn-spheromak-core"
+    },
+    {
+      "id": 24958917,
+      "doi": "10.5281/zenodo.24958917",
+      "conceptdoi": "10.5281/zenodo.24958916",
+      "title": "SCPN RFP Core",
+      "date": "2026-12-08",
+      "type": "software/",
+      "version": "0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/scpn-rfp-core"
+    },
+    {
+      "id": 24958717,
+      "doi": "10.5281/zenodo.24958717",
+      "conceptdoi": "10.5281/zenodo.24958716",
+      "title": "SCPN Stellarator Core",
+      "date": "2026-12-08",
+      "type": "software/",
+      "version": "0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/scpn-stellarator-core"
+    },
+    {
+      "id": 24958193,
+      "doi": "10.5281/zenodo.24958193",
+      "conceptdoi": "10.5281/zenodo.24958192",
+      "title": "SCPN Lattice Fusion Core",
+      "date": "2026-12-08",
+      "type": "software/",
+      "version": "0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/scpn-lattice-fusion-core"
+    },
+    {
+      "id": 24958173,
+      "doi": "10.5281/zenodo.24958173",
+      "conceptdoi": "10.5281/zenodo.24958172",
+      "title": "SCPN Muon Fusion Core",
+      "date": "2026-12-08",
+      "type": "software/",
+      "version": "0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/scpn-muon-fusion-core"
+    },
+    {
+      "id": 24958036,
+      "doi": "10.5281/zenodo.24958036",
+      "conceptdoi": "10.5281/zenodo.24958035",
+      "title": "SCPN MIF Plasma Jet Core",
+      "date": "2026-12-08",
+      "type": "software/",
+      "version": "0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/scpn-mif-plasma-jet-core"
+    },
+    {
+      "id": 24958020,
+      "doi": "10.5281/zenodo.24958020",
+      "conceptdoi": "10.5281/zenodo.24958019",
+      "title": "SCPN MIF MagLIF Core",
+      "date": "2026-12-08",
+      "type": "software/",
+      "version": "0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/scpn-mif-maglif-core"
+    },
+    {
+      "id": 24912860,
+      "doi": "10.5281/zenodo.24912860",
+      "conceptdoi": "10.5281/zenodo.24912859",
+      "title": "SCPN Magnetic Cusp Core",
+      "date": "2026-12-07",
+      "type": "software/",
+      "version": "0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/scpn-magnetic-cusp-core"
+    },
+    {
+      "id": 24912829,
+      "doi": "10.5281/zenodo.24912829",
+      "conceptdoi": "10.5281/zenodo.24912828",
+      "title": "SCPN MIF Liner Core",
+      "date": "2026-12-07",
+      "type": "software/",
+      "version": "0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/scpn-mif-liner-core"
+    },
+    {
+      "id": 24912812,
+      "doi": "10.5281/zenodo.24912812",
+      "conceptdoi": "10.5281/zenodo.24912811",
+      "title": "SCPN Levitated Dipole Core",
+      "date": "2026-12-07",
+      "type": "software/",
+      "version": "0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/scpn-levitated-dipole-core"
+    },
+    {
+      "id": 24910579,
+      "doi": "10.5281/zenodo.24910579",
+      "conceptdoi": "10.5281/zenodo.20801559",
+      "title": "SYNAPSE CHANNEL: Local-first multi-agent coordination bus",
+      "date": "2026-12-07",
+      "type": "software/",
+      "version": "0.99.74",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/synapse-channel"
+    },
+    {
+      "id": 24910249,
+      "doi": "10.5281/zenodo.24910249",
+      "conceptdoi": "10.5281/zenodo.24910248",
+      "title": "SCPN IEC Core",
+      "date": "2026-12-07",
+      "type": "software/",
+      "version": "0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/scpn-iec-core"
+    },
+    {
+      "id": 24910221,
+      "doi": "10.5281/zenodo.24910221",
+      "conceptdoi": "10.5281/zenodo.24910220",
+      "title": "SCPN ICF Laser Core",
+      "date": "2026-12-07",
+      "type": "software/",
+      "version": "0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/scpn-icf-laser-core"
+    },
+    {
+      "id": 24910213,
+      "doi": "10.5281/zenodo.24910213",
+      "conceptdoi": "10.5281/zenodo.24910212",
+      "title": "SCPN ICF Impact Core",
+      "date": "2026-12-07",
+      "type": "software/",
+      "version": "0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/scpn-icf-impact-core"
+    },
+    {
+      "id": 24910200,
+      "doi": "10.5281/zenodo.24910200",
+      "conceptdoi": "10.5281/zenodo.24910199",
+      "title": "SCPN ICF Beam Core",
+      "date": "2026-12-07",
+      "type": "software/",
+      "version": "0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/scpn-icf-beam-core"
+    },
+    {
+      "id": 24909714,
+      "doi": "10.5281/zenodo.24909714",
+      "conceptdoi": "10.5281/zenodo.24909713",
+      "title": "SCPN Dense Plasma Focus Core",
+      "date": "2026-12-07",
+      "type": "software/",
+      "version": "0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/scpn-dense-plasma-focus-core"
+    },
+    {
+      "id": 24908781,
+      "doi": "10.5281/zenodo.24908781",
+      "conceptdoi": "10.5281/zenodo.24908780",
+      "title": "SCPN FRC Core",
+      "date": "2026-12-06",
+      "type": "software/",
+      "version": "0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/scpn-frc-core"
+    },
+    {
+      "id": 24908765,
+      "doi": "10.5281/zenodo.24908765",
+      "conceptdoi": "10.5281/zenodo.24908764",
+      "title": "SCPN Beam Target Core",
+      "date": "2026-12-06",
+      "type": "software/",
+      "version": "0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/scpn-beam-target-core"
+    },
+    {
+      "id": 24907176,
+      "doi": "10.5281/zenodo.24907176",
+      "conceptdoi": "10.5281/zenodo.24907175",
+      "title": "SCPN Tokamak Core",
+      "date": "2026-12-06",
+      "type": "software/",
+      "version": "0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/scpn-tokamak-core"
+    },
+    {
+      "id": 24906554,
+      "doi": "10.5281/zenodo.24906554",
+      "conceptdoi": "10.5281/zenodo.24906553",
+      "title": "Congruentia Benchmark",
+      "date": "2026-12-06",
+      "type": "software/",
+      "version": "0.1.1",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/congruentia-benchmark"
+    },
+    {
+      "id": 24906280,
+      "doi": "10.5281/zenodo.24906280",
+      "conceptdoi": "10.5281/zenodo.24906279",
+      "title": "Probantia Registry",
+      "date": "2026-12-06",
+      "type": "software/",
+      "version": "0.0.1",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/probantia-registry"
+    },
+    {
+      "id": 24905913,
+      "doi": "10.5281/zenodo.24905913",
+      "conceptdoi": "10.5281/zenodo.24905912",
+      "title": "Probantia Laboratory Bridge",
+      "date": "2026-12-06",
+      "type": "software/",
+      "version": "0.0.1",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/probantia-laboratory-bridge"
+    },
+    {
+      "id": 24905899,
+      "doi": "10.5281/zenodo.24905899",
+      "conceptdoi": "10.5281/zenodo.24905898",
+      "title": "Probantia Experiments",
+      "date": "2026-12-06",
+      "type": "software/",
+      "version": "0.0.1",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/probantia-experiments"
+    },
+    {
+      "id": 24905892,
+      "doi": "10.5281/zenodo.24905892",
+      "conceptdoi": "10.5281/zenodo.24905891",
+      "title": "Probantia Agent Calibration",
+      "date": "2026-12-06",
+      "type": "software/",
+      "version": "0.0.1",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/probantia-agent-calibration"
+    },
+    {
+      "id": 24905878,
+      "doi": "10.5281/zenodo.24905878",
+      "conceptdoi": "10.5281/zenodo.24905877",
+      "title": "Probantia",
+      "date": "2026-12-06",
+      "type": "software/",
+      "version": "0.0.1",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/probantia"
+    },
+    {
+      "id": 24905849,
+      "doi": "10.5281/zenodo.24905849",
+      "conceptdoi": "10.5281/zenodo.24905848",
+      "title": "Probantia Admission",
+      "date": "2026-12-06",
+      "type": "software/",
+      "version": "0.0.1",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/probantia-admission"
+    },
+    {
+      "id": 24893859,
+      "doi": "10.5281/zenodo.24893859",
+      "conceptdoi": "10.5281/zenodo.18820849",
+      "title": "SCPN Phase Orchestrator: Domain-Agnostic Coherence Control Compiler",
+      "date": "2026-12-06",
+      "type": "software/",
+      "version": "v1.6.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/scpn-fusion-core"
+    },
+    {
+      "id": 24877649,
+      "doi": "10.5281/zenodo.24877649",
+      "conceptdoi": "10.5281/zenodo.18822155",
+      "title": "Director-AI: Coherence Engine — AI Output Verification & Safety Oversight",
+      "date": "2026-12-05",
+      "type": "software/",
+      "version": "4.0.0",
+      "license": "apache2.0",
+      "repository": "https://github.com/anulum/director-ai"
+    },
+    {
       "id": 24852439,
       "doi": "10.5281/zenodo.24852439",
       "conceptdoi": "10.5281/zenodo.24852438",
@@ -74,37 +461,19 @@
       "date": "2026-12-05",
       "type": "software/",
       "version": "0.6.0",
-      "license": "agpl-3.0-or-later"
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/remanentia"
     },
     {
-      "id": 24803757,
-      "doi": "10.5281/zenodo.24803757",
-      "conceptdoi": "10.5281/zenodo.20801559",
-      "title": "SYNAPSE CHANNEL: Local-first multi-agent coordination bus",
-      "date": "2026-12-04",
-      "type": "software/",
-      "version": "0.99.71",
-      "license": "agpl-3.0-or-later"
-    },
-    {
-      "id": 24500963,
-      "doi": "10.5281/zenodo.24500963",
+      "id": 24856117,
+      "doi": "10.5281/zenodo.24856117",
       "conceptdoi": "10.5281/zenodo.24500962",
       "title": "SCPN Control: Neuro-Symbolic Stochastic Petri Net Controllers with First-Principles Gyrokinetic Transport for Real-Time Tokamak Plasma Control",
-      "date": "2026-11-24",
+      "date": "2026-12-04",
       "type": "software/",
-      "version": "0.24.0",
-      "license": "agpl-3.0-or-later"
-    },
-    {
-      "id": 24497351,
-      "doi": "10.5281/zenodo.24497351",
-      "conceptdoi": "10.5281/zenodo.18820849",
-      "title": "SCPN Phase Orchestrator: Domain-Agnostic Coherence Control Compiler",
-      "date": "2026-11-24",
-      "type": "software/",
-      "version": "v1.5.0",
-      "license": "agpl-3.0-or-later"
+      "version": "0.25.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/scpn-control"
     },
     {
       "id": 24405489,
@@ -114,7 +483,8 @@
       "date": "2026-11-21",
       "type": "software/",
       "version": "0.4.0",
-      "license": "agpl-3.0-or-later"
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/loop-timing-witness"
     },
     {
       "id": 24319165,
@@ -124,7 +494,8 @@
       "date": "2026-11-17",
       "type": "software/",
       "version": "4.2.0",
-      "license": "agpl-3.0-or-later"
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/sc-neurocore"
     },
     {
       "id": 24166616,
@@ -134,7 +505,8 @@
       "date": "2026-11-12",
       "type": "software/",
       "version": "4.1.0",
-      "license": "agpl-3.0-or-later"
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/scpn-fusion-core"
     },
     {
       "id": 23762895,
@@ -144,7 +516,8 @@
       "date": "2026-10-29",
       "type": "software/",
       "version": "1.3.0",
-      "license": "agpl-3.0-or-later"
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/scpn-quantum-control"
     },
     {
       "id": 23480093,
@@ -154,7 +527,8 @@
       "date": "2026-10-19",
       "type": "software/",
       "version": "1.0.0",
-      "license": "agpl-3.0-or-later"
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/fusion-equilibrium-challenge"
     },
     {
       "id": 23298119,
@@ -164,7 +538,8 @@
       "date": "2026-10-11",
       "type": "publication/preprint",
       "version": "",
-      "license": "cc-by-4.0"
+      "license": "cc-by-4.0",
+      "repository": ""
     },
     {
       "id": 23041094,
@@ -174,7 +549,8 @@
       "date": "2026-09-29",
       "type": "software/",
       "version": "1.2.0",
-      "license": "agpl-3.0-or-later"
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/scpn-quantum-control"
     },
     {
       "id": 22113116,
@@ -184,7 +560,8 @@
       "date": "2026-08-26",
       "type": "publication/preprint",
       "version": "",
-      "license": "cc-by-4.0"
+      "license": "cc-by-4.0",
+      "repository": ""
     },
     {
       "id": 22113062,
@@ -194,17 +571,8 @@
       "date": "2026-08-26",
       "type": "publication/preprint",
       "version": "",
-      "license": "cc-by-4.0"
-    },
-    {
-      "id": 21691551,
-      "doi": "10.5281/zenodo.21691551",
-      "conceptdoi": "10.5281/zenodo.18822155",
-      "title": "Director-AI: Coherence Engine — AI Output Verification & Safety Oversight",
-      "date": "2026-07-29",
-      "type": "software/",
-      "version": "3.21.0",
-      "license": "apache2.0"
+      "license": "cc-by-4.0",
+      "repository": ""
     },
     {
       "id": 23045316,
@@ -214,7 +582,8 @@
       "date": "2026-07-17",
       "type": "software/",
       "version": "0.23.0",
-      "license": "agpl-3.0-or-later"
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/scpn-control"
     },
     {
       "id": 21146933,
@@ -224,7 +593,8 @@
       "date": "2026-07-03",
       "type": "software/",
       "version": "0.1.1",
-      "license": "agpl-3.0-or-later"
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/scpn-mif-core"
     },
     {
       "id": 20776102,
@@ -234,7 +604,8 @@
       "date": "2026-06-20",
       "type": "software/",
       "version": "v0.1.7",
-      "license": "agpl-3.0-or-later"
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/hushline"
     },
     {
       "id": 20382333,
@@ -244,7 +615,8 @@
       "date": "2026-05-25",
       "type": "publication/preprint",
       "version": "",
-      "license": "cc-by-4.0"
+      "license": "cc-by-4.0",
+      "repository": ""
     },
     {
       "id": 20382203,
@@ -254,7 +626,8 @@
       "date": "2026-05-25",
       "type": "publication/preprint",
       "version": "",
-      "license": "cc-by-4.0"
+      "license": "cc-by-4.0",
+      "repository": ""
     },
     {
       "id": 20382138,
@@ -264,7 +637,8 @@
       "date": "2026-05-25",
       "type": "publication/preprint",
       "version": "",
-      "license": "cc-by-4.0"
+      "license": "cc-by-4.0",
+      "repository": ""
     },
     {
       "id": 20382125,
@@ -274,7 +648,8 @@
       "date": "2026-05-25",
       "type": "publication/preprint",
       "version": "",
-      "license": "cc-by-4.0"
+      "license": "cc-by-4.0",
+      "repository": ""
     },
     {
       "id": 20382099,
@@ -284,7 +659,8 @@
       "date": "2026-05-25",
       "type": "publication/preprint",
       "version": "",
-      "license": "cc-by-4.0"
+      "license": "cc-by-4.0",
+      "repository": ""
     },
     {
       "id": 20382075,
@@ -294,7 +670,8 @@
       "date": "2026-05-25",
       "type": "publication/preprint",
       "version": "",
-      "license": "cc-by-4.0"
+      "license": "cc-by-4.0",
+      "repository": ""
     },
     {
       "id": 20382000,
@@ -304,7 +681,8 @@
       "date": "2026-05-25",
       "type": "publication/preprint",
       "version": "",
-      "license": "cc-by-4.0"
+      "license": "cc-by-4.0",
+      "repository": ""
     },
     {
       "id": 18985467,
@@ -314,7 +692,8 @@
       "date": "2026-03-12",
       "type": "publication/technicalnote",
       "version": "",
-      "license": "agpl-3.0-or-later"
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/director-ai"
     },
     {
       "id": 18822167,
@@ -324,7 +703,8 @@
       "date": "2026-03-01",
       "type": "software/",
       "version": "1.4.1",
-      "license": "apgl-v3"
+      "license": "apgl-v3",
+      "repository": "https://github.com/anulum/director-ai"
     },
     {
       "id": 18731981,
@@ -334,7 +714,8 @@
       "date": "2026-02-22",
       "type": "software/",
       "version": "3.9.0",
-      "license": "agpl-3.0-or-later"
+      "license": "agpl-3.0-or-later",
+      "repository": ""
     },
     {
       "id": 18594898,
@@ -344,7 +725,8 @@
       "date": "2026-02-10",
       "type": "publication/technicalnote",
       "version": "v3.6",
-      "license": "agpl-3.0-or-later"
+      "license": "agpl-3.0-or-later",
+      "repository": ""
     },
     {
       "id": 18507639,
@@ -354,7 +736,8 @@
       "date": "2026-02-06",
       "type": "publication/technicalnote",
       "version": "",
-      "license": "cc-by-4.0"
+      "license": "cc-by-4.0",
+      "repository": ""
     },
     {
       "id": 18144662,
@@ -364,7 +747,8 @@
       "date": "2026-01-19",
       "type": "publication/conferencepaper",
       "version": "",
-      "license": "cc-by-nd-4.0"
+      "license": "cc-by-nd-4.0",
+      "repository": ""
     },
     {
       "id": 18088340,
@@ -374,7 +758,8 @@
       "date": "2025-12-29",
       "type": "publication/preprint",
       "version": "2025-12-29.P1",
-      "license": "cc-by-4.0"
+      "license": "cc-by-4.0",
+      "repository": ""
     },
     {
       "id": 17609127,
@@ -384,7 +769,8 @@
       "date": "2025-11-14",
       "type": "publication/report",
       "version": "v1.0",
-      "license": "cc-by-4.0"
+      "license": "cc-by-4.0",
+      "repository": ""
     },
     {
       "id": 17508894,
@@ -394,7 +780,8 @@
       "date": "2025-11-02",
       "type": "publication/",
       "version": "Rev. 11.31 — Preview edition",
-      "license": "cc-by-nc-nd-4.0"
+      "license": "cc-by-nc-nd-4.0",
+      "repository": ""
     },
     {
       "id": 17419678,
@@ -404,7 +791,8 @@
       "date": "2025-10-22",
       "type": "publication/",
       "version": "Public Index Edition",
-      "license": "cc-by-4.0"
+      "license": "cc-by-4.0",
+      "repository": ""
     }
   ]
 }

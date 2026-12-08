@@ -7,8 +7,8 @@
 [Publications hub on anulum.li](https://anulum.li/papers/) ·
 [Releases and publications feed](https://anulum.li/news/)
 
-Zenodo inventory read on 2026-12-05: 34 records whose creator carries the ORCID
-above, 18 of publication type and 16 software archives. "Published"
+Zenodo inventory read on 2026-12-08: 59 records whose creator carries the ORCID
+above, 18 of publication type and 41 software archives. "Published"
 on this page means publicly deposited with a resolvable record. It does not imply
 journal acceptance or peer review. Titles are the records' own.
 
@@ -42,17 +42,42 @@ GitHub releases; the version in this table is the one the cited record represent
 
 | Date | Software | Archived version | DOI |
 |---|---|---:|---|
+| 2026-12-08 | SCPN Spheromak Core | 0.1.0 | [10.5281/zenodo.24958975](https://doi.org/10.5281/zenodo.24958975) |
+| 2026-12-08 | SCPN RFP Core | 0.1.0 | [10.5281/zenodo.24958917](https://doi.org/10.5281/zenodo.24958917) |
+| 2026-12-08 | SCPN Stellarator Core | 0.1.0 | [10.5281/zenodo.24958717](https://doi.org/10.5281/zenodo.24958717) |
+| 2026-12-08 | SCPN Lattice Fusion Core | 0.1.0 | [10.5281/zenodo.24958193](https://doi.org/10.5281/zenodo.24958193) |
+| 2026-12-08 | SCPN Muon Fusion Core | 0.1.0 | [10.5281/zenodo.24958173](https://doi.org/10.5281/zenodo.24958173) |
+| 2026-12-08 | SCPN MIF Plasma Jet Core | 0.1.0 | [10.5281/zenodo.24958036](https://doi.org/10.5281/zenodo.24958036) |
+| 2026-12-08 | SCPN MIF MagLIF Core | 0.1.0 | [10.5281/zenodo.24958020](https://doi.org/10.5281/zenodo.24958020) |
+| 2026-12-07 | SCPN Magnetic Cusp Core | 0.1.0 | [10.5281/zenodo.24912860](https://doi.org/10.5281/zenodo.24912860) |
+| 2026-12-07 | SCPN MIF Liner Core | 0.1.0 | [10.5281/zenodo.24912829](https://doi.org/10.5281/zenodo.24912829) |
+| 2026-12-07 | SCPN Levitated Dipole Core | 0.1.0 | [10.5281/zenodo.24912812](https://doi.org/10.5281/zenodo.24912812) |
+| 2026-12-07 | Synapse Channel | 0.99.74 | [10.5281/zenodo.24910579](https://doi.org/10.5281/zenodo.24910579) |
+| 2026-12-07 | SCPN IEC Core | 0.1.0 | [10.5281/zenodo.24910249](https://doi.org/10.5281/zenodo.24910249) |
+| 2026-12-07 | SCPN ICF Laser Core | 0.1.0 | [10.5281/zenodo.24910221](https://doi.org/10.5281/zenodo.24910221) |
+| 2026-12-07 | SCPN ICF Impact Core | 0.1.0 | [10.5281/zenodo.24910213](https://doi.org/10.5281/zenodo.24910213) |
+| 2026-12-07 | SCPN ICF Beam Core | 0.1.0 | [10.5281/zenodo.24910200](https://doi.org/10.5281/zenodo.24910200) |
+| 2026-12-07 | SCPN Dense Plasma Focus Core | 0.1.0 | [10.5281/zenodo.24909714](https://doi.org/10.5281/zenodo.24909714) |
+| 2026-12-06 | SCPN FRC Core | 0.1.0 | [10.5281/zenodo.24908781](https://doi.org/10.5281/zenodo.24908781) |
+| 2026-12-06 | SCPN Beam Target Core | 0.1.0 | [10.5281/zenodo.24908765](https://doi.org/10.5281/zenodo.24908765) |
+| 2026-12-06 | SCPN Tokamak Core | 0.1.0 | [10.5281/zenodo.24907176](https://doi.org/10.5281/zenodo.24907176) |
+| 2026-12-06 | Congruentia Benchmark | 0.1.1 | [10.5281/zenodo.24906554](https://doi.org/10.5281/zenodo.24906554) |
+| 2026-12-06 | Probantia Registry | 0.0.1 | [10.5281/zenodo.24906280](https://doi.org/10.5281/zenodo.24906280) |
+| 2026-12-06 | Probantia Laboratory Bridge | 0.0.1 | [10.5281/zenodo.24905913](https://doi.org/10.5281/zenodo.24905913) |
+| 2026-12-06 | Probantia Experiments | 0.0.1 | [10.5281/zenodo.24905899](https://doi.org/10.5281/zenodo.24905899) |
+| 2026-12-06 | Probantia Agent Calibration | 0.0.1 | [10.5281/zenodo.24905892](https://doi.org/10.5281/zenodo.24905892) |
+| 2026-12-06 | Probantia | 0.0.1 | [10.5281/zenodo.24905878](https://doi.org/10.5281/zenodo.24905878) |
+| 2026-12-06 | Probantia Admission | 0.0.1 | [10.5281/zenodo.24905849](https://doi.org/10.5281/zenodo.24905849) |
+| 2026-12-06 | SCPN Phase Orchestrator | v1.6.0 | [10.5281/zenodo.24893859](https://doi.org/10.5281/zenodo.24893859) |
+| 2026-12-05 | Director-AI | 4.0.0 | [10.5281/zenodo.24877649](https://doi.org/10.5281/zenodo.24877649) |
 | 2026-12-05 | Remanentia | 0.6.0 | [10.5281/zenodo.24852439](https://doi.org/10.5281/zenodo.24852439) |
-| 2026-12-04 | Synapse Channel | 0.99.71 | [10.5281/zenodo.24803757](https://doi.org/10.5281/zenodo.24803757) |
-| 2026-11-24 | SCPN Control | 0.24.0 | [10.5281/zenodo.24500963](https://doi.org/10.5281/zenodo.24500963) |
-| 2026-11-24 | SCPN Phase Orchestrator | v1.5.0 | [10.5281/zenodo.24497351](https://doi.org/10.5281/zenodo.24497351) |
+| 2026-12-04 | SCPN Control | 0.25.0 | [10.5281/zenodo.24856117](https://doi.org/10.5281/zenodo.24856117) |
 | 2026-11-21 | Loop Timing Witness | 0.4.0 | [10.5281/zenodo.24405489](https://doi.org/10.5281/zenodo.24405489) |
 | 2026-11-17 | SC-NeuroCore | 4.2.0 | [10.5281/zenodo.24319165](https://doi.org/10.5281/zenodo.24319165) |
 | 2026-11-12 | SCPN Fusion Core | 4.1.0 | [10.5281/zenodo.24166616](https://doi.org/10.5281/zenodo.24166616) |
 | 2026-10-29 | SCPN Quantum Control | 1.3.0 | [10.5281/zenodo.23762895](https://doi.org/10.5281/zenodo.23762895) |
 | 2026-10-19 | Fusion Equilibrium Challenge | 1.0.0 | [10.5281/zenodo.23480093](https://doi.org/10.5281/zenodo.23480093) |
 | 2026-09-29 | SCPN Quantum Control | 1.2.0 | [10.5281/zenodo.23041094](https://doi.org/10.5281/zenodo.23041094) |
-| 2026-07-29 | Director-AI | 3.21.0 | [10.5281/zenodo.21691551](https://doi.org/10.5281/zenodo.21691551) |
 | 2026-07-17 | SCPN Control | 0.23.0 | [10.5281/zenodo.23045316](https://doi.org/10.5281/zenodo.23045316) |
 | 2026-07-03 | SCPN MIF Core | 0.1.1 | [10.5281/zenodo.21146933](https://doi.org/10.5281/zenodo.21146933) |
 | 2026-06-20 | HushLine | v0.1.7 | [10.5281/zenodo.20776102](https://doi.org/10.5281/zenodo.20776102) |

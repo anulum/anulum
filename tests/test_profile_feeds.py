@@ -76,6 +76,25 @@ class FeedParsingTests(unittest.TestCase):
         self.assertEqual(feeds.repository_of(meta(expected, relation="references")), "")
         self.assertEqual(feeds.repository_of({}), "")
 
+    def test_refresh_keeps_the_canonical_release_table_and_stores_the_news(self) -> None:
+        import tempfile
+        from unittest import mock
+
+        with tempfile.TemporaryDirectory() as tmp:
+            cache = Path(tmp) / "feeds.json"
+            kept = [{"date": "2026-12-08", "project": "Kept", "version": "v1.0.0", "link": "", "headline": ""}]
+            cache.write_text(json.dumps({"releases": kept}), encoding="utf-8")
+            data = {"feeds": {"news_feed": "https://example.org/feed.xml"}, "profile": {"orcid": "o/0000"}}
+            with (
+                mock.patch.object(feeds, "CACHE", cache),
+                mock.patch.object(feeds, "fetch", lambda url, accept: FEED),
+                mock.patch.object(feeds, "fetch_zenodo", lambda orcid: []),
+            ):
+                written = feeds.refresh(data)
+            self.assertEqual(written["releases"], kept)
+            self.assertEqual([item["project"] for item in written["news"]], ["Beta", "Alpha"])
+            self.assertEqual(json.loads(cache.read_text(encoding="utf-8")), written)
+
     def test_project_names_are_unified_however_the_feed_spells_them(self) -> None:
         for raw in ("SCPN-Fusion-Core", "SCPN Fusion Core", "scpn_fusion_core"):
             self.assertEqual(feeds.project_name(raw), "SCPN Fusion Core", raw)

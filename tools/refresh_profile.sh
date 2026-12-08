@@ -8,8 +8,11 @@
 # ANULUM — Canonical profile refresh
 # Local, canonical refresh of the profile's live surfaces.
 #
-# 1. fetch the release feed and the Zenodo inventory into tools/feeds.json,
-# 2. render the README blocks and PUBLICATIONS.md,
+# 1. fetch the news feed and the Zenodo inventory into tools/feeds.json,
+# 2. derive the changing manifest facts from the local canon, GitHub and PyPI
+#    (tools/profile_sync.py: access, URLs, releases, packages, counts, release table),
+#    then render every generated surface: README blocks, catalogue and counts, badges,
+#    the header and map SVGs, and PUBLICATIONS.md,
 # 3. run the online validation; when every target passes, stamp today's date as
 #    verified_at (manifest + README markers),
 # 4. run the offline validator and the profile test modules,
@@ -40,7 +43,7 @@ if [[ -n "$(git status --porcelain)" ]]; then
   exit 2
 fi
 
-REFRESH_PATHS=(tools/feeds.json PUBLICATIONS.md profile-data.json README.md README.de.md README.sk.md README.zh-CN.md README.ja.md)
+REFRESH_PATHS=(tools/feeds.json PUBLICATIONS.md profile-data.json README.md README.de.md README.sk.md README.zh-CN.md README.ja.md assets)
 
 # A step that fails before the commit (a fetch, a render, a validator or a test) must not leave regenerated
 # files behind: the clean-tree guard above would then refuse every later run. On 5 Dec 2026 a refused
@@ -51,16 +54,22 @@ restore_after_failure() {
 }
 trap restore_after_failure ERR
 
-python3 tools/profile_feeds.py --refresh
-python3 tools/render_publications.py
-
-TODAY="$(date -u +%F)"
 # With more than sixty public repositories the anonymous GitHub API limit (60 requests an hour) is used up
 # before the check ends, so the token of the local gh login is passed when it exists (never printed).
 if [[ -z "${GITHUB_TOKEN:-}" ]] && command -v gh >/dev/null 2>&1; then
   GITHUB_TOKEN="$(gh auth token 2>/dev/null || true)"
   [[ -n "$GITHUB_TOKEN" ]] && export GITHUB_TOKEN
 fi
+
+python3 tools/profile_feeds.py --refresh
+python3 tools/profile_sync.py
+python3 tools/profile_feeds.py
+python3 tools/profile_catalogue.py
+python3 tools/render_badges.py
+python3 tools/render_profile_assets.py
+python3 tools/render_publications.py
+
+TODAY="$(date -u +%F)"
 if python3 tools/validate_profile_online.py; then
   python3 tools/profile_feeds.py --verified "$TODAY"
   python3 tools/render_publications.py

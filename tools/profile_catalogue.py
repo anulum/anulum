@@ -13,6 +13,7 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import re
 from pathlib import Path
 from typing import Any
 
@@ -24,6 +25,11 @@ LANGUAGES = {
     "README.zh-CN.md": "zh",
     "README.ja.md": "ja",
 }
+
+
+ACCESS_ORDER = ("public", "private", "unpublished")
+# Versions and access change every day and are derived by tools/profile_sync.py; a stage that repeats them goes stale.
+STAGE_FACTS = re.compile(r"\b\d+\.\d+\.\d+|version unstated|no standalone (release )?version|^Local scaffold|source \d")
 
 
 def marker(section: str, edge: str) -> str:
@@ -95,6 +101,8 @@ def render_catalogue(data: dict[str, Any], language: str) -> str:
             name = cell(row["name"])
             project = f"[{name}]({row['url']})" if row["url"] else name
             role = f"{tr['status']} · {cell(row['kind'])} · {cell(row['stage'])}"
+            if row.get("release"):
+                role += f" · {tr['release']} {cell(str(row['release']))}"
             access = tr[row["access"]] if row["repository"] else tr["destination"]
             lines.append(
                 f"| {project}<br><sub>{cell(row['scope'])}</sub> | {role} | {access} | "
@@ -141,8 +149,11 @@ def render_partner(data: dict[str, Any], language: str) -> str:
     return f"### {tr['partner_title']}\n\n{tr['partner']}"
 
 
-def replace_section(text: str, section: str, body: str) -> str:
-    """Replace one explicitly delimited section; refuse absent or duplicate bounds."""
+def replace_section(text: str, section: str, body: str, inline: bool = False) -> str:
+    """Replace one explicitly delimited section; refuse absent or duplicate bounds.
+
+    An inline section (a count inside a sentence or a table cell) is written without line breaks.
+    """
     start, end = marker(section, "start"), marker(section, "end")
     if text.count(start) != 1 or text.count(end) != 1:
         raise ValueError(f"{section}: expected one start and end marker")
@@ -150,7 +161,51 @@ def replace_section(text: str, section: str, body: str) -> str:
     previous, after = rest.split(end)
     if end in before or start in after:
         raise ValueError(f"{section}: reversed or nested markers")
-    return before + start + "\n" + body + "\n" + end + after
+    gap = "" if inline else "\n"
+    return before + start + gap + body + gap + end + after
+
+
+def plural_sk(count: int, one: str, few: str, many: str) -> str:
+    """Return the Slovak form for ``count``: 1, 2 to 4, or any other number."""
+    return one if count == 1 else few if 2 <= count <= 4 else many
+
+
+def render_counts(portfolio: dict[str, Any], language: str) -> str:
+    """Return a group card's repository count line, derived from the manifest so it follows every publication."""
+    repositories = portfolio["repositories"]
+    total = len(repositories)
+    parts = {access: sum(entry["access"] == access for entry in repositories) for access in ACCESS_ORDER}
+    if language == "en":
+        head = f"{total} {'repository' if total == 1 else 'repositories'}"
+        words = {"public": "public", "private": "private", "unpublished": "not yet published"}
+        every = "all public"
+    elif language == "de":
+        head = f"{total} {'Repository' if total == 1 else 'Repositorien'}"
+        words = {"public": "öffentlich", "private": "privat", "unpublished": "noch unveröffentlicht"}
+        every = "alle öffentlich"
+    elif language == "sk":
+        head = f"{total} {plural_sk(total, 'repozitár', 'repozitáre', 'repozitárov')}"
+        words = {
+            "public": plural_sk(parts["public"], "verejný", "verejné", "verejných"),
+            "private": plural_sk(parts["private"], "súkromný", "súkromné", "súkromných"),
+            "unpublished": "zatiaľ "
+            + plural_sk(parts["unpublished"], "nezverejnený", "nezverejnené", "nezverejnených"),
+        }
+        every = "všetky verejné"
+    elif language == "zh":
+        head = f"{total} 个仓库"
+        words = {"public": "个公开", "private": "个私有", "unpublished": "个尚未公开"}
+        every = "全部公开"
+    else:
+        head = f"リポジトリ {total} 件"
+        words = {"public": "公開", "private": "非公開", "unpublished": "未公開"}
+        every = "すべて公開"
+    if parts["public"] == total:
+        return f"{head} · {every}"
+    shown = [access for access in ACCESS_ORDER if parts[access]]
+    if language == "ja":
+        return " · ".join([head] + [f"{words[access]} {parts[access]} 件" for access in shown])
+    return " · ".join([head] + [f"{parts[access]} {words[access]}" for access in shown])
 
 
 def render_readmes(data: dict[str, Any], root: Path = ROOT) -> dict[Path, str]:
@@ -165,6 +220,8 @@ def render_readmes(data: dict[str, Any], root: Path = ROOT) -> dict[Path, str]:
             ("partner", render_partner(data, language)),
         ]:
             text = replace_section(text, section, body)
+        for portfolio in data["portfolios"]:
+            text = replace_section(text, f"counts-{portfolio['id']}", render_counts(portfolio, language), inline=True)
         result[root / filename] = text
     return result
 
@@ -190,6 +247,11 @@ def validate_inventory(data: dict[str, Any], root: Path = ROOT) -> list[str]:
             errors.append(f"{row['id']}: public URL/access mismatch")
         if row["local_repository"] and not row["repository"]:
             errors.append(f"{row['id']}: local Git repository omitted from repository inventory")
+        if STAGE_FACTS.search(row["stage"]):
+            errors.append(
+                f"{row['id']}: the stage names a version or the access; tools/profile_sync.py derives those, "
+                "so the stage text describes maturity only"
+            )
     packages = [entry["name"] for entry in data["package_versions"]]
     if len(packages) != len(set(packages)) or packages != data["pypi_projects"]:
         errors.append("package versions and publication inventory differ")

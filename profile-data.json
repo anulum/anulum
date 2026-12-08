@@ -11,15 +11,15 @@
     "subtitle": "Independent research and systems engineering"
   },
   "stats": {
-    "portfolio_repositories": 165,
-    "public_portfolio_repositories": 104,
+    "portfolio_repositories": 166,
+    "public_portfolio_repositories": 117,
     "private_portfolio_repositories": 7,
-    "unpublished_portfolio_repositories": 54,
+    "unpublished_portfolio_repositories": 42,
     "standalone_public_repositories": 0,
     "portfolios": 6,
-    "public_projects": 104,
-    "pypi_projects": 20,
-    "catalogue_entries": 168
+    "public_projects": 117,
+    "pypi_projects": 21,
+    "catalogue_entries": 169
   },
   "translations": [
     "README.md",
@@ -472,6 +472,12 @@
           "name": "HushLine",
           "url": "https://github.com/anulum/HushLine",
           "access": "public"
+        },
+        {
+          "id": "ORDINANTIA",
+          "name": "Ordinantia",
+          "url": null,
+          "access": "unpublished"
         }
       ],
       "group_id": "AGENTIC-COORDINATION-ASSURANCE-AND-CONTINUITY-SYSTEMS"
@@ -890,14 +896,14 @@
         {
           "id": "SCPN-QC-CORE",
           "name": "SCPN-QC-CORE",
-          "url": null,
-          "access": "unpublished"
+          "url": "https://github.com/anulum/scpn-qc-core",
+          "access": "public"
         },
         {
           "id": "SCPN-QC-AD",
           "name": "SCPN-QC-AD",
-          "url": null,
-          "access": "unpublished"
+          "url": "https://github.com/anulum/scpn-qc-ad",
+          "access": "public"
         },
         {
           "id": "SCPN-QC-SIM",
@@ -908,14 +914,14 @@
         {
           "id": "SCPN-QC-COMPILER",
           "name": "SCPN-QC-COMPILER",
-          "url": null,
-          "access": "unpublished"
+          "url": "https://github.com/anulum/scpn-qc-compiler",
+          "access": "public"
         },
         {
           "id": "SCPN-QC-QNODE",
           "name": "SCPN-QC-QNODE",
-          "url": null,
-          "access": "unpublished"
+          "url": "https://github.com/anulum/scpn-qc-qnode",
+          "access": "public"
         },
         {
           "id": "SCPN-QC-HAL",
@@ -926,14 +932,14 @@
         {
           "id": "SCPN-QC-MITIGATION",
           "name": "SCPN-QC-MITIGATION",
-          "url": null,
-          "access": "unpublished"
+          "url": "https://github.com/anulum/scpn-qc-mitigation",
+          "access": "public"
         },
         {
           "id": "SCPN-QC-QEC",
           "name": "SCPN-QC-QEC",
-          "url": null,
-          "access": "unpublished"
+          "url": "https://github.com/anulum/scpn-qc-qec",
+          "access": "public"
         },
         {
           "id": "SCPN-QC-CONTROL",
@@ -956,8 +962,8 @@
         {
           "id": "SCPN-QC-APPS",
           "name": "SCPN-QC-APPS",
-          "url": null,
-          "access": "unpublished"
+          "url": "https://github.com/anulum/scpn-qc-apps",
+          "access": "public"
         },
         {
           "id": "SCPN-QC-BENCH",
@@ -968,26 +974,26 @@
         {
           "id": "SCPN-QC-STUDIO",
           "name": "SCPN-QC-STUDIO",
-          "url": null,
-          "access": "unpublished"
+          "url": "https://github.com/anulum/scpn-qc-studio",
+          "access": "public"
         },
         {
           "id": "SCPN-QC-RESEARCH",
           "name": "SCPN-QC-RESEARCH",
-          "url": null,
-          "access": "unpublished"
+          "url": "https://github.com/anulum/scpn-qc-research",
+          "access": "public"
         },
         {
           "id": "NOISE-MODEL-WITNESS",
           "name": "NOISE-MODEL-WITNESS",
-          "url": null,
-          "access": "unpublished"
+          "url": "https://github.com/anulum/noise-model-witness",
+          "access": "public"
         },
         {
           "id": "VENDOR-CLAIM-RECOMPUTER",
           "name": "VENDOR-CLAIM-RECOMPUTER",
-          "url": null,
-          "access": "unpublished"
+          "url": "https://github.com/anulum/vendor-claim-recomputer",
+          "access": "public"
         },
         {
           "id": "DECODER-WITNESS",
@@ -998,14 +1004,14 @@
         {
           "id": "GRADIENT-WITNESS",
           "name": "GRADIENT-WITNESS",
-          "url": null,
-          "access": "unpublished"
+          "url": "https://github.com/anulum/gradient-witness",
+          "access": "public"
         },
         {
           "id": "CONFORMANCE-WITNESS",
           "name": "CONFORMANCE-WITNESS",
-          "url": null,
-          "access": "unpublished"
+          "url": "https://github.com/anulum/conformance-witness",
+          "access": "public"
         },
         {
           "id": "QUANTIZATION-WITNESS",
@@ -1075,6 +1081,19 @@
     }
   ],
   "standalone_repositories": [],
+  "private_by_decision": [
+    "SCPN-STUDIO-PLATFORM",
+    "SCPN-STUDIO",
+    "SYNAPSE-CHANNEL-FLEET",
+    "DIRECTOR-CLASS-AI",
+    "DIRECTOR-AI-CLOUD",
+    "REMANENTIA",
+    "REMANENTIA-PORTAL"
+  ],
+  "sync_ignored_repositories": [
+    "git-ref-update-test-fixture",
+    "KYMA"
+  ],
   "pypi_projects": [
     "synapse-channel",
     "scpn-phase-orchestrator",
@@ -1095,7 +1114,8 @@
     "remanentia",
     "backfire-kernel",
     "hushline",
-    "loop-timing-witness"
+    "loop-timing-witness",
+    "congruentia-benchmark"
   ],
   "evidence_links": [
     "https://github.com/anulum/synapse-channel/blob/dd65c898a9693b47fad051e3baa92cef07da2e63/VALIDATION.md",
@@ -1149,7 +1169,7 @@
   ],
   "feeds": {
     "news_feed": "https://anulum.li/news/feed.xml",
-    "releases_shown": 9,
+    "releases_shown": 12,
     "cache": "tools/feeds.json"
   },
   "citation_file": "CITATION.cff",
@@ -1330,7 +1350,7 @@
     "17508894": "Preview edition",
     "17419678": "Public index edition"
   },
-  "catalogue_as_of": "2026-12-04",
+  "catalogue_as_of": "2026-12-08",
   "catalogue": [
     {
       "id": "ATLAS-REACTORUM",
@@ -1339,7 +1359,7 @@
       "kind": "tool",
       "scope": "Evidence-bounded atlas and research library of reactor technology.",
       "work_status": "in-progress",
-      "stage": "In development · source 0.1.0",
+      "stage": "In development",
       "source_date": "2026-11-28",
       "licence": "AGPL-3.0-or-later",
       "access": "public",
@@ -1356,7 +1376,7 @@
       "kind": "component",
       "scope": "Subcritical blanket design and a typed beam-target interface. Accelerator ownership remains separate.",
       "work_status": "in-progress",
-      "stage": "Scaffold · version unstated",
+      "stage": "Scaffold",
       "source_date": "2026-11-28",
       "licence": "AGPL-3.0-or-later",
       "access": "unpublished",
@@ -1373,14 +1393,14 @@
       "kind": "component",
       "scope": "Beam–target concepts. Configurations include beam target, colliding beam.",
       "work_status": "in-progress",
-      "stage": "In development · source 0.1.0.dev0",
+      "stage": "In development",
       "source_date": "2026-11-28",
       "licence": "AGPL-3.0-or-later",
       "access": "public",
       "url": "https://github.com/anulum/scpn-beam-target-core",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.0",
       "shared_with": []
     },
     {
@@ -1390,7 +1410,7 @@
       "kind": "component",
       "scope": "Biochemical reaction engineering design, fermentation and enzymatic-kinetics boundaries.",
       "work_status": "in-progress",
-      "stage": "Scaffold · version unstated",
+      "stage": "Scaffold",
       "source_date": "2026-11-28",
       "licence": "AGPL-3.0-or-later",
       "access": "unpublished",
@@ -1407,7 +1427,7 @@
       "kind": "component",
       "scope": "Breed-and-burn fuel-management concepts and evidence limitations. No moving burn-wave claim.",
       "work_status": "in-progress",
-      "stage": "Scaffold · version unstated",
+      "stage": "Scaffold",
       "source_date": "2026-11-28",
       "licence": "AGPL-3.0-or-later",
       "access": "unpublished",
@@ -1424,7 +1444,7 @@
       "kind": "component",
       "scope": "Boiling-channel fission design and void-feedback evidence. No two-phase solver is implemented.",
       "work_status": "in-progress",
-      "stage": "Scaffold · version unstated",
+      "stage": "Scaffold",
       "source_date": "2026-11-28",
       "licence": "AGPL-3.0-or-later",
       "access": "unpublished",
@@ -1441,7 +1461,7 @@
       "kind": "component",
       "scope": "Fixed-bed catalysis design, effectiveness and pressure-drop interfaces.",
       "work_status": "in-progress",
-      "stage": "Scaffold · version unstated",
+      "stage": "Scaffold",
       "source_date": "2026-11-28",
       "licence": "AGPL-3.0-or-later",
       "access": "unpublished",
@@ -1458,7 +1478,7 @@
       "kind": "component",
       "scope": "Graphite-moderated channel reactor geometry and physics. SCPN-PHWR-CORE exclusively owns heavy-water pressure tubes.",
       "work_status": "in-progress",
-      "stage": "Scaffold · version unstated",
+      "stage": "Scaffold",
       "source_date": "2026-11-28",
       "licence": "AGPL-3.0-or-later",
       "access": "unpublished",
@@ -1475,7 +1495,7 @@
       "kind": "component",
       "scope": "Ideal gas-phase reactor kinetics and CSTR/PFR design. Shared kinetics belongs in the kernel library.",
       "work_status": "in-progress",
-      "stage": "Scaffold · version unstated",
+      "stage": "Scaffold",
       "source_date": "2026-11-28",
       "licence": "AGPL-3.0-or-later",
       "access": "unpublished",
@@ -1492,7 +1512,7 @@
       "kind": "component",
       "scope": "Typed composition of chemical process families and carbon-capture interfaces.",
       "work_status": "in-progress",
-      "stage": "Scaffold · version unstated",
+      "stage": "Scaffold",
       "source_date": "2026-11-28",
       "licence": "AGPL-3.0-or-later",
       "access": "unpublished",
@@ -1509,14 +1529,14 @@
       "kind": "component",
       "scope": "Self-magnetic confinement. Configurations include dense plasma focus.",
       "work_status": "in-progress",
-      "stage": "In development · source 0.1.0.dev0",
+      "stage": "In development",
       "source_date": "2026-11-28",
       "licence": "AGPL-3.0-or-later",
       "access": "public",
       "url": "https://github.com/anulum/scpn-dense-plasma-focus-core",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.0",
       "shared_with": []
     },
     {
@@ -1526,7 +1546,7 @@
       "kind": "component",
       "scope": "Electrochemical reactor design for electrolyser and fuel-cell process boundaries.",
       "work_status": "in-progress",
-      "stage": "Scaffold · version unstated",
+      "stage": "Scaffold",
       "source_date": "2026-11-28",
       "licence": "AGPL-3.0-or-later",
       "access": "unpublished",
@@ -1543,14 +1563,14 @@
       "kind": "component",
       "scope": "Closed magnetic confinement. Configurations include field reversed configuration.",
       "work_status": "in-progress",
-      "stage": "In development · source 0.1.0.dev0",
+      "stage": "In development",
       "source_date": "2026-11-28",
       "licence": "AGPL-3.0-or-later",
       "access": "public",
       "url": "https://github.com/anulum/scpn-frc-core",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.0",
       "shared_with": []
     },
     {
@@ -1560,7 +1580,7 @@
       "kind": "package",
       "scope": "Canonical plasma solver mathematics, transport/equilibrium and existing research pipeline.",
       "work_status": "in-progress",
-      "stage": "Released · PyPI scpn-fusion 4.1.0 (beta)",
+      "stage": "Released · PyPI scpn-fusion (beta)",
       "source_date": "2026-11-28",
       "licence": "AGPL-3.0-or-later",
       "access": "public",
@@ -1577,7 +1597,7 @@
       "kind": "component",
       "scope": "Hybrid confinement. Configurations include fusion fission hybrid.",
       "work_status": "in-progress",
-      "stage": "In development · source 0.1.0.dev0",
+      "stage": "In development",
       "source_date": "2026-11-28",
       "licence": "AGPL-3.0-or-later",
       "access": "public",
@@ -1594,7 +1614,7 @@
       "kind": "component",
       "scope": "Typed fusion-to-chemical-process heat and material coupling records.",
       "work_status": "in-progress",
-      "stage": "Scaffold · version unstated",
+      "stage": "Scaffold",
       "source_date": "2026-11-28",
       "licence": "AGPL-3.0-or-later",
       "access": "unpublished",
@@ -1611,7 +1631,7 @@
       "kind": "component",
       "scope": "Fast-spectrum gas-cooled reactor design and heat-removal boundaries.",
       "work_status": "in-progress",
-      "stage": "Scaffold · version unstated",
+      "stage": "Scaffold",
       "source_date": "2026-11-28",
       "licence": "AGPL-3.0-or-later",
       "access": "unpublished",
@@ -1628,7 +1648,7 @@
       "kind": "component",
       "scope": "Solid-core heat-pipe microreactor design and heat-transport interfaces.",
       "work_status": "in-progress",
-      "stage": "Scaffold · version unstated",
+      "stage": "Scaffold",
       "source_date": "2026-11-28",
       "licence": "AGPL-3.0-or-later",
       "access": "unpublished",
@@ -1645,7 +1665,7 @@
       "kind": "component",
       "scope": "Graphite-moderated, gas-cooled and TRISO design evidence with a declared process-heat interface.",
       "work_status": "in-progress",
-      "stage": "Scaffold · version unstated",
+      "stage": "Scaffold",
       "source_date": "2026-11-28",
       "licence": "AGPL-3.0-or-later",
       "access": "unpublished",
@@ -1662,7 +1682,7 @@
       "kind": "component",
       "scope": "Typed fission, renewable and storage energy-flow coupling records.",
       "work_status": "in-progress",
-      "stage": "Scaffold · version unstated",
+      "stage": "Scaffold",
       "source_date": "2026-11-28",
       "licence": "AGPL-3.0-or-later",
       "access": "unpublished",
@@ -1679,7 +1699,7 @@
       "kind": "component",
       "scope": "Hydrogen production process designs for thermal and electrical feed interfaces.",
       "work_status": "in-progress",
-      "stage": "Scaffold · version unstated",
+      "stage": "Scaffold",
       "source_date": "2026-11-28",
       "licence": "AGPL-3.0-or-later",
       "access": "unpublished",
@@ -1696,14 +1716,14 @@
       "kind": "component",
       "scope": "Inertial confinement. Configurations include ion beam icf, pulsed electron beam icf.",
       "work_status": "in-progress",
-      "stage": "In development · source 0.1.0.dev0",
+      "stage": "In development",
       "source_date": "2026-11-28",
       "licence": "AGPL-3.0-or-later",
       "access": "public",
       "url": "https://github.com/anulum/scpn-icf-beam-core",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.0",
       "shared_with": []
     },
     {
@@ -1713,14 +1733,14 @@
       "kind": "component",
       "scope": "Inertial confinement. Configurations include projectile or impact icf.",
       "work_status": "in-progress",
-      "stage": "In development · source 0.1.0.dev0",
+      "stage": "In development",
       "source_date": "2026-11-28",
       "licence": "AGPL-3.0-or-later",
       "access": "public",
       "url": "https://github.com/anulum/scpn-icf-impact-core",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.0",
       "shared_with": []
     },
     {
@@ -1730,14 +1750,14 @@
       "kind": "component",
       "scope": "Inertial confinement. Configurations include laser icf direct drive, laser icf fast or shock ignition, laser icf indirect drive.",
       "work_status": "in-progress",
-      "stage": "In development · source 0.1.0.dev0",
+      "stage": "In development",
       "source_date": "2026-11-28",
       "licence": "AGPL-3.0-or-later",
       "access": "public",
       "url": "https://github.com/anulum/scpn-icf-laser-core",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.0",
       "shared_with": []
     },
     {
@@ -1747,14 +1767,14 @@
       "kind": "component",
       "scope": "Electrostatic confinement. Configurations include gridded iec, polywell.",
       "work_status": "in-progress",
-      "stage": "In development · source 0.1.0.dev0",
+      "stage": "In development",
       "source_date": "2026-11-28",
       "licence": "AGPL-3.0-or-later",
       "access": "public",
       "url": "https://github.com/anulum/scpn-iec-core",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.0",
       "shared_with": []
     },
     {
@@ -1764,14 +1784,14 @@
       "kind": "component",
       "scope": "Other fusion concepts. Configurations include scpn.reactor systems:lattice confinement fusion.",
       "work_status": "in-progress",
-      "stage": "Scaffold · version unstated",
+      "stage": "Scaffold",
       "source_date": "2026-11-28",
       "licence": "AGPL-3.0-or-later",
       "access": "public",
       "url": "https://github.com/anulum/scpn-lattice-fusion-core",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.0",
       "shared_with": []
     },
     {
@@ -1781,14 +1801,14 @@
       "kind": "component",
       "scope": "Open magnetic confinement. Configurations include levitated dipole.",
       "work_status": "in-progress",
-      "stage": "In development · source 0.1.0.dev0",
+      "stage": "In development",
       "source_date": "2026-11-28",
       "licence": "AGPL-3.0-or-later",
       "access": "public",
       "url": "https://github.com/anulum/scpn-levitated-dipole-core",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.0",
       "shared_with": []
     },
     {
@@ -1798,7 +1818,7 @@
       "kind": "component",
       "scope": "Fast-spectrum lead or lead-bismuth cooled system design and corrosion boundary.",
       "work_status": "in-progress",
-      "stage": "Scaffold · version unstated",
+      "stage": "Scaffold",
       "source_date": "2026-11-28",
       "licence": "AGPL-3.0-or-later",
       "access": "unpublished",
@@ -1815,14 +1835,14 @@
       "kind": "component",
       "scope": "Cusp coil/configuration ownership and source-specific field/particle-loss model proposal.",
       "work_status": "in-progress",
-      "stage": "In development · source 0.1.0.dev0",
+      "stage": "In development",
       "source_date": "2026-11-28",
       "licence": "AGPL-3.0-or-later",
       "access": "public",
       "url": "https://github.com/anulum/scpn-magnetic-cusp-core",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.0",
       "shared_with": []
     },
     {
@@ -1832,7 +1852,7 @@
       "kind": "component",
       "scope": "Coupled reaction-and-separation design and transport interfaces.",
       "work_status": "in-progress",
-      "stage": "Scaffold · version unstated",
+      "stage": "Scaffold",
       "source_date": "2026-11-28",
       "licence": "AGPL-3.0-or-later",
       "access": "unpublished",
@@ -1849,7 +1869,7 @@
       "kind": "component",
       "scope": "Steam-methane reforming process design and hydrogen stream interfaces.",
       "work_status": "in-progress",
-      "stage": "Scaffold · version unstated",
+      "stage": "Scaffold",
       "source_date": "2026-11-28",
       "licence": "AGPL-3.0-or-later",
       "access": "unpublished",
@@ -1866,7 +1886,7 @@
       "kind": "package",
       "scope": "Deterministic phase synchronisation and hardware synthesis for high-beta pulsed magneto-inertial fusion plasmas.",
       "work_status": "in-progress",
-      "stage": "Released · PyPI scpn-mif-core 0.1.1 (pre-alpha)",
+      "stage": "Released · PyPI scpn-mif-core (pre-alpha)",
       "source_date": "2026-11-28",
       "licence": "AGPL-3.0-or-later",
       "access": "public",
@@ -1883,14 +1903,14 @@
       "kind": "component",
       "scope": "Magneto-inertial confinement. Configurations include mechanical or liquid liner mif.",
       "work_status": "in-progress",
-      "stage": "In development · source 0.1.0.dev0",
+      "stage": "In development",
       "source_date": "2026-11-28",
       "licence": "AGPL-3.0-or-later",
       "access": "public",
       "url": "https://github.com/anulum/scpn-mif-liner-core",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.0",
       "shared_with": []
     },
     {
@@ -1900,14 +1920,14 @@
       "kind": "component",
       "scope": "Magneto-inertial confinement. Configurations include maglif.",
       "work_status": "in-progress",
-      "stage": "In development · source 0.1.0.dev0",
+      "stage": "In development",
       "source_date": "2026-11-28",
       "licence": "AGPL-3.0-or-later",
       "access": "public",
       "url": "https://github.com/anulum/scpn-mif-maglif-core",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.0",
       "shared_with": []
     },
     {
@@ -1917,14 +1937,14 @@
       "kind": "component",
       "scope": "Magneto-inertial confinement. Configurations include plasma jet mif.",
       "work_status": "in-progress",
-      "stage": "In development · source 0.1.0.dev0",
+      "stage": "In development",
       "source_date": "2026-11-28",
       "licence": "AGPL-3.0-or-later",
       "access": "public",
       "url": "https://github.com/anulum/scpn-mif-plasma-jet-core",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.0",
       "shared_with": []
     },
     {
@@ -1934,7 +1954,7 @@
       "kind": "component",
       "scope": "Open magnetic confinement. Configurations include gas dynamic mirror, simple magnetic mirror, tandem mirror.",
       "work_status": "in-progress",
-      "stage": "In development · source 0.1.0.dev0",
+      "stage": "In development",
       "source_date": "2026-11-28",
       "licence": "AGPL-3.0-or-later",
       "access": "public",
@@ -1951,7 +1971,7 @@
       "kind": "component",
       "scope": "Liquid-fuel molten-salt design with chemistry and depletion interfaces. Thermal and fast variants remain facets.",
       "work_status": "in-progress",
-      "stage": "Scaffold · version unstated",
+      "stage": "Scaffold",
       "source_date": "2026-11-28",
       "licence": "AGPL-3.0-or-later",
       "access": "unpublished",
@@ -1968,14 +1988,14 @@
       "kind": "component",
       "scope": "Other fusion concepts. Configurations include scpn.reactor systems:muon catalysed fusion.",
       "work_status": "in-progress",
-      "stage": "Scaffold · version unstated",
+      "stage": "Scaffold",
       "source_date": "2026-11-28",
       "licence": "AGPL-3.0-or-later",
       "access": "public",
       "url": "https://github.com/anulum/scpn-muon-fusion-core",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.0",
       "shared_with": []
     },
     {
@@ -1985,7 +2005,7 @@
       "kind": "component",
       "scope": "Reactor-side nuclear thermal propulsion design. No verified source anchor or thrust result yet.",
       "work_status": "in-progress",
-      "stage": "Scaffold · version unstated",
+      "stage": "Scaffold",
       "source_date": "2026-11-28",
       "licence": "AGPL-3.0-or-later",
       "access": "unpublished",
@@ -2002,7 +2022,7 @@
       "kind": "component",
       "scope": "Typed fission-to-desalination thermal and material coupling records.",
       "work_status": "in-progress",
-      "stage": "Scaffold · version unstated",
+      "stage": "Scaffold",
       "source_date": "2026-11-28",
       "licence": "AGPL-3.0-or-later",
       "access": "unpublished",
@@ -2019,7 +2039,7 @@
       "kind": "component",
       "scope": "Typed fission-to-hydrogen thermal, electrical and material coupling records.",
       "work_status": "in-progress",
-      "stage": "Scaffold · version unstated",
+      "stage": "Scaffold",
       "source_date": "2026-11-28",
       "licence": "AGPL-3.0-or-later",
       "access": "unpublished",
@@ -2036,7 +2056,7 @@
       "kind": "component",
       "scope": "Photon-driven chemical reaction design with source and optical-flux interfaces.",
       "work_status": "in-progress",
-      "stage": "Scaffold · version unstated",
+      "stage": "Scaffold",
       "source_date": "2026-11-28",
       "licence": "AGPL-3.0-or-later",
       "access": "unpublished",
@@ -2053,7 +2073,7 @@
       "kind": "component",
       "scope": "Heavy-water pressure-tube design and on-power refuelling interfaces. Graphite channel physics belongs to SCPN-CHANNEL-CORE.",
       "work_status": "in-progress",
-      "stage": "Scaffold · version unstated",
+      "stage": "Scaffold",
       "source_date": "2026-11-28",
       "licence": "AGPL-3.0-or-later",
       "access": "unpublished",
@@ -2070,7 +2090,7 @@
       "kind": "component",
       "scope": "Light-water moderated and cooled fission-system design records. Pressure vessel and primary circuit are in scope.",
       "work_status": "in-progress",
-      "stage": "Scaffold · version unstated",
+      "stage": "Scaffold",
       "source_date": "2026-11-28",
       "licence": "AGPL-3.0-or-later",
       "access": "unpublished",
@@ -2087,7 +2107,7 @@
       "kind": "component",
       "scope": "Evidence-labelled catalogue of reactor-family records. Inclusion does not validate a device or approve a candidate.",
       "work_status": "in-progress",
-      "stage": "Scaffold · version unstated",
+      "stage": "Scaffold",
       "source_date": "2026-11-28",
       "licence": "AGPL-3.0-or-later",
       "access": "unpublished",
@@ -2104,7 +2124,7 @@
       "kind": "package",
       "scope": "Shared physics and geometry kernels of the SCPN Reactor Systems Research Group.",
       "work_status": "in-progress",
-      "stage": "In development · source 3.0.0.dev0",
+      "stage": "In development",
       "source_date": "2026-11-28",
       "licence": "AGPL-3.0-or-later",
       "access": "public",
@@ -2121,7 +2141,7 @@
       "kind": "component",
       "scope": "Research and isotope-production reactor design, including pulse-operation boundaries.",
       "work_status": "in-progress",
-      "stage": "Scaffold · version unstated",
+      "stage": "Scaffold",
       "source_date": "2026-11-28",
       "licence": "AGPL-3.0-or-later",
       "access": "unpublished",
@@ -2138,14 +2158,14 @@
       "kind": "component",
       "scope": "Closed magnetic confinement. Configurations include reversed field pinch.",
       "work_status": "in-progress",
-      "stage": "In development · source 0.1.0.dev0",
+      "stage": "In development",
       "source_date": "2026-11-28",
       "licence": "AGPL-3.0-or-later",
       "access": "public",
       "url": "https://github.com/anulum/scpn-rfp-core",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.0",
       "shared_with": []
     },
     {
@@ -2155,7 +2175,7 @@
       "kind": "component",
       "scope": "Supercritical-water reactor design and thermal-hydraulic applicability boundaries.",
       "work_status": "in-progress",
-      "stage": "Scaffold · version unstated",
+      "stage": "Scaffold",
       "source_date": "2026-11-28",
       "licence": "AGPL-3.0-or-later",
       "access": "unpublished",
@@ -2172,7 +2192,7 @@
       "kind": "component",
       "scope": "Fast-spectrum sodium-cooled system design, coolant and materials boundaries.",
       "work_status": "in-progress",
-      "stage": "Scaffold · version unstated",
+      "stage": "Scaffold",
       "source_date": "2026-11-28",
       "licence": "AGPL-3.0-or-later",
       "access": "unpublished",
@@ -2189,14 +2209,14 @@
       "kind": "component",
       "scope": "Closed magnetic confinement. Configurations include spheromak.",
       "work_status": "in-progress",
-      "stage": "In development · source 0.1.0.dev0",
+      "stage": "In development",
       "source_date": "2026-11-28",
       "licence": "AGPL-3.0-or-later",
       "access": "public",
       "url": "https://github.com/anulum/scpn-spheromak-core",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.0",
       "shared_with": []
     },
     {
@@ -2206,14 +2226,14 @@
       "kind": "component",
       "scope": "Closed magnetic confinement. Configurations include heliotron, stellarator, torsatron.",
       "work_status": "in-progress",
-      "stage": "In development · source 0.1.0.dev0",
+      "stage": "In development",
       "source_date": "2026-11-28",
       "licence": "AGPL-3.0-or-later",
       "access": "public",
       "url": "https://github.com/anulum/scpn-stellarator-core",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.0",
       "shared_with": []
     },
     {
@@ -2223,7 +2243,7 @@
       "kind": "component",
       "scope": "Self-magnetic confinement. Configurations include theta pinch.",
       "work_status": "in-progress",
-      "stage": "In development · source 0.1.0.dev0",
+      "stage": "In development",
       "source_date": "2026-11-28",
       "licence": "AGPL-3.0-or-later",
       "access": "public",
@@ -2240,14 +2260,14 @@
       "kind": "component",
       "scope": "Closed magnetic confinement. Configurations include conventional tokamak, spherical tokamak.",
       "work_status": "in-progress",
-      "stage": "In development · source 0.1.0.dev0",
+      "stage": "In development",
       "source_date": "2026-11-28",
       "licence": "AGPL-3.0-or-later",
       "access": "public",
       "url": "https://github.com/anulum/scpn-tokamak-core",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.0",
       "shared_with": []
     },
     {
@@ -2257,7 +2277,7 @@
       "kind": "component",
       "scope": "Self-magnetic confinement. Configurations include sheared flow z pinch, z pinch.",
       "work_status": "in-progress",
-      "stage": "In development · source 0.1.0.dev0",
+      "stage": "In development",
       "source_date": "2026-11-28",
       "licence": "AGPL-3.0-or-later",
       "access": "public",
@@ -2274,7 +2294,7 @@
       "kind": "tool",
       "scope": "Public tokamak equilibrium reconstruction challenge entry, evaluation and reproducibility package.",
       "work_status": "in-progress",
-      "stage": "Released research archive · v1.0.0 with DOI 10.5281/zenodo.23480092",
+      "stage": "Released research archive with DOI 10.5281/zenodo.23480092",
       "source_date": "2026-11-28",
       "licence": "AGPL-3.0-or-later",
       "access": "public",
@@ -2291,14 +2311,14 @@
       "kind": "package",
       "scope": "Python library and CLI that maps waveforms, event streams and state changes to phase, measures synchrony and drift, and seals the results as replayable evidence with false-alarm-controlled claim boundaries. Rust kernel (spo-kernel) with optional Go, Julia and Mojo backends.",
       "work_status": "in-progress",
-      "stage": "Released on PyPI as 1.5.0; the native kernel spo-kernel 0.5.11 ships binary wheels for Linux, macOS and Windows · public repository",
+      "stage": "Released on PyPI; the native kernel spo-kernel ships binary wheels for Linux, macOS and Windows · public repository",
       "source_date": "2026-11-28",
       "licence": "AGPL-3.0-or-later",
       "access": "public",
       "url": "https://github.com/anulum/scpn-phase-orchestrator",
       "local_repository": true,
       "repository": true,
-      "release": "1.5.0",
+      "release": "1.6.0",
       "shared_with": []
     },
     {
@@ -2308,14 +2328,14 @@
       "kind": "package",
       "scope": "Research-grade control and validation for fusion plasma control loops: stochastic Petri-net controllers with runtime contracts, connected to equilibrium, transport, disruption, digital-twin and hardware-in-the-loop evidence gates.",
       "work_status": "in-progress",
-      "stage": "Released on PyPI as 0.24.0, alpha · public repository",
+      "stage": "Released on PyPI, alpha · public repository",
       "source_date": "2026-11-28",
       "licence": "AGPL-3.0-or-later",
       "access": "public",
       "url": "https://github.com/anulum/scpn-control",
       "local_repository": true,
       "repository": true,
-      "release": "0.24.0",
+      "release": "0.25.0",
       "shared_with": []
     },
     {
@@ -2325,14 +2345,14 @@
       "kind": "package",
       "scope": "Domain-neutral SDK for standalone scientific studios: evidence bundles, capability manifests, claim boundaries, verification paths and the federation gate.",
       "work_status": "in-progress",
-      "stage": "Released, source not public: PyPI 0.11.3",
+      "stage": "Released on PyPI, source not public",
       "source_date": "2026-11-28",
       "licence": "AGPL-3.0-or-later",
       "access": "private",
       "url": null,
       "local_repository": true,
       "repository": true,
-      "release": "0.11.3",
+      "release": "0.11.4",
       "shared_with": []
     },
     {
@@ -2342,7 +2362,7 @@
       "kind": "service",
       "scope": "Federating Hub for the studios: catalogue, cross-studio evidence audit, honesty-preserving rendering and execution gating, with a web shell that hosts studio panels.",
       "work_status": "in-progress",
-      "stage": "In development (0.1.0, alpha) · not publicly released",
+      "stage": "In development (alpha) · not publicly released",
       "source_date": "2026-11-28",
       "licence": "AGPL-3.0-or-later",
       "access": "private",
@@ -2366,7 +2386,7 @@
       "url": "https://github.com/anulum/synapse-channel",
       "local_repository": true,
       "repository": true,
-      "release": "0.99.71",
+      "release": "0.99.74",
       "shared_with": []
     },
     {
@@ -2383,7 +2403,7 @@
       "url": null,
       "local_repository": true,
       "repository": true,
-      "release": "0.12.0",
+      "release": "0.14.0",
       "shared_with": []
     },
     {
@@ -2417,7 +2437,7 @@
       "url": "https://github.com/anulum/director-ai",
       "local_repository": true,
       "repository": true,
-      "release": "3.21.0",
+      "release": "4.0.0",
       "shared_with": []
     },
     {
@@ -2461,7 +2481,7 @@
       "kind": "package",
       "scope": "Evidence-bound repository auditing: inventories Git-tracked content, emits reproducible audit candidates, binds review decisions to exact evidence and prepares remediation inputs.",
       "work_status": "in-progress",
-      "stage": "Released 1.0 on PyPI and GitHub · Apache-2.0",
+      "stage": "Released on PyPI and GitHub · Apache-2.0",
       "source_date": "2026-12-02",
       "licence": "Apache-2.0",
       "access": "public",
@@ -2485,7 +2505,7 @@
       "url": null,
       "local_repository": true,
       "repository": true,
-      "release": "0.5.0",
+      "release": "0.6.0",
       "shared_with": []
     },
     {
@@ -2523,13 +2543,30 @@
       "shared_with": []
     },
     {
+      "id": "ORDINANTIA",
+      "name": "Ordinantia",
+      "group": "agentic",
+      "kind": "package",
+      "scope": "Standalone package for the Unified Work Graph, task architecture, workflow compilation and execution governance; it registers the optional synapse work commands and needs no synapse-channel at run time.",
+      "work_status": "in-progress",
+      "stage": "Foundation · command-line skeleton · work-graph schemas and offline validation planned",
+      "source_date": "2026-12-07",
+      "licence": "AGPL-3.0-or-later",
+      "access": "unpublished",
+      "url": null,
+      "local_repository": true,
+      "repository": true,
+      "release": null,
+      "shared_with": []
+    },
+    {
       "id": "SC-NEUROCORE",
       "name": "SC-NeuroCore",
       "group": "neuromorphic",
       "kind": "workbench",
       "scope": "Permanent public development, composition and integration workbench for stochastic and spiking neural modelling, encoding, learning, simulation, selected hardware compilation and evidence inspection.",
       "work_status": "in-progress",
-      "stage": "v4.2.0 is released · main carries fixed-point quantisation hardening, dense-matrix RTL induction, a long-stream 32-bit AXI counter, and scoped ECP5 and Zynq routed evidence",
+      "stage": "Released · main carries fixed-point quantisation hardening, dense-matrix RTL induction, a long-stream 32-bit AXI counter, and scoped ECP5 and Zynq routed evidence",
       "source_date": "2026-12-04",
       "licence": "AGPL-3.0-or-later",
       "access": "public",
@@ -2563,7 +2600,7 @@
       "kind": "shared",
       "scope": "Shared evidence schemas, canonical bytes, hashing, sealing, signatures and validation.",
       "work_status": "in-progress",
-      "stage": "Architecture stage · offline runtime, canonical evidence-core v2 and exact-number conformance vectors · development version 0.0.0.dev1 · operational qualification open",
+      "stage": "Architecture stage · offline runtime, canonical evidence-core v2 and exact-number conformance vectors · operational qualification open",
       "source_date": "2026-12-04",
       "licence": "AGPL-3.0-or-later",
       "access": "public",
@@ -3589,7 +3626,7 @@
       "kind": "workbench",
       "scope": "Integrated modelling, classical and quantum simulation, compilation, gradients, provider workflows, analysis and Quantum Studio.",
       "work_status": "in-progress",
-      "stage": "Released, 1.3.0 · active development continues after this release",
+      "stage": "Released · active development continues after the latest release",
       "source_date": "2026-12-02",
       "licence": "AGPL-3.0-or-later",
       "access": "public",
@@ -3606,7 +3643,7 @@
       "kind": "package",
       "scope": "Classical oscillator dynamics, integrators, observables, sensitivities and control-oriented numerics.",
       "work_status": "in-progress",
-      "stage": "Released, 0.1.1 · independent distribution maintained alongside the workbench",
+      "stage": "Released · independent distribution maintained alongside the workbench",
       "source_date": "2026-12-02",
       "licence": "AGPL-3.0-or-later",
       "access": "unpublished",
@@ -3623,7 +3660,7 @@
       "kind": "package",
       "scope": "Optional Rust implementation of numerical kernels, with Python reference paths in the supported workbench profiles.",
       "work_status": "in-progress",
-      "stage": "Released, 0.3.0 · independent distribution maintained alongside the workbench",
+      "stage": "Released · independent distribution maintained alongside the workbench",
       "source_date": "2026-12-02",
       "licence": "AGPL-3.0-or-later",
       "access": "unpublished",
@@ -3640,7 +3677,7 @@
       "kind": "tool",
       "scope": "Capture or import raw outcomes, retain provenance and derive reviewable summaries.",
       "work_status": "in-progress",
-      "stage": "In development · repository foundations and scoped development surfaces exist · no standalone release version",
+      "stage": "In development · repository foundations and scoped development surfaces exist",
       "source_date": "2026-12-02",
       "licence": "AGPL-3.0-or-later by file headers; no licence field in packaging",
       "access": "unpublished",
@@ -3657,7 +3694,7 @@
       "kind": "tool",
       "scope": "Compare circuit semantics, layout and global phase against scoped verification engines.",
       "work_status": "in-progress",
-      "stage": "In development · source paths exercise QCEC and PyZX · the full certificate workflow has no standalone release version",
+      "stage": "In development · source paths exercise QCEC and PyZX · the full certificate workflow is pending",
       "source_date": "2026-12-02",
       "licence": "AGPL-3.0-or-later",
       "access": "unpublished",
@@ -3674,7 +3711,7 @@
       "kind": "tool",
       "scope": "Assess declared mitigation panels against independent known answers, uncertainty and a matching calibration window.",
       "work_status": "in-progress",
-      "stage": "In development · development metadata is 0.1.0.dev0 · the complete witness operations and command-line release are pending",
+      "stage": "In development · the complete witness operations and command-line release are pending",
       "source_date": "2026-12-02",
       "licence": "AGPL-3.0-or-later",
       "access": "unpublished",
@@ -3708,11 +3745,11 @@
       "kind": "component",
       "scope": "Generic Kuramoto-XY model and Hamiltonian computation, configuration and resource budgets.",
       "work_status": "in-progress",
-      "stage": "Local scaffold · domain implementation planned · no standalone version",
+      "stage": "Scaffold · domain implementation planned",
       "source_date": "2026-12-02",
       "licence": "Undecided for independent release",
-      "access": "unpublished",
-      "url": null,
+      "access": "public",
+      "url": "https://github.com/anulum/scpn-qc-core",
       "local_repository": true,
       "repository": true,
       "release": null,
@@ -3725,11 +3762,11 @@
       "kind": "component",
       "scope": "Automatic differentiation, transform contracts, batching and optimisation.",
       "work_status": "in-progress",
-      "stage": "Local scaffold · domain implementation planned · no standalone version",
+      "stage": "Scaffold · domain implementation planned",
       "source_date": "2026-12-02",
       "licence": "Undecided for independent release",
-      "access": "unpublished",
-      "url": null,
+      "access": "public",
+      "url": "https://github.com/anulum/scpn-qc-ad",
       "local_repository": true,
       "repository": true,
       "release": null,
@@ -3759,11 +3796,11 @@
       "kind": "component",
       "scope": "Model and circuit frontends, intermediate representations, interchange and code generation.",
       "work_status": "in-progress",
-      "stage": "Local scaffold · domain implementation planned · no standalone version",
+      "stage": "Scaffold · domain implementation planned",
       "source_date": "2026-12-02",
       "licence": "Undecided for independent release",
-      "access": "unpublished",
-      "url": null,
+      "access": "public",
+      "url": "https://github.com/anulum/scpn-qc-compiler",
       "local_repository": true,
       "repository": true,
       "release": null,
@@ -3776,11 +3813,11 @@
       "kind": "component",
       "scope": "Quantum tapes, gradient execution and interfaces to numerical and machine-learning frameworks.",
       "work_status": "in-progress",
-      "stage": "Local scaffold · domain implementation planned · no standalone version",
+      "stage": "Scaffold · domain implementation planned",
       "source_date": "2026-12-02",
       "licence": "Undecided for independent release",
-      "access": "unpublished",
-      "url": null,
+      "access": "public",
+      "url": "https://github.com/anulum/scpn-qc-qnode",
       "local_repository": true,
       "repository": true,
       "release": null,
@@ -3810,11 +3847,11 @@
       "kind": "component",
       "scope": "Methods for reducing specified noise effects and reporting their limits.",
       "work_status": "in-progress",
-      "stage": "Local scaffold · domain implementation planned · no standalone version",
+      "stage": "Scaffold · domain implementation planned",
       "source_date": "2026-12-02",
       "licence": "Undecided for independent release",
-      "access": "unpublished",
-      "url": null,
+      "access": "public",
+      "url": "https://github.com/anulum/scpn-qc-mitigation",
       "local_repository": true,
       "repository": true,
       "release": null,
@@ -3827,11 +3864,11 @@
       "kind": "component",
       "scope": "Quantum error correction and fault-tolerant resource reporting.",
       "work_status": "in-progress",
-      "stage": "Local scaffold · domain implementation planned · no standalone version",
+      "stage": "Scaffold · domain implementation planned",
       "source_date": "2026-12-02",
       "licence": "Undecided for independent release",
-      "access": "unpublished",
-      "url": null,
+      "access": "public",
+      "url": "https://github.com/anulum/scpn-qc-qec",
       "local_repository": true,
       "repository": true,
       "release": null,
@@ -3895,11 +3932,11 @@
       "kind": "component",
       "scope": "Domain application adapters, quantum randomness, cryptography and sensing.",
       "work_status": "in-progress",
-      "stage": "Local scaffold · domain implementation planned · no standalone version",
+      "stage": "Scaffold · domain implementation planned",
       "source_date": "2026-12-02",
       "licence": "Undecided for independent release",
-      "access": "unpublished",
-      "url": null,
+      "access": "public",
+      "url": "https://github.com/anulum/scpn-qc-apps",
       "local_repository": true,
       "repository": true,
       "release": null,
@@ -3929,11 +3966,11 @@
       "kind": "component",
       "scope": "Visual model, circuit, result and evidence workflows through the shared Studio platform.",
       "work_status": "in-progress",
-      "stage": "Local scaffold · domain implementation planned · no standalone version · quantum Studio is available in the workbench",
+      "stage": "Scaffold · domain implementation planned · quantum Studio is available in the workbench",
       "source_date": "2026-12-02",
       "licence": "Undecided for independent release",
-      "access": "unpublished",
-      "url": null,
+      "access": "public",
+      "url": "https://github.com/anulum/scpn-qc-studio",
       "local_repository": true,
       "repository": true,
       "release": null,
@@ -3946,11 +3983,11 @@
       "kind": "component",
       "scope": "Paper-specific models, data and experimental SCPN adapters.",
       "work_status": "in-progress",
-      "stage": "Local scaffold · domain implementation planned · no standalone version",
+      "stage": "Scaffold · domain implementation planned",
       "source_date": "2026-12-02",
       "licence": "Undecided for independent release",
-      "access": "unpublished",
-      "url": null,
+      "access": "public",
+      "url": "https://github.com/anulum/scpn-qc-research",
       "local_repository": true,
       "repository": true,
       "release": null,
@@ -3963,11 +4000,11 @@
       "kind": "tool",
       "scope": "Compare model predictions and replay observations for matched circuits and shot identities, with uncertainty and calibration scope.",
       "work_status": "in-progress",
-      "stage": "Local scaffold · domain implementation planned · no standalone version",
+      "stage": "Scaffold · domain implementation planned",
       "source_date": "2026-12-02",
       "licence": "Undecided for independent release",
-      "access": "unpublished",
-      "url": null,
+      "access": "public",
+      "url": "https://github.com/anulum/noise-model-witness",
       "local_repository": true,
       "repository": true,
       "release": null,
@@ -3980,11 +4017,11 @@
       "kind": "tool",
       "scope": "Recompute a published benchmark claim such as quantum volume or logical error from declared definitions and original data.",
       "work_status": "in-progress",
-      "stage": "Local scaffold · domain implementation planned · no standalone version",
+      "stage": "Scaffold · domain implementation planned",
       "source_date": "2026-12-02",
       "licence": "Undecided for independent release",
-      "access": "unpublished",
-      "url": null,
+      "access": "public",
+      "url": "https://github.com/anulum/vendor-claim-recomputer",
       "local_repository": true,
       "repository": true,
       "release": null,
@@ -4014,11 +4051,11 @@
       "kind": "tool",
       "scope": "Compare software derivatives with analytic, parameter-shift and finite-difference references over declared cases.",
       "work_status": "in-progress",
-      "stage": "Local scaffold · domain implementation planned · no standalone version",
+      "stage": "Scaffold · domain implementation planned",
       "source_date": "2026-12-02",
       "licence": "Undecided for independent release",
-      "access": "unpublished",
-      "url": null,
+      "access": "public",
+      "url": "https://github.com/anulum/gradient-witness",
       "local_repository": true,
       "repository": true,
       "release": null,
@@ -4031,11 +4068,11 @@
       "kind": "tool",
       "scope": "Check specific interchange, adapter and provenance clauses against their normative definitions and actual entry points.",
       "work_status": "in-progress",
-      "stage": "Local scaffold · domain implementation planned · no standalone version",
+      "stage": "Scaffold · domain implementation planned",
       "source_date": "2026-12-02",
       "licence": "Undecided for independent release",
-      "access": "unpublished",
-      "url": null,
+      "access": "public",
+      "url": "https://github.com/anulum/conformance-witness",
       "local_repository": true,
       "repository": true,
       "release": null,
@@ -4089,7 +4126,7 @@
       "url": "https://github.com/anulum/probantia",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.0.1",
       "shared_with": []
     },
     {
@@ -4106,7 +4143,7 @@
       "url": "https://github.com/anulum/probantia-admission",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.0.1",
       "shared_with": []
     },
     {
@@ -4123,7 +4160,7 @@
       "url": "https://github.com/anulum/congruentia-benchmark",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.1",
       "shared_with": []
     },
     {
@@ -4140,7 +4177,7 @@
       "url": "https://github.com/anulum/probantia-experiments",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.0.1",
       "shared_with": []
     },
     {
@@ -4157,7 +4194,7 @@
       "url": "https://github.com/anulum/probantia-registry",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.0.1",
       "shared_with": []
     },
     {
@@ -4174,7 +4211,7 @@
       "url": "https://github.com/anulum/probantia-agent-calibration",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.0.1",
       "shared_with": []
     },
     {
@@ -4191,24 +4228,24 @@
       "url": "https://github.com/anulum/probantia-laboratory-bridge",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.0.1",
       "shared_with": []
     }
   ],
   "package_versions": [
     {
       "name": "synapse-channel",
-      "version": "0.99.71",
+      "version": "0.99.74",
       "source_url": "https://pypi.org/pypi/synapse-channel/json",
-      "source_sha256": "b55f5022802c35ee8ec6b22e2cdc05c89f82bc2a8126b1863b0e6992d0c541a9",
-      "retrieved_at_utc": "2026-12-04T18:53:16.668058+00:00"
+      "source_sha256": "52c3a765b549b718e8a6a6da2e6a5b9110ba56638098dbe553f1687eac33b42d",
+      "retrieved_at_utc": "2026-12-08T00:00:00+00:00"
     },
     {
       "name": "scpn-phase-orchestrator",
-      "version": "1.5.0",
+      "version": "1.6.0",
       "source_url": "https://pypi.org/pypi/scpn-phase-orchestrator/json",
-      "source_sha256": "2c82d8fe34a58d715b8ac88e03e2fb1faad1d608152dc6eff8d2c11ca3b2af79",
-      "retrieved_at_utc": "2026-12-04T18:53:16.668058+00:00"
+      "source_sha256": "4738aa3ac4e8cd88ee0133a99322cce6af9b6af41fc66839526c3c35efa7ef1b",
+      "retrieved_at_utc": "2026-12-08T00:00:00+00:00"
     },
     {
       "name": "spo-kernel",
@@ -4219,17 +4256,17 @@
     },
     {
       "name": "director-ai",
-      "version": "3.21.0",
+      "version": "4.0.0",
       "source_url": "https://pypi.org/pypi/director-ai/json",
-      "source_sha256": "e869892f78f5421f1b143849a8a01bc59b265d2aa788f8dee93cf59fe4ca278b",
-      "retrieved_at_utc": "2026-12-04T18:53:16.668058+00:00"
+      "source_sha256": "3e756ab7f8288715a7c29a1b7b8a1de01ec50b10fda8a4dcd2a1b7c61bbd7aa9",
+      "retrieved_at_utc": "2026-12-08T00:00:00+00:00"
     },
     {
       "name": "director-ai-lite",
-      "version": "3.21.0",
+      "version": "4.0.0",
       "source_url": "https://pypi.org/pypi/director-ai-lite/json",
-      "source_sha256": "52867100081c35ab8c7295cfe8893d086bc2c6a8790b15fb2449f58188cfcae7",
-      "retrieved_at_utc": "2026-12-04T18:53:16.668058+00:00"
+      "source_sha256": "bc9bab73def859c61367773dffa0998f37e6bbef390c48423c39261119ea7b5c",
+      "retrieved_at_utc": "2026-12-08T00:00:00+00:00"
     },
     {
       "name": "scpn-quantum-control",
@@ -4261,10 +4298,10 @@
     },
     {
       "name": "scpn-control",
-      "version": "0.24.0",
+      "version": "0.25.0",
       "source_url": "https://pypi.org/pypi/scpn-control/json",
-      "source_sha256": "16fae4f053067f56e9f732862077344774de8b5ad723decf21e1d86063958ca1",
-      "retrieved_at_utc": "2026-12-04T18:53:16.668058+00:00"
+      "source_sha256": "14798d70c3c4cb92eb3e3371a34bd078b5801d7bc7072c368eba512bfb14f589",
+      "retrieved_at_utc": "2026-12-08T00:00:00+00:00"
     },
     {
       "name": "oscillatools",
@@ -4282,10 +4319,10 @@
     },
     {
       "name": "scpn-studio-platform",
-      "version": "0.11.3",
+      "version": "0.11.4",
       "source_url": "https://pypi.org/pypi/scpn-studio-platform/json",
-      "source_sha256": "fb38f9f305d8bbb521d8b631500199f5cae0e229f1aa08ee7292c9d3a97a7fc3",
-      "retrieved_at_utc": "2026-12-04T18:53:16.668058+00:00"
+      "source_sha256": "70f5631c2b4e7e8134b7b16e3c6524ec53ff49f0dbacb99604919358ae1fac2a",
+      "retrieved_at_utc": "2026-12-08T00:00:00+00:00"
     },
     {
       "name": "sc-neurocore-engine",
@@ -4310,10 +4347,10 @@
     },
     {
       "name": "remanentia",
-      "version": "0.5.0",
+      "version": "0.6.0",
       "source_url": "https://pypi.org/pypi/remanentia/json",
-      "source_sha256": "5aab766ba4dccb228581e3af0d74dbaa9b59ec01d1dab9aa20cc4fd380518960",
-      "retrieved_at_utc": "2026-12-04T18:53:16.668058+00:00"
+      "source_sha256": "75e7a4fd62a5a0a134445cae928c346f87f396aa90f0c9e6ce57cd338b1dd74f",
+      "retrieved_at_utc": "2026-12-08T00:00:00+00:00"
     },
     {
       "name": "backfire-kernel",
@@ -4335,6 +4372,13 @@
       "source_url": "https://pypi.org/pypi/loop-timing-witness/json",
       "source_sha256": "e1ee78e5d568367fff6b2ded07205cfdd0e7c85d1a4d4ffdb66cece8f0a0553e",
       "retrieved_at_utc": "2026-12-04T18:53:16.668058+00:00"
+    },
+    {
+      "name": "congruentia-benchmark",
+      "version": "0.1.1",
+      "source_url": "https://pypi.org/pypi/congruentia-benchmark/json",
+      "source_sha256": "86780a3f089962851333d41cf1cb675a4a2e7ff0de240979d42f34ea480b76b3",
+      "retrieved_at_utc": "2026-12-08T00:00:00+00:00"
     }
   ],
   "inventory_sources": [
@@ -4488,7 +4532,8 @@
       "version": "Version",
       "other": "Additional public research record",
       "other_note": "Fusion Equilibrium Challenge is a public reproduction package created on 14 October 2026, after the group inventory. It is listed separately to preserve the dated group totals. Results and limitations belong to its own record.",
-      "portals": "Reactor family portals"
+      "portals": "Reactor family portals",
+      "release": "release"
     },
     "sk": {
       "labels": [
@@ -4527,7 +4572,8 @@
       "version": "Verzia",
       "other": "Ďalší verejný výskumný záznam",
       "other_note": "Fusion Equilibrium Challenge je verejný reprodukčný balík vytvorený 14. októbra 2026, po inventári skupín. Uvádzame ho samostatne, aby zostali zachované dátované počty skupín. Výsledky a obmedzenia sú v jeho vlastnom zázname.",
-      "portals": "Portály reaktorových rodín"
+      "portals": "Portály reaktorových rodín",
+      "release": "vydanie"
     },
     "de": {
       "labels": [
@@ -4566,7 +4612,8 @@
       "version": "Version",
       "other": "Weiterer öffentlicher Forschungsdatensatz",
       "other_note": "Fusion Equilibrium Challenge ist ein öffentliches Reproduktionspaket vom 14. Oktober 2026, nach dem Gruppeninventar. Es wird separat aufgeführt, damit die datierten Gruppensummen erhalten bleiben. Ergebnisse und Einschränkungen stehen im eigenen Datensatz.",
-      "portals": "Portale der Reaktorfamilien"
+      "portals": "Portale der Reaktorfamilien",
+      "release": "Release"
     },
     "zh": {
       "labels": [
@@ -4605,7 +4652,8 @@
       "version": "版本",
       "other": "其他公开研究记录",
       "other_note": "Fusion Equilibrium Challenge 是 2026 年 10 月 14 日创建的公开复现软件包，晚于各组清单。为保留带日期的组内总数，在此单独列出。结果及限制见其自身记录。",
-      "portals": "反应堆家族门户"
+      "portals": "反应堆家族门户",
+      "release": "发布"
     },
     "ja": {
       "labels": [
@@ -4644,7 +4692,8 @@
       "version": "バージョン",
       "other": "追加の公開研究記録",
       "other_note": "Fusion Equilibrium Challenge はグループ一覧作成後の 2026 年 10 月 14 日に作成された公開再現パッケージです。日付付きグループ総数を維持するため、別に掲載します。結果と制約はその記録に記載されています。",
-      "portals": "原子炉ファミリーのポータル"
+      "portals": "原子炉ファミリーのポータル",
+      "release": "リリース"
     }
   }
 }

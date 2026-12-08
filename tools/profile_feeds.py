@@ -42,11 +42,11 @@ BLOCKS = ("releases", "publication")
 NO_BREAK_HYPHEN = "\u2011"  # keeps a date on one line in a narrow table column
 
 HEADINGS: dict[str, dict[str, str]] = {
-    "README.md": {"releases": "Latest release of each project", "publication": "Latest publication"},
-    "README.de.md": {"releases": "Neuestes Release je Projekt", "publication": "Neueste Publikation"},
-    "README.sk.md": {"releases": "Posledné vydanie každého projektu", "publication": "Najnovšia publikácia"},
-    "README.zh-CN.md": {"releases": "各项目最新发布", "publication": "最新出版物"},
-    "README.ja.md": {"releases": "プロジェクトごとの最新リリース", "publication": "最新の出版物"},
+    "README.md": {"releases": "Latest releases, one per project", "publication": "Latest publication"},
+    "README.de.md": {"releases": "Neueste Releases, eines je Projekt", "publication": "Neueste Publikation"},
+    "README.sk.md": {"releases": "Najnovšie vydania, jedno na projekt", "publication": "Najnovšia publikácia"},
+    "README.zh-CN.md": {"releases": "最新发布（每个项目一个）", "publication": "最新出版物"},
+    "README.ja.md": {"releases": "最新リリース（プロジェクトごとに 1 件）", "publication": "最新の出版物"},
 }
 COLUMNS: dict[str, dict[str, str]] = {
     "README.md": {
@@ -98,11 +98,20 @@ COLUMNS: dict[str, dict[str, str]] = {
 NEWS_LINK = "[anulum.li/news](https://anulum.li/news/)"
 ZENODO_LINK = "[Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22)"
 SOURCE_NOTE: dict[str, str] = {
-    "README.md": f"Rendered from {NEWS_LINK} (the projects' CHANGELOG files) and {ZENODO_LINK} on {{date}}.",
-    "README.de.md": f"Gerendert aus {NEWS_LINK} (den CHANGELOG-Dateien der Projekte) und {ZENODO_LINK} am {{date}}.",
-    "README.sk.md": f"Vykreslené z {NEWS_LINK} (súbory CHANGELOG projektov) a {ZENODO_LINK} dňa {{date}}.",
-    "README.zh-CN.md": f"根据 {NEWS_LINK}（各项目的 CHANGELOG 文件）和 {ZENODO_LINK} 于 {{date}} 生成。",
-    "README.ja.md": f"{NEWS_LINK}（各プロジェクトの CHANGELOG）と {ZENODO_LINK} から {{date}} に生成。",
+    "README.md": (
+        f"Rendered from the public repositories' release tags and CHANGELOG files, {NEWS_LINK} and {ZENODO_LINK} "
+        "on {date}."
+    ),
+    "README.de.md": (
+        f"Gerendert aus den Release-Tags und CHANGELOG-Dateien der öffentlichen Repositories, {NEWS_LINK} und "
+        f"{ZENODO_LINK} am {{date}}."
+    ),
+    "README.sk.md": (
+        f"Vykreslené z tagov vydaní a súborov CHANGELOG verejných repozitárov, z {NEWS_LINK} a {ZENODO_LINK} "
+        "dňa {date}."
+    ),
+    "README.zh-CN.md": f"根据公开仓库的发布标签和 CHANGELOG 文件、{NEWS_LINK} 以及 {ZENODO_LINK} 于 {{date}} 生成。",
+    "README.ja.md": f"公開リポジトリのリリースタグと CHANGELOG、{NEWS_LINK}、{ZENODO_LINK} から {{date}} に生成。",
 }
 RESOURCE_LABELS = {
     "publication/preprint": "Preprint",
@@ -233,13 +242,19 @@ def latest_per_project(items: list[dict[str, str]], limit: int) -> list[dict[str
 
 
 def refresh(data: dict[str, Any]) -> dict[str, Any]:
-    """Fetch both sources and write the cache."""
+    """Fetch both sources and write the cache.
+
+    The news feed gives the latest item of each project (``news``), which supplies
+    release headlines. The release table itself (``releases``) is built from the local
+    canon by ``tools/profile_sync.py`` and is kept as it is here.
+    """
     feeds = data["feeds"]
+    previous = json.loads(CACHE.read_text(encoding="utf-8")) if CACHE.is_file() else {}
     cache = {
         "fetched_at": dt.datetime.now(dt.UTC).date().isoformat(),
-        "releases": latest_per_project(
-            parse_feed(fetch(feeds["news_feed"], "application/rss+xml, application/xml"), 10_000),
-            feeds["releases_shown"],
+        "releases": previous.get("releases", []),
+        "news": latest_per_project(
+            parse_feed(fetch(feeds["news_feed"], "application/rss+xml, application/xml"), 10_000), 10_000
         ),
         "zenodo": fetch_zenodo(data["profile"]["orcid"].rsplit("/", 1)[-1]),
     }
