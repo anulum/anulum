@@ -55,7 +55,6 @@ Prehľad osobného profilu GitHub
   <a href="#aktuálne-zameranie">Aktuálne zameranie</a> ·
   <a href="#mapa-ekosystému">Ekosystém</a> ·
   <a href="#výskumné-výstupy">Výskumné výstupy</a> ·
-  <a href="#inžinierske-štandardy">Štandardy</a> ·
   <a href="#spolupráca">Spolupráca</a>
 </p>
 
@@ -734,32 +733,6 @@ postavené na PyO3 a Maturin, ciele WebAssembly, natívne SIMD cesty, vedecké
 notebooky a viacjazyčnú dokumentáciu API.
 
 </details>
-
-## Inžinierske štandardy
-
-<p>
-  <img alt="pytest" src="assets/badges/pytest.sk.svg">
-  <img alt="Ruff" src="assets/badges/ruff.sk.svg">
-  <img alt="mypy" src="assets/badges/mypy.sk.svg">
-  <img alt="Cargo" src="assets/badges/cargo.sk.svg">
-  <img alt="CodeQL" src="assets/badges/codeql.sk.svg">
-  <img alt="REUSE" src="assets/badges/reuse.sk.svg">
-  <img alt="GitHub Actions" src="assets/badges/github-actions.svg">
-</p>
-
-Konkrétne praktiky sa vyberajú podľa rizika a rozsahu repozitára; nie každý
-repozitár používa každý nástroj.
-
-| Oblasť kvality | Používané praktiky |
-|---|---|
-| Správnosť | Deterministické pytest a Cargo testy, coverage gates citlivé na vetvy, paritné testy, regresné fixtures a explicitné negatívne prípady |
-| Statická kvalita | Formátovanie a lint v Ruffe, strict mypy tam, kde je deklarovaný, Cargo fmt, Clippy so zakázanými warnings a kontroly API kontraktov |
-| Reprodukovateľnosť | Hash-pinned závislosti, protokoly zapísané pred behom, surové balíky výsledkov, obsahové digesty, metadáta benchmarkov a opakovateľné auditné záznamy |
-| Bezpečnosť | Bandit, CodeQL a scorecards tam, kde sú zapnuté, modely hrozieb, minimálna autorita, hranice tajomstiev a kontrola závislostí |
-| Dodávateľský reťazec | Hlavičky SPDX, kontroly REUSE 3.x, SBOM tam, kde je relevantný, pinned CI actions, podpísané alebo digestom viazané dôkazy a release manifesty |
-| Polyglotné overovanie | Parita Python/Rust, mosty PyO3 a Maturin, testy v Go a Julii, buildy Lean, ciele WebAssembly a kontroly RTL/formálne tam, kde sú relevantné |
-| Dokumentácia | Buildy MkDocs/Sphinx so zlyhaním na warning alebo strict, generované API referencie, architektonické rozhodnutia, validačné záznamy a explicitné non-claims |
-| Dodávanie | Lokálne preflight gates repozitárov, CI workflowy, balíky na PyPI, wheels a zdrojové distribúcie, kontajnery a benchmarkové sady |
 
 ## Dôkazy namiesto sloganov
 

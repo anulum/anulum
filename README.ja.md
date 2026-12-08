@@ -53,7 +53,7 @@ GitHub 個人プロフィール概要
 <p align="center">
   <a href="#projects">プロジェクト</a> · <a href="#current-focus">現在の重点</a> ·
   <a href="#portfolio-ecosystem">ポートフォリオ・エコシステム</a> · <a href="#research-output">研究成果</a> ·
-  <a href="#engineering-practice">エンジニアリング実践</a> · <a href="#collaboration">協力</a>
+  <a href="#collaboration">協力</a>
 </p>
 
 スイスを拠点とする独立研究者・システムエンジニアとして、Anulum の名で科学技術ソフトウェアを開発し、運営ルールを備えた研究組織を構築しています。活動中の 6 つのグループが、炉システム、統合と制御、エージェントの協調と保証、ニューロモーフィック計算、量子計算、科学的発見と実験を担当し、ANULUM Company Operations が事業運営を担います。FLUCTARA は、生成と測定を行う構造化オーディオの製品で、[fluctara.com](https://fluctara.com/) で一般に提供しています。リリース済みソフトウェア、アーキテクチャ設計、ワールドモデル開発、計画段階のハードウェア成果では、エビデンスが裏付ける範囲がそれぞれ異なります。最終的な目標は独立した研究所の設立であり、研究所と会社の共同設立をパートナーに提案しています。
@@ -709,32 +709,6 @@ ATLAS-REACTORUM を含む 56 件の所属リポジトリ。27 件が公開、29 
 ポートフォリオには、保守されている protobuf/gRPC の契約仕様、PyO3 と Maturin による Python–Rust ブリッジ、WebAssembly ターゲット、ネイティブ SIMD 実装、科学技術計算用ノートブック、多言語の API ドキュメントも含まれます。
 
 </details>
-
-<a id="engineering-practice"></a>
-## エンジニアリング実践
-
-<p>
-  <img alt="pytest" src="assets/badges/pytest.ja.svg">
-  <img alt="Ruff" src="assets/badges/ruff.ja.svg">
-  <img alt="mypy" src="assets/badges/mypy.ja.svg">
-  <img alt="Cargo" src="assets/badges/cargo.ja.svg">
-  <img alt="CodeQL" src="assets/badges/codeql.ja.svg">
-  <img alt="REUSE" src="assets/badges/reuse.ja.svg">
-  <img alt="GitHub Actions" src="assets/badges/github-actions.svg">
-</p>
-
-実践は各リポジトリのリスクと範囲に応じて適用しており、すべてのリポジトリがすべてのツールを実行するわけではありません。
-
-| 品質の観点 | ポートフォリオで用いる実践 |
-|---|---|
-| 正確性 | 決定論的な pytest と Cargo のテストスイート、分岐を考慮したカバレッジ基準、実装間の一致テスト、回帰テスト用の固定データ、明示的な否定ケース |
-| 静的品質 | Ruff による整形と静的チェック、宣言した範囲での strict mypy、Cargo fmt、警告をエラーとする Clippy、API 契約のチェック |
-| 再現性 | ハッシュで固定した依存関係のロックファイル、実行前にコミットしたプロトコル、生の結果パック、コンテンツダイジェスト、ベンチマークのメタデータ、再生可能な監査記録 |
-| セキュリティ | 有効化している範囲での Bandit、CodeQL、Scorecards、脅威モデル、最小権限での実行、シークレットの取り扱い範囲の明確化、依存関係レビュー |
-| サプライチェーン | SPDX ヘッダー、REUSE 3.x のチェック、該当する場合の SBOM 生成、バージョンを固定した CI アクション、署名付きまたはダイジェストにひも付けたエビデンス、リリースマニフェスト |
-| 多言語の検証 | Python と Rust の一致確認、PyO3 と Maturin のブリッジ、Go と Julia のテスト、Lean のビルド、WebAssembly ターゲット、該当する場合の RTL と形式チェック |
-| ドキュメント | 警告をエラーとして扱う、または厳格モードで実行する MkDocs/Sphinx ビルド、自動生成した API リファレンス、設計判断、検証記録、主張しない事項の明記 |
-| 配布 | リポジトリごとの事前チェック、CI ワークフロー、PyPI パッケージ、wheel とソース配布物、コンテナ、ベンチマーク用ハーネス |
 
 ## スローガンではなくエビデンス
 

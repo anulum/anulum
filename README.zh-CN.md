@@ -53,7 +53,7 @@ GitHub 个人资料概览
 <p align="center">
   <a href="#projects">项目</a> · <a href="#current-focus">当前重点</a> ·
   <a href="#portfolio-ecosystem">项目组合生态系统</a> · <a href="#research-output">研究产出</a> ·
-  <a href="#engineering-practice">工程实践</a> · <a href="#collaboration">合作</a>
+  <a href="#collaboration">合作</a>
 </p>
 
 我是常驻瑞士的独立研究人员和系统工程师，以 Anulum 名义开发科学软件，并建设一个具有治理机制的研究组织。六个活跃的研究组分别负责反应堆系统、集成与控制、智能体协调与保障、神经形态计算、量子计算以及科学发现与实验；ANULUM Company Operations 负责公司层面的事务。FLUCTARA 是一款经生成并测量的结构化音频产品，已在 [fluctara.com](https://fluctara.com/) 面向公众提供。已发布的软件、架构工作、世界模型开发和计划中的硬件产出各有其证据边界。最终目标是创建一所独立研究所；我们寻求与伙伴共同创建研究所和公司。
@@ -709,32 +709,6 @@ GitHub 个人资料概览
 项目组合还包括维护中的 protobuf/gRPC 契约、通过 PyO3 和 Maturin 构建的 Python–Rust 桥接、WebAssembly 编译目标、原生 SIMD 实现路径、科学计算笔记本，以及多语言 API 文档。
 
 </details>
-
-<a id="engineering-practice"></a>
-## 工程实践
-
-<p>
-  <img alt="pytest" src="assets/badges/pytest.zh.svg">
-  <img alt="Ruff" src="assets/badges/ruff.zh.svg">
-  <img alt="mypy" src="assets/badges/mypy.zh.svg">
-  <img alt="Cargo" src="assets/badges/cargo.zh.svg">
-  <img alt="CodeQL" src="assets/badges/codeql.zh.svg">
-  <img alt="REUSE" src="assets/badges/reuse.zh.svg">
-  <img alt="GitHub Actions" src="assets/badges/github-actions.svg">
-</p>
-
-具体实践依据每个仓库的风险和范围选择，并非每个仓库都运行所有工具。
-
-| 质量维度 | 项目组合中使用的实践 |
-|---|---|
-| 正确性 | 确定性的 pytest 与 Cargo 测试套件、考虑分支的覆盖率门槛、实现一致性测试、回归测试固定数据和明确的反向用例 |
-| 静态质量 | 使用 Ruff 进行格式化和静态检查、在明确声明处使用严格模式 mypy、Cargo fmt、将警告视为错误的 Clippy 以及 API 契约检查 |
-| 可复现性 | 以哈希固定的依赖锁文件、运行前提交的协议、原始结果包、内容摘要、基准测试元数据和可重放的审计记录 |
-| 安全 | 在启用处使用 Bandit、CodeQL 和 Scorecards，并采用威胁模型、最小权限执行、密钥等敏感信息的边界和依赖审查 |
-| 供应链 | SPDX 文件头、REUSE 3.x 检查、适用时生成 SBOM、固定版本的 CI Actions、经签名或与摘要绑定的证据，以及发布清单 |
-| 多语言验证 | Python 与 Rust 实现的一致性检查、PyO3 和 Maturin 桥接、Go 与 Julia 测试、Lean 构建、WebAssembly 编译目标，以及适用时的 RTL 和形式化检查 |
-| 文档 | 将警告视为错误或严格模式的 MkDocs/Sphinx 构建、自动生成的 API 参考、架构决策、验证记录，以及明确列出的不作主张事项 |
-| 交付 | 仓库内的预检门槛、CI 工作流、PyPI 软件包、wheel 与源码发行包、容器以及基准测试框架 |
 
 ## 证据，而非口号
 

@@ -55,7 +55,6 @@ Personal GitHub profile overview
   <a href="#current-focus">Current focus</a> ·
   <a href="#portfolio-ecosystem">Ecosystem</a> ·
   <a href="#research-output">Research output</a> ·
-  <a href="#engineering-practice">Standards</a> ·
   <a href="#collaboration">Collaboration</a>
 </p>
 
@@ -736,32 +735,6 @@ bridges built with PyO3 and Maturin, WebAssembly targets, native SIMD paths,
 scientific notebooks, and multi-language API documentation.
 
 </details>
-
-## Engineering practice
-
-<p>
-  <img alt="pytest" src="assets/badges/pytest.en.svg">
-  <img alt="Ruff" src="assets/badges/ruff.en.svg">
-  <img alt="mypy" src="assets/badges/mypy.en.svg">
-  <img alt="Cargo" src="assets/badges/cargo.en.svg">
-  <img alt="CodeQL" src="assets/badges/codeql.en.svg">
-  <img alt="REUSE" src="assets/badges/reuse.en.svg">
-  <img alt="GitHub Actions" src="assets/badges/github-actions.svg">
-</p>
-
-Practices are applied according to each repository's risk and scope. Not every
-repository runs every tool.
-
-| Quality dimension | Practices used across the portfolio |
-|---|---|
-| Correctness | Deterministic pytest and Cargo suites, branch-aware coverage gates, parity tests, regression fixtures, and explicit negative cases |
-| Static quality | Ruff formatting and linting, strict mypy where declared, Cargo fmt, Clippy with warnings denied, and API-contract checks |
-| Reproducibility | Hash-pinned dependency locks, protocols committed before the run, raw result packs, content digests, benchmark metadata, and replayable audit records |
-| Security | Bandit, CodeQL and scorecards where enabled, threat models, least-authority execution, secret boundaries, and dependency review |
-| Supply chain | SPDX headers, REUSE 3.x checks, SBOM generation where applicable, pinned CI actions, signed or digest-bound evidence, and release manifests |
-| Polyglot verification | Python/Rust parity, PyO3 and Maturin bridges, Go and Julia tests, Lean builds, WebAssembly targets, and RTL/formal checks where relevant |
-| Documentation | Warning-fatal or strict MkDocs/Sphinx builds, generated API references, architecture decisions, validation records, and explicit non-claims |
-| Delivery | Repository-local preflight gates, CI workflows, PyPI packages, wheels and source distributions, containers, and benchmark harnesses |
 
 ## Evidence, not slogans
 

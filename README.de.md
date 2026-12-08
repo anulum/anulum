@@ -55,7 +55,6 @@ Persönliche GitHub-Profilübersicht
   <a href="#aktueller-fokus">Aktueller Fokus</a> ·
   <a href="#ökosystemkarte">Ökosystem</a> ·
   <a href="#forschungsergebnisse">Forschungsergebnisse</a> ·
-  <a href="#engineering-standards">Standards</a> ·
   <a href="#zusammenarbeit">Zusammenarbeit</a>
 </p>
 
@@ -739,32 +738,6 @@ Maturin gebaute Python-Rust-Brücken, WebAssembly-Ziele, native SIMD-Pfade,
 wissenschaftliche Notebooks und mehrsprachige API-Dokumentation.
 
 </details>
-
-## Engineering-Standards
-
-<p>
-  <img alt="pytest" src="assets/badges/pytest.de.svg">
-  <img alt="Ruff" src="assets/badges/ruff.de.svg">
-  <img alt="mypy" src="assets/badges/mypy.de.svg">
-  <img alt="Cargo" src="assets/badges/cargo.de.svg">
-  <img alt="CodeQL" src="assets/badges/codeql.de.svg">
-  <img alt="REUSE" src="assets/badges/reuse.de.svg">
-  <img alt="GitHub Actions" src="assets/badges/github-actions.svg">
-</p>
-
-Die konkrete Auswahl richtet sich nach Risiko und Umfang des jeweiligen
-Repositorys; nicht jedes Repository führt jedes Werkzeug aus.
-
-| Qualitätsbereich | Verwendete Praktiken |
-|---|---|
-| Korrektheit | Deterministische pytest- und Cargo-Suiten, zweigsensitive Coverage-Gates, Paritätstests, Regressions-Fixtures und explizite Negativfälle |
-| Statische Qualität | Ruff-Formatierung und -Linting, striktes mypy wo deklariert, Cargo fmt, Clippy mit verbotenen Warnungen und API-Vertragsprüfungen |
-| Reproduzierbarkeit | Hash-fixierte Abhängigkeiten, vor dem Lauf festgeschriebene Protokolle, Rohdatenpakete, Inhaltsdigests, Benchmark-Metadaten und wiederholbare Auditaufzeichnungen |
-| Sicherheit | Bandit, CodeQL und Scorecards wo aktiviert, Bedrohungsmodelle, minimale Autorität, Geheimnisgrenzen und Abhängigkeitsprüfung |
-| Lieferkette | SPDX-Header, REUSE-3.x-Prüfungen, SBOMs wo anwendbar, fixierte CI-Actions, signierte oder digestgebundene Evidenz und Release-Manifeste |
-| Polyglotte Prüfung | Python/Rust-Parität, PyO3- und Maturin-Brücken, Go- und Julia-Tests, Lean-Builds, WebAssembly-Ziele sowie RTL- und Formalprüfungen wo relevant |
-| Dokumentation | Warnungsfatale oder strikte MkDocs/Sphinx-Builds, generierte API-Referenzen, Architekturentscheidungen, Validierungsakten und explizite Nicht-Claims |
-| Auslieferung | Repository-lokale Preflight-Gates, CI-Workflows, PyPI-Pakete, Wheels und Quelldistributionen, Container und Benchmark-Harnische |
 
 ## Evidenz statt Schlagworte
 
