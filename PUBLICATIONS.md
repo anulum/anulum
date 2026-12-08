@@ -7,8 +7,8 @@
 [Publications hub on anulum.li](https://anulum.li/papers/) ·
 [Releases and publications feed](https://anulum.li/news/)
 
-Zenodo inventory read on 2026-12-08: 59 records whose creator carries the ORCID
-above, 18 of publication type and 41 software archives. "Published"
+Zenodo inventory read on 2026-12-08: 63 records whose creator carries the ORCID
+above, 18 of publication type and 45 software archives. "Published"
 on this page means publicly deposited with a resolvable record. It does not imply
 journal acceptance or peer review. Titles are the records' own.
 
@@ -42,6 +42,11 @@ GitHub releases; the version in this table is the one the cited record represent
 
 | Date | Software | Archived version | DOI |
 |---|---|---:|---|
+| 2026-12-08 | SC-NeuroCore | 4.3.0 | [10.5281/zenodo.24964198](https://doi.org/10.5281/zenodo.24964198) |
+| 2026-12-08 | SCPN Reactor Kernels | 3.0.0 | [10.5281/zenodo.24963911](https://doi.org/10.5281/zenodo.24963911) |
+| 2026-12-08 | SCPN Mirror Core | 0.1.0 | [10.5281/zenodo.24960675](https://doi.org/10.5281/zenodo.24960675) |
+| 2026-12-08 | SCPN Z-Pinch Core | 0.1.0 | [10.5281/zenodo.24960228](https://doi.org/10.5281/zenodo.24960228) |
+| 2026-12-08 | SCPN Theta Pinch Core | 0.1.0 | [10.5281/zenodo.24960096](https://doi.org/10.5281/zenodo.24960096) |
 | 2026-12-08 | SCPN Spheromak Core | 0.1.0 | [10.5281/zenodo.24958975](https://doi.org/10.5281/zenodo.24958975) |
 | 2026-12-08 | SCPN RFP Core | 0.1.0 | [10.5281/zenodo.24958917](https://doi.org/10.5281/zenodo.24958917) |
 | 2026-12-08 | SCPN Stellarator Core | 0.1.0 | [10.5281/zenodo.24958717](https://doi.org/10.5281/zenodo.24958717) |
@@ -73,7 +78,6 @@ GitHub releases; the version in this table is the one the cited record represent
 | 2026-12-05 | Remanentia | 0.6.0 | [10.5281/zenodo.24852439](https://doi.org/10.5281/zenodo.24852439) |
 | 2026-12-04 | SCPN Control | 0.25.0 | [10.5281/zenodo.24856117](https://doi.org/10.5281/zenodo.24856117) |
 | 2026-11-21 | Loop Timing Witness | 0.4.0 | [10.5281/zenodo.24405489](https://doi.org/10.5281/zenodo.24405489) |
-| 2026-11-17 | SC-NeuroCore | 4.2.0 | [10.5281/zenodo.24319165](https://doi.org/10.5281/zenodo.24319165) |
 | 2026-11-12 | SCPN Fusion Core | 4.1.0 | [10.5281/zenodo.24166616](https://doi.org/10.5281/zenodo.24166616) |
 | 2026-10-29 | SCPN Quantum Control | 1.3.0 | [10.5281/zenodo.23762895](https://doi.org/10.5281/zenodo.23762895) |
 | 2026-10-19 | Fusion Equilibrium Challenge | 1.0.0 | [10.5281/zenodo.23480093](https://doi.org/10.5281/zenodo.23480093) |

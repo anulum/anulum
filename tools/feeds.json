@@ -3,6 +3,13 @@
   "releases": [
     {
       "date": "2026-12-08",
+      "project": "SC-NeuroCore",
+      "version": "v4.3.0",
+      "link": "https://github.com/anulum/sc-neurocore/releases/tag/v4.3.0",
+      "headline": "The curated summary of this release is docs/development/RELEASE_NOTES_v4.3.0.md, which is also the GitHub Release text."
+    },
+    {
+      "date": "2026-12-08",
       "project": "SCPN Lattice Fusion Core",
       "version": "v0.1.0",
       "link": "https://github.com/anulum/scpn-lattice-fusion-core/releases/tag/v0.1.0",
@@ -63,13 +70,6 @@
       "version": "v0.4.0",
       "link": "https://github.com/anulum/loop-timing-witness/releases/tag/v0.4.0",
       "headline": "published software archive"
-    },
-    {
-      "date": "2026-11-17",
-      "project": "SC-NeuroCore",
-      "version": "v4.2.0",
-      "link": "https://github.com/anulum/sc-neurocore/releases/tag/v4.2.0",
-      "headline": "The toolchain manifest's apt install pattern now reads each option one way only (-o with its value, or another word that starts with a dash)."
     },
     {
       "date": "2026-10-29",
@@ -145,6 +145,61 @@
     }
   ],
   "zenodo": [
+    {
+      "id": 24964198,
+      "doi": "10.5281/zenodo.24964198",
+      "conceptdoi": "10.5281/zenodo.18881374",
+      "title": "SC-NeuroCore: A Deterministic Stochastic Computing Framework for Neuromorphic Hardware Design",
+      "date": "2026-12-08",
+      "type": "software/",
+      "version": "4.3.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/sc-neurocore"
+    },
+    {
+      "id": 24963911,
+      "doi": "10.5281/zenodo.24963911",
+      "conceptdoi": "10.5281/zenodo.24963910",
+      "title": "SCPN Reactor Kernels",
+      "date": "2026-12-08",
+      "type": "software/",
+      "version": "3.0.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/scpn-reactor-kernels"
+    },
+    {
+      "id": 24960675,
+      "doi": "10.5281/zenodo.24960675",
+      "conceptdoi": "10.5281/zenodo.24960674",
+      "title": "SCPN Mirror Core",
+      "date": "2026-12-08",
+      "type": "software/",
+      "version": "0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/scpn-mirror-core"
+    },
+    {
+      "id": 24960228,
+      "doi": "10.5281/zenodo.24960228",
+      "conceptdoi": "10.5281/zenodo.24960227",
+      "title": "SCPN Z-Pinch Core",
+      "date": "2026-12-08",
+      "type": "software/",
+      "version": "0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/scpn-z-pinch-core"
+    },
+    {
+      "id": 24960096,
+      "doi": "10.5281/zenodo.24960096",
+      "conceptdoi": "10.5281/zenodo.24960095",
+      "title": "SCPN Theta Pinch Core",
+      "date": "2026-12-08",
+      "type": "software/",
+      "version": "0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/scpn-theta-pinch-core"
+    },
     {
       "id": 24958975,
       "doi": "10.5281/zenodo.24958975",
@@ -485,17 +540,6 @@
       "version": "0.4.0",
       "license": "agpl-3.0-or-later",
       "repository": "https://github.com/anulum/loop-timing-witness"
-    },
-    {
-      "id": 24319165,
-      "doi": "10.5281/zenodo.24319165",
-      "conceptdoi": "10.5281/zenodo.18881374",
-      "title": "SC-NeuroCore: A Deterministic Stochastic Computing Framework for Neuromorphic Hardware Design",
-      "date": "2026-11-17",
-      "type": "software/",
-      "version": "4.2.0",
-      "license": "agpl-3.0-or-later",
-      "repository": "https://github.com/anulum/sc-neurocore"
     },
     {
       "id": 24166616,
