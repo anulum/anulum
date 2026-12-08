@@ -228,7 +228,7 @@ class CheckedInStateTests(unittest.TestCase):
         listed = next(r for r in self.cache["zenodo"] if str(r["id"]) in self.data["record_projects"])
         project = self.data["record_projects"][str(listed["id"])]
         new = dict(listed, id=999999997, doi="10.5281/zenodo.999999997", version="9.9.10")
-        records = [record for record in self.cache["zenodo"] if record is not listed] + [new]
+        records = [new]  # only the new version: the listed one has left the inventory
         concepts = self.data["concept_projects"]
         self.assertEqual(concepts[listed["conceptdoi"]], project)
         self.assertEqual(
@@ -260,9 +260,16 @@ class CheckedInStateTests(unittest.TestCase):
                 if entry.get("url"):
                     self.assertEqual(repositories[entry["url"].lower()], entry["name"])
 
-    def test_every_record_of_the_inventory_has_its_concept_declared(self) -> None:
+    def test_every_record_of_the_inventory_resolves_to_a_project(self) -> None:
+        """Each record resolves by its record map, its declared concept or the manifest entry of its repository."""
+        resolved = publications.resolve_projects(
+            self.data["record_projects"],
+            self.cache["zenodo"],
+            self.data["concept_projects"],
+            publications.manifest_repositories(self.data),
+        )
         for record in self.cache["zenodo"]:
-            self.assertIn(record["conceptdoi"], self.data["concept_projects"], record["id"])
+            self.assertIn(str(record["id"]), resolved, record["id"])
 
     def test_concept_map_disagreeing_with_a_listed_record_is_refused(self) -> None:
         listed = next(r for r in self.cache["zenodo"] if str(r["id"]) in self.data["record_projects"])
