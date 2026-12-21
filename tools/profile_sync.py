@@ -43,18 +43,20 @@ import json
 import re
 import subprocess
 import sys
+import time
 import tomllib
 import urllib.error
 from collections.abc import Callable
 from pathlib import Path
 from typing import Any
 
-from profile_feeds import CACHE, MANIFEST, ROOT, fetch, plain, project_name
+from profile_feeds import CACHE, MANIFEST, RETRY_PAUSE, ROOT, fetch, plain, project_name
 
 CODE = ROOT.parents[2]
 VERSION_TAG = re.compile(r"^v?\d+\.\d+(\.\d+)*([a-z0-9.+-]*)$", re.IGNORECASE)
 TAG_ATTEMPTS = 5
-ORIGIN_ATTEMPTS = 3
+ASK_ATTEMPTS = 3
+GITHUB_TIMEOUT = 60.0
 ORIGIN_TIMEOUT = 30.0  # an origin normally answers in one or two seconds
 PER_GROUP = 2
 HEADLINE = 170
@@ -64,44 +66,48 @@ TagsOnOrigin = Callable[[Path, str], bool]
 PyPI = Callable[[str], bytes | None]
 
 
-def github_visibility() -> dict[str, str]:
-    """Return ``{repository name in lower case: PUBLIC | PRIVATE}`` for the account, through the gh CLI."""
-    out = subprocess.run(
-        ["gh", "repo", "list", "anulum", "--limit", "1000", "--json", "name,visibility"],
-        capture_output=True,
-        text=True,
-        check=True,
-        timeout=120,
-    ).stdout
-    return {row["name"].lower(): row["visibility"] for row in json.loads(out)}
+def ask(source: str, command: list[str], timeout: float, pause: float = RETRY_PAUSE) -> str:
+    """Return the output of ``command``, which only reads from the remote ``source``.
 
-
-def tag_on_origin(checkout: Path, tag: str, timeout: float = ORIGIN_TIMEOUT) -> bool:
-    """Return whether ``tag`` exists on the checkout's origin; a checkout without an origin has published none.
-
-    An origin that does not answer is asked again, at most ``ORIGIN_ATTEMPTS`` times in
-    all, and then stops the sync: reading its silence as a missing tag would put an
-    older release on the profile.
+    A command that fails or does not end within ``timeout`` seconds is run again after
+    ``pause`` seconds, at most ``ASK_ATTEMPTS`` times in all. Then the sync stops with
+    the reason the command gave, so an outage never passes for an answer.
     """
-    if "origin" not in git(checkout, "remote").split():
-        return False
     reason = ""
-    for _ in range(ORIGIN_ATTEMPTS):
+    for attempt in range(ASK_ATTEMPTS):
+        if attempt:
+            time.sleep(pause)
         try:
-            result = subprocess.run(
-                ["git", "-C", str(checkout), "ls-remote", "--tags", "origin", f"refs/tags/{tag}"],
-                capture_output=True,
-                text=True,
-                timeout=timeout,
-                check=False,
-            )
+            result = subprocess.run(command, capture_output=True, text=True, timeout=timeout, check=False)
         except subprocess.TimeoutExpired:
             reason = f"no answer within {timeout:g} seconds"
             continue
         if result.returncode == 0:
-            return bool(result.stdout.strip())
+            return result.stdout
         reason = result.stderr.strip()
-    raise RuntimeError(f"{checkout.name}: its origin could not be asked for {tag}: {reason}")
+    raise RuntimeError(f"{source} could not be read: {reason}")
+
+
+def github_visibility() -> dict[str, str]:
+    """Return ``{repository name in lower case: PUBLIC | PRIVATE}`` for the account, through the gh CLI."""
+    out = ask(
+        "the GitHub repository list",
+        ["gh", "repo", "list", "anulum", "--limit", "1000", "--json", "name,visibility"],
+        GITHUB_TIMEOUT,
+    )
+    return {row["name"].lower(): row["visibility"] for row in json.loads(out)}
+
+
+def tag_on_origin(checkout: Path, tag: str, timeout: float = ORIGIN_TIMEOUT, pause: float = RETRY_PAUSE) -> bool:
+    """Return whether ``tag`` exists on the checkout's origin; a checkout without an origin has published none.
+
+    An origin that stays silent stops the sync: reading its silence as a missing tag
+    would put an older release on the profile.
+    """
+    if "origin" not in git(checkout, "remote").split():
+        return False
+    command = ["git", "-C", str(checkout), "ls-remote", "--tags", "origin", f"refs/tags/{tag}"]
+    return bool(ask(f"{checkout.name}: {tag} on origin", command, timeout, pause).strip())
 
 
 def pypi_json(name: str) -> bytes | None:

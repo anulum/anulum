@@ -12,6 +12,7 @@ import os
 import subprocess
 import sys
 import tempfile
+import time
 import unittest
 from pathlib import Path
 from typing import Any
@@ -102,14 +103,47 @@ class TagOnOriginTests(unittest.TestCase):
                 base.mkdir()
                 path, _ = published(base, "gamma", "v0.1.0")
                 log = unsteady_origin(path, base, first)
-                self.assertTrue(sync.tag_on_origin(path, "v0.1.0", timeout=5))
+                self.assertTrue(sync.tag_on_origin(path, "v0.1.0", timeout=5, pause=0))
                 self.assertEqual(len(log.read_text(encoding="utf-8").splitlines()), 2)
 
     def test_an_origin_that_stays_silent_stops_the_sync_instead_of_hiding_the_tag(self) -> None:
         path, origin = published(self.base, "delta", "v0.1.0")
         origin.rename(self.base / "moved.git")
-        with self.assertRaisesRegex(RuntimeError, "delta: its origin could not be asked for v0.1.0: .*delta-origin"):
-            sync.tag_on_origin(path, "v0.1.0")
+        with self.assertRaisesRegex(RuntimeError, "delta: v0.1.0 on origin could not be read: .*delta-origin"):
+            sync.tag_on_origin(path, "v0.1.0", pause=0)
+
+
+class AskTests(unittest.TestCase):
+    def setUp(self) -> None:
+        temporary = tempfile.TemporaryDirectory(prefix="anulum-ask-")
+        self.addCleanup(temporary.cleanup)
+        self.log = Path(temporary.name) / "requests.log"
+
+    def command(self, answers_from: int) -> list[str]:
+        """A command that logs each run and fails with a reason until run number ``answers_from``."""
+        script = (
+            f'echo run >> "{self.log}"; runs=$(wc -l < "{self.log}"); '
+            f'if [ "$runs" -ge {answers_from} ]; then echo answer; else echo "outage $runs" >&2; exit 1; fi'
+        )
+        return ["sh", "-c", script]
+
+    def runs(self) -> int:
+        return len(self.log.read_text(encoding="utf-8").splitlines())
+
+    def test_an_answer_ends_the_questions_and_a_pause_separates_them(self) -> None:
+        started = time.monotonic()
+        self.assertEqual(sync.ask("a source", self.command(answers_from=3), timeout=30, pause=0.2), "answer\n")
+        self.assertGreaterEqual(time.monotonic() - started, 0.4)
+        self.assertEqual(self.runs(), 3)
+
+    def test_a_lasting_outage_is_reported_with_the_reason_of_the_last_run(self) -> None:
+        with self.assertRaisesRegex(RuntimeError, "^a source could not be read: outage 3$"):
+            sync.ask("a source", self.command(answers_from=9), timeout=30, pause=0)
+        self.assertEqual(self.runs(), sync.ASK_ATTEMPTS)
+
+    def test_a_command_that_never_ends_is_reported_as_silent(self) -> None:
+        with self.assertRaisesRegex(RuntimeError, "a source could not be read: no answer within 0.3 seconds"):
+            sync.ask("a source", ["sleep", "30"], timeout=0.3, pause=0)
 
 
 def pypi(name: str, version: str, author: str = "Miroslav Šotek", urls: dict[str, str] | None = None) -> bytes:
