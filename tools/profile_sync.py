@@ -45,16 +45,17 @@ import subprocess
 import sys
 import tomllib
 import urllib.error
-import urllib.request
 from collections.abc import Callable
 from pathlib import Path
 from typing import Any
 
-from profile_feeds import CACHE, MANIFEST, ROOT, TIMEOUT, USER_AGENT, plain, project_name
+from profile_feeds import CACHE, MANIFEST, ROOT, fetch, plain, project_name
 
 CODE = ROOT.parents[2]
 VERSION_TAG = re.compile(r"^v?\d+\.\d+(\.\d+)*([a-z0-9.+-]*)$", re.IGNORECASE)
 TAG_ATTEMPTS = 5
+ORIGIN_ATTEMPTS = 3
+ORIGIN_TIMEOUT = 30.0  # an origin normally answers in one or two seconds
 PER_GROUP = 2
 HEADLINE = 170
 
@@ -75,25 +76,38 @@ def github_visibility() -> dict[str, str]:
     return {row["name"].lower(): row["visibility"] for row in json.loads(out)}
 
 
-def tag_on_origin(checkout: Path, tag: str) -> bool:
-    """Return whether ``tag`` exists on the checkout's origin."""
-    result = subprocess.run(
-        ["git", "-C", str(checkout), "ls-remote", "--tags", "origin", f"refs/tags/{tag}"],
-        capture_output=True,
-        text=True,
-        timeout=60,
-        check=False,
-    )
-    return result.returncode == 0 and bool(result.stdout.strip())
+def tag_on_origin(checkout: Path, tag: str, timeout: float = ORIGIN_TIMEOUT) -> bool:
+    """Return whether ``tag`` exists on the checkout's origin; a checkout without an origin has published none.
+
+    An origin that does not answer is asked again, at most ``ORIGIN_ATTEMPTS`` times in
+    all, and then stops the sync: reading its silence as a missing tag would put an
+    older release on the profile.
+    """
+    if "origin" not in git(checkout, "remote").split():
+        return False
+    reason = ""
+    for _ in range(ORIGIN_ATTEMPTS):
+        try:
+            result = subprocess.run(
+                ["git", "-C", str(checkout), "ls-remote", "--tags", "origin", f"refs/tags/{tag}"],
+                capture_output=True,
+                text=True,
+                timeout=timeout,
+                check=False,
+            )
+        except subprocess.TimeoutExpired:
+            reason = f"no answer within {timeout:g} seconds"
+            continue
+        if result.returncode == 0:
+            return bool(result.stdout.strip())
+        reason = result.stderr.strip()
+    raise RuntimeError(f"{checkout.name}: its origin could not be asked for {tag}: {reason}")
 
 
 def pypi_json(name: str) -> bytes | None:
     """Return PyPI's JSON for ``name``, or ``None`` when it is not published."""
-    request = urllib.request.Request(f"https://pypi.org/pypi/{name}/json", headers={"User-Agent": USER_AGENT})
     try:
-        with urllib.request.urlopen(request, timeout=TIMEOUT) as response:
-            body: bytes = response.read()
-            return body
+        return fetch(f"https://pypi.org/pypi/{name}/json", "application/json")
     except urllib.error.HTTPError as exc:
         if exc.code == 404:
             return None

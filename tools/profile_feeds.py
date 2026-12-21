@@ -39,7 +39,6 @@ ROOT = Path(__file__).resolve().parents[1]
 MANIFEST = ROOT / "profile-data.json"
 CACHE = ROOT / "tools" / "feeds.json"
 USER_AGENT = "anulum-profile/1 (+https://github.com/anulum/anulum)"
-TIMEOUT = 20.0
 FETCH_TIMEOUT = 60.0  # the Zenodo search has taken 30 s to answer
 FETCH_ATTEMPTS = 3
 RETRY_PAUSE = 5.0

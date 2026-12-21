@@ -57,6 +57,61 @@ def checkout(base: Path, name: str, tags: tuple[str, ...] = (), changelog: str =
     return path
 
 
+def published(base: Path, name: str, tag: str) -> tuple[Path, Path]:
+    """Create a checkout whose origin is a real bare repository that holds ``tag``."""
+    path = checkout(base, name, tags=(tag, "v9.0.0"))
+    origin = base / f"{name}-origin.git"
+    git(base, "init", "-q", "--bare", str(origin))
+    git(path, "remote", "add", "origin", str(origin))
+    git(path, "push", "-q", "origin", "main", tag)
+    return path, origin
+
+
+def unsteady_origin(path: Path, base: Path, first: str) -> Path:
+    """Let the origin run the shell command ``first`` on its first request and answer the later ones; return its log."""
+    log, script = base / "requests.log", base / "upload-pack.sh"
+    script.write_text(
+        f'#!/bin/sh\necho request >> "{log}"\n'
+        f'[ "$(wc -l < "{log}")" -gt 1 ] || {{ {first}; }}\n'
+        'exec git-upload-pack "$@"\n',
+        encoding="utf-8",
+    )
+    script.chmod(0o755)
+    git(path, "config", "remote.origin.uploadpack", str(script))
+    return log
+
+
+class TagOnOriginTests(unittest.TestCase):
+    def setUp(self) -> None:
+        temporary = tempfile.TemporaryDirectory(prefix="anulum-origin-")
+        self.addCleanup(temporary.cleanup)
+        self.base = Path(temporary.name)
+
+    def test_only_a_pushed_tag_is_on_origin(self) -> None:
+        path, _ = published(self.base, "alpha", "v0.1.0")
+        self.assertTrue(sync.tag_on_origin(path, "v0.1.0"))
+        self.assertFalse(sync.tag_on_origin(path, "v9.0.0"))
+
+    def test_a_checkout_without_an_origin_has_published_nothing(self) -> None:
+        self.assertFalse(sync.tag_on_origin(checkout(self.base, "beta", tags=("v0.1.0",)), "v0.1.0"))
+
+    def test_an_origin_that_fails_or_stalls_once_is_asked_again(self) -> None:
+        for name, first in (("fails", "exit 1"), ("stalls", "exec sleep 6")):
+            with self.subTest(first=first):
+                base = self.base / name
+                base.mkdir()
+                path, _ = published(base, "gamma", "v0.1.0")
+                log = unsteady_origin(path, base, first)
+                self.assertTrue(sync.tag_on_origin(path, "v0.1.0", timeout=5))
+                self.assertEqual(len(log.read_text(encoding="utf-8").splitlines()), 2)
+
+    def test_an_origin_that_stays_silent_stops_the_sync_instead_of_hiding_the_tag(self) -> None:
+        path, origin = published(self.base, "delta", "v0.1.0")
+        origin.rename(self.base / "moved.git")
+        with self.assertRaisesRegex(RuntimeError, "delta: its origin could not be asked for v0.1.0: .*delta-origin"):
+            sync.tag_on_origin(path, "v0.1.0")
+
+
 def pypi(name: str, version: str, author: str = "Miroslav Šotek", urls: dict[str, str] | None = None) -> bytes:
     """Return a minimal PyPI JSON document."""
     info = {"name": name, "version": version, "author": author, "home_page": None, "project_urls": urls}
