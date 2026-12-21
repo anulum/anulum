@@ -1,6 +1,6 @@
 {
   "schema": "anulum-profile-catalogue-source/1",
-  "as_of": "2026-11-14",
+  "as_of": "2026-12-21",
   "source_sha256": "20bb84812f5d0fa88386e4ae3f6143410849fd9b764dc87d93097c5826e83fe6",
   "scope": "Selected dated project identity, purpose, status, licence and repository observations used by the profile. Resource inventories, budget scenarios, full source documents and site figures are excluded. Source-content, scientific and release qualification remain separate.",
   "nodes": [
@@ -3278,6 +3278,162 @@
         "as_of": "2026-11-14T13:14:58+00:00",
         "basis": "Read-only local repository observation. Implementation, release and capability evidence remain separate."
       }
+    },
+    {
+      "id": "CONGRUENTIA-BENCHMARK",
+      "name": "CONGRUENTIA-BENCHMARK",
+      "group": "SCIENTIFIC-DISCOVERY-AND-EXPERIMENTATION",
+      "owning_groups": [
+        "SCIENTIFIC-DISCOVERY-AND-EXPERIMENTATION"
+      ],
+      "function": "Architecture and repository foundation for a cross-domain scientific benchmark and report format with bounded claim synthesis.",
+      "kind": "tool",
+      "phase": "Released software · ongoing development",
+      "work_status": "In progress",
+      "release": "0.1.1",
+      "licence": "AGPL-3.0-or-later",
+      "as_of": "2026-12-21",
+      "url": "https://github.com/anulum/congruentia-benchmark",
+      "packages": [
+        "congruentia-benchmark"
+      ],
+      "repository_record": {
+        "stage": "Local repository initialized",
+        "as_of": "2026-12-16T05:59:44+01:00",
+        "basis": "Read-only local repository observation. Implementation, release and capability evidence remain separate."
+      }
+    },
+    {
+      "id": "PROBANTIA",
+      "name": "PROBANTIA",
+      "group": "SCIENTIFIC-DISCOVERY-AND-EXPERIMENTATION",
+      "owning_groups": [
+        "SCIENTIFIC-DISCOVERY-AND-EXPERIMENTATION"
+      ],
+      "function": "Architecture and repository foundation for running the scientific discovery cycle under explicit authority.",
+      "kind": "component",
+      "phase": "Architecture and qualification",
+      "work_status": "In progress",
+      "release": "0.0.1",
+      "licence": "AGPL-3.0-or-later",
+      "as_of": "2026-12-21",
+      "url": "https://github.com/anulum/probantia",
+      "packages": [],
+      "repository_record": {
+        "stage": "Local repository initialized",
+        "as_of": "2026-12-16T06:00:02+01:00",
+        "basis": "Read-only local repository observation. Implementation, release and capability evidence remain separate."
+      }
+    },
+    {
+      "id": "PROBANTIA-ADMISSION",
+      "name": "PROBANTIA-ADMISSION",
+      "group": "SCIENTIFIC-DISCOVERY-AND-EXPERIMENTATION",
+      "owning_groups": [
+        "SCIENTIFIC-DISCOVERY-AND-EXPERIMENTATION"
+      ],
+      "function": "Architecture and repository foundation for deterministic admission of scientific evidence with computed claim ceilings.",
+      "kind": "component",
+      "phase": "Architecture and qualification",
+      "work_status": "In progress",
+      "release": "0.0.1",
+      "licence": "AGPL-3.0-or-later",
+      "as_of": "2026-12-21",
+      "url": "https://github.com/anulum/probantia-admission",
+      "packages": [],
+      "repository_record": {
+        "stage": "Local repository initialized",
+        "as_of": "2026-12-16T06:00:34+01:00",
+        "basis": "Read-only local repository observation. Implementation, release and capability evidence remain separate."
+      }
+    },
+    {
+      "id": "PROBANTIA-REGISTRY",
+      "name": "PROBANTIA-REGISTRY",
+      "group": "SCIENTIFIC-DISCOVERY-AND-EXPERIMENTATION",
+      "owning_groups": [
+        "SCIENTIFIC-DISCOVERY-AND-EXPERIMENTATION"
+      ],
+      "function": "Architecture and repository foundation for an append-only scientific record graph and its generated public projection.",
+      "kind": "component",
+      "phase": "Architecture and qualification",
+      "work_status": "In progress",
+      "release": "0.0.1",
+      "licence": "AGPL-3.0-or-later",
+      "as_of": "2026-12-21",
+      "url": "https://github.com/anulum/probantia-registry",
+      "packages": [],
+      "repository_record": {
+        "stage": "Local repository initialized",
+        "as_of": "2026-12-16T05:58:35+01:00",
+        "basis": "Read-only local repository observation. Implementation, release and capability evidence remain separate."
+      }
+    },
+    {
+      "id": "PROBANTIA-EXPERIMENTS",
+      "name": "PROBANTIA-EXPERIMENTS",
+      "group": "SCIENTIFIC-DISCOVERY-AND-EXPERIMENTATION",
+      "owning_groups": [
+        "SCIENTIFIC-DISCOVERY-AND-EXPERIMENTATION"
+      ],
+      "function": "Architecture and repository foundation for experiment adapters, inspectors, planted challenges and forecast scorers.",
+      "kind": "component",
+      "phase": "Architecture and qualification",
+      "work_status": "In progress",
+      "release": "0.0.1",
+      "licence": "AGPL-3.0-or-later",
+      "as_of": "2026-12-21",
+      "url": "https://github.com/anulum/probantia-experiments",
+      "packages": [],
+      "repository_record": {
+        "stage": "Local repository initialized",
+        "as_of": "2026-12-16T06:02:48+01:00",
+        "basis": "Read-only local repository observation. Implementation, release and capability evidence remain separate."
+      }
+    },
+    {
+      "id": "PROBANTIA-AGENT-CALIBRATION",
+      "name": "PROBANTIA-AGENT-CALIBRATION",
+      "group": "SCIENTIFIC-DISCOVERY-AND-EXPERIMENTATION",
+      "owning_groups": [
+        "SCIENTIFIC-DISCOVERY-AND-EXPERIMENTATION"
+      ],
+      "function": "Architecture and repository foundation for measuring agent calibration and reviewer independence on admitted outcomes.",
+      "kind": "component",
+      "phase": "Architecture and qualification",
+      "work_status": "In progress",
+      "release": "0.0.1",
+      "licence": "AGPL-3.0-or-later",
+      "as_of": "2026-12-21",
+      "url": "https://github.com/anulum/probantia-agent-calibration",
+      "packages": [],
+      "repository_record": {
+        "stage": "Local repository initialized",
+        "as_of": "2026-12-16T06:00:53+01:00",
+        "basis": "Read-only local repository observation. Implementation, release and capability evidence remain separate."
+      }
+    },
+    {
+      "id": "PROBANTIA-LABORATORY-BRIDGE",
+      "name": "PROBANTIA-LABORATORY-BRIDGE",
+      "group": "SCIENTIFIC-DISCOVERY-AND-EXPERIMENTATION",
+      "owning_groups": [
+        "SCIENTIFIC-DISCOVERY-AND-EXPERIMENTATION"
+      ],
+      "function": "Architecture and repository foundation for a read-only bridge from the discovery cycle to partner laboratories.",
+      "kind": "component",
+      "phase": "Architecture and qualification",
+      "work_status": "In progress",
+      "release": "0.0.1",
+      "licence": "AGPL-3.0-or-later",
+      "as_of": "2026-12-21",
+      "url": "https://github.com/anulum/probantia-laboratory-bridge",
+      "packages": [],
+      "repository_record": {
+        "stage": "Local repository initialized",
+        "as_of": "2026-12-16T06:05:05+01:00",
+        "basis": "Read-only local repository observation. Implementation, release and capability evidence remain separate."
+      }
     }
   ],
   "group_declarations": [
@@ -3300,6 +3456,11 @@
       "group": "SCPN-REACTOR-SYSTEMS",
       "as_of": "2026-11-13",
       "sha256": "c532d33f6f6fcd1a0a7677b1b02ae3726321c4ae0c611085caf5ea941d07e367"
+    },
+    {
+      "group": "SCIENTIFIC-DISCOVERY-AND-EXPERIMENTATION",
+      "as_of": "2026-12-21",
+      "sha256": "fdc9b6416bb5cecc196706abdbd6fb49d81e2fa7f4404e28d393bccfa213c0f2"
     }
   ]
 }

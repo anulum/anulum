@@ -4384,8 +4384,8 @@
   "inventory_sources": [
     {
       "path": "assets/catalogue-source.json",
-      "sha256": "877516626f3e0d545b43a8749b40cf26a6d51537b0642d9ba8f1616418cb8959",
-      "as_of": "2026-10-13 through 2026-11-14"
+      "sha256": "23ceb14b79891a7c71952b798f713e218969a95b3f4002633ffbc7a97b99ce45",
+      "as_of": "2026-10-13 through 2026-12-21"
     },
     {
       "url": "https://api.github.com/users/anulum/repos?per_page=100&sort=full_name",
