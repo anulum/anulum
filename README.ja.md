@@ -131,7 +131,7 @@ GitHub 個人プロフィール概要
 <table>
   <tr>
     <td width="260" align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/agentic-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/agentic-light.png"><img src="assets/groups/agentic-light.png" width="170" alt="Agentic Coordination, Assurance and Continuity Systems"></picture></td>
-    <td valign="middle"><strong>03 · Agentic Coordination, Assurance and Continuity Systems</strong><br><sub><strong><!-- profile-catalogue:counts-agentic:start -->リポジトリ 14 件 · 公開 9 件 · 非公開 5 件<!-- profile-catalogue:counts-agentic:end --></strong></sub><br><sub>AI エージェントを説明責任のある開発参加者として運用するための独立したプロジェクトです。複数のエージェントが変更を重ねずに同じソフトウェアに取り組み、エージェントの発言とこれから行う操作を確認し、実際に起きたことを検証可能な記録として残します。協調は誰が何に取り組み誰が変更してよいかを、保証は主張に根拠があるか、操作が許可されているか、リポジトリのエビデンスが本物かを、継続性はセッション間で作業が何を覚えているかを問います。SYNAPSE CHANNEL は、AI エージェント群のためのミッションクリティカルな協調基盤です。影響の大きい各ステップは実行前に予約され、ポリシーが求める場合は権限を持つオペレーターが承認し、追記専用のジャーナルに記録され、事後に再構成できます。グループが文書化した目標状態は、エージェントの作業を囲む変更完全性のプレーンです。人は使命、エビデンス、停止の権限を保持します。これはアーキテクチャであり、まだ構築済みの製品ではありません。Unified Work Graph と実行ガバナンスのローカル基盤 Ordinantia を 2026 年 12 月 7 日に開始しました。これが本ページのすべてのプロジェクトを構築し検証するエンジンです。</sub><br><sub><a href="https://github.com/anulum/synapse-channel/blob/main/docs/ecosystem.md">グループマップ</a> · <a href="https://www.anulum.ch/">anulum.ch</a> · <a href="https://remanentia.com/">remanentia.com</a></sub></td>
+    <td valign="middle"><strong>03 · Agentic Coordination, Assurance and Continuity Systems</strong><br><sub><strong><!-- profile-catalogue:counts-agentic:start -->リポジトリ 14 件 · 公開 10 件 · 非公開 4 件<!-- profile-catalogue:counts-agentic:end --></strong></sub><br><sub>AI エージェントを説明責任のある開発参加者として運用するための独立したプロジェクトです。複数のエージェントが変更を重ねずに同じソフトウェアに取り組み、エージェントの発言とこれから行う操作を確認し、実際に起きたことを検証可能な記録として残します。協調は誰が何に取り組み誰が変更してよいかを、保証は主張に根拠があるか、操作が許可されているか、リポジトリのエビデンスが本物かを、継続性はセッション間で作業が何を覚えているかを問います。SYNAPSE CHANNEL は、AI エージェント群のためのミッションクリティカルな協調基盤です。影響の大きい各ステップは実行前に予約され、ポリシーが求める場合は権限を持つオペレーターが承認し、追記専用のジャーナルに記録され、事後に再構成できます。グループが文書化した目標状態は、エージェントの作業を囲む変更完全性のプレーンです。人は使命、エビデンス、停止の権限を保持します。これはアーキテクチャであり、まだ構築済みの製品ではありません。Unified Work Graph と実行ガバナンスのローカル基盤 Ordinantia を 2026 年 12 月 7 日に開始しました。これが本ページのすべてのプロジェクトを構築し検証するエンジンです。</sub><br><sub><a href="https://github.com/anulum/synapse-channel/blob/main/docs/ecosystem.md">グループマップ</a> · <a href="https://www.anulum.ch/">anulum.ch</a> · <a href="https://remanentia.com/">remanentia.com</a></sub></td>
   </tr>
 </table>
 
@@ -150,7 +150,7 @@ GitHub 個人プロフィール概要
   </tr>
 </table>
 
-<sub>本グループの非公開製品：Synapse Channel Fleet（バスの複数マシン運用）、Director Class AI（エージェントとその実行系の間の操作制御）、Director AI Cloud（ホスト型の Director-AI コントロールプレーン）、Remanentia Portal。</sub>
+<sub>プロプライエタリ、ソースコード閲覧可：<a href="https://github.com/anulum/synapse-channel-fleet">Synapse Channel Fleet</a>（バスの複数マシン運用）。本グループの非公開製品：Director Class AI（エージェントとその実行系の間の操作制御）、Director AI Cloud（ホスト型の Director-AI コントロールプレーン）、Remanentia Portal。</sub>
 
 <a id="group-neuromorphic"></a>
 
@@ -318,7 +318,7 @@ GitHub 個人プロフィール概要
 <!-- profile-catalogue:inventory:start -->
 **日付付き一覧: 2026-12-21**
 
-ポートフォリオのリポジトリは 169 件で、公開 127 件、非公開 7 件、ローカルで初期化済み・未公開 35 件です。別に 3 件のカタログ項目が、パッケージ、モジュール、作業領域、設計上の移行先を示します。すべての作業が進行中です。
+ポートフォリオのリポジトリは 169 件で、公開 128 件、非公開 6 件、ローカルで初期化済み・未公開 35 件です。別に 3 件のカタログ項目が、パッケージ、モジュール、作業領域、設計上の移行先を示します。すべての作業が進行中です。
 
 各行には所属グループの申告日（2026 年 10 月 13 日～12 月 4 日）を記載しています。11 月 28 日～12 月 4 日の日付の行は、ローカルの正規メインブランチにある各グループのマップに基づきます。公開ミラーへの反映は遅れます。公開状態は 2026 年 12 月 4 日に確認しました。ライセンスは資料上の申告であり、法的監査ではありません。パッケージの公開とハードウェア適格性は別の事項です。
 
@@ -437,7 +437,7 @@ ATLAS-REACTORUM を含む 56 件の所属リポジトリ。27 件が公開、29 
 | プロジェクト / コンポーネント | 役割と開発段階 | リポジトリ / 公開状況 | 申告ライセンス | 資料日付 |
 |---|---|---|---|---|
 | [Synapse Channel](https://github.com/anulum/synapse-channel)<br><sub>Local-first coordination bus for AI agents: presence, file-scope work claims, messages, task status, receipts and an audit journal on one hub.</sub> | 進行中 · package · Released on PyPI and GitHub · AGPL-3.0-or-later with a commercial licence · beta, before 1.0 · Per-capability stages are in the guarantee register · リリース 0.99.81 | 公開 | AGPL-3.0-or-later | 2026-12-02 |
-| Synapse Channel Fleet<br><sub>Multi-machine operation of the bus: durable follower daemon, per-peer trust and configuration, claim forwarding and diagnostics.</sub> | 進行中 · package · Private delivery as a wheel under agreement; proprietary licence · alpha · リリース 0.15.2 | 非公開 | LicenseRef-SYNAPSE-Enterprise | 2026-12-02 |
+| [Synapse Channel Fleet](https://github.com/anulum/synapse-channel-fleet)<br><sub>Multi-machine operation of the bus: durable follower daemon, per-peer trust and configuration, claim forwarding and diagnostics.</sub> | 進行中 · package · Proprietary licence, source visible · signed wheels for licensees on GitHub releases · alpha · リリース 0.15.2 | 公開 | LicenseRef-SYNAPSE-Enterprise | 2026-12-20 |
 | [SYNAPSE-POLICY-CHECK-ACTION](https://github.com/anulum/synapse-policy-check-action)<br><sub>GitHub Action that checks a SYNAPSE CHANNEL release receipt against a policy file in CI.</sub> | 進行中 · tool · Public, AGPL-3.0-or-later · no tagged release; used by commit pin | 公開 | AGPL-3.0-or-later | 2026-12-02 |
 | [Director-AI](https://github.com/anulum/director-ai)<br><sub>Response-level guardrail for LLM output: NLI and retrieval grounding, sealed evidence packets and an optional streaming contradiction halt.</sub> | 進行中 · package · Released on PyPI and GitHub · Apache-2.0 open core; advanced tiers are source-available under BUSL-1.1 with a text-and-data-mining reservation, from a private index · beta · リリース 4.0.0 | 公開 | Apache-2.0 AND LicenseRef-BUSL-1.1-ANULUM-TDM | 2026-12-02 |
 | Director Class AI<br><sub>Action control between an autonomous agent and its effectors: action-policy checks, human approvals, gateway enforcement and tamper-evident action evidence.</sub> | 進行中 · package · Private delivery by commercial engagement · BUSL-1.1 with a text-and-data-mining reservation · alpha · リリース 0.1.0 | 非公開 | LicenseRef-BUSL-1.1-ANULUM-TDM | 2026-12-02 |

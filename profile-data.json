@@ -12,12 +12,12 @@
   },
   "stats": {
     "portfolio_repositories": 169,
-    "public_portfolio_repositories": 127,
-    "private_portfolio_repositories": 7,
+    "public_portfolio_repositories": 128,
+    "private_portfolio_repositories": 6,
     "unpublished_portfolio_repositories": 35,
     "standalone_public_repositories": 0,
     "portfolios": 6,
-    "public_projects": 127,
+    "public_projects": 128,
     "pypi_projects": 21,
     "catalogue_entries": 172
   },
@@ -422,8 +422,8 @@
         {
           "id": "SYNAPSE-CHANNEL-FLEET",
           "name": "Synapse Channel Fleet",
-          "url": null,
-          "access": "private"
+          "url": "https://github.com/anulum/synapse-channel-fleet",
+          "access": "public"
         },
         {
           "id": "SYNAPSE-POLICY-CHECK-ACTION",
@@ -1102,7 +1102,6 @@
   "private_by_decision": [
     "SCPN-STUDIO-PLATFORM",
     "SCPN-STUDIO",
-    "SYNAPSE-CHANNEL-FLEET",
     "DIRECTOR-CLASS-AI",
     "DIRECTOR-AI-CLOUD",
     "REMANENTIA",
@@ -2419,11 +2418,11 @@
       "kind": "package",
       "scope": "Multi-machine operation of the bus: durable follower daemon, per-peer trust and configuration, claim forwarding and diagnostics.",
       "work_status": "in-progress",
-      "stage": "Private delivery as a wheel under agreement; proprietary licence · alpha",
-      "source_date": "2026-12-02",
+      "stage": "Proprietary licence, source visible · signed wheels for licensees on GitHub releases · alpha",
+      "source_date": "2026-12-20",
       "licence": "LicenseRef-SYNAPSE-Enterprise",
-      "access": "private",
-      "url": null,
+      "access": "public",
+      "url": "https://github.com/anulum/synapse-channel-fleet",
       "local_repository": true,
       "repository": true,
       "release": "0.15.2",

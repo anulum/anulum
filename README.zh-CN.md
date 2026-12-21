@@ -131,7 +131,7 @@ GitHub 个人资料概览
 <table>
   <tr>
     <td width="260" align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/agentic-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/agentic-light.png"><img src="assets/groups/agentic-light.png" width="170" alt="Agentic Coordination, Assurance and Continuity Systems"></picture></td>
-    <td valign="middle"><strong>03 · Agentic Coordination, Assurance and Continuity Systems</strong><br><sub><strong><!-- profile-catalogue:counts-agentic:start -->14 个仓库 · 9 个公开 · 5 个私有<!-- profile-catalogue:counts-agentic:end --></strong></sub><br><sub>让 AI 智能体作为可问责的工程参与者运行的独立项目：多个智能体在同一软件上工作而不发生重叠修改，检查智能体所说的话及其即将执行的操作，并对实际发生的事情保留可验证的记录。协调回答谁在做什么、谁可以修改；保障回答陈述是否有依据、操作是否被允许、仓库中的证据是否真实；连续性回答工作在会话之间记住了什么。SYNAPSE CHANNEL 定位为面向 AI 智能体集群的关键任务协调：每个有后果的步骤在执行前先行认领，在策略要求时由授权操作员批准，记录在只可追加的日志中，并可在事后重建。该组已记录的目标状态是围绕智能体工作的变更完整性平面：人保留任务、证据和叫停权；这是架构设计，尚不是已建成的产品。Ordinantia 是面向统一工作图（Unified Work Graph）和执行治理的本地基础仓库，于 2026 年 12 月 7 日启动。这是构建并检查本页每个项目的引擎。</sub><br><sub><a href="https://github.com/anulum/synapse-channel/blob/main/docs/ecosystem.md">组地图</a> · <a href="https://www.anulum.ch/">anulum.ch</a> · <a href="https://remanentia.com/">remanentia.com</a></sub></td>
+    <td valign="middle"><strong>03 · Agentic Coordination, Assurance and Continuity Systems</strong><br><sub><strong><!-- profile-catalogue:counts-agentic:start -->14 个仓库 · 10 个公开 · 4 个私有<!-- profile-catalogue:counts-agentic:end --></strong></sub><br><sub>让 AI 智能体作为可问责的工程参与者运行的独立项目：多个智能体在同一软件上工作而不发生重叠修改，检查智能体所说的话及其即将执行的操作，并对实际发生的事情保留可验证的记录。协调回答谁在做什么、谁可以修改；保障回答陈述是否有依据、操作是否被允许、仓库中的证据是否真实；连续性回答工作在会话之间记住了什么。SYNAPSE CHANNEL 定位为面向 AI 智能体集群的关键任务协调：每个有后果的步骤在执行前先行认领，在策略要求时由授权操作员批准，记录在只可追加的日志中，并可在事后重建。该组已记录的目标状态是围绕智能体工作的变更完整性平面：人保留任务、证据和叫停权；这是架构设计，尚不是已建成的产品。Ordinantia 是面向统一工作图（Unified Work Graph）和执行治理的本地基础仓库，于 2026 年 12 月 7 日启动。这是构建并检查本页每个项目的引擎。</sub><br><sub><a href="https://github.com/anulum/synapse-channel/blob/main/docs/ecosystem.md">组地图</a> · <a href="https://www.anulum.ch/">anulum.ch</a> · <a href="https://remanentia.com/">remanentia.com</a></sub></td>
   </tr>
 </table>
 
@@ -150,7 +150,7 @@ GitHub 个人资料概览
   </tr>
 </table>
 
-<sub>本组的私有产品： Synapse Channel Fleet（总线的多机运行）、Director Class AI（智能体与其执行器之间的操作控制）、Director AI Cloud（托管的 Director-AI 控制平面）和 Remanentia Portal。</sub>
+<sub>专有许可、源代码可见：<a href="https://github.com/anulum/synapse-channel-fleet">Synapse Channel Fleet</a>（总线的多机运行）。本组的私有产品：Director Class AI（智能体与其执行器之间的操作控制）、Director AI Cloud（托管的 Director-AI 控制平面）和 Remanentia Portal。</sub>
 
 <a id="group-neuromorphic"></a>
 
@@ -318,7 +318,7 @@ GitHub 个人资料概览
 <!-- profile-catalogue:inventory:start -->
 **带日期的清单: 2026-12-21**
 
-项目组合共有 169 个仓库：127 个公开、7 个私有、35 个已在本地初始化但尚未公开。另有 3 个目录条目说明软件包、模块、工作区或架构目标。所有工作均在进行中。
+项目组合共有 169 个仓库：128 个公开、6 个私有、35 个已在本地初始化但尚未公开。另有 3 个目录条目说明软件包、模块、工作区或架构目标。所有工作均在进行中。
 
 每一行均注明其所属组的声明日期（2026 年 10 月 13 日至 12 月 4 日）。日期为 11 月 28 日至 12 月 4 日的行依据各组在本地规范主分支上的地图，公开镜像会延迟同步；公开状态于 2026 年 12 月 4 日检查。许可证信息是来源声明，并非法律审计。软件包发布与硬件资格验证各自独立。
 
@@ -437,7 +437,7 @@ GitHub 个人资料概览
 | 项目 / 组件 | 职责与开发阶段 | 仓库 / 可用性 | 声明许可证 | 来源日期 |
 |---|---|---|---|---|
 | [Synapse Channel](https://github.com/anulum/synapse-channel)<br><sub>Local-first coordination bus for AI agents: presence, file-scope work claims, messages, task status, receipts and an audit journal on one hub.</sub> | 进行中 · package · Released on PyPI and GitHub · AGPL-3.0-or-later with a commercial licence · beta, before 1.0 · Per-capability stages are in the guarantee register · 发布 0.99.81 | 公开 | AGPL-3.0-or-later | 2026-12-02 |
-| Synapse Channel Fleet<br><sub>Multi-machine operation of the bus: durable follower daemon, per-peer trust and configuration, claim forwarding and diagnostics.</sub> | 进行中 · package · Private delivery as a wheel under agreement; proprietary licence · alpha · 发布 0.15.2 | 私有 | LicenseRef-SYNAPSE-Enterprise | 2026-12-02 |
+| [Synapse Channel Fleet](https://github.com/anulum/synapse-channel-fleet)<br><sub>Multi-machine operation of the bus: durable follower daemon, per-peer trust and configuration, claim forwarding and diagnostics.</sub> | 进行中 · package · Proprietary licence, source visible · signed wheels for licensees on GitHub releases · alpha · 发布 0.15.2 | 公开 | LicenseRef-SYNAPSE-Enterprise | 2026-12-20 |
 | [SYNAPSE-POLICY-CHECK-ACTION](https://github.com/anulum/synapse-policy-check-action)<br><sub>GitHub Action that checks a SYNAPSE CHANNEL release receipt against a policy file in CI.</sub> | 进行中 · tool · Public, AGPL-3.0-or-later · no tagged release; used by commit pin | 公开 | AGPL-3.0-or-later | 2026-12-02 |
 | [Director-AI](https://github.com/anulum/director-ai)<br><sub>Response-level guardrail for LLM output: NLI and retrieval grounding, sealed evidence packets and an optional streaming contradiction halt.</sub> | 进行中 · package · Released on PyPI and GitHub · Apache-2.0 open core; advanced tiers are source-available under BUSL-1.1 with a text-and-data-mining reservation, from a private index · beta · 发布 4.0.0 | 公开 | Apache-2.0 AND LicenseRef-BUSL-1.1-ANULUM-TDM | 2026-12-02 |
 | Director Class AI<br><sub>Action control between an autonomous agent and its effectors: action-policy checks, human approvals, gateway enforcement and tamper-evident action evidence.</sub> | 进行中 · package · Private delivery by commercial engagement · BUSL-1.1 with a text-and-data-mining reservation · alpha · 发布 0.1.0 | 私有 | LicenseRef-BUSL-1.1-ANULUM-TDM | 2026-12-02 |
