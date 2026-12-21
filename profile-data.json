@@ -1,6 +1,6 @@
 {
   "schema_version": "1.3.0",
-  "verified_at": "2026-12-08",
+  "verified_at": "2026-12-21",
   "profile": {
     "name": "Miroslav Šotek",
     "github": "https://github.com/anulum",
@@ -12,12 +12,12 @@
   },
   "stats": {
     "portfolio_repositories": 169,
-    "public_portfolio_repositories": 120,
+    "public_portfolio_repositories": 127,
     "private_portfolio_repositories": 7,
-    "unpublished_portfolio_repositories": 42,
+    "unpublished_portfolio_repositories": 35,
     "standalone_public_repositories": 0,
     "portfolios": 6,
-    "public_projects": 120,
+    "public_projects": 127,
     "pypi_projects": 21,
     "catalogue_entries": 172
   },
@@ -476,8 +476,8 @@
         {
           "id": "ORDINANTIA",
           "name": "Ordinantia",
-          "url": null,
-          "access": "unpublished"
+          "url": "https://github.com/anulum/ordinantia",
+          "access": "public"
         },
         {
           "id": "FABRICA",
@@ -926,8 +926,8 @@
         {
           "id": "SCPN-QC-SIM",
           "name": "SCPN-QC-SIM",
-          "url": null,
-          "access": "unpublished"
+          "url": "https://github.com/anulum/scpn-qc-sim",
+          "access": "public"
         },
         {
           "id": "SCPN-QC-COMPILER",
@@ -944,8 +944,8 @@
         {
           "id": "SCPN-QC-HAL",
           "name": "SCPN-QC-HAL",
-          "url": null,
-          "access": "unpublished"
+          "url": "https://github.com/anulum/scpn-qc-hal",
+          "access": "public"
         },
         {
           "id": "SCPN-QC-MITIGATION",
@@ -962,8 +962,8 @@
         {
           "id": "SCPN-QC-CONTROL",
           "name": "SCPN-QC-CONTROL",
-          "url": null,
-          "access": "unpublished"
+          "url": "https://github.com/anulum/scpn-qc-control",
+          "access": "public"
         },
         {
           "id": "SCPN-QC-ANALYSIS",
@@ -986,8 +986,8 @@
         {
           "id": "SCPN-QC-BENCH",
           "name": "SCPN-QC-BENCH",
-          "url": null,
-          "access": "unpublished"
+          "url": "https://github.com/anulum/scpn-qc-bench",
+          "access": "public"
         },
         {
           "id": "SCPN-QC-STUDIO",
@@ -1016,8 +1016,8 @@
         {
           "id": "DECODER-WITNESS",
           "name": "DECODER-WITNESS",
-          "url": null,
-          "access": "unpublished"
+          "url": "https://github.com/anulum/decoder-witness",
+          "access": "public"
         },
         {
           "id": "GRADIENT-WITNESS",
@@ -1034,8 +1034,8 @@
         {
           "id": "QUANTIZATION-WITNESS",
           "name": "QUANTIZATION-WITNESS",
-          "url": null,
-          "access": "unpublished"
+          "url": "https://github.com/anulum/quantization-witness",
+          "access": "public"
         },
         {
           "id": "TRANSPILE-WITNESS",
@@ -1373,7 +1373,7 @@
     "17508894": "Preview edition",
     "17419678": "Public index edition"
   },
-  "catalogue_as_of": "2026-12-08",
+  "catalogue_as_of": "2026-12-21",
   "catalogue": [
     {
       "id": "ATLAS-REACTORUM",
@@ -1627,7 +1627,7 @@
       "url": "https://github.com/anulum/scpn-fusion-fission-hybrid-core",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.0",
       "shared_with": []
     },
     {
@@ -2409,7 +2409,7 @@
       "url": "https://github.com/anulum/synapse-channel",
       "local_repository": true,
       "repository": true,
-      "release": "0.99.74",
+      "release": "0.99.81",
       "shared_with": []
     },
     {
@@ -2426,7 +2426,7 @@
       "url": null,
       "local_repository": true,
       "repository": true,
-      "release": "0.14.0",
+      "release": "0.15.2",
       "shared_with": []
     },
     {
@@ -2575,8 +2575,8 @@
       "stage": "Foundation · command-line skeleton · work-graph schemas and offline validation planned",
       "source_date": "2026-12-07",
       "licence": "AGPL-3.0-or-later",
-      "access": "unpublished",
-      "url": null,
+      "access": "public",
+      "url": "https://github.com/anulum/ordinantia",
       "local_repository": true,
       "repository": true,
       "release": null,
@@ -2700,7 +2700,7 @@
       "url": "https://github.com/anulum/randomness-witness",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.0",
       "shared_with": [
         "quantum"
       ]
@@ -2719,7 +2719,7 @@
       "url": "https://github.com/anulum/experiment-ledger",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.0",
       "shared_with": [
         "quantum"
       ]
@@ -2738,7 +2738,7 @@
       "url": "https://github.com/anulum/sc-nc-core",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.0",
       "shared_with": []
     },
     {
@@ -2755,7 +2755,7 @@
       "url": "https://github.com/anulum/sc-nc-catalogue",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.0",
       "shared_with": []
     },
     {
@@ -2772,7 +2772,7 @@
       "url": "https://github.com/anulum/sc-nc-engine",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.0",
       "shared_with": []
     },
     {
@@ -2789,7 +2789,7 @@
       "url": "https://github.com/anulum/sc-nc-bridges",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.0",
       "shared_with": []
     },
     {
@@ -2806,7 +2806,7 @@
       "url": "https://github.com/anulum/sc-nc-learn",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.0",
       "shared_with": []
     },
     {
@@ -2823,7 +2823,7 @@
       "url": "https://github.com/anulum/sc-nc-data",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.0",
       "shared_with": []
     },
     {
@@ -2840,7 +2840,7 @@
       "url": "https://github.com/anulum/sc-nc-analysis",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.0",
       "shared_with": []
     },
     {
@@ -2857,7 +2857,7 @@
       "url": "https://github.com/anulum/sc-nc-compiler",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.0",
       "shared_with": []
     },
     {
@@ -2874,7 +2874,7 @@
       "url": "https://github.com/anulum/sc-nc-hardware",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.0",
       "shared_with": []
     },
     {
@@ -2891,7 +2891,7 @@
       "url": "https://github.com/anulum/sc-nc-verify",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.0",
       "shared_with": []
     },
     {
@@ -2908,7 +2908,7 @@
       "url": "https://github.com/anulum/sc-nc-studio",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.0",
       "shared_with": []
     },
     {
@@ -2925,7 +2925,7 @@
       "url": "https://github.com/anulum/sc-nc-research",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.0",
       "shared_with": []
     },
     {
@@ -2942,7 +2942,7 @@
       "url": "https://github.com/anulum/sc-nc-bench",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.0",
       "shared_with": []
     },
     {
@@ -2959,7 +2959,7 @@
       "url": "https://github.com/anulum/model-provenance-pack",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.0",
       "shared_with": []
     },
     {
@@ -3010,7 +3010,7 @@
       "url": "https://github.com/anulum/spike-codec-bench",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.0",
       "shared_with": []
     },
     {
@@ -3027,7 +3027,7 @@
       "url": "https://github.com/anulum/spike-encoder-characteriser",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.0",
       "shared_with": []
     },
     {
@@ -3044,7 +3044,7 @@
       "url": "https://github.com/anulum/spike-quality-gate",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.0",
       "shared_with": []
     },
     {
@@ -3061,7 +3061,7 @@
       "url": "https://github.com/anulum/spike-groundtruth",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.0",
       "shared_with": []
     },
     {
@@ -3078,7 +3078,7 @@
       "url": "https://github.com/anulum/snn-divergence-harness",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.0",
       "shared_with": []
     },
     {
@@ -3095,7 +3095,7 @@
       "url": "https://github.com/anulum/sc-stream-prover",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.0",
       "shared_with": []
     },
     {
@@ -3112,7 +3112,7 @@
       "url": "https://github.com/anulum/mutation-snn",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.0",
       "shared_with": []
     },
     {
@@ -3129,7 +3129,7 @@
       "url": "https://github.com/anulum/nir-conformance",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.0",
       "shared_with": []
     },
     {
@@ -3146,7 +3146,7 @@
       "url": "https://github.com/anulum/neuro-evidence-bench",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.0",
       "shared_with": []
     },
     {
@@ -3163,7 +3163,7 @@
       "url": "https://github.com/anulum/spike-calibrator",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.0",
       "shared_with": []
     },
     {
@@ -3180,7 +3180,7 @@
       "url": "https://github.com/anulum/bitstream-evidence-ci",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.0",
       "shared_with": []
     },
     {
@@ -3197,7 +3197,7 @@
       "url": "https://github.com/anulum/plasticity-witness",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.0",
       "shared_with": []
     },
     {
@@ -3214,7 +3214,7 @@
       "url": "https://github.com/anulum/aer-link-witness",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.0",
       "shared_with": []
     },
     {
@@ -3231,7 +3231,7 @@
       "url": "https://github.com/anulum/reliability-witness",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.0",
       "shared_with": []
     },
     {
@@ -3248,7 +3248,7 @@
       "url": "https://github.com/anulum/sim-real-witness",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.0",
       "shared_with": []
     },
     {
@@ -3265,7 +3265,7 @@
       "url": "https://github.com/anulum/deploy-pack",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.0",
       "shared_with": []
     },
     {
@@ -3282,7 +3282,7 @@
       "url": "https://github.com/anulum/field-ops-witness",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.0",
       "shared_with": []
     },
     {
@@ -3299,7 +3299,7 @@
       "url": "https://github.com/anulum/flight-recorder",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.0",
       "shared_with": []
     },
     {
@@ -3316,7 +3316,7 @@
       "url": "https://github.com/anulum/neuro-safety-case",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.0",
       "shared_with": []
     },
     {
@@ -3333,7 +3333,7 @@
       "url": "https://github.com/anulum/circuit-core",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.0",
       "shared_with": []
     },
     {
@@ -3350,7 +3350,7 @@
       "url": "https://github.com/anulum/circuit-technology",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.0",
       "shared_with": []
     },
     {
@@ -3367,7 +3367,7 @@
       "url": "https://github.com/anulum/circuit-flow",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.0",
       "shared_with": []
     },
     {
@@ -3384,7 +3384,7 @@
       "url": "https://github.com/anulum/circuit-digital",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.0",
       "shared_with": []
     },
     {
@@ -3401,7 +3401,7 @@
       "url": "https://github.com/anulum/circuit-analog",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.0",
       "shared_with": []
     },
     {
@@ -3418,7 +3418,7 @@
       "url": "https://github.com/anulum/circuit-mixed-signal",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.0",
       "shared_with": []
     },
     {
@@ -3435,7 +3435,7 @@
       "url": "https://github.com/anulum/circuit-physical",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.0",
       "shared_with": []
     },
     {
@@ -3452,7 +3452,7 @@
       "url": "https://github.com/anulum/circuit-assembly",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.0",
       "shared_with": []
     },
     {
@@ -3469,7 +3469,7 @@
       "url": "https://github.com/anulum/circuit-acceptance",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.0",
       "shared_with": []
     },
     {
@@ -3486,7 +3486,7 @@
       "url": "https://github.com/anulum/circuit-lab",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.0",
       "shared_with": []
     },
     {
@@ -3503,7 +3503,7 @@
       "url": "https://github.com/anulum/circuit-workbench",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.0",
       "shared_with": []
     },
     {
@@ -3520,7 +3520,7 @@
       "url": "https://github.com/anulum/circuit-manufacturing",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.0",
       "shared_with": []
     },
     {
@@ -3537,7 +3537,7 @@
       "url": "https://github.com/anulum/circuit-automation",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.0",
       "shared_with": []
     },
     {
@@ -3554,7 +3554,7 @@
       "url": "https://github.com/anulum/circuit-fields",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.0",
       "shared_with": []
     },
     {
@@ -3571,7 +3571,7 @@
       "url": "https://github.com/anulum/circuit-photonics",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.0",
       "shared_with": []
     },
     {
@@ -3588,7 +3588,7 @@
       "url": "https://github.com/anulum/circuit-devices",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.0",
       "shared_with": []
     },
     {
@@ -3605,7 +3605,7 @@
       "url": "https://github.com/anulum/circuit-learning",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.0",
       "shared_with": []
     },
     {
@@ -3622,7 +3622,7 @@
       "url": "https://github.com/anulum/circuit-prototyping",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.0",
       "shared_with": []
     },
     {
@@ -3639,7 +3639,7 @@
       "url": "https://github.com/anulum/circuit-components",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.0",
       "shared_with": []
     },
     {
@@ -3656,7 +3656,7 @@
       "url": "https://github.com/anulum/circuit-schematics",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.0",
       "shared_with": []
     },
     {
@@ -3673,7 +3673,7 @@
       "url": "https://github.com/anulum/circuit-pcb",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.0",
       "shared_with": []
     },
     {
@@ -3690,7 +3690,7 @@
       "url": "https://github.com/anulum/circuit-power-and-interlocks",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.0",
       "shared_with": []
     },
     {
@@ -3707,7 +3707,7 @@
       "url": "https://github.com/anulum/scpn-quantum-control",
       "local_repository": true,
       "repository": true,
-      "release": "1.3.0",
+      "release": "1.4.1",
       "shared_with": []
     },
     {
@@ -3826,7 +3826,7 @@
       "url": "https://github.com/anulum/scpn-qc-core",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.0",
       "shared_with": []
     },
     {
@@ -3843,7 +3843,7 @@
       "url": "https://github.com/anulum/scpn-qc-ad",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.0",
       "shared_with": []
     },
     {
@@ -3856,8 +3856,8 @@
       "stage": "In development · a local passive thermal-line model predicts photon occupation · standalone packaging is planned",
       "source_date": "2026-12-02",
       "licence": "Undecided for independent release",
-      "access": "unpublished",
-      "url": null,
+      "access": "public",
+      "url": "https://github.com/anulum/scpn-qc-sim",
       "local_repository": true,
       "repository": true,
       "release": null,
@@ -3877,7 +3877,7 @@
       "url": "https://github.com/anulum/scpn-qc-compiler",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.0",
       "shared_with": []
     },
     {
@@ -3894,7 +3894,7 @@
       "url": "https://github.com/anulum/scpn-qc-qnode",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.0",
       "shared_with": []
     },
     {
@@ -3907,8 +3907,8 @@
       "stage": "In development · local capture validation preserves raw or integrated I/Q with its identity and scope",
       "source_date": "2026-12-02",
       "licence": "Undecided for independent release",
-      "access": "unpublished",
-      "url": null,
+      "access": "public",
+      "url": "https://github.com/anulum/scpn-qc-hal",
       "local_repository": true,
       "repository": true,
       "release": null,
@@ -3928,7 +3928,7 @@
       "url": "https://github.com/anulum/scpn-qc-mitigation",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.0",
       "shared_with": []
     },
     {
@@ -3945,7 +3945,7 @@
       "url": "https://github.com/anulum/scpn-qc-qec",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.0",
       "shared_with": []
     },
     {
@@ -3958,8 +3958,8 @@
       "stage": "In development · a local pair-spacing check screens a supplied coupling map and transition intervals",
       "source_date": "2026-12-02",
       "licence": "Undecided for independent release",
-      "access": "unpublished",
-      "url": null,
+      "access": "public",
+      "url": "https://github.com/anulum/scpn-qc-control",
       "local_repository": true,
       "repository": true,
       "release": null,
@@ -4013,7 +4013,7 @@
       "url": "https://github.com/anulum/scpn-qc-apps",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.0",
       "shared_with": []
     },
     {
@@ -4026,8 +4026,8 @@
       "stage": "In development · local scoring records denominators, replay and timing for defined benchmarks",
       "source_date": "2026-12-02",
       "licence": "Undecided for independent release",
-      "access": "unpublished",
-      "url": null,
+      "access": "public",
+      "url": "https://github.com/anulum/scpn-qc-bench",
       "local_repository": true,
       "repository": true,
       "release": null,
@@ -4047,7 +4047,7 @@
       "url": "https://github.com/anulum/scpn-qc-studio",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.0",
       "shared_with": []
     },
     {
@@ -4064,7 +4064,7 @@
       "url": "https://github.com/anulum/scpn-qc-research",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.0",
       "shared_with": []
     },
     {
@@ -4081,7 +4081,7 @@
       "url": "https://github.com/anulum/noise-model-witness",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.0",
       "shared_with": []
     },
     {
@@ -4098,7 +4098,7 @@
       "url": "https://github.com/anulum/vendor-claim-recomputer",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.0",
       "shared_with": []
     },
     {
@@ -4111,8 +4111,8 @@
       "stage": "In development · a local reader produces per-trial logical outcome records for downstream timing and benchmarking",
       "source_date": "2026-12-02",
       "licence": "Undecided for independent release",
-      "access": "unpublished",
-      "url": null,
+      "access": "public",
+      "url": "https://github.com/anulum/decoder-witness",
       "local_repository": true,
       "repository": true,
       "release": null,
@@ -4132,7 +4132,7 @@
       "url": "https://github.com/anulum/gradient-witness",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.0",
       "shared_with": []
     },
     {
@@ -4149,7 +4149,7 @@
       "url": "https://github.com/anulum/conformance-witness",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.0",
       "shared_with": []
     },
     {
@@ -4179,8 +4179,8 @@
       "stage": "Installed preview · the local command compares one lossless LC mode against an independently supplied candidate frequency",
       "source_date": "2026-12-02",
       "licence": "AGPL-3.0-or-later",
-      "access": "unpublished",
-      "url": null,
+      "access": "public",
+      "url": "https://github.com/anulum/quantization-witness",
       "local_repository": true,
       "repository": true,
       "release": null,
@@ -4309,10 +4309,10 @@
   "package_versions": [
     {
       "name": "synapse-channel",
-      "version": "0.99.74",
+      "version": "0.99.80",
       "source_url": "https://pypi.org/pypi/synapse-channel/json",
-      "source_sha256": "52c3a765b549b718e8a6a6da2e6a5b9110ba56638098dbe553f1687eac33b42d",
-      "retrieved_at_utc": "2026-12-08T00:00:00+00:00"
+      "source_sha256": "bb44f70a4997a936d7fc1cd4661a99f4cb6d0a612c69032a1add9ae6f74b29dc",
+      "retrieved_at_utc": "2026-12-21T00:00:00+00:00"
     },
     {
       "name": "scpn-phase-orchestrator",
@@ -4344,10 +4344,10 @@
     },
     {
       "name": "scpn-quantum-control",
-      "version": "1.3.0",
+      "version": "1.4.1",
       "source_url": "https://pypi.org/pypi/scpn-quantum-control/json",
-      "source_sha256": "021c1ead83219ceb558f8c52f5c7a27015bc3d760d9421550c36c573af141ad3",
-      "retrieved_at_utc": "2026-12-04T18:53:16.668058+00:00"
+      "source_sha256": "a17f95fcc4339192fcc5e8d354eb156621d5e12bc7496179f47ae098d2eb00dd",
+      "retrieved_at_utc": "2026-12-21T00:00:00+00:00"
     },
     {
       "name": "scpn-fusion-rs",
@@ -4379,10 +4379,10 @@
     },
     {
       "name": "oscillatools",
-      "version": "0.1.1",
+      "version": "0.2.0",
       "source_url": "https://pypi.org/pypi/oscillatools/json",
-      "source_sha256": "faf3e45bc869eca8767d7c6adb315436e1a5e6b42493da7dd9945de7095e8154",
-      "retrieved_at_utc": "2026-12-04T18:53:16.668058+00:00"
+      "source_sha256": "395383310e03b8debb8260cca04f14097d8aa918796e85b152174f8450989009",
+      "retrieved_at_utc": "2026-12-21T00:00:00+00:00"
     },
     {
       "name": "scpn-quantum-engine",

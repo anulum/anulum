@@ -7,8 +7,8 @@
 [Publications hub on anulum.li](https://anulum.li/papers/) ·
 [Releases and publications feed](https://anulum.li/news/)
 
-Zenodo inventory read on 2026-12-08: 63 records whose creator carries the ORCID
-above, 18 of publication type and 45 software archives. "Published"
+Zenodo inventory read on 2026-12-21: 140 records whose creator carries the ORCID
+above, 18 of publication type and 122 software archives. "Published"
 on this page means publicly deposited with a resolvable record. It does not imply
 journal acceptance or peer review. Titles are the records' own.
 
@@ -42,6 +42,85 @@ GitHub releases; the version in this table is the one the cited record represent
 
 | Date | Software | Archived version | DOI |
 |---|---|---:|---|
+| 2026-12-20 | Synapse Channel | 0.99.80 | [10.5281/zenodo.25445458](https://doi.org/10.5281/zenodo.25445458) |
+| 2026-12-20 | Synapse Channel Fleet | 0.15.2 | [10.5281/zenodo.25444584](https://doi.org/10.5281/zenodo.25444584) |
+| 2026-12-13 | SCPN Quantum Control | 1.4.1 | [10.5281/zenodo.25168071](https://doi.org/10.5281/zenodo.25168071) |
+| 2026-12-10 | SCPN-QC-COMPILER | v0.1.0 | [10.5281/zenodo.25049877](https://doi.org/10.5281/zenodo.25049877) |
+| 2026-12-10 | SCPN-QC-APPS | v0.1.0 | [10.5281/zenodo.25049871](https://doi.org/10.5281/zenodo.25049871) |
+| 2026-12-09 | FLUCTARA | 0.3.3 | [10.5281/zenodo.25021613](https://doi.org/10.5281/zenodo.25021613) |
+| 2026-12-09 | FLUCTARA | 0.3.3 | [10.5281/zenodo.25020690](https://doi.org/10.5281/zenodo.25020690) |
+| 2026-12-09 | DEPLOY-PACK | v0.1.0 | [10.5281/zenodo.24993422](https://doi.org/10.5281/zenodo.24993422) |
+| 2026-12-09 | SPIKE-GROUNDTRUTH | v0.1.0 | [10.5281/zenodo.24993235](https://doi.org/10.5281/zenodo.24993235) |
+| 2026-12-09 | SPIKE-CALIBRATOR | v0.1.0 | [10.5281/zenodo.24993106](https://doi.org/10.5281/zenodo.24993106) |
+| 2026-12-09 | NEURO-SAFETY-CASE | v0.1.0 | [10.5281/zenodo.24992129](https://doi.org/10.5281/zenodo.24992129) |
+| 2026-12-09 | NEURO-EVIDENCE-BENCH | v0.1.0 | [10.5281/zenodo.24991285](https://doi.org/10.5281/zenodo.24991285) |
+| 2026-12-09 | MODEL-PROVENANCE-PACK | v0.1.0 | [10.5281/zenodo.24990529](https://doi.org/10.5281/zenodo.24990529) |
+| 2026-12-09 | FLIGHT-RECORDER | v0.1.0 | [10.5281/zenodo.24989815](https://doi.org/10.5281/zenodo.24989815) |
+| 2026-12-09 | SPIKE-QUALITY-GATE | v0.1.0 | [10.5281/zenodo.24989318](https://doi.org/10.5281/zenodo.24989318) |
+| 2026-12-09 | SPIKE-ENCODER-CHARACTERISER | v0.1.0 | [10.5281/zenodo.24989235](https://doi.org/10.5281/zenodo.24989235) |
+| 2026-12-09 | SC-NC-DATA | v0.1.0 | [10.5281/zenodo.24989190](https://doi.org/10.5281/zenodo.24989190) |
+| 2026-12-09 | SPIKE-CODEC-BENCH | v0.1.0 | [10.5281/zenodo.24989173](https://doi.org/10.5281/zenodo.24989173) |
+| 2026-12-09 | FIELD-OPS-WITNESS | v0.1.0 | [10.5281/zenodo.24989160](https://doi.org/10.5281/zenodo.24989160) |
+| 2026-12-09 | SC-NC-CORE | v0.1.0 | [10.5281/zenodo.24989103](https://doi.org/10.5281/zenodo.24989103) |
+| 2026-12-09 | SNN-DIVERGENCE-HARNESS | v0.1.0 | [10.5281/zenodo.24989078](https://doi.org/10.5281/zenodo.24989078) |
+| 2026-12-09 | EXPERIMENT-LEDGER | v0.1.0 | [10.5281/zenodo.24989017](https://doi.org/10.5281/zenodo.24989017) |
+| 2026-12-09 | SC-NC-COMPILER | v0.1.0 | [10.5281/zenodo.24988980](https://doi.org/10.5281/zenodo.24988980) |
+| 2026-12-09 | SIM-REAL-WITNESS | v0.1.0 | [10.5281/zenodo.24988959](https://doi.org/10.5281/zenodo.24988959) |
+| 2026-12-09 | CIRCUIT-FIELDS | v0.1.0 | [10.5281/zenodo.24988894](https://doi.org/10.5281/zenodo.24988894) |
+| 2026-12-08 | SC-NC-RESEARCH | v0.1.0 | [10.5281/zenodo.24988738](https://doi.org/10.5281/zenodo.24988738) |
+| 2026-12-08 | SC-STREAM-PROVER | v0.1.0 | [10.5281/zenodo.24988708](https://doi.org/10.5281/zenodo.24988708) |
+| 2026-12-08 | SC-NC-CATALOGUE | v0.1.0 | [10.5281/zenodo.24988698](https://doi.org/10.5281/zenodo.24988698) |
+| 2026-12-08 | SC-NC-VERIFY | v0.1.0 | [10.5281/zenodo.24988048](https://doi.org/10.5281/zenodo.24988048) |
+| 2026-12-08 | SC-NC-LEARN | v0.1.0 | [10.5281/zenodo.24987831](https://doi.org/10.5281/zenodo.24987831) |
+| 2026-12-08 | SC-NC-BRIDGES | v0.1.0 | [10.5281/zenodo.24987793](https://doi.org/10.5281/zenodo.24987793) |
+| 2026-12-08 | SC-NC-STUDIO | v0.1.0 | [10.5281/zenodo.24987101](https://doi.org/10.5281/zenodo.24987101) |
+| 2026-12-08 | SC-NC-HARDWARE | v0.1.0 | [10.5281/zenodo.24986736](https://doi.org/10.5281/zenodo.24986736) |
+| 2026-12-08 | SC-NC-BENCH | v0.1.0 | [10.5281/zenodo.24986699](https://doi.org/10.5281/zenodo.24986699) |
+| 2026-12-08 | RANDOMNESS-WITNESS | v0.1.0 | [10.5281/zenodo.24986031](https://doi.org/10.5281/zenodo.24986031) |
+| 2026-12-08 | PLASTICITY-WITNESS | v0.1.0 | [10.5281/zenodo.24985845](https://doi.org/10.5281/zenodo.24985845) |
+| 2026-12-08 | NIR-CONFORMANCE | v0.1.0 | [10.5281/zenodo.24985676](https://doi.org/10.5281/zenodo.24985676) |
+| 2026-12-08 | SC-NC-ENGINE | v0.1.0 | [10.5281/zenodo.24985596](https://doi.org/10.5281/zenodo.24985596) |
+| 2026-12-08 | MUTATION-SNN | v0.1.0 | [10.5281/zenodo.24985556](https://doi.org/10.5281/zenodo.24985556) |
+| 2026-12-08 | SC-NC-ANALYSIS | v0.1.0 | [10.5281/zenodo.24985537](https://doi.org/10.5281/zenodo.24985537) |
+| 2026-12-08 | FLUCTARA | v0.3.1 | [10.5281/zenodo.24985463](https://doi.org/10.5281/zenodo.24985463) |
+| 2026-12-08 | FLUCTARA | 0.3.1 | [10.5281/zenodo.24985457](https://doi.org/10.5281/zenodo.24985457) |
+| 2026-12-08 | FLUCTARA | 0.3.0 | [10.5281/zenodo.24985455](https://doi.org/10.5281/zenodo.24985455) |
+| 2026-12-08 | CIRCUIT-SCHEMATICS | v0.1.0 | [10.5281/zenodo.24985448](https://doi.org/10.5281/zenodo.24985448) |
+| 2026-12-08 | RELIABILITY-WITNESS | v0.1.0 | [10.5281/zenodo.24985423](https://doi.org/10.5281/zenodo.24985423) |
+| 2026-12-08 | CIRCUIT-PCB | v0.1.0 | [10.5281/zenodo.24985325](https://doi.org/10.5281/zenodo.24985325) |
+| 2026-12-08 | CIRCUIT-POWER-AND-INTERLOCKS | v0.1.0 | [10.5281/zenodo.24985304](https://doi.org/10.5281/zenodo.24985304) |
+| 2026-12-08 | CIRCUIT-COMPONENTS | v0.1.0 | [10.5281/zenodo.24985170](https://doi.org/10.5281/zenodo.24985170) |
+| 2026-12-08 | CIRCUIT-PHYSICAL | v0.1.0 | [10.5281/zenodo.24985168](https://doi.org/10.5281/zenodo.24985168) |
+| 2026-12-08 | CIRCUIT-WORKBENCH | v0.1.0 | [10.5281/zenodo.24984974](https://doi.org/10.5281/zenodo.24984974) |
+| 2026-12-08 | CIRCUIT-PHOTONICS | v0.1.0 | [10.5281/zenodo.24984875](https://doi.org/10.5281/zenodo.24984875) |
+| 2026-12-08 | CIRCUIT-TECHNOLOGY | v0.1.0 | [10.5281/zenodo.24984839](https://doi.org/10.5281/zenodo.24984839) |
+| 2026-12-08 | CIRCUIT-MIXED-SIGNAL | v0.1.0 | [10.5281/zenodo.24984781](https://doi.org/10.5281/zenodo.24984781) |
+| 2026-12-08 | CIRCUIT-PROTOTYPING | v0.1.0 | [10.5281/zenodo.24984754](https://doi.org/10.5281/zenodo.24984754) |
+| 2026-12-08 | CIRCUIT-MANUFACTURING | v0.1.0 | [10.5281/zenodo.24984645](https://doi.org/10.5281/zenodo.24984645) |
+| 2026-12-08 | CIRCUIT-LEARNING | v0.1.0 | [10.5281/zenodo.24984397](https://doi.org/10.5281/zenodo.24984397) |
+| 2026-12-08 | CIRCUIT-LAB | v0.1.0 | [10.5281/zenodo.24984155](https://doi.org/10.5281/zenodo.24984155) |
+| 2026-12-08 | CIRCUIT-FLOW | v0.1.0 | [10.5281/zenodo.24983919](https://doi.org/10.5281/zenodo.24983919) |
+| 2026-12-08 | CIRCUIT-DIGITAL | v0.1.0 | [10.5281/zenodo.24983723](https://doi.org/10.5281/zenodo.24983723) |
+| 2026-12-08 | CIRCUIT-DEVICES | v0.1.0 | [10.5281/zenodo.24983416](https://doi.org/10.5281/zenodo.24983416) |
+| 2026-12-08 | CIRCUIT-CORE | v0.1.0 | [10.5281/zenodo.24983225](https://doi.org/10.5281/zenodo.24983225) |
+| 2026-12-08 | CIRCUIT-AUTOMATION | v0.1.0 | [10.5281/zenodo.24983058](https://doi.org/10.5281/zenodo.24983058) |
+| 2026-12-08 | CIRCUIT-ASSEMBLY | v0.1.0 | [10.5281/zenodo.24982660](https://doi.org/10.5281/zenodo.24982660) |
+| 2026-12-08 | CIRCUIT-ANALOG | v0.1.0 | [10.5281/zenodo.24982303](https://doi.org/10.5281/zenodo.24982303) |
+| 2026-12-08 | BITSTREAM-EVIDENCE-CI | v0.1.0 | [10.5281/zenodo.24981889](https://doi.org/10.5281/zenodo.24981889) |
+| 2026-12-08 | VENDOR-CLAIM-RECOMPUTER | v0.1.0 | [10.5281/zenodo.24981685](https://doi.org/10.5281/zenodo.24981685) |
+| 2026-12-08 | SCPN-QC-STUDIO | v0.1.0 | [10.5281/zenodo.24981647](https://doi.org/10.5281/zenodo.24981647) |
+| 2026-12-08 | SCPN-QC-RESEARCH | v0.1.0 | [10.5281/zenodo.24981640](https://doi.org/10.5281/zenodo.24981640) |
+| 2026-12-08 | SCPN-QC-QNODE | v0.1.0 | [10.5281/zenodo.24981632](https://doi.org/10.5281/zenodo.24981632) |
+| 2026-12-08 | SCPN-QC-QEC | v0.1.0 | [10.5281/zenodo.24981628](https://doi.org/10.5281/zenodo.24981628) |
+| 2026-12-08 | SCPN-QC-MITIGATION | v0.1.0 | [10.5281/zenodo.24981625](https://doi.org/10.5281/zenodo.24981625) |
+| 2026-12-08 | SCPN-QC-AD | v0.1.0 | [10.5281/zenodo.24981623](https://doi.org/10.5281/zenodo.24981623) |
+| 2026-12-08 | NOISE-MODEL-WITNESS | v0.1.0 | [10.5281/zenodo.24981618](https://doi.org/10.5281/zenodo.24981618) |
+| 2026-12-08 | GRADIENT-WITNESS | v0.1.0 | [10.5281/zenodo.24981611](https://doi.org/10.5281/zenodo.24981611) |
+| 2026-12-08 | CONFORMANCE-WITNESS | v0.1.0 | [10.5281/zenodo.24981609](https://doi.org/10.5281/zenodo.24981609) |
+| 2026-12-08 | SCPN-QC-CORE | v0.1.0 | [10.5281/zenodo.24981603](https://doi.org/10.5281/zenodo.24981603) |
+| 2026-12-08 | AER-LINK-WITNESS | v0.1.0 | [10.5281/zenodo.24981495](https://doi.org/10.5281/zenodo.24981495) |
+| 2026-12-08 | SCPN Fusion-Fission Hybrid Core | 0.1.0 | [10.5281/zenodo.24977156](https://doi.org/10.5281/zenodo.24977156) |
+| 2026-12-08 | CIRCUIT-ACCEPTANCE | v0.1.0 | [10.5281/zenodo.24970309](https://doi.org/10.5281/zenodo.24970309) |
 | 2026-12-08 | SC-NeuroCore | 4.3.0 | [10.5281/zenodo.24964198](https://doi.org/10.5281/zenodo.24964198) |
 | 2026-12-08 | SCPN Reactor Kernels | 3.0.0 | [10.5281/zenodo.24963911](https://doi.org/10.5281/zenodo.24963911) |
 | 2026-12-08 | SCPN Mirror Core | 0.1.0 | [10.5281/zenodo.24960675](https://doi.org/10.5281/zenodo.24960675) |
@@ -57,7 +136,6 @@ GitHub releases; the version in this table is the one the cited record represent
 | 2026-12-07 | SCPN Magnetic Cusp Core | 0.1.0 | [10.5281/zenodo.24912860](https://doi.org/10.5281/zenodo.24912860) |
 | 2026-12-07 | SCPN MIF Liner Core | 0.1.0 | [10.5281/zenodo.24912829](https://doi.org/10.5281/zenodo.24912829) |
 | 2026-12-07 | SCPN Levitated Dipole Core | 0.1.0 | [10.5281/zenodo.24912812](https://doi.org/10.5281/zenodo.24912812) |
-| 2026-12-07 | Synapse Channel | 0.99.74 | [10.5281/zenodo.24910579](https://doi.org/10.5281/zenodo.24910579) |
 | 2026-12-07 | SCPN IEC Core | 0.1.0 | [10.5281/zenodo.24910249](https://doi.org/10.5281/zenodo.24910249) |
 | 2026-12-07 | SCPN ICF Laser Core | 0.1.0 | [10.5281/zenodo.24910221](https://doi.org/10.5281/zenodo.24910221) |
 | 2026-12-07 | SCPN ICF Impact Core | 0.1.0 | [10.5281/zenodo.24910213](https://doi.org/10.5281/zenodo.24910213) |
@@ -79,7 +157,6 @@ GitHub releases; the version in this table is the one the cited record represent
 | 2026-12-04 | SCPN Control | 0.25.0 | [10.5281/zenodo.24856117](https://doi.org/10.5281/zenodo.24856117) |
 | 2026-11-21 | Loop Timing Witness | 0.4.0 | [10.5281/zenodo.24405489](https://doi.org/10.5281/zenodo.24405489) |
 | 2026-11-12 | SCPN Fusion Core | 4.1.0 | [10.5281/zenodo.24166616](https://doi.org/10.5281/zenodo.24166616) |
-| 2026-10-29 | SCPN Quantum Control | 1.3.0 | [10.5281/zenodo.23762895](https://doi.org/10.5281/zenodo.23762895) |
 | 2026-10-19 | Fusion Equilibrium Challenge | 1.0.0 | [10.5281/zenodo.23480093](https://doi.org/10.5281/zenodo.23480093) |
 | 2026-09-29 | SCPN Quantum Control | 1.2.0 | [10.5281/zenodo.23041094](https://doi.org/10.5281/zenodo.23041094) |
 | 2026-07-17 | SCPN Control | 0.23.0 | [10.5281/zenodo.23045316](https://doi.org/10.5281/zenodo.23045316) |

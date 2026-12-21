@@ -1,12 +1,47 @@
 {
-  "fetched_at": "2026-12-08",
+  "fetched_at": "2026-12-21",
   "releases": [
     {
+      "date": "2026-12-21",
+      "project": "SYNAPSE CHANNEL",
+      "version": "v0.99.81",
+      "link": "https://github.com/anulum/synapse-channel/releases/tag/v0.99.81",
+      "headline": "Synapse Channel 0.99.81 tightens participant memory recall."
+    },
+    {
+      "date": "2026-12-13",
+      "project": "SCPN Quantum Control",
+      "version": "v1.4.1",
+      "link": "https://github.com/anulum/scpn-quantum-control/releases/tag/v1.4.1",
+      "headline": "A corrective release for one input-validation defect of 1.4.0."
+    },
+    {
       "date": "2026-12-08",
-      "project": "SC-NeuroCore",
-      "version": "v4.3.0",
-      "link": "https://github.com/anulum/sc-neurocore/releases/tag/v4.3.0",
-      "headline": "The curated summary of this release is docs/development/RELEASE_NOTES_v4.3.0.md, which is also the GitHub Release text."
+      "project": "AER-LINK-WITNESS",
+      "version": "v0.1.0",
+      "link": "https://github.com/anulum/aer-link-witness/releases/tag/v0.1.0",
+      "headline": "Release notes are in the repository's CHANGELOG."
+    },
+    {
+      "date": "2026-12-08",
+      "project": "BITSTREAM-EVIDENCE-CI",
+      "version": "v0.1.0",
+      "link": "https://github.com/anulum/bitstream-evidence-ci/releases/tag/v0.1.0",
+      "headline": "Release notes are in the repository's CHANGELOG."
+    },
+    {
+      "date": "2026-12-08",
+      "project": "CONFORMANCE-WITNESS",
+      "version": "v0.1.0",
+      "link": "https://github.com/anulum/conformance-witness/releases/tag/v0.1.0",
+      "headline": "Repository practices of the Tier 0 v2 standard: CodeMeta, Security Insights and MAINTAINERS records; harden-runner as the first step of every CI job; a dependency…"
+    },
+    {
+      "date": "2026-12-08",
+      "project": "SCPN Fusion-Fission Hybrid Core",
+      "version": "v0.1.0",
+      "link": "https://github.com/anulum/scpn-fusion-fission-hybrid-core/releases/tag/v0.1.0",
+      "headline": "Installation and quick-start sections in the README; a test runs the example, compares its output with the README text, checks that every install command names the…"
     },
     {
       "date": "2026-12-08",
@@ -14,13 +49,6 @@
       "version": "v0.1.0",
       "link": "https://github.com/anulum/scpn-lattice-fusion-core/releases/tag/v0.1.0",
       "headline": "tools/check_commit_trailers.py --audit-range REV_RANGE checks the messages of existing commits read-only with the commit-msg rules; exit 2 when the range cannot be read."
-    },
-    {
-      "date": "2026-12-08",
-      "project": "SCPN MIF MagLIF Core",
-      "version": "v0.1.0",
-      "link": "https://github.com/anulum/scpn-mif-maglif-core/releases/tag/v0.1.0",
-      "headline": "Installation and quick-start sections in the README; a test runs the example, compares its output with the README text, checks that every install command names the…"
     },
     {
       "date": "2026-12-06",
@@ -35,13 +63,6 @@
       "version": "v0.0.1",
       "link": "https://github.com/anulum/probantia/releases/tag/v0.0.1",
       "headline": "Repository foundation at architecture-only maturity: identity and legal texts, governance, architecture and threat model, native documentation, the seven repository…"
-    },
-    {
-      "date": "2026-12-06",
-      "project": "SYNAPSE CHANNEL",
-      "version": "v0.99.74",
-      "link": "https://github.com/anulum/synapse-channel/releases/tag/v0.99.74",
-      "headline": "Synapse Channel 0.99.74 fixes the session ledger of synapse seat-hold on Python 3.11, mailbox dormancy for seats that send through -tx, and several input checks."
     },
     {
       "date": "2026-12-05",
@@ -63,20 +84,6 @@
       "version": "v1.6.0",
       "link": "https://github.com/anulum/scpn-phase-orchestrator/releases/tag/v1.6.0",
       "headline": "receive_target_compilation_receipt() (scpn_phase_orchestrator.adapters.quantum_target_receipt) reads a scpn.quantum.target-compilation-receipt.v1 receipt beside the…"
-    },
-    {
-      "date": "2026-11-21",
-      "project": "Loop Timing Witness",
-      "version": "v0.4.0",
-      "link": "https://github.com/anulum/loop-timing-witness/releases/tag/v0.4.0",
-      "headline": "published software archive"
-    },
-    {
-      "date": "2026-10-29",
-      "project": "SCPN Quantum Control",
-      "version": "v1.3.0",
-      "link": "https://github.com/anulum/scpn-quantum-control/releases/tag/v1.3.0",
-      "headline": "published package"
     }
   ],
   "news": [
@@ -145,6 +152,875 @@
     }
   ],
   "zenodo": [
+    {
+      "id": 25445458,
+      "doi": "10.5281/zenodo.25445458",
+      "conceptdoi": "10.5281/zenodo.20801559",
+      "title": "SYNAPSE CHANNEL: Local-first multi-agent coordination bus",
+      "date": "2026-12-20",
+      "type": "software/",
+      "version": "0.99.80",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/synapse-channel"
+    },
+    {
+      "id": 25444584,
+      "doi": "10.5281/zenodo.25444584",
+      "conceptdoi": "10.5281/zenodo.25324835",
+      "title": "SYNAPSE CHANNEL FLEET: multi-machine fleet fabric for SYNAPSE CHANNEL",
+      "date": "2026-12-20",
+      "type": "software/",
+      "version": "0.15.2",
+      "license": "other-closed",
+      "repository": "https://github.com/anulum/synapse-channel-fleet"
+    },
+    {
+      "id": 25168071,
+      "doi": "10.5281/zenodo.25168071",
+      "conceptdoi": "10.5281/zenodo.23762894",
+      "title": "scpn-quantum-control: Quantum-Native SCPN Phase Dynamics and Control",
+      "date": "2026-12-13",
+      "type": "software/",
+      "version": "1.4.1",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/scpn-quantum-control"
+    },
+    {
+      "id": 25049877,
+      "doi": "10.5281/zenodo.25049877",
+      "conceptdoi": "10.5281/zenodo.25049876",
+      "title": "SCPN QC Compiler",
+      "date": "2026-12-10",
+      "type": "software/",
+      "version": "v0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/scpn-qc-compiler"
+    },
+    {
+      "id": 25049871,
+      "doi": "10.5281/zenodo.25049871",
+      "conceptdoi": "10.5281/zenodo.25049870",
+      "title": "SCPN QC Apps",
+      "date": "2026-12-10",
+      "type": "software/",
+      "version": "v0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/scpn-qc-apps"
+    },
+    {
+      "id": 25021613,
+      "doi": "10.5281/zenodo.25021613",
+      "conceptdoi": "10.5281/zenodo.24985464",
+      "title": "Fluctara web application",
+      "date": "2026-12-09",
+      "type": "software/",
+      "version": "0.3.3",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/fluctara.com"
+    },
+    {
+      "id": 25020690,
+      "doi": "10.5281/zenodo.25020690",
+      "conceptdoi": "10.5281/zenodo.24985458",
+      "title": "Fluctara: Rust-First SCPN Audio Engine",
+      "date": "2026-12-09",
+      "type": "software/",
+      "version": "0.3.3",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/fluctara"
+    },
+    {
+      "id": 24993422,
+      "doi": "10.5281/zenodo.24993422",
+      "conceptdoi": "10.5281/zenodo.24993421",
+      "title": "SC NEUROMORPHIC COMPUTING SYSTEMS Deploy Pack",
+      "date": "2026-12-09",
+      "type": "software/",
+      "version": "v0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/deploy-pack"
+    },
+    {
+      "id": 24993235,
+      "doi": "10.5281/zenodo.24993235",
+      "conceptdoi": "10.5281/zenodo.24993234",
+      "title": "SC NEUROMORPHIC COMPUTING SYSTEMS Spike Ground Truth",
+      "date": "2026-12-09",
+      "type": "software/",
+      "version": "v0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/spike-groundtruth"
+    },
+    {
+      "id": 24993106,
+      "doi": "10.5281/zenodo.24993106",
+      "conceptdoi": "10.5281/zenodo.24993105",
+      "title": "SC NEUROMORPHIC COMPUTING SYSTEMS Spike Calibrator",
+      "date": "2026-12-09",
+      "type": "software/",
+      "version": "v0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/spike-calibrator"
+    },
+    {
+      "id": 24992129,
+      "doi": "10.5281/zenodo.24992129",
+      "conceptdoi": "10.5281/zenodo.24992128",
+      "title": "SC NEUROMORPHIC COMPUTING SYSTEMS Neuro Safety Case",
+      "date": "2026-12-09",
+      "type": "software/",
+      "version": "v0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/neuro-safety-case"
+    },
+    {
+      "id": 24991285,
+      "doi": "10.5281/zenodo.24991285",
+      "conceptdoi": "10.5281/zenodo.24991284",
+      "title": "SC NEUROMORPHIC COMPUTING SYSTEMS Neuro Evidence Bench",
+      "date": "2026-12-09",
+      "type": "software/",
+      "version": "v0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/neuro-evidence-bench"
+    },
+    {
+      "id": 24990529,
+      "doi": "10.5281/zenodo.24990529",
+      "conceptdoi": "10.5281/zenodo.24990528",
+      "title": "SC NEUROMORPHIC COMPUTING SYSTEMS Model Provenance Pack",
+      "date": "2026-12-09",
+      "type": "software/",
+      "version": "v0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/model-provenance-pack"
+    },
+    {
+      "id": 24989815,
+      "doi": "10.5281/zenodo.24989815",
+      "conceptdoi": "10.5281/zenodo.24989814",
+      "title": "SC NEUROMORPHIC COMPUTING SYSTEMS Flight Recorder",
+      "date": "2026-12-09",
+      "type": "software/",
+      "version": "v0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/flight-recorder"
+    },
+    {
+      "id": 24989318,
+      "doi": "10.5281/zenodo.24989318",
+      "conceptdoi": "10.5281/zenodo.24989317",
+      "title": "SC NEUROMORPHIC COMPUTING SYSTEMS Spike Quality Gate",
+      "date": "2026-12-09",
+      "type": "software/",
+      "version": "v0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/spike-quality-gate"
+    },
+    {
+      "id": 24989235,
+      "doi": "10.5281/zenodo.24989235",
+      "conceptdoi": "10.5281/zenodo.24989234",
+      "title": "SC NEUROMORPHIC COMPUTING SYSTEMS Spike Encoder Characteriser",
+      "date": "2026-12-09",
+      "type": "software/",
+      "version": "v0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/spike-encoder-characteriser"
+    },
+    {
+      "id": 24989190,
+      "doi": "10.5281/zenodo.24989190",
+      "conceptdoi": "10.5281/zenodo.24989189",
+      "title": "SC NEUROMORPHIC COMPUTING SYSTEMS SC NeuroCore Data",
+      "date": "2026-12-09",
+      "type": "software/",
+      "version": "v0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/sc-nc-data"
+    },
+    {
+      "id": 24989173,
+      "doi": "10.5281/zenodo.24989173",
+      "conceptdoi": "10.5281/zenodo.24989172",
+      "title": "SC NEUROMORPHIC COMPUTING SYSTEMS Spike Codec Bench",
+      "date": "2026-12-09",
+      "type": "software/",
+      "version": "v0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/spike-codec-bench"
+    },
+    {
+      "id": 24989160,
+      "doi": "10.5281/zenodo.24989160",
+      "conceptdoi": "10.5281/zenodo.24989159",
+      "title": "SC NEUROMORPHIC COMPUTING SYSTEMS Field Ops Witness",
+      "date": "2026-12-09",
+      "type": "software/",
+      "version": "v0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/field-ops-witness"
+    },
+    {
+      "id": 24989103,
+      "doi": "10.5281/zenodo.24989103",
+      "conceptdoi": "10.5281/zenodo.24989102",
+      "title": "SC NEUROMORPHIC COMPUTING SYSTEMS SC NeuroCore Core",
+      "date": "2026-12-09",
+      "type": "software/",
+      "version": "v0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/sc-nc-core"
+    },
+    {
+      "id": 24989078,
+      "doi": "10.5281/zenodo.24989078",
+      "conceptdoi": "10.5281/zenodo.24989077",
+      "title": "SC NEUROMORPHIC COMPUTING SYSTEMS SNN Divergence Harness",
+      "date": "2026-12-09",
+      "type": "software/",
+      "version": "v0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/snn-divergence-harness"
+    },
+    {
+      "id": 24989017,
+      "doi": "10.5281/zenodo.24989017",
+      "conceptdoi": "10.5281/zenodo.24989016",
+      "title": "SC NEUROMORPHIC COMPUTING SYSTEMS Experiment Ledger",
+      "date": "2026-12-09",
+      "type": "software/",
+      "version": "v0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/experiment-ledger"
+    },
+    {
+      "id": 24988980,
+      "doi": "10.5281/zenodo.24988980",
+      "conceptdoi": "10.5281/zenodo.24988979",
+      "title": "SC NEUROMORPHIC COMPUTING SYSTEMS SC NeuroCore Compiler",
+      "date": "2026-12-09",
+      "type": "software/",
+      "version": "v0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/sc-nc-compiler"
+    },
+    {
+      "id": 24988959,
+      "doi": "10.5281/zenodo.24988959",
+      "conceptdoi": "10.5281/zenodo.24988958",
+      "title": "SC NEUROMORPHIC COMPUTING SYSTEMS Sim Real Witness",
+      "date": "2026-12-09",
+      "type": "software/",
+      "version": "v0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/sim-real-witness"
+    },
+    {
+      "id": 24988894,
+      "doi": "10.5281/zenodo.24988894",
+      "conceptdoi": "10.5281/zenodo.24988893",
+      "title": "SC NEUROMORPHIC COMPUTING SYSTEMS Circuit Fields",
+      "date": "2026-12-09",
+      "type": "software/",
+      "version": "v0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/circuit-fields"
+    },
+    {
+      "id": 24988738,
+      "doi": "10.5281/zenodo.24988738",
+      "conceptdoi": "10.5281/zenodo.24988737",
+      "title": "SC NEUROMORPHIC COMPUTING SYSTEMS SC NeuroCore Research",
+      "date": "2026-12-08",
+      "type": "software/",
+      "version": "v0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/sc-nc-research"
+    },
+    {
+      "id": 24988708,
+      "doi": "10.5281/zenodo.24988708",
+      "conceptdoi": "10.5281/zenodo.24988707",
+      "title": "SC NEUROMORPHIC COMPUTING SYSTEMS SC Stream Prover",
+      "date": "2026-12-08",
+      "type": "software/",
+      "version": "v0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/sc-stream-prover"
+    },
+    {
+      "id": 24988698,
+      "doi": "10.5281/zenodo.24988698",
+      "conceptdoi": "10.5281/zenodo.24988697",
+      "title": "SC NEUROMORPHIC COMPUTING SYSTEMS SC NeuroCore Catalogue",
+      "date": "2026-12-08",
+      "type": "software/",
+      "version": "v0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/sc-nc-catalogue"
+    },
+    {
+      "id": 24988048,
+      "doi": "10.5281/zenodo.24988048",
+      "conceptdoi": "10.5281/zenodo.24988047",
+      "title": "SC NEUROMORPHIC COMPUTING SYSTEMS SC NeuroCore Verify",
+      "date": "2026-12-08",
+      "type": "software/",
+      "version": "v0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/sc-nc-verify"
+    },
+    {
+      "id": 24987831,
+      "doi": "10.5281/zenodo.24987831",
+      "conceptdoi": "10.5281/zenodo.24987830",
+      "title": "SC NEUROMORPHIC COMPUTING SYSTEMS SC NeuroCore Learn",
+      "date": "2026-12-08",
+      "type": "software/",
+      "version": "v0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/sc-nc-learn"
+    },
+    {
+      "id": 24987793,
+      "doi": "10.5281/zenodo.24987793",
+      "conceptdoi": "10.5281/zenodo.24987792",
+      "title": "SC NEUROMORPHIC COMPUTING SYSTEMS SC NeuroCore Bridges",
+      "date": "2026-12-08",
+      "type": "software/",
+      "version": "v0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/sc-nc-bridges"
+    },
+    {
+      "id": 24987101,
+      "doi": "10.5281/zenodo.24987101",
+      "conceptdoi": "10.5281/zenodo.24987100",
+      "title": "SC NEUROMORPHIC COMPUTING SYSTEMS SC NeuroCore Studio",
+      "date": "2026-12-08",
+      "type": "software/",
+      "version": "v0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/sc-nc-studio"
+    },
+    {
+      "id": 24986736,
+      "doi": "10.5281/zenodo.24986736",
+      "conceptdoi": "10.5281/zenodo.24986735",
+      "title": "SC NEUROMORPHIC COMPUTING SYSTEMS SC NeuroCore Hardware",
+      "date": "2026-12-08",
+      "type": "software/",
+      "version": "v0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/sc-nc-hardware"
+    },
+    {
+      "id": 24986699,
+      "doi": "10.5281/zenodo.24986699",
+      "conceptdoi": "10.5281/zenodo.24986698",
+      "title": "SC NEUROMORPHIC COMPUTING SYSTEMS SC NeuroCore Bench",
+      "date": "2026-12-08",
+      "type": "software/",
+      "version": "v0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/sc-nc-bench"
+    },
+    {
+      "id": 24986031,
+      "doi": "10.5281/zenodo.24986031",
+      "conceptdoi": "10.5281/zenodo.24986030",
+      "title": "SC NEUROMORPHIC COMPUTING SYSTEMS Randomness Witness",
+      "date": "2026-12-08",
+      "type": "software/",
+      "version": "v0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/randomness-witness"
+    },
+    {
+      "id": 24985845,
+      "doi": "10.5281/zenodo.24985845",
+      "conceptdoi": "10.5281/zenodo.24985844",
+      "title": "SC NEUROMORPHIC COMPUTING SYSTEMS Plasticity Witness",
+      "date": "2026-12-08",
+      "type": "software/",
+      "version": "v0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/plasticity-witness"
+    },
+    {
+      "id": 24985676,
+      "doi": "10.5281/zenodo.24985676",
+      "conceptdoi": "10.5281/zenodo.24985675",
+      "title": "SC NEUROMORPHIC COMPUTING SYSTEMS NIR Conformance",
+      "date": "2026-12-08",
+      "type": "software/",
+      "version": "v0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/nir-conformance"
+    },
+    {
+      "id": 24985596,
+      "doi": "10.5281/zenodo.24985596",
+      "conceptdoi": "10.5281/zenodo.24985595",
+      "title": "SC NEUROMORPHIC COMPUTING SYSTEMS SC NeuroCore Engine",
+      "date": "2026-12-08",
+      "type": "software/",
+      "version": "v0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/sc-nc-engine"
+    },
+    {
+      "id": 24985556,
+      "doi": "10.5281/zenodo.24985556",
+      "conceptdoi": "10.5281/zenodo.24985555",
+      "title": "SC NEUROMORPHIC COMPUTING SYSTEMS Mutation SNN",
+      "date": "2026-12-08",
+      "type": "software/",
+      "version": "v0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/mutation-snn"
+    },
+    {
+      "id": 24985537,
+      "doi": "10.5281/zenodo.24985537",
+      "conceptdoi": "10.5281/zenodo.24985536",
+      "title": "SC NEUROMORPHIC COMPUTING SYSTEMS SC NeuroCore Analysis",
+      "date": "2026-12-08",
+      "type": "software/",
+      "version": "v0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/sc-nc-analysis"
+    },
+    {
+      "id": 24985463,
+      "doi": "10.5281/zenodo.24985463",
+      "conceptdoi": "10.5281/zenodo.24985462",
+      "title": "Fluctara web application",
+      "date": "2026-12-08",
+      "type": "software/",
+      "version": "v0.3.1",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/fluctara.com"
+    },
+    {
+      "id": 24985457,
+      "doi": "10.5281/zenodo.24985457",
+      "conceptdoi": "10.5281/zenodo.24985456",
+      "title": "Fluctara: Rust-First SCPN Audio Engine",
+      "date": "2026-12-08",
+      "type": "software/",
+      "version": "0.3.1",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/fluctara"
+    },
+    {
+      "id": 24985455,
+      "doi": "10.5281/zenodo.24985455",
+      "conceptdoi": "10.5281/zenodo.24985454",
+      "title": "Fluctara: Rust-First SCPN Audio Engine",
+      "date": "2026-12-08",
+      "type": "software/",
+      "version": "0.3.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/fluctara"
+    },
+    {
+      "id": 24985448,
+      "doi": "10.5281/zenodo.24985448",
+      "conceptdoi": "10.5281/zenodo.24985447",
+      "title": "SC NEUROMORPHIC COMPUTING SYSTEMS Circuit Schematics",
+      "date": "2026-12-08",
+      "type": "software/",
+      "version": "v0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/circuit-schematics"
+    },
+    {
+      "id": 24985423,
+      "doi": "10.5281/zenodo.24985423",
+      "conceptdoi": "10.5281/zenodo.24985422",
+      "title": "SC NEUROMORPHIC COMPUTING SYSTEMS Reliability Witness",
+      "date": "2026-12-08",
+      "type": "software/",
+      "version": "v0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/reliability-witness"
+    },
+    {
+      "id": 24985325,
+      "doi": "10.5281/zenodo.24985325",
+      "conceptdoi": "10.5281/zenodo.24985324",
+      "title": "SC NEUROMORPHIC COMPUTING SYSTEMS Circuit PCB",
+      "date": "2026-12-08",
+      "type": "software/",
+      "version": "v0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/circuit-pcb"
+    },
+    {
+      "id": 24985304,
+      "doi": "10.5281/zenodo.24985304",
+      "conceptdoi": "10.5281/zenodo.24985303",
+      "title": "SC NEUROMORPHIC COMPUTING SYSTEMS Circuit Power and Interlocks",
+      "date": "2026-12-08",
+      "type": "software/",
+      "version": "v0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/circuit-power-and-interlocks"
+    },
+    {
+      "id": 24985170,
+      "doi": "10.5281/zenodo.24985170",
+      "conceptdoi": "10.5281/zenodo.24985169",
+      "title": "SC NEUROMORPHIC COMPUTING SYSTEMS Circuit Components",
+      "date": "2026-12-08",
+      "type": "software/",
+      "version": "v0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/circuit-components"
+    },
+    {
+      "id": 24985168,
+      "doi": "10.5281/zenodo.24985168",
+      "conceptdoi": "10.5281/zenodo.24985167",
+      "title": "SC NEUROMORPHIC COMPUTING SYSTEMS Circuit Physical",
+      "date": "2026-12-08",
+      "type": "software/",
+      "version": "v0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/circuit-physical"
+    },
+    {
+      "id": 24984974,
+      "doi": "10.5281/zenodo.24984974",
+      "conceptdoi": "10.5281/zenodo.24984973",
+      "title": "SC NEUROMORPHIC COMPUTING SYSTEMS Circuit Workbench",
+      "date": "2026-12-08",
+      "type": "software/",
+      "version": "v0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/circuit-workbench"
+    },
+    {
+      "id": 24984875,
+      "doi": "10.5281/zenodo.24984875",
+      "conceptdoi": "10.5281/zenodo.24984874",
+      "title": "SC NEUROMORPHIC COMPUTING SYSTEMS Circuit Photonics",
+      "date": "2026-12-08",
+      "type": "software/",
+      "version": "v0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/circuit-photonics"
+    },
+    {
+      "id": 24984839,
+      "doi": "10.5281/zenodo.24984839",
+      "conceptdoi": "10.5281/zenodo.24984838",
+      "title": "SC NEUROMORPHIC COMPUTING SYSTEMS Circuit Technology",
+      "date": "2026-12-08",
+      "type": "software/",
+      "version": "v0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/circuit-technology"
+    },
+    {
+      "id": 24984781,
+      "doi": "10.5281/zenodo.24984781",
+      "conceptdoi": "10.5281/zenodo.24984780",
+      "title": "SC NEUROMORPHIC COMPUTING SYSTEMS Circuit Mixed-Signal",
+      "date": "2026-12-08",
+      "type": "software/",
+      "version": "v0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/circuit-mixed-signal"
+    },
+    {
+      "id": 24984754,
+      "doi": "10.5281/zenodo.24984754",
+      "conceptdoi": "10.5281/zenodo.24984753",
+      "title": "SC NEUROMORPHIC COMPUTING SYSTEMS Circuit Prototyping",
+      "date": "2026-12-08",
+      "type": "software/",
+      "version": "v0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/circuit-prototyping"
+    },
+    {
+      "id": 24984645,
+      "doi": "10.5281/zenodo.24984645",
+      "conceptdoi": "10.5281/zenodo.24984644",
+      "title": "SC NEUROMORPHIC COMPUTING SYSTEMS Circuit Manufacturing",
+      "date": "2026-12-08",
+      "type": "software/",
+      "version": "v0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/circuit-manufacturing"
+    },
+    {
+      "id": 24984397,
+      "doi": "10.5281/zenodo.24984397",
+      "conceptdoi": "10.5281/zenodo.24984396",
+      "title": "SC NEUROMORPHIC COMPUTING SYSTEMS Circuit Learning",
+      "date": "2026-12-08",
+      "type": "software/",
+      "version": "v0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/circuit-learning"
+    },
+    {
+      "id": 24984155,
+      "doi": "10.5281/zenodo.24984155",
+      "conceptdoi": "10.5281/zenodo.24984154",
+      "title": "SC NEUROMORPHIC COMPUTING SYSTEMS Circuit Lab",
+      "date": "2026-12-08",
+      "type": "software/",
+      "version": "v0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/circuit-lab"
+    },
+    {
+      "id": 24983919,
+      "doi": "10.5281/zenodo.24983919",
+      "conceptdoi": "10.5281/zenodo.24983918",
+      "title": "SC NEUROMORPHIC COMPUTING SYSTEMS Circuit Flow",
+      "date": "2026-12-08",
+      "type": "software/",
+      "version": "v0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/circuit-flow"
+    },
+    {
+      "id": 24983723,
+      "doi": "10.5281/zenodo.24983723",
+      "conceptdoi": "10.5281/zenodo.24983722",
+      "title": "SC NEUROMORPHIC COMPUTING SYSTEMS Circuit Digital",
+      "date": "2026-12-08",
+      "type": "software/",
+      "version": "v0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/circuit-digital"
+    },
+    {
+      "id": 24983416,
+      "doi": "10.5281/zenodo.24983416",
+      "conceptdoi": "10.5281/zenodo.24983415",
+      "title": "SC NEUROMORPHIC COMPUTING SYSTEMS Circuit Devices",
+      "date": "2026-12-08",
+      "type": "software/",
+      "version": "v0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/circuit-devices"
+    },
+    {
+      "id": 24983225,
+      "doi": "10.5281/zenodo.24983225",
+      "conceptdoi": "10.5281/zenodo.24983224",
+      "title": "SC NEUROMORPHIC COMPUTING SYSTEMS Circuit Core",
+      "date": "2026-12-08",
+      "type": "software/",
+      "version": "v0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/circuit-core"
+    },
+    {
+      "id": 24983058,
+      "doi": "10.5281/zenodo.24983058",
+      "conceptdoi": "10.5281/zenodo.24983057",
+      "title": "SC NEUROMORPHIC COMPUTING SYSTEMS Circuit Automation",
+      "date": "2026-12-08",
+      "type": "software/",
+      "version": "v0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/circuit-automation"
+    },
+    {
+      "id": 24982660,
+      "doi": "10.5281/zenodo.24982660",
+      "conceptdoi": "10.5281/zenodo.24982659",
+      "title": "SC NEUROMORPHIC COMPUTING SYSTEMS Circuit Assembly",
+      "date": "2026-12-08",
+      "type": "software/",
+      "version": "v0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/circuit-assembly"
+    },
+    {
+      "id": 24982303,
+      "doi": "10.5281/zenodo.24982303",
+      "conceptdoi": "10.5281/zenodo.24982302",
+      "title": "SC NEUROMORPHIC COMPUTING SYSTEMS Circuit Analog",
+      "date": "2026-12-08",
+      "type": "software/",
+      "version": "v0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/circuit-analog"
+    },
+    {
+      "id": 24981889,
+      "doi": "10.5281/zenodo.24981889",
+      "conceptdoi": "10.5281/zenodo.24981888",
+      "title": "SC NEUROMORPHIC COMPUTING SYSTEMS Bitstream Evidence CI",
+      "date": "2026-12-08",
+      "type": "software/",
+      "version": "v0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/bitstream-evidence-ci"
+    },
+    {
+      "id": 24981685,
+      "doi": "10.5281/zenodo.24981685",
+      "conceptdoi": "10.5281/zenodo.24981684",
+      "title": "Vendor Claim Recomputer",
+      "date": "2026-12-08",
+      "type": "software/",
+      "version": "v0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/vendor-claim-recomputer"
+    },
+    {
+      "id": 24981647,
+      "doi": "10.5281/zenodo.24981647",
+      "conceptdoi": "10.5281/zenodo.24981646",
+      "title": "SCPN QC Studio",
+      "date": "2026-12-08",
+      "type": "software/",
+      "version": "v0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/scpn-qc-studio"
+    },
+    {
+      "id": 24981640,
+      "doi": "10.5281/zenodo.24981640",
+      "conceptdoi": "10.5281/zenodo.24981639",
+      "title": "SCPN QC Research",
+      "date": "2026-12-08",
+      "type": "software/",
+      "version": "v0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/scpn-qc-research"
+    },
+    {
+      "id": 24981632,
+      "doi": "10.5281/zenodo.24981632",
+      "conceptdoi": "10.5281/zenodo.24981631",
+      "title": "SCPN QC QNode",
+      "date": "2026-12-08",
+      "type": "software/",
+      "version": "v0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/scpn-qc-qnode"
+    },
+    {
+      "id": 24981628,
+      "doi": "10.5281/zenodo.24981628",
+      "conceptdoi": "10.5281/zenodo.24981627",
+      "title": "SCPN QC QEC",
+      "date": "2026-12-08",
+      "type": "software/",
+      "version": "v0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/scpn-qc-qec"
+    },
+    {
+      "id": 24981625,
+      "doi": "10.5281/zenodo.24981625",
+      "conceptdoi": "10.5281/zenodo.24981624",
+      "title": "SCPN QC Mitigation",
+      "date": "2026-12-08",
+      "type": "software/",
+      "version": "v0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/scpn-qc-mitigation"
+    },
+    {
+      "id": 24981623,
+      "doi": "10.5281/zenodo.24981623",
+      "conceptdoi": "10.5281/zenodo.24981622",
+      "title": "SCPN QC AD",
+      "date": "2026-12-08",
+      "type": "software/",
+      "version": "v0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/scpn-qc-ad"
+    },
+    {
+      "id": 24981618,
+      "doi": "10.5281/zenodo.24981618",
+      "conceptdoi": "10.5281/zenodo.24981617",
+      "title": "Noise Model Witness",
+      "date": "2026-12-08",
+      "type": "software/",
+      "version": "v0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/noise-model-witness"
+    },
+    {
+      "id": 24981611,
+      "doi": "10.5281/zenodo.24981611",
+      "conceptdoi": "10.5281/zenodo.24981610",
+      "title": "Gradient Witness",
+      "date": "2026-12-08",
+      "type": "software/",
+      "version": "v0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/gradient-witness"
+    },
+    {
+      "id": 24981609,
+      "doi": "10.5281/zenodo.24981609",
+      "conceptdoi": "10.5281/zenodo.24981608",
+      "title": "Conformance Witness",
+      "date": "2026-12-08",
+      "type": "software/",
+      "version": "v0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/conformance-witness"
+    },
+    {
+      "id": 24981603,
+      "doi": "10.5281/zenodo.24981603",
+      "conceptdoi": "10.5281/zenodo.24981602",
+      "title": "SCPN QC Core",
+      "date": "2026-12-08",
+      "type": "software/",
+      "version": "v0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/scpn-qc-core"
+    },
+    {
+      "id": 24981495,
+      "doi": "10.5281/zenodo.24981495",
+      "conceptdoi": "10.5281/zenodo.24981494",
+      "title": "SC NEUROMORPHIC COMPUTING SYSTEMS AER Link Witness",
+      "date": "2026-12-08",
+      "type": "software/",
+      "version": "v0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/aer-link-witness"
+    },
+    {
+      "id": 24977156,
+      "doi": "10.5281/zenodo.24977156",
+      "conceptdoi": "10.5281/zenodo.24977155",
+      "title": "SCPN Fusion Fission Hybrid Core",
+      "date": "2026-12-08",
+      "type": "software/",
+      "version": "0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/scpn-fusion-fission-hybrid-core"
+    },
+    {
+      "id": 24970309,
+      "doi": "10.5281/zenodo.24970309",
+      "conceptdoi": "10.5281/zenodo.24970308",
+      "title": "SC NEUROMORPHIC COMPUTING SYSTEMS Circuit Acceptance",
+      "date": "2026-12-08",
+      "type": "software/",
+      "version": "v0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/circuit-acceptance"
+    },
     {
       "id": 24964198,
       "doi": "10.5281/zenodo.24964198",
@@ -309,17 +1185,6 @@
       "version": "0.1.0",
       "license": "agpl-3.0-or-later",
       "repository": "https://github.com/anulum/scpn-levitated-dipole-core"
-    },
-    {
-      "id": 24910579,
-      "doi": "10.5281/zenodo.24910579",
-      "conceptdoi": "10.5281/zenodo.20801559",
-      "title": "SYNAPSE CHANNEL: Local-first multi-agent coordination bus",
-      "date": "2026-12-07",
-      "type": "software/",
-      "version": "0.99.74",
-      "license": "agpl-3.0-or-later",
-      "repository": "https://github.com/anulum/synapse-channel"
     },
     {
       "id": 24910249,
@@ -551,17 +1416,6 @@
       "version": "4.1.0",
       "license": "agpl-3.0-or-later",
       "repository": "https://github.com/anulum/scpn-fusion-core"
-    },
-    {
-      "id": 23762895,
-      "doi": "10.5281/zenodo.23762895",
-      "conceptdoi": "10.5281/zenodo.23762894",
-      "title": "scpn-quantum-control: Quantum-Native SCPN Phase Dynamics and Control",
-      "date": "2026-10-29",
-      "type": "software/",
-      "version": "1.3.0",
-      "license": "agpl-3.0-or-later",
-      "repository": "https://github.com/anulum/scpn-quantum-control"
     },
     {
       "id": 23480093,
