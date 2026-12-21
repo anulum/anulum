@@ -131,7 +131,7 @@ GitHub 個人プロフィール概要
 <table>
   <tr>
     <td width="260" align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/agentic-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/agentic-light.png"><img src="assets/groups/agentic-light.png" width="170" alt="Agentic Coordination, Assurance and Continuity Systems"></picture></td>
-    <td valign="middle"><strong>03 · Agentic Coordination, Assurance and Continuity Systems</strong><br><sub><strong><!-- profile-catalogue:counts-agentic:start -->リポジトリ 11 件 · 公開 5 件 · 非公開 5 件 · 未公開 1 件<!-- profile-catalogue:counts-agentic:end --></strong></sub><br><sub>AI エージェントを説明責任のある開発参加者として運用するための独立したプロジェクトです。複数のエージェントが変更を重ねずに同じソフトウェアに取り組み、エージェントの発言とこれから行う操作を確認し、実際に起きたことを検証可能な記録として残します。協調は誰が何に取り組み誰が変更してよいかを、保証は主張に根拠があるか、操作が許可されているか、リポジトリのエビデンスが本物かを、継続性はセッション間で作業が何を覚えているかを問います。SYNAPSE CHANNEL は、AI エージェント群のためのミッションクリティカルな協調基盤です。影響の大きい各ステップは実行前に予約され、ポリシーが求める場合は権限を持つオペレーターが承認し、追記専用のジャーナルに記録され、事後に再構成できます。グループが文書化した目標状態は、エージェントの作業を囲む変更完全性のプレーンです。人は使命、エビデンス、停止の権限を保持します。これはアーキテクチャであり、まだ構築済みの製品ではありません。Unified Work Graph と実行ガバナンスのローカル基盤 Ordinantia を 2026 年 12 月 7 日に開始しました。これが本ページのすべてのプロジェクトを構築し検証するエンジンです。</sub><br><sub><a href="https://github.com/anulum/synapse-channel/blob/main/docs/ecosystem.md">グループマップ</a> · <a href="https://www.anulum.ch/">anulum.ch</a> · <a href="https://remanentia.com/">remanentia.com</a></sub></td>
+    <td valign="middle"><strong>03 · Agentic Coordination, Assurance and Continuity Systems</strong><br><sub><strong><!-- profile-catalogue:counts-agentic:start -->リポジトリ 14 件 · 公開 8 件 · 非公開 5 件 · 未公開 1 件<!-- profile-catalogue:counts-agentic:end --></strong></sub><br><sub>AI エージェントを説明責任のある開発参加者として運用するための独立したプロジェクトです。複数のエージェントが変更を重ねずに同じソフトウェアに取り組み、エージェントの発言とこれから行う操作を確認し、実際に起きたことを検証可能な記録として残します。協調は誰が何に取り組み誰が変更してよいかを、保証は主張に根拠があるか、操作が許可されているか、リポジトリのエビデンスが本物かを、継続性はセッション間で作業が何を覚えているかを問います。SYNAPSE CHANNEL は、AI エージェント群のためのミッションクリティカルな協調基盤です。影響の大きい各ステップは実行前に予約され、ポリシーが求める場合は権限を持つオペレーターが承認し、追記専用のジャーナルに記録され、事後に再構成できます。グループが文書化した目標状態は、エージェントの作業を囲む変更完全性のプレーンです。人は使命、エビデンス、停止の権限を保持します。これはアーキテクチャであり、まだ構築済みの製品ではありません。Unified Work Graph と実行ガバナンスのローカル基盤 Ordinantia を 2026 年 12 月 7 日に開始しました。これが本ページのすべてのプロジェクトを構築し検証するエンジンです。</sub><br><sub><a href="https://github.com/anulum/synapse-channel/blob/main/docs/ecosystem.md">グループマップ</a> · <a href="https://www.anulum.ch/">anulum.ch</a> · <a href="https://remanentia.com/">remanentia.com</a></sub></td>
   </tr>
 </table>
 
@@ -317,7 +317,7 @@ GitHub 個人プロフィール概要
 <!-- profile-catalogue:inventory:start -->
 **日付付き一覧: 2026-12-08**
 
-ポートフォリオのリポジトリは 166 件で、公開 117 件、非公開 7 件、ローカルで初期化済み・未公開 42 件です。別に 3 件のカタログ項目が、パッケージ、モジュール、作業領域、設計上の移行先を示します。すべての作業が進行中です。
+ポートフォリオのリポジトリは 169 件で、公開 120 件、非公開 7 件、ローカルで初期化済み・未公開 42 件です。別に 3 件のカタログ項目が、パッケージ、モジュール、作業領域、設計上の移行先を示します。すべての作業が進行中です。
 
 各行には所属グループの申告日（2026 年 10 月 13 日～12 月 4 日）を記載しています。11 月 28 日～12 月 4 日の日付の行は、ローカルの正規メインブランチにある各グループのマップに基づきます。公開ミラーへの反映は遅れます。公開状態は 2026 年 12 月 4 日に確認しました。ライセンスは資料上の申告であり、法的監査ではありません。パッケージの公開とハードウェア適格性は別の事項です。
 
@@ -427,9 +427,9 @@ ATLAS-REACTORUM を含む 56 件の所属リポジトリ。27 件が公開、29 
 </details>
 
 <details>
-<summary><strong>03 · Agentic Coordination, Assurance and Continuity Systems</strong> · 11 リポジトリ · 11 カタログ項目</summary>
+<summary><strong>03 · Agentic Coordination, Assurance and Continuity Systems</strong> · 14 リポジトリ · 14 カタログ項目</summary>
 
-協調、保証、記憶、統制された行動を扱う十件のリポジトリです。HushLine はグループのツールであり、SYNAPSE-POLICY-CHECK-ACTION も含まれます。各製品のライセンスと機能境界は独立しています。
+協調、保証、記憶、統制された行動を扱う十四件のリポジトリです。HushLine はグループのツールであり、SYNAPSE-POLICY-CHECK-ACTION も含まれます。FABRICA、ACAACS-FOUNDATION-TOOLS、Iurisprudentia はリポジトリの基盤のみで、製品コードはまだありません。各製品のライセンスと機能境界は独立しています。
 
 [グループ別の設計図](https://github.com/anulum/synapse-channel/blob/main/docs/ecosystem.md)
 
@@ -446,6 +446,9 @@ ATLAS-REACTORUM を含む 56 件の所属リポジトリ。27 件が公開、29 
 | Remanentia Portal<br><sub>Account and billing or licence-request portal for the product family. It runs no customer workload.</sub> | 進行中 · service · Unreleased; private, AGPL-3.0-or-later · Self-service entitlement issuance, refunds and live billing are not claimed | 非公開 | AGPL-3.0-or-later | 2026-12-02 |
 | [HushLine](https://github.com/anulum/HushLine)<br><sub>Local command-output filter: runs a command, then limits, shapes and redacts its output before it reaches a caller. Four independent cores: Go, Rust, Python and Node.</sub> | 進行中 · tool · Released on GitHub, PyPI, crates.io and npm · AGPL-3.0-or-later · works on its own; it has no interface to the other projects · リリース 0.1.7 | 公開 | AGPL-3.0-or-later | 2026-12-02 |
 | Ordinantia<br><sub>Standalone package for the Unified Work Graph, task architecture, workflow compilation and execution governance; it registers the optional synapse work commands and needs no synapse-channel at run time.</sub> | 進行中 · package · Foundation · command-line skeleton · work-graph schemas and offline validation planned | ローカル、未公開 | AGPL-3.0-or-later | 2026-12-07 |
+| [FABRICA](https://github.com/anulum/fabrica)<br><sub>Planned home of the ecosystem's versioned parts: the hardware and software inventory with its topology and locations, warehouse stock, and the distribution of common tooling into each group's own foundation package.</sub> | 進行中 · tool · Repository created · no code yet · the design is agreed before anything is built | 公開 | LicenseRef-FABRICA-Proprietary | 2026-12-17 |
+| [ACAACS-FOUNDATION-TOOLS](https://github.com/anulum/acaacs-foundation-tools)<br><sub>Planned tooling layer of the agentic coordination group: the common tooling that FABRICA delivers and the tools only this group needs, so that the group runs standalone.</sub> | 進行中 · package · Repository created · no code yet · the design is agreed before anything is built | 公開 | AGPL-3.0-or-later | 2026-12-17 |
+| [Iurisprudentia](https://github.com/anulum/iurisprudentia)<br><sub>Architecture for tracing a legal question from the wording of a source to a human review decision. It has no interpretation, signing or filing command and is no legal service.</sub> | 進行中 · component · Foundation · repository validation tooling and documentation only | 公開 | AGPL-3.0-or-later | 2026-12-13 |
 
 </details>
 

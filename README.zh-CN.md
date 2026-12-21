@@ -131,7 +131,7 @@ GitHub 个人资料概览
 <table>
   <tr>
     <td width="260" align="center" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/groups/agentic-dark.png"><source media="(prefers-color-scheme: light)" srcset="assets/groups/agentic-light.png"><img src="assets/groups/agentic-light.png" width="170" alt="Agentic Coordination, Assurance and Continuity Systems"></picture></td>
-    <td valign="middle"><strong>03 · Agentic Coordination, Assurance and Continuity Systems</strong><br><sub><strong><!-- profile-catalogue:counts-agentic:start -->11 个仓库 · 5 个公开 · 5 个私有 · 1 个尚未公开<!-- profile-catalogue:counts-agentic:end --></strong></sub><br><sub>让 AI 智能体作为可问责的工程参与者运行的独立项目：多个智能体在同一软件上工作而不发生重叠修改，检查智能体所说的话及其即将执行的操作，并对实际发生的事情保留可验证的记录。协调回答谁在做什么、谁可以修改；保障回答陈述是否有依据、操作是否被允许、仓库中的证据是否真实；连续性回答工作在会话之间记住了什么。SYNAPSE CHANNEL 定位为面向 AI 智能体集群的关键任务协调：每个有后果的步骤在执行前先行认领，在策略要求时由授权操作员批准，记录在只可追加的日志中，并可在事后重建。该组已记录的目标状态是围绕智能体工作的变更完整性平面：人保留任务、证据和叫停权；这是架构设计，尚不是已建成的产品。Ordinantia 是面向统一工作图（Unified Work Graph）和执行治理的本地基础仓库，于 2026 年 12 月 7 日启动。这是构建并检查本页每个项目的引擎。</sub><br><sub><a href="https://github.com/anulum/synapse-channel/blob/main/docs/ecosystem.md">组地图</a> · <a href="https://www.anulum.ch/">anulum.ch</a> · <a href="https://remanentia.com/">remanentia.com</a></sub></td>
+    <td valign="middle"><strong>03 · Agentic Coordination, Assurance and Continuity Systems</strong><br><sub><strong><!-- profile-catalogue:counts-agentic:start -->14 个仓库 · 8 个公开 · 5 个私有 · 1 个尚未公开<!-- profile-catalogue:counts-agentic:end --></strong></sub><br><sub>让 AI 智能体作为可问责的工程参与者运行的独立项目：多个智能体在同一软件上工作而不发生重叠修改，检查智能体所说的话及其即将执行的操作，并对实际发生的事情保留可验证的记录。协调回答谁在做什么、谁可以修改；保障回答陈述是否有依据、操作是否被允许、仓库中的证据是否真实；连续性回答工作在会话之间记住了什么。SYNAPSE CHANNEL 定位为面向 AI 智能体集群的关键任务协调：每个有后果的步骤在执行前先行认领，在策略要求时由授权操作员批准，记录在只可追加的日志中，并可在事后重建。该组已记录的目标状态是围绕智能体工作的变更完整性平面：人保留任务、证据和叫停权；这是架构设计，尚不是已建成的产品。Ordinantia 是面向统一工作图（Unified Work Graph）和执行治理的本地基础仓库，于 2026 年 12 月 7 日启动。这是构建并检查本页每个项目的引擎。</sub><br><sub><a href="https://github.com/anulum/synapse-channel/blob/main/docs/ecosystem.md">组地图</a> · <a href="https://www.anulum.ch/">anulum.ch</a> · <a href="https://remanentia.com/">remanentia.com</a></sub></td>
   </tr>
 </table>
 
@@ -317,7 +317,7 @@ GitHub 个人资料概览
 <!-- profile-catalogue:inventory:start -->
 **带日期的清单: 2026-12-08**
 
-项目组合共有 166 个仓库：117 个公开、7 个私有、42 个已在本地初始化但尚未公开。另有 3 个目录条目说明软件包、模块、工作区或架构目标。所有工作均在进行中。
+项目组合共有 169 个仓库：120 个公开、7 个私有、42 个已在本地初始化但尚未公开。另有 3 个目录条目说明软件包、模块、工作区或架构目标。所有工作均在进行中。
 
 每一行均注明其所属组的声明日期（2026 年 10 月 13 日至 12 月 4 日）。日期为 11 月 28 日至 12 月 4 日的行依据各组在本地规范主分支上的地图，公开镜像会延迟同步；公开状态于 2026 年 12 月 4 日检查。许可证信息是来源声明，并非法律审计。软件包发布与硬件资格验证各自独立。
 
@@ -427,9 +427,9 @@ GitHub 个人资料概览
 </details>
 
 <details>
-<summary><strong>03 · Agentic Coordination, Assurance and Continuity Systems</strong> · 11 个仓库 · 11 个目录条目</summary>
+<summary><strong>03 · Agentic Coordination, Assurance and Continuity Systems</strong> · 14 个仓库 · 14 个目录条目</summary>
 
-十个仓库，涵盖协调、保障、记忆及受治理的行动。HushLine 是组内工具，清单也包括 SYNAPSE-POLICY-CHECK-ACTION。各产品保留各自的许可证及能力边界。
+十四个仓库，涵盖协调、保障、记忆及受治理的行动。HushLine 是组内工具，清单也包括 SYNAPSE-POLICY-CHECK-ACTION。FABRICA、ACAACS-FOUNDATION-TOOLS 和 Iurisprudentia 目前仅为仓库基础，尚无产品代码。各产品保留各自的许可证及能力边界。
 
 [各组架构图](https://github.com/anulum/synapse-channel/blob/main/docs/ecosystem.md)
 
@@ -446,6 +446,9 @@ GitHub 个人资料概览
 | Remanentia Portal<br><sub>Account and billing or licence-request portal for the product family. It runs no customer workload.</sub> | 进行中 · service · Unreleased; private, AGPL-3.0-or-later · Self-service entitlement issuance, refunds and live billing are not claimed | 私有 | AGPL-3.0-or-later | 2026-12-02 |
 | [HushLine](https://github.com/anulum/HushLine)<br><sub>Local command-output filter: runs a command, then limits, shapes and redacts its output before it reaches a caller. Four independent cores: Go, Rust, Python and Node.</sub> | 进行中 · tool · Released on GitHub, PyPI, crates.io and npm · AGPL-3.0-or-later · works on its own; it has no interface to the other projects · 发布 0.1.7 | 公开 | AGPL-3.0-or-later | 2026-12-02 |
 | Ordinantia<br><sub>Standalone package for the Unified Work Graph, task architecture, workflow compilation and execution governance; it registers the optional synapse work commands and needs no synapse-channel at run time.</sub> | 进行中 · package · Foundation · command-line skeleton · work-graph schemas and offline validation planned | 本地，尚未公开 | AGPL-3.0-or-later | 2026-12-07 |
+| [FABRICA](https://github.com/anulum/fabrica)<br><sub>Planned home of the ecosystem's versioned parts: the hardware and software inventory with its topology and locations, warehouse stock, and the distribution of common tooling into each group's own foundation package.</sub> | 进行中 · tool · Repository created · no code yet · the design is agreed before anything is built | 公开 | LicenseRef-FABRICA-Proprietary | 2026-12-17 |
+| [ACAACS-FOUNDATION-TOOLS](https://github.com/anulum/acaacs-foundation-tools)<br><sub>Planned tooling layer of the agentic coordination group: the common tooling that FABRICA delivers and the tools only this group needs, so that the group runs standalone.</sub> | 进行中 · package · Repository created · no code yet · the design is agreed before anything is built | 公开 | AGPL-3.0-or-later | 2026-12-17 |
+| [Iurisprudentia](https://github.com/anulum/iurisprudentia)<br><sub>Architecture for tracing a legal question from the wording of a source to a human review decision. It has no interpretation, signing or filing command and is no legal service.</sub> | 进行中 · component · Foundation · repository validation tooling and documentation only | 公开 | AGPL-3.0-or-later | 2026-12-13 |
 
 </details>
 

@@ -11,15 +11,15 @@
     "subtitle": "Independent research and systems engineering"
   },
   "stats": {
-    "portfolio_repositories": 166,
-    "public_portfolio_repositories": 117,
+    "portfolio_repositories": 169,
+    "public_portfolio_repositories": 120,
     "private_portfolio_repositories": 7,
     "unpublished_portfolio_repositories": 42,
     "standalone_public_repositories": 0,
     "portfolios": 6,
-    "public_projects": 117,
+    "public_projects": 120,
     "pypi_projects": 21,
-    "catalogue_entries": 169
+    "catalogue_entries": 172
   },
   "translations": [
     "README.md",
@@ -478,6 +478,24 @@
           "name": "Ordinantia",
           "url": null,
           "access": "unpublished"
+        },
+        {
+          "id": "FABRICA",
+          "name": "FABRICA",
+          "url": "https://github.com/anulum/fabrica",
+          "access": "public"
+        },
+        {
+          "id": "ACAACS-FOUNDATION-TOOLS",
+          "name": "ACAACS-FOUNDATION-TOOLS",
+          "url": "https://github.com/anulum/acaacs-foundation-tools",
+          "access": "public"
+        },
+        {
+          "id": "IURISPRUDENTIA",
+          "name": "Iurisprudentia",
+          "url": "https://github.com/anulum/iurisprudentia",
+          "access": "public"
         }
       ],
       "group_id": "AGENTIC-COORDINATION-ASSURANCE-AND-CONTINUITY-SYSTEMS"
@@ -2565,6 +2583,57 @@
       "shared_with": []
     },
     {
+      "id": "FABRICA",
+      "name": "FABRICA",
+      "group": "agentic",
+      "kind": "tool",
+      "scope": "Planned home of the ecosystem's versioned parts: the hardware and software inventory with its topology and locations, warehouse stock, and the distribution of common tooling into each group's own foundation package.",
+      "work_status": "in-progress",
+      "stage": "Repository created · no code yet · the design is agreed before anything is built",
+      "source_date": "2026-12-17",
+      "licence": "LicenseRef-FABRICA-Proprietary",
+      "access": "public",
+      "url": "https://github.com/anulum/fabrica",
+      "local_repository": true,
+      "repository": true,
+      "release": null,
+      "shared_with": []
+    },
+    {
+      "id": "ACAACS-FOUNDATION-TOOLS",
+      "name": "ACAACS-FOUNDATION-TOOLS",
+      "group": "agentic",
+      "kind": "package",
+      "scope": "Planned tooling layer of the agentic coordination group: the common tooling that FABRICA delivers and the tools only this group needs, so that the group runs standalone.",
+      "work_status": "in-progress",
+      "stage": "Repository created · no code yet · the design is agreed before anything is built",
+      "source_date": "2026-12-17",
+      "licence": "AGPL-3.0-or-later",
+      "access": "public",
+      "url": "https://github.com/anulum/acaacs-foundation-tools",
+      "local_repository": true,
+      "repository": true,
+      "release": null,
+      "shared_with": []
+    },
+    {
+      "id": "IURISPRUDENTIA",
+      "name": "Iurisprudentia",
+      "group": "agentic",
+      "kind": "component",
+      "scope": "Architecture for tracing a legal question from the wording of a source to a human review decision. It has no interpretation, signing or filing command and is no legal service.",
+      "work_status": "in-progress",
+      "stage": "Foundation · repository validation tooling and documentation only",
+      "source_date": "2026-12-13",
+      "licence": "AGPL-3.0-or-later",
+      "access": "public",
+      "url": "https://github.com/anulum/iurisprudentia",
+      "local_repository": true,
+      "repository": true,
+      "release": null,
+      "shared_with": []
+    },
+    {
       "id": "SC-NEUROCORE",
       "name": "SC-NeuroCore",
       "group": "neuromorphic",
@@ -4428,6 +4497,11 @@
       "scope": "Local canonical main, read 2026-12-04; group-declared status, version, scope and membership. Rows dated with this map's review date follow it. Not an independent runtime or licence audit."
     },
     {
+      "name": "Agentic repository READMEs (FABRICA, ACAACS-FOUNDATION-TOOLS, IURISPRUDENTIA)",
+      "as_of": "2026-12-17",
+      "scope": "Each public repository's own README and licence file, read 2026-12-21; not a group-map row."
+    },
+    {
       "name": "Discovery repository architecture v0.4",
       "sha256": "1b47a92a81b8f2435d96af95e1a3614de22719c0058501f152d52d9ea56e7aa7",
       "as_of": "2026-12-03",
@@ -4525,7 +4599,7 @@
       "descriptions": [
         "56 owning repositories, including ATLAS-REACTORUM: 27 public and 29 locally initialised but unpublished. Fusion, fission, chemical and hybrid models, shared kernels, geometry and reactor evidence. World models, 3D simulations and device designs are programme outputs under development; a design is not a validated reactor.",
         "Four products of equal standing. Control and Phase Orchestrator are public; Studio Hub and the Studio Platform repository are private. The public scpn-studio-platform package is available separately. Declared Studio interfaces do not prove tested federation.",
-        "Ten repositories covering coordination, assurance, memory and governed action. HushLine is a group tool; SYNAPSE-POLICY-CHECK-ACTION is included. Each product keeps its own licence and capability boundary.",
+        "Fourteen repositories covering coordination, assurance, memory and governed action. HushLine is a group tool; SYNAPSE-POLICY-CHECK-ACTION is included. FABRICA, ACAACS-FOUNDATION-TOOLS and Iurisprudentia are repository foundations without product code. Each product keeps its own licence and capability boundary.",
         "The group has 62 canonical repositories: the SC-NeuroCore workbench, 13 SC-NC component foundations, 26 measurement and evidence projects, and 22 CIRCUIT foundations. The CIRCUIT scope includes components, schematics, printed circuit boards, and power and interlocks. Technical status follows canonical main. Mirror synchronisation is tracked separately. LOOP-TIMING-WITNESS has a released host package, approved scope for simulation and routing, and open physical board qualification.",
         "Permanent SCPN-QUANTUM-CONTROL workbench; oscillatools and SCPN-QUANTUM-ENGINE are separate distributions, not extra workbenches. Sixteen component destinations and eight tool destinations are being developed. TRANSPILE-WITNESS now has its own local repository, and QUANTIZATION-WITNESS was started locally on 2 December 2026 as a further witness tool. QUANTUM_LAB is a workspace. Independent package licences and releases remain separate from the parent.",
         "Seven public repository foundations since 3 December 2026: Probantia, the flagship that runs the discovery cycle under explicit authority, with evidence admission and computed claim ceilings, the shared Congruentia benchmark and report format, experiment adapters, an append-only record registry, agent calibration and a read-only laboratory bridge. Each is an architecture and repository foundation; no capability is released yet. Domain models, hardware and execution authority remain with the owning groups. No completed discovery loop is claimed."
@@ -4565,7 +4639,7 @@
       "descriptions": [
         "56 vlastnených repozitárov vrátane ATLAS-REACTORUM: 27 verejných a 29 lokálne inicializovaných, nezverejnených. Modely fúzie, štiepenia, chemických a hybridných systémov, spoločné jadrá, geometria a dôkazy o reaktoroch. World models, 3D simulácie a návrhy zariadení sú vyvíjané výstupy programu; návrh nie je overený reaktor.",
         "Štyri rovnocenné produkty. Control a Phase Orchestrator sú verejné; Studio Hub aj repozitár Studio Platform sú súkromné. Verejný balík scpn-studio-platform je dostupný samostatne. Deklarované rozhrania Studio nedokazujú otestovanú federáciu.",
-        "Desať repozitárov pre koordináciu, kontrolu, pamäť a riadené akcie. HushLine patrí medzi nástroje skupiny; zahrnutý je aj SYNAPSE-POLICY-CHECK-ACTION. Každý produkt má vlastnú licenciu a hranice schopností.",
+        "Štrnásť repozitárov pre koordináciu, kontrolu, pamäť a riadené akcie. HushLine patrí medzi nástroje skupiny; zahrnutý je aj SYNAPSE-POLICY-CHECK-ACTION. FABRICA, ACAACS-FOUNDATION-TOOLS a Iurisprudentia sú zatiaľ len založené repozitáre bez produktového kódu. Každý produkt má vlastnú licenciu a hranice schopností.",
         "Skupina má 62 kanonických repozitárov: pracovisko SC-NeuroCore, 13 základov komponentov SC-NC, 26 projektov merania a dôkazov a 22 základov CIRCUIT. Rozsah CIRCUIT zahŕňa súčiastky, schémy, dosky plošných spojov a napájanie s blokovacími obvodmi. Technický stav vychádza z kanonickej vetvy main. Synchronizácia zrkadiel sa sleduje samostatne. LOOP-TIMING-WITNESS má vydaný hostiteľský balík a doloženú simuláciu a smerovanie. Kvalifikácia fyzickej dosky je otvorená.",
         "Trvalé pracovisko SCPN-QUANTUM-CONTROL; oscillatools a SCPN-QUANTUM-ENGINE sú samostatné distribúcie, nie ďalšie pracoviská. Vyvíja sa šestnásť komponentových a osem nástrojových cieľov. TRANSPILE-WITNESS má už vlastný lokálny repozitár a QUANTIZATION-WITNESS vznikol lokálne 2. decembra 2026 ako ďalší overovací nástroj. QUANTUM_LAB je pracovný priestor. Licencie a vydania samostatných balíkov sa odlišujú od rodičovského projektu.",
         "Od 3. decembra 2026 sedem verejných repozitárových základov: Probantia, hlavný projekt skupiny, ktorý riadi cyklus objavovania s výslovným oprávnením, ďalej prijímanie dôkazov s vypočítaným stropom tvrdení, spoločný formát benchmarku a správy Congruentia, adaptéry experimentov, register záznamov, do ktorého sa len pridáva, kalibrácia agentov a most k laboratóriám len na čítanie. Všetky sú architektonické a repozitárové základy; žiadna schopnosť zatiaľ nie je vydaná. Doménové modely, hardvér a oprávnenie na vykonávanie zostávajú príslušným skupinám. Uzavretý vedecký cyklus sa nedeklaruje."
@@ -4605,7 +4679,7 @@
       "descriptions": [
         "56 zugeordnete Repositories einschliesslich ATLAS-REACTORUM: 27 öffentlich und 29 lokal initialisiert, unveröffentlicht. Fusions-, Spaltungs-, chemische und hybride Modelle, gemeinsame Kerne, Geometrie und Reaktornachweise. World Models, 3D-Simulationen und Geräteentwürfe sind laufende Programmziele; ein Entwurf ist kein validierter Reaktor.",
         "Vier gleichrangige Produkte. Control und Phase Orchestrator sind öffentlich; Studio Hub und das Studio-Platform-Repository sind privat. Das öffentliche Paket scpn-studio-platform ist separat verfügbar. Deklarierte Studio-Schnittstellen belegen keine getestete Föderation.",
-        "Zehn Repositories für Koordination, Absicherung, Gedächtnis und geregelte Aktionen. HushLine gehört zu den Gruppenwerkzeugen; SYNAPSE-POLICY-CHECK-ACTION ist enthalten. Jedes Produkt behält seine Lizenz und Fähigkeitsgrenzen.",
+        "Vierzehn Repositories für Koordination, Absicherung, Gedächtnis und geregelte Aktionen. HushLine gehört zu den Gruppenwerkzeugen; SYNAPSE-POLICY-CHECK-ACTION ist enthalten. FABRICA, ACAACS-FOUNDATION-TOOLS und Iurisprudentia sind bisher nur angelegte Repositories ohne Produktcode. Jedes Produkt behält seine Lizenz und Fähigkeitsgrenzen.",
         "Die Gruppe umfasst 62 kanonische Repositorien: die SC-NeuroCore-Werkbank, 13 SC-NC-Komponentengrundlagen, 26 Mess- und Evidenzprojekte und 22 CIRCUIT-Grundlagen. CIRCUIT umfasst Bauteile, Schaltpläne, Leiterplatten sowie Stromversorgungs- und Verriegelungsschaltungen. Der technische Stand folgt dem kanonischen main-Zweig. Die Spiegelung wird getrennt erfasst. Für LOOP-TIMING-WITNESS liegen ein veröffentlichtes Host-Paket sowie Simulations- und Routing-Nachweise vor. Die physische Boardqualifikation ist offen.",
         "Permanente SCPN-QUANTUM-CONTROL-Werkbank; oscillatools und SCPN-QUANTUM-ENGINE sind separate Distributionen, keine zusätzlichen Werkbänke. Sechzehn Komponentenziele und acht Werkzeugziele entstehen. TRANSPILE-WITNESS hat nun ein eigenes lokales Repository, und QUANTIZATION-WITNESS wurde am 2. Dezember 2026 als weiteres Witness-Werkzeug lokal begonnen. QUANTUM_LAB ist ein Arbeitsbereich. Unabhängige Paketlizenzen und Veröffentlichungen bleiben vom Elternprojekt getrennt.",
         "Sieben öffentliche Repository-Grundlagen seit dem 3. Dezember 2026: Probantia, das Leitprojekt, das den Entdeckungszyklus unter ausdrücklicher Befugnis ausführt, dazu die Zulassung von Evidenz mit berechneten Obergrenzen für Aussagen, das gemeinsame Benchmark- und Berichtsformat Congruentia, Experimentadapter, ein nur erweiterbares Register der Aufzeichnungen, die Kalibrierung von Agenten und eine nur lesende Brücke zu Laboren. Alle sind Architektur- und Repository-Grundlagen; noch keine Fähigkeit ist veröffentlicht. Domänenmodelle, Hardware und Ausführungsbefugnisse verbleiben bei den zuständigen Gruppen. Kein geschlossener wissenschaftlicher Zyklus wird behauptet."
@@ -4645,7 +4719,7 @@
       "descriptions": [
         "56 个所属仓库，包括 ATLAS-REACTORUM：27 个公开，29 个在本地初始化且尚未公开。涵盖聚变、裂变、化学及混合模型、共享内核、几何和反应堆证据。世界模型、3D 仿真和装置设计属于正在开发的计划产出；设计不等于已验证的反应堆。",
         "四个同等地位的产品。Control 与 Phase Orchestrator 公开；Studio Hub 和 Studio Platform 仓库私有。公开的 scpn-studio-platform 软件包可单独获取。已声明的 Studio 接口不等于已测试的联邦集成。",
-        "十个仓库，涵盖协调、保障、记忆及受治理的行动。HushLine 是组内工具，清单也包括 SYNAPSE-POLICY-CHECK-ACTION。各产品保留各自的许可证及能力边界。",
+        "十四个仓库，涵盖协调、保障、记忆及受治理的行动。HushLine 是组内工具，清单也包括 SYNAPSE-POLICY-CHECK-ACTION。FABRICA、ACAACS-FOUNDATION-TOOLS 和 Iurisprudentia 目前仅为仓库基础，尚无产品代码。各产品保留各自的许可证及能力边界。",
         "该组有 62 个规范仓库：SC-NeuroCore 工作台、13 个 SC-NC 组件基础仓库、26 个测量和证据项目，以及 22 个 CIRCUIT 基础仓库。CIRCUIT 包括元器件、原理图、印刷电路板、电源和联锁。技术状态以规范的 main 分支为准，镜像同步状态单独记录。LOOP-TIMING-WITNESS 已发布主机端软件包，并有仿真和布线证据。实物板卡资格验证尚待完成。",
         "永久 SCPN-QUANTUM-CONTROL 工作台；oscillatools 与 SCPN-QUANTUM-ENGINE 是独立发行包，不是额外的工作台。16 个组件目标与 8 个工具目标正在开发。TRANSPILE-WITNESS 现已有自己的本地仓库，QUANTIZATION-WITNESS 则于 2026 年 12 月 2 日作为又一个见证工具在本地启动。QUANTUM_LAB 是工作区。独立软件包的许可证及发布状态与父项目分开处理。",
         "自 2026 年 12 月 3 日起有七个公开的仓库基础：旗舰项目 Probantia 在明确授权下运行科学发现循环；另有计算声明上限的证据准入、共同的 Congruentia 基准测试与报告格式、实验适配器、只可追加的记录注册库、智能体校准，以及只读的实验室桥接。它们都是架构与仓库基础，尚无已发布的功能。领域模型、硬件及执行权限仍归所属组。未宣称已完成闭环科学发现。"
@@ -4685,7 +4759,7 @@
       "descriptions": [
         "ATLAS-REACTORUM を含む 56 件の所属リポジトリ。27 件が公開、29 件がローカルで初期化済み・未公開です。核融合、核分裂、化学・ハイブリッドモデル、共通カーネル、形状、炉システムのエビデンスを扱います。ワールドモデル、3D シミュレーション、装置設計は開発中の成果目標であり、設計は検証済みの炉を意味しません。",
         "同等の立場にある四つの製品です。Control と Phase Orchestrator は公開、Studio Hub と Studio Platform のリポジトリは非公開です。公開パッケージ scpn-studio-platform は別に入手できます。申告された Studio インターフェースは、連携試験済みであることを意味しません。",
-        "協調、保証、記憶、統制された行動を扱う十件のリポジトリです。HushLine はグループのツールであり、SYNAPSE-POLICY-CHECK-ACTION も含まれます。各製品のライセンスと機能境界は独立しています。",
+        "協調、保証、記憶、統制された行動を扱う十四件のリポジトリです。HushLine はグループのツールであり、SYNAPSE-POLICY-CHECK-ACTION も含まれます。FABRICA、ACAACS-FOUNDATION-TOOLS、Iurisprudentia はリポジトリの基盤のみで、製品コードはまだありません。各製品のライセンスと機能境界は独立しています。",
         "このグループには、SC-NeuroCore ワークベンチ、SC-NC コンポーネント基盤 13 件、測定・エビデンスプロジェクト 26 件、CIRCUIT 基盤 22 件の計 62 件の正本リポジトリがあります。CIRCUIT は部品、回路図、プリント基板、電源およびインターロックを扱います。技術的な状態は正本の main ブランチに基づき、ミラーの同期状態は別に記録します。LOOP-TIMING-WITNESS には公開済みのホストパッケージとシミュレーションおよび配置配線の証拠があります。実機ボードの適格性確認は未完了です。",
         "恒久的な SCPN-QUANTUM-CONTROL ワークベンチを維持します。oscillatools と SCPN-QUANTUM-ENGINE は独立した配布物であり、追加のワークベンチではありません。16 件のコンポーネント移行先と 8 件のツール移行先を開発中です。TRANSPILE-WITNESS には専用のローカルリポジトリができ、QUANTIZATION-WITNESS は 2026 年 12 月 2 日に追加のウィットネスツールとしてローカルで開始しました。QUANTUM_LAB は作業領域です。独立パッケージのライセンスとリリースは親プロジェクトから区別します。",
         "2026 年 12 月 3 日から七つの公開リポジトリ基盤があります。明示的な権限のもとで科学的発見のサイクルを実行する旗艦プロジェクト Probantia、主張の上限を計算するエビデンス受け入れ、共通のベンチマーク・報告形式 Congruentia、実験アダプター、追記のみの記録レジストリ、エージェントの較正、読み取り専用の研究所ブリッジです。いずれもアーキテクチャとリポジトリの基盤であり、公開済みの機能はまだありません。領域モデル、ハードウェア、実行権限は各担当グループに残ります。完結した科学的発見ループは主張しません。"
