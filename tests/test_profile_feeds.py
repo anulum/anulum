@@ -1,8 +1,13 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
 
+import http.client
 import json
 import sys
+import threading
+import time
 import unittest
+import urllib.error
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from typing import Any, ClassVar
 
@@ -21,6 +26,93 @@ FEED = b"""<?xml version="1.0" encoding="UTF-8"?>
 <item><title>Not a release item</title><link>https://example.org/x</link>
 <pubDate>Sun, 06 Sep 2026 00:00:00 +0000</pubDate></item>
 </channel></rss>"""
+
+
+class Source(ThreadingHTTPServer):
+    """A local HTTP source that answers each request with the next behaviour of its script."""
+
+    daemon_threads = True
+
+    def __init__(self, *script: str) -> None:
+        super().__init__(("127.0.0.1", 0), SourceHandler)
+        self.script = list(script)
+        self.seen: list[tuple[str | None, str | None]] = []
+        self.finished = threading.Event()
+
+    @property
+    def url(self) -> str:
+        return f"http://127.0.0.1:{self.server_address[1]}/records"
+
+
+class SourceHandler(BaseHTTPRequestHandler):
+    server: Source
+
+    def do_GET(self) -> None:
+        step = self.server.script[min(len(self.server.seen), len(self.server.script) - 1)]
+        self.server.seen.append((self.headers["Accept"], self.headers["User-Agent"]))
+        if step == "slow":  # no answer for as long as the test runs
+            self.server.finished.wait(60)
+            return
+        body = b"answer"
+        self.send_response(200 if step in ("ok", "truncated") else int(step))
+        self.send_header("Content-Length", str(len(body) + (10 if step == "truncated" else 0)))
+        self.end_headers()
+        self.wfile.write(body)
+
+    def log_message(self, format: str, *args: object) -> None:
+        """Keep the test output free of request lines."""
+
+
+class FetchTests(unittest.TestCase):
+    def source(self, *script: str) -> Source:
+        server = Source(*script)
+        thread = threading.Thread(target=server.serve_forever, kwargs={"poll_interval": 0.02}, daemon=True)
+        thread.start()
+        self.addCleanup(server.server_close)
+        self.addCleanup(thread.join, 5)
+        self.addCleanup(server.shutdown)
+        self.addCleanup(server.finished.set)
+        return server
+
+    def test_an_answer_is_asked_for_once_with_the_profile_agent(self) -> None:
+        source = self.source("ok")
+        self.assertEqual(feeds.fetch(source.url, "application/json", timeout=5, pause=0), b"answer")
+        self.assertEqual(source.seen, [("application/json", feeds.USER_AGENT)])
+
+    def test_a_slow_an_overloaded_and_a_truncated_answer_are_asked_for_again(self) -> None:
+        for failure in ("slow", "503", "429", "truncated"):
+            with self.subTest(failure=failure):
+                source = self.source(failure, "ok")
+                self.assertEqual(feeds.fetch(source.url, "application/json", timeout=1.5, pause=0), b"answer")
+                self.assertEqual(len(source.seen), 2)
+
+    def test_a_source_that_stays_down_stops_the_refresh_with_its_own_failure(self) -> None:
+        for failure, expected in (
+            ("slow", TimeoutError),
+            ("503", urllib.error.HTTPError),
+            ("truncated", http.client.IncompleteRead),
+        ):
+            with self.subTest(failure=failure):
+                source = self.source(failure)
+                with self.assertRaises(expected) as caught:
+                    feeds.fetch(source.url, "application/json", timeout=1.5, pause=0)
+                if isinstance(caught.exception, urllib.error.HTTPError):
+                    caught.exception.close()
+                self.assertEqual(len(source.seen), feeds.FETCH_ATTEMPTS)
+
+    def test_a_refusal_is_final(self) -> None:
+        source = self.source("404", "ok")
+        with self.assertRaises(urllib.error.HTTPError) as caught:
+            feeds.fetch(source.url, "application/json", timeout=5, pause=0)
+        caught.exception.close()
+        self.assertEqual(caught.exception.code, 404)
+        self.assertEqual(len(source.seen), 1)
+
+    def test_the_pause_separates_two_requests(self) -> None:
+        source = self.source("503", "ok")
+        started = time.monotonic()
+        feeds.fetch(source.url, "application/json", timeout=5, pause=0.2)
+        self.assertGreaterEqual(time.monotonic() - started, 0.2)
 
 
 class FeedParsingTests(unittest.TestCase):

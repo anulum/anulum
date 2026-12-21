@@ -23,9 +23,12 @@ from __future__ import annotations
 
 import argparse
 import datetime as dt
+import http.client
 import json
 import re
 import sys
+import time
+import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -37,6 +40,9 @@ MANIFEST = ROOT / "profile-data.json"
 CACHE = ROOT / "tools" / "feeds.json"
 USER_AGENT = "anulum-profile/1 (+https://github.com/anulum/anulum)"
 TIMEOUT = 20.0
+FETCH_TIMEOUT = 60.0  # the Zenodo search has taken 30 s to answer
+FETCH_ATTEMPTS = 3
+RETRY_PAUSE = 5.0
 ZENODO_PAGE = 25  # the search API rejects larger pages for this query
 BLOCKS = ("releases", "publication")
 NO_BREAK_HYPHEN = "\u2011"  # keeps a date on one line in a narrow table column
@@ -123,12 +129,27 @@ RESOURCE_LABELS = {
 }
 
 
-def fetch(url: str, accept: str) -> bytes:
-    """GET ``url`` with the profile's user agent."""
+def fetch(url: str, accept: str, timeout: float = FETCH_TIMEOUT, pause: float = RETRY_PAUSE) -> bytes:
+    """GET ``url`` with the profile's user agent, asking again when the source is slow or overloaded.
+
+    A timeout, a broken or truncated answer and the statuses 429 and 5xx are asked for
+    again after ``pause`` seconds, with at most ``FETCH_ATTEMPTS`` requests in all. Any
+    other HTTP status is final. The last failure is raised unchanged, so a source that
+    stays down still stops the refresh.
+    """
     request = urllib.request.Request(url, headers={"Accept": accept, "User-Agent": USER_AGENT})
-    with urllib.request.urlopen(request, timeout=TIMEOUT) as response:
-        data: bytes = response.read()
-        return data
+    attempt = 1
+    while True:
+        try:
+            with urllib.request.urlopen(request, timeout=timeout) as response:
+                data: bytes = response.read()
+                return data
+        except (OSError, http.client.HTTPException) as failure:
+            final = isinstance(failure, urllib.error.HTTPError) and failure.code != 429 and failure.code < 500
+            if final or attempt == FETCH_ATTEMPTS:
+                raise
+        attempt += 1
+        time.sleep(pause)
 
 
 def parse_feed(xml_bytes: bytes, limit: int) -> list[dict[str, str]]:
