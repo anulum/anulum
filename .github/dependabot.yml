@@ -19,6 +19,11 @@ updates:
         update-types: [minor, patch]
   - package-ecosystem: npm
     directory: /
+    ignore:
+      # typescript-eslint 8.76, which the documentation lint uses, supports TypeScript
+      # below 6.1. Remove this entry when it supports version 7.
+      - dependency-name: typescript
+        update-types: [version-update:semver-major]
     schedule:
       interval: monthly
     cooldown:
