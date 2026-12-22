@@ -34,6 +34,12 @@ updates:
         update-types: [minor, patch]
   - package-ecosystem: docker
     directory: /.devcontainer
+    ignore:
+      # The hosted runners and the Python locks are bound to Ubuntu 24.04 and its
+      # Python 3.12. A new release is taken for all of them together; new digests
+      # of 24.04 still arrive.
+      - dependency-name: ubuntu
+        update-types: [version-update:semver-major, version-update:semver-minor]
     schedule:
       interval: monthly
     cooldown:

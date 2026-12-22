@@ -7,7 +7,7 @@
 # ANULUM — Commit hooks and text checks
 mypy==2.4.1
 pre-commit==4.7.0
-pymarkdownlnt==0.9.42
+pymarkdownlnt==0.9.43
 reuse[charset-normalizer]==6.3.0
 ruff==0.17.8
 taplo==0.9.3
