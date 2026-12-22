@@ -36,7 +36,7 @@ jobs:
       - name: Validate profile inventory and translations
         run: python3 tools/validate_profile.py
       - name: Run tests
-        run: python3 -m unittest discover -s tests -p "test_*.py"
+        run: tools/run_tests.sh
       - name: Show what a refresh would change
         run: |
           {
