@@ -36,34 +36,12 @@ jobs:
         with:
           persist-credentials: false
           fetch-depth: 2 # a pull request is checked as a merge commit; its own commit lies below
-      - name: Select the supported Node runtime
-        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
-        with:
-          node-version: 26.10.0
-      - name: Install the locked tools
-        run: |
-          python3 -m venv .venv
-          .venv/bin/python -m pip install --require-hashes -r .github/requirements/hooks.txt
-          npm ci --ignore-scripts --no-fund
-      - name: Install gitleaks, lychee and Vale
-        working-directory: ${{ runner.temp }}
-        run: |
-          mkdir -p "$RUNNER_TEMP/bin"
-          curl --fail --silent --show-error --location --proto '=https' --max-time 90 --output gitleaks.tar.gz \
-            https://github.com/gitleaks/gitleaks/releases/download/v8.30.1/gitleaks_8.30.1_linux_x64.tar.gz
-          echo "551f6fc83ea457d62a0d98237cbad105af8d557003051f41f3e7ca7b3f2470eb  gitleaks.tar.gz" | sha256sum --check --strict
-          tar -xzf gitleaks.tar.gz -C "$RUNNER_TEMP/bin" gitleaks
-          curl --fail --silent --show-error --location --proto '=https' --max-time 90 --output lychee.tar.gz \
-            https://github.com/lycheeverse/lychee/releases/download/lychee-v0.24.2/lychee-x86_64-unknown-linux-gnu.tar.gz
-          echo "1f4e0ef7f6554a6ed33dd7ac144fb2e1bbed98598e7af973042fc5cd43951c9a  lychee.tar.gz" | sha256sum --check --strict
-          tar -xzf lychee.tar.gz -C "$RUNNER_TEMP/bin" --strip-components=1 --wildcards '*/lychee'
-          curl --fail --silent --show-error --location --proto '=https' --max-time 90 --output vale.tar.gz \
-            https://github.com/errata-ai/vale/releases/download/v3.30.0/vale_3.30.0_Linux_64-bit.tar.gz
-          echo "7405d6da97dc2484650a96fefad003f844ff968def2d7a816e6953f001ab4819  vale.tar.gz" | sha256sum --check --strict
-          tar -xzf vale.tar.gz -C "$RUNNER_TEMP/bin" vale
-          echo "$RUNNER_TEMP/bin" >> "$GITHUB_PATH"
-      - name: Run every hook on every file
-        run: .venv/bin/pre-commit run --all-files --show-diff-on-failure
+      - name: Build the development container
+        run: docker build --tag anulum-checks .devcontainer
+      - name: Install the locked tools and run every hook on every file
+        run: >-
+          docker run --rm --user "$(id -u):$(id -g)" --env HOME=/tmp --volume "$PWD:/work" --workdir /work anulum-checks
+          bash -c 'tools/install_check_tools.sh && .venv/bin/pre-commit run --all-files --show-diff-on-failure'
       - name: Check the subject of the newest commit that is not a merge
         run: |
           git log -1 --no-merges --format=%B > "$RUNNER_TEMP/message"

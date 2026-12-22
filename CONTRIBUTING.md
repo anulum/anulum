@@ -46,13 +46,12 @@ The Python tools need CPython 3.12 and three locked packages:
 The atlas needs the Node version named in `package.json`:
 
     npm ci --ignore-scripts --no-fund
-    node_modules/.bin/tsc -p jsconfig.json
+    node_modules/.bin/tsc -p tsconfig.json
     node tools/render_atlas.mjs --check
 
-The commit hooks check form, spelling, links, types, licences and secrets. They need gitleaks, lychee, ShellCheck and Vale on the path, besides the tools installed here:
+The commit hooks check form, spelling, links, types, licences and secrets. The development container in `.devcontainer/` holds all they need; on Linux with Python 3.12, Node and ShellCheck they also run directly:
 
-    python3 -m venv .venv
-    .venv/bin/python -m pip install --require-hashes -r .github/requirements/hooks.txt
+    tools/install_check_tools.sh
     .venv/bin/pre-commit install
     .venv/bin/pre-commit run --all-files
 

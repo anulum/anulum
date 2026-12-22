@@ -11,6 +11,7 @@ docs/internal/**
 
 # Local validation dependencies and browser coverage
 .venv/
+__pycache__/
 node_modules/
 coverage/
 .nyc_output/

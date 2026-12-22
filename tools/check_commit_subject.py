@@ -19,15 +19,18 @@ import sys
 from pathlib import Path
 
 TYPES = ("build", "chore", "ci", "docs", "feat", "fix", "perf", "refactor", "revert", "style", "test")
-SUBJECT = re.compile(rf"(?:{'|'.join(TYPES)})(?:\([a-z0-9._/-]+\))?!?: \S.*")
+SUBJECT = re.compile(r"(?P<type>[A-Za-z]+)(?:\([a-z0-9._/-]+\))?!?: \S.*")
 
 
 def finding(message: str) -> str | None:
     """Return why the subject of ``message`` is refused, or ``None`` when it is accepted."""
     lines = [line for line in message.splitlines() if not line.startswith("#")]
     subject = next((line for line in lines if line.strip()), "")
-    if not SUBJECT.fullmatch(subject):
-        return f"expected 'type(scope): summary' with one of {', '.join(TYPES)}; found {subject!r}"
+    match = SUBJECT.fullmatch(subject)
+    if match is None:
+        return f"expected 'type(scope): summary'; found {subject!r}"
+    if match["type"] not in TYPES:
+        return f"unknown type {match['type']!r}; use one of {', '.join(TYPES)}"
     return None
 
 

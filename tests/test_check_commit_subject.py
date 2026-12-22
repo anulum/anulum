@@ -28,12 +28,19 @@ class CommitSubjectTests(unittest.TestCase):
             with self.subTest(subject=subject):
                 self.assertEqual(self.check(f"\n# a comment\n{subject}\n").returncode, 0)
 
-    def test_refused_subjects(self) -> None:
-        for subject in ("update files", "Fix(tools): capital type", "fix(tools):no space", "fix(tools): "):
+    def test_subjects_without_the_form_are_refused(self) -> None:
+        for subject in ("update files", "fix(tools):no space", "fix(tools): ", "fix(Tools): capital scope"):
             with self.subTest(subject=subject):
                 result = self.check(f"{subject}\n\nfix(tools): a later line does not count\n")
                 self.assertEqual(result.returncode, 1)
                 self.assertIn("expected 'type(scope): summary'", result.stderr)
+
+    def test_unknown_types_are_refused_by_name(self) -> None:
+        for kind in ("Fix", "feature", "wip"):
+            with self.subTest(kind=kind):
+                result = self.check(f"{kind}(tools): read web sources\n")
+                self.assertEqual(result.returncode, 1)
+                self.assertIn(f"unknown type '{kind}'", result.stderr)
 
     def test_a_message_of_comments_only_is_refused(self) -> None:
         self.assertEqual(self.check("# only\n\n").returncode, 1)

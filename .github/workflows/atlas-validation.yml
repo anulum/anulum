@@ -53,7 +53,7 @@ jobs:
           docker run --rm --network none --volume "$GITHUB_WORKSPACE:/data:ro" --workdir /data
           fsfe/reuse:6.2.0@sha256:85462a75c0f8efda09ddd190b92816b70e7662577c8427429e11e1b9f25a992e lint
       - name: Check complete source and data types
-        run: node_modules/.bin/tsc -p jsconfig.json
+        run: node_modules/.bin/tsc -p tsconfig.json
       - name: Lint and document every maintained module and test
         env:
           NODE_V8_COVERAGE: coverage/node
@@ -62,7 +62,7 @@ jobs:
         run: >-
           node_modules/.bin/prettier --check
           'docs/atlas/*.js' 'docs/atlas/*.html' docs/atlas/README.md 'tests/*.mjs' 'tests/*.ts' 'types/*.d.ts'
-          tools/render_atlas.mjs eslint.config.mjs package.json package-lock.json jsconfig.json
+          tools/render_atlas.mjs eslint.config.mjs package.json package-lock.json tsconfig.json
       - name: Verify generated entries and the complete asset manifest
         run: node tools/render_atlas.mjs --check
       - name: Install the matching browser and system libraries

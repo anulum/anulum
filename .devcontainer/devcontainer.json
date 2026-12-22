@@ -1,0 +1,6 @@
+{
+  "name": "ANULUM profile",
+  "build": { "dockerfile": "Dockerfile" },
+  "remoteUser": "ubuntu",
+  "postCreateCommand": "tools/install_check_tools.sh"
+}

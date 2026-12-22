@@ -6,9 +6,7 @@
 # Contact: www.anulum.li | protoscience@anulum.li
 # ANULUM — Commit hooks; the hosted run "Commit hooks" repeats them on every file
 #
-# .venv holds the tools of .github/requirements/hooks.txt, node_modules those of
-# package-lock.json; .github/workflows/hooks.yml names the versions of gitleaks,
-# lychee and Vale.
+# tools/install_check_tools.sh installs the tools; ShellCheck and Node come from the system.
 minimum_pre_commit_version: "4.7.0"
 default_install_hook_types: [pre-commit, commit-msg]
 default_stages: [pre-commit]
@@ -17,7 +15,7 @@ repos:
     hooks:
       - id: gitleaks
         name: No secret in the staged change
-        entry: gitleaks git --pre-commit --staged --no-banner --redact --ignore-gitleaks-allow
+        entry: .venv/bin/gitleaks git --pre-commit --staged --no-banner --redact --ignore-gitleaks-allow
         language: system
         pass_filenames: false
         always_run: true
@@ -39,7 +37,7 @@ repos:
         always_run: true
       - id: tsc
         name: Types of the atlas scripts, data and tests
-        entry: node --max-old-space-size=768 node_modules/typescript/bin/tsc -p jsconfig.json
+        entry: node --max-old-space-size=768 node_modules/typescript/bin/tsc -p tsconfig.json
         language: system
         pass_filenames: false
         always_run: true
@@ -83,13 +81,13 @@ repos:
         exclude: ^cv/ # the source of the printed CV
       - id: vale
         name: Prose of the English documents
-        entry: vale --no-wrap
+        entry: .venv/bin/vale --no-wrap
         language: system
         types: [markdown]
         exclude: ^(cv/|PUBLICATIONS\.md$|README\.[A-Za-z-]+\.md$)
       - id: lychee
         name: Links between the documents
-        entry: bash -c 'git ls-files -z "*.md" | xargs -0 lychee --offline --root-dir "$PWD"'
+        entry: bash -c 'git ls-files -z "*.md" | xargs -0 .venv/bin/lychee --offline --root-dir "$PWD"'
         language: system
         pass_filenames: false
         always_run: true
@@ -100,7 +98,7 @@ repos:
         types: [shell]
       - id: reuse
         name: Licence and origin of every file
-        entry: .venv/bin/reuse lint --quiet
+        entry: .venv/bin/reuse lint --lines
         language: system
         pass_filenames: false
         always_run: true
