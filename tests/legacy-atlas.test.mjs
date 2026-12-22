@@ -19,7 +19,9 @@ import {
 import { atlas } from "./atlas-data.mjs";
 import { withAtlasSourceVariant } from "./atlas-source-variant.mjs";
 
-const hostileAddress = ["javascript", "alert(1)"].join(":");
+const hostileAddress = ["javascript", 'alert("<b>")'].join(":");
+/** What the page writes for it: a web address without quotes or angle brackets. */
+const defusedAddress = "https://javascript:alert(%22%3Cb%3E%22)";
 /** Links of the detail view that open neither the web, a message nor a local page. */
 const unexpectedLinks =
   '#detail a:not([href^="https://"]):not([href^="mailto:"]):not([href^="resources.html#"])';
@@ -423,8 +425,8 @@ test(
             assert.equal(
               await page
                 .getByRole("link", { name: "Read the group source" })
-                .count(),
-              1,
+                .getAttribute("href"),
+              defusedAddress,
             );
             assert.equal(await page.locator(unexpectedLinks).count(), 0);
             await navigate(

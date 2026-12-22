@@ -46,14 +46,17 @@ function el(tag, text, cls) {
 }
 /**
  * Link a public source in its own browsing context. The scheme is written here,
- * so an address in the source data can never name a script or a local file.
+ * so an address in the source data can never name a script or a local file, and
+ * characters that no address holds are percent-encoded.
  * @param {string} text - Visible link text.
  * @param {string} address - Public HTTPS address of the source.
  * @returns {HTMLAnchorElement} A link that opens over HTTPS or not at all.
  */
 function sourceLink(text, address) {
   const a = el("a", text);
-  a.href = "https://" + address.replace(/^https:\/\//, "");
+  a.href =
+    "https://" +
+    address.replace(/^https:\/\//, "").replace(/["<>\s]/g, encodeURIComponent);
   a.target = "_blank";
   a.rel = "noopener noreferrer";
   return a;

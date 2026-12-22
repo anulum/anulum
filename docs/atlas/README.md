@@ -183,7 +183,7 @@ observations, independent of resource and budget data.
 | ---------------------------------------- | ------------------------------------------------------------------ | ---------------------: |
 | Profile images across all five languages | Four generated header/map SVGs, 91 badge SVGs and the footer image |                621,868 |
 | Dated catalogue provenance               | `assets/catalogue-source.json`, plus its ownership sidecar         | 130,050 before sidecar |
-| Interactive site snapshot                | 77 manifest-listed assets                                          |             33,742,636 |
+| Interactive site snapshot                | 77 manifest-listed assets                                          |             33,742,745 |
 | Main interactive entry page              | `index.html`, including its eight embedded datasets                |             10,435,353 |
 
 The HTML, JavaScript modules, source-document JSON, illustrations and figure
