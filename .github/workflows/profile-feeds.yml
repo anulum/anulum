@@ -1,14 +1,11 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
-# Manual trigger only. The canonical refresh runs locally (tools/refresh_profile.sh via
-# the anulum-profile-refresh timer) so that every commit exists in the local history
-# before it reaches this mirror. Enable the schedule below only after deciding that
-# this repository may accept commits created on GitHub.
-name: Profile feeds refresh
+# Manual trigger only, and it writes nothing. The canonical refresh runs locally
+# (tools/refresh_profile.sh via the anulum-profile-refresh timer), where every gate passes
+# before a commit reaches main. This run shows what a refresh would change now.
+name: Profile feeds preview
 
 on:
   workflow_dispatch:
-  # schedule:
-  #   - cron: "41 6 * * *"
 
 permissions:
   contents: read
@@ -18,10 +15,8 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  refresh:
+  preview:
     runs-on: ubuntu-latest
-    permissions:
-      contents: write
     timeout-minutes: 10
     steps:
       - name: Harden the runner and record its egress
@@ -42,24 +37,10 @@ jobs:
         run: python3 tools/validate_profile.py
       - name: Run tests
         run: python3 -m unittest discover -s tests -p "test_*.py"
-      - name: Commit when something changed
-        env:
-          GH_TOKEN: ${{ github.token }}
+      - name: Show what a refresh would change
         run: |
-          if git diff --quiet; then
-            echo "profile feeds: nothing changed"
-            exit 0
-          fi
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add tools/feeds.json PUBLICATIONS.md README.md README.de.md README.sk.md README.zh-CN.md README.ja.md
-          git commit -F - <<'MSG'
-          docs(profile): refresh release feed and Zenodo inventory
-
-          Automated refresh of the live README blocks and PUBLICATIONS.md from
-          anulum.li/news/feed.xml and the Zenodo records of the owner's ORCID.
-
-          Authored by Anulum Fortis & Arcane Sapience (protoscience@anulum.li)
-          Automation: profile-feeds workflow
-          MSG
-          git -c credential.helper= -c credential.helper='!gh auth git-credential' push origin HEAD:main
+          {
+            echo '```diff'
+            git --no-pager diff
+            echo '```'
+          } | tee -a "$GITHUB_STEP_SUMMARY"

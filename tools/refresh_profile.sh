@@ -22,12 +22,14 @@
 # 6. publish (owner, 2026-12-01: "automatizujme"): push to origin/main only when
 #    every unpublished commit is a commit of this refresh, as a fast-forward.
 #    Any other unpublished local work blocks the push; it is published by hand.
+#    Where this clone has a push check, every gate of the repository first passes on
+#    exactly the commit that is pushed; a failed gate ends the run with status 4.
 #
 # Run by the anulum-profile-refresh systemd user timer (tools/systemd/) or by hand:
 #   tools/refresh_profile.sh
 set -euo pipefail
 
-ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd -P)"
 cd "$ROOT"
 export PYTHONUNBUFFERED=1
 LOG_DIR="${XDG_STATE_HOME:-$HOME/.local/state}/anulum-profile-refresh"
@@ -147,5 +149,13 @@ for commit in $unpublished; do
     exit 0
   fi
 done
+
+# The push check of this clone wants proof that every gate passed on this very commit.
+# The local setting anulum.pushCheck names its program; a clone without a check has none.
+push_check="$(git config --get anulum.pushCheck || true)"
+if [[ -n "$push_check" ]] && ! python3 "$push_check" gates --repo "$ROOT"; then
+  echo "not pushed: a gate failed on $(git rev-parse --short HEAD); repair it and publish by hand"
+  exit 4
+fi
 git push origin HEAD:main
 echo "published $(git rev-parse --short HEAD) to origin/main"
