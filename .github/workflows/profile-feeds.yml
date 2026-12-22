@@ -22,8 +22,14 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
+      - name: Harden the runner and record its egress
+        uses: step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab # v2.24.0
+        with:
+          egress-policy: audit
       - name: Check out repository
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
       - name: Install the tool dependencies (hash-pinned)
         run: python3 -m pip install --require-hashes -r tools/requirements-render.txt
       - name: Refresh the release feed and the Zenodo inventory
@@ -35,6 +41,8 @@ jobs:
       - name: Run tests
         run: python3 -m unittest discover -s tests -p "test_*.py"
       - name: Commit when something changed
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           if git diff --quiet; then
             echo "profile feeds: nothing changed"
@@ -52,4 +60,4 @@ jobs:
           Authored by Anulum Fortis & Arcane Sapience (protoscience@anulum.li)
           Automation: profile-feeds workflow
           MSG
-          git push origin HEAD:main
+          git -c credential.helper= -c credential.helper='!gh auth git-credential' push origin HEAD:main

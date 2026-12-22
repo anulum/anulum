@@ -216,13 +216,14 @@ class Typesetter:
             self._instances[key] = (static.getGlyphSet(), static.getBestCmap(), static["head"].unitsPerEm)
         return self._instances[key]
 
-    def _glyph(self, char: str, weight: int, display: bool = False) -> tuple[Any, str, int] | None:
+    def _glyph(self, char: str, weight: int, display: bool = False) -> tuple[Any, str, int]:
         for path in self._display_files if display else self._files:
             glyph_set, cmap, upm = self._instance(path, weight)
             name = cmap.get(ord(char))
             if name is not None:
                 return glyph_set, name, upm
-        return None
+        family = "display" if display else "body"
+        raise ValueError(f"glyph missing in bundled {family} fonts: {char!r}")
 
     def measure(
         self, text: str, size: float, weight: int, letter_spacing: float = 0.0, *, display: bool = False
@@ -230,11 +231,7 @@ class Typesetter:
         """Return the advance width of ``text`` in user units."""
         width = 0.0
         for char in text:
-            found = self._glyph(char, weight, display)
-            if found is None:
-                family = "display" if display else "body"
-                raise ValueError(f"glyph missing in bundled {family} fonts: {char!r}")
-            glyph_set, name, upm = found
+            glyph_set, name, upm = self._glyph(char, weight, display)
             width += glyph_set[name].width * size / upm + letter_spacing
         return width - letter_spacing if text else 0.0
 
@@ -260,9 +257,7 @@ class Typesetter:
         parts: list[str] = []
         advance = 0.0
         for char in text:
-            found = self._glyph(char, weight, display)
-            assert found is not None
-            glyph_set, name, upm = found
+            glyph_set, name, upm = self._glyph(char, weight, display)
             glyph = glyph_set[name]
             scale = size / upm
             key = f"d-{name}" if display else f"g{weight}-{name}"

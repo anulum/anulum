@@ -23,3 +23,8 @@ files = ["tools", "tests"]
 # fontTools and defusedxml ship no py.typed marker; the tools keep their objects as Any.
 module = ["defusedxml.*", "fontTools.*"]
 ignore_missing_imports = true
+
+[tool.bandit]
+# B404 and B603 flag every use of subprocess, B607 every program found through PATH.
+# The tools run git and gh with fixed argument lists; .semgrep.yml refuses a shell.
+skips = ["B404", "B603", "B607"]

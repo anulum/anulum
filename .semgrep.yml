@@ -1,0 +1,64 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Commercial license available
+# © Concepts 1996–2026 Miroslav Šotek. All rights reserved.
+# © Code 2020–2026 Miroslav Šotek. All rights reserved.
+# ORCID: 0009-0009-3560-0851
+# Contact: www.anulum.li | protoscience@anulum.li
+# ANULUM — Source rules for the tools, tests and atlas pages
+rules:
+  - id: web-sources-go-through-open-source
+    languages: [python]
+    severity: ERROR
+    message: urllib also opens file and FTP addresses; call web_source.open_source.
+    pattern-either:
+      - pattern: urllib.request.urlopen(...)
+      - pattern: urllib.request.urlretrieve(...)
+      - pattern: urllib.request.build_opener(...)
+  - id: tools-parse-xml-with-defusedxml
+    languages: [python]
+    severity: ERROR
+    message: The standard XML parsers expand entities; parse with defusedxml.
+    pattern-either:
+      - pattern: xml.etree.ElementTree.fromstring(...)
+      - pattern: xml.etree.ElementTree.parse(...)
+      - pattern: xml.dom.minidom.parseString(...)
+      - pattern: xml.sax.parseString(...)
+    paths:
+      include:
+        - /tools/
+  - id: no-shell-in-subprocess
+    languages: [python]
+    severity: ERROR
+    message: A subprocess must not run through a shell.
+    pattern-either:
+      - pattern: subprocess.$FUNC(..., shell=True, ...)
+      - pattern: os.system(...)
+      - pattern: os.popen(...)
+  - id: no-evaluated-python
+    languages: [python]
+    severity: ERROR
+    message: Evaluating or executing constructed code is refused.
+    pattern-either:
+      - pattern: eval(...)
+      - pattern: exec(...)
+  - id: no-code-in-loaded-data
+    languages: [python]
+    severity: ERROR
+    message: Pickle and marshal run or build code on load; exchange JSON.
+    pattern-either:
+      - pattern: pickle.load(...)
+      - pattern: pickle.loads(...)
+      - pattern: marshal.loads(...)
+  - id: no-predictable-temporary-name
+    languages: [python]
+    severity: ERROR
+    message: tempfile.mktemp races with other programs; create the file atomically.
+    pattern: tempfile.mktemp(...)
+  - id: no-evaluated-javascript
+    languages: [javascript, typescript]
+    severity: ERROR
+    message: Evaluating constructed code is refused.
+    pattern-either:
+      - pattern: eval(...)
+      - pattern: new Function(...)
+      - pattern: document.write(...)
