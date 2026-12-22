@@ -79,6 +79,7 @@ GitHub 个人资料概览
 
 <a id="verified-work"></a>
 <a id="projects"></a>
+
 ## 项目
 
 项目按所属研究组排列，每个组都有自己的标志和说明。每张卡片都链接到可查验的产物，而不是概括性主张。证据链接固定在核验时对应的提交版本上。发布与 CI 徽章反映软件包注册服务和工作流的状态，属于运行信号，不是科学质量评分。各组完整的带日期清单见[项目组合生态系统](#portfolio-ecosystem)。
@@ -240,6 +241,7 @@ GitHub 个人资料概览
 | **产品** | 面向公众提供，有自己的网站、条款和价格 |
 
 <a id="current-focus"></a>
+
 ## 当前重点
 
 <sub>项目组合状态于 <!-- verified-at -->2026-12-21<!-- /verified-at --> 验证。</sub>
@@ -255,6 +257,7 @@ GitHub 个人资料概览
 </table>
 
 <!-- profile-feeds:releases:start -->
+
 ### 最新发布（每个项目一个）
 
 | 日期 | 项目 | 版本 | 变更 |
@@ -273,9 +276,11 @@ GitHub 个人资料概览
 | 2026‑12‑05 | SCPN Phase Orchestrator | [v1.6.0](https://github.com/anulum/scpn-phase-orchestrator/releases/tag/v1.6.0) | receive_target_compilation_receipt() (scpn_phase_orchestrator.adapters.quantum_target_receipt) reads a scpn.quantum.target-compilation-receipt.v1 receipt beside the… |
 
 <sub>根据公开仓库的发布标签和 CHANGELOG 文件、[anulum.li/news](https://anulum.li/news/) 以及 [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) 于 2026-12-21 生成。</sub>
+
 <!-- profile-feeds:releases:end -->
 
 <!-- profile-feeds:publication:start -->
+
 ### 最新出版物
 
 | 日期 | 类型 | 成果 | DOI |
@@ -283,6 +288,7 @@ GitHub 个人资料概览
 | 2026‑10‑11 | Preprint | The calibration epoch as the unit of evidence: preregistered parity-leakage and layout-transfer experiments on IQM Garnet | [10.5281/zenodo.23298119](https://doi.org/10.5281/zenodo.23298119) |
 
 <sub>根据公开仓库的发布标签和 CHANGELOG 文件、[anulum.li/news](https://anulum.li/news/) 以及 [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) 于 2026-12-21 生成。</sub>
+
 <!-- profile-feeds:publication:end -->
 
 ## 时间线
@@ -313,10 +319,12 @@ GitHub 个人资料概览
 箭头表示各组架构记录中声明的可选软件接口，并非经过测试的端到端科学闭环。Rigor Foundry 提供仓库分析，图中单独列出，未虚设任何运行时依赖。模型和硬件的决定权由各领域保留。Studio Platform 是已发布软件包，其仓库仍私有。Phase Orchestrator 的电网模态阻尼基准于 2026 年 10 月 12 日撤回；本页不对实际电网作出任何主张，也不声称量子优势。
 
 <a id="portfolio-ecosystem"></a>
+
 ## 项目组合生态系统
 
 <!-- profile-catalogue:inventory:start -->
-**带日期的清单: 2026-12-21**
+
+**带日期的清单:** 2026-12-21
 
 项目组合共有 169 个仓库：128 个公开、6 个私有、35 个已在本地初始化但尚未公开。另有 3 个目录条目说明软件包、模块、工作区或架构目标。所有工作均在进行中。
 
@@ -542,7 +550,7 @@ GitHub 个人资料概览
 | QPU-RESULT-PACK<br><sub>Capture or import raw outcomes, retain provenance and derive reviewable summaries.</sub> | 进行中 · tool · In development · repository foundations and scoped development surfaces exist | 本地，尚未公开 | AGPL-3.0-or-later by file headers; no licence field in packaging | 2026-12-02 |
 | TRANSPILE-WITNESS<br><sub>Compare circuit semantics, layout and global phase against scoped verification engines.</sub> | 进行中 · tool · In development · source paths exercise QCEC and PyZX · the full certificate workflow is pending | 本地，尚未公开 | AGPL-3.0-or-later | 2026-12-02 |
 | MITIGATION-WITNESS<br><sub>Assess declared mitigation panels against independent known answers, uncertainty and a matching calibration window.</sub> | 进行中 · tool · In development · the complete witness operations and command-line release are pending | 本地，尚未公开 | AGPL-3.0-or-later | 2026-12-02 |
-| SCPN-QC-CONTRACTS<br><sub>Versioned parameter, result, semantic and evidence contracts.</sub> | 进行中 · component · In development · development tooling and an interface inventory exist · no domain package version | 本地，尚未公开 | AGPL-3.0-or-later by its LICENSE file and file headers; no licence field in packaging | 2026-12-02 |
+| SCPN-QC-CONTRACTS<br><sub>Versioned parameter, result, semantic and evidence contracts.</sub> | 进行中 · component · In development · development tooling and an interface inventory exist · no domain package version | 本地，尚未公开 | AGPL-3.0-or-later by its `LICENSE` file and file headers; no licence field in packaging | 2026-12-02 |
 | [SCPN-QC-CORE](https://github.com/anulum/scpn-qc-core)<br><sub>Generic Kuramoto-XY model and Hamiltonian computation, configuration and resource budgets.</sub> | 进行中 · component · Scaffold · domain implementation planned · 发布 0.1.0 | 公开 | Undecided for independent release | 2026-12-02 |
 | [SCPN-QC-AD](https://github.com/anulum/scpn-qc-ad)<br><sub>Automatic differentiation, transform contracts, batching and optimisation.</sub> | 进行中 · component · Scaffold · domain implementation planned · 发布 0.1.0 | 公开 | Undecided for independent release | 2026-12-02 |
 | [SCPN-QC-SIM](https://github.com/anulum/scpn-qc-sim)<br><sub>Classical and quantum dynamics, open systems, tensor networks and co-simulation.</sub> | 进行中 · component · In development · a local passive thermal-line model predicts photon occupation · standalone packaging is planned | 公开 | Undecided for independent release | 2026-12-02 |
@@ -588,6 +596,7 @@ GitHub 个人资料概览
 | [Probantia Laboratory Bridge](https://github.com/anulum/probantia-laboratory-bridge)<br><sub>Read-only bridge to partner laboratories: requests out; manifests, verdict references and receipts back; typed unavailability; the action boundary</sub> | 进行中 · component · Foundation · 发布 0.0.1 | 公开 | AGPL-3.0-or-later | 2026-12-03 |
 
 </details>
+
 <!-- profile-catalogue:inventory:end -->
 
 ## 赞助目标
@@ -618,6 +627,7 @@ GitHub 个人资料概览
 - **联系：** [protoscience@anulum.li](mailto:protoscience@anulum.li)，请在主题中注明“研究协议”或“商业许可”以及项目名称。
 
 <a id="research-output"></a>
+
 ## 研究产出
 
 | 资源 | 已核验的入口 |
@@ -638,6 +648,7 @@ GitHub 个人资料概览
 [PyPI](https://pypi.org/user/anulum/)
 
 <!-- profile-catalogue:packages:start -->
+
 于 2026-12-21 通过 PyPI JSON API 分别检查了 21 个具名发行包。这是经过核验的列表，并非整个账户的完整索引。版本属于软件包元数据，不代表科学验证，也不等于历史 DOI 发布版本。
 
 <details>
@@ -668,11 +679,12 @@ GitHub 个人资料概览
 | [congruentia-benchmark](https://pypi.org/project/congruentia-benchmark/) | 0.1.1 |
 
 </details>
+
 <!-- profile-catalogue:packages:end -->
 
 ## 语言与平台
 
-**主要实现**
+### 主要实现
 
 <p>
   <img alt="Python" src="assets/badges/python.svg">
@@ -685,7 +697,7 @@ GitHub 个人资料概览
 <details>
 <summary><strong>扩展技术栈：科学计算、形式化方法、硬件与运维</strong></summary>
 
-**科学计算、原生实现与形式化方法**
+### 科学计算、原生实现与形式化方法
 
 <p>
   <img alt="Julia" src="assets/badges/julia.svg">
@@ -697,7 +709,7 @@ GitHub 个人资料概览
   <img alt="LaTeX" src="assets/badges/latex.svg">
 </p>
 
-**硬件、Web 与运维**
+### 硬件、Web 与运维
 
 <p>
   <img alt="Verilog" src="assets/badges/verilog.zh.svg">
@@ -732,12 +744,15 @@ GitHub 个人资料概览
 - 负结果和失败记录均是研究产出的一部分。
 
 <a id="collaboration"></a>
+
 ## 合作
 
 <!-- profile-catalogue:partner:start -->
+
 ### 创始与研究伙伴
 
 创建一所独立研究所是本计划的最终目标。我们寻求种子前融资与伙伴，与承担产品和商业工作的公司以及一家非营利研究公司一起创建它。目前研究计划属于一名自然人；这些实体与站点仍为提议，尚非已成立机构。初步地域构想包括瑞士或列支敦士登、捷克或斯洛伐克，以及地点尚未确定的中东第三站点。我们提供软件、研究计划与受治理的智能体组织。伙伴可提供资本、独立复现、实测领域数据、芯片设计与制造、实验室、仪器或硬件在环设施。首次合作应明确一个问题、一个产出及判定成功的证据。不暗示已有伙伴承诺或获得融资。
+
 <!-- profile-catalogue:partner:end -->
 
 ### 许可模型

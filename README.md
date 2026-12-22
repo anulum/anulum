@@ -257,6 +257,7 @@ Projects are grouped by the research group that owns them, each group under its 
 </table>
 
 <!-- profile-feeds:releases:start -->
+
 ### Latest releases, one per project
 
 | Date | Project | Release | Change |
@@ -275,9 +276,11 @@ Projects are grouped by the research group that owns them, each group under its 
 | 2026‑12‑05 | SCPN Phase Orchestrator | [v1.6.0](https://github.com/anulum/scpn-phase-orchestrator/releases/tag/v1.6.0) | receive_target_compilation_receipt() (scpn_phase_orchestrator.adapters.quantum_target_receipt) reads a scpn.quantum.target-compilation-receipt.v1 receipt beside the… |
 
 <sub>Rendered from the public repositories' release tags and CHANGELOG files, [anulum.li/news](https://anulum.li/news/) and [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) on 2026-12-21.</sub>
+
 <!-- profile-feeds:releases:end -->
 
 <!-- profile-feeds:publication:start -->
+
 ### Latest publication
 
 | Date | Type | Output | DOI |
@@ -285,6 +288,7 @@ Projects are grouped by the research group that owns them, each group under its 
 | 2026‑10‑11 | Preprint | The calibration epoch as the unit of evidence: preregistered parity-leakage and layout-transfer experiments on IQM Garnet | [10.5281/zenodo.23298119](https://doi.org/10.5281/zenodo.23298119) |
 
 <sub>Rendered from the public repositories' release tags and CHANGELOG files, [anulum.li/news](https://anulum.li/news/) and [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) on 2026-12-21.</sub>
+
 <!-- profile-feeds:publication:end -->
 
 ## Timeline
@@ -318,7 +322,8 @@ These arrows are declared optional software interfaces from the group architectu
 ## Portfolio ecosystem
 
 <!-- profile-catalogue:inventory:start -->
-**Dated inventory: 2026-12-21**
+
+**Dated inventory:** 2026-12-21
 
 169 portfolio repositories: 128 public, 6 private, 35 locally initialised and unpublished. A further 3 catalogue entries describe packages, modules, workspaces or architecture destinations. All work is in progress.
 
@@ -544,7 +549,7 @@ Permanent SCPN-QUANTUM-CONTROL workbench; oscillatools and SCPN-QUANTUM-ENGINE a
 | QPU-RESULT-PACK<br><sub>Capture or import raw outcomes, retain provenance and derive reviewable summaries.</sub> | In progress · tool · In development · repository foundations and scoped development surfaces exist | Local, unpublished | AGPL-3.0-or-later by file headers; no licence field in packaging | 2026-12-02 |
 | TRANSPILE-WITNESS<br><sub>Compare circuit semantics, layout and global phase against scoped verification engines.</sub> | In progress · tool · In development · source paths exercise QCEC and PyZX · the full certificate workflow is pending | Local, unpublished | AGPL-3.0-or-later | 2026-12-02 |
 | MITIGATION-WITNESS<br><sub>Assess declared mitigation panels against independent known answers, uncertainty and a matching calibration window.</sub> | In progress · tool · In development · the complete witness operations and command-line release are pending | Local, unpublished | AGPL-3.0-or-later | 2026-12-02 |
-| SCPN-QC-CONTRACTS<br><sub>Versioned parameter, result, semantic and evidence contracts.</sub> | In progress · component · In development · development tooling and an interface inventory exist · no domain package version | Local, unpublished | AGPL-3.0-or-later by its LICENSE file and file headers; no licence field in packaging | 2026-12-02 |
+| SCPN-QC-CONTRACTS<br><sub>Versioned parameter, result, semantic and evidence contracts.</sub> | In progress · component · In development · development tooling and an interface inventory exist · no domain package version | Local, unpublished | AGPL-3.0-or-later by its `LICENSE` file and file headers; no licence field in packaging | 2026-12-02 |
 | [SCPN-QC-CORE](https://github.com/anulum/scpn-qc-core)<br><sub>Generic Kuramoto-XY model and Hamiltonian computation, configuration and resource budgets.</sub> | In progress · component · Scaffold · domain implementation planned · release 0.1.0 | Public | Undecided for independent release | 2026-12-02 |
 | [SCPN-QC-AD](https://github.com/anulum/scpn-qc-ad)<br><sub>Automatic differentiation, transform contracts, batching and optimisation.</sub> | In progress · component · Scaffold · domain implementation planned · release 0.1.0 | Public | Undecided for independent release | 2026-12-02 |
 | [SCPN-QC-SIM](https://github.com/anulum/scpn-qc-sim)<br><sub>Classical and quantum dynamics, open systems, tensor networks and co-simulation.</sub> | In progress · component · In development · a local passive thermal-line model predicts photon occupation · standalone packaging is planned | Public | Undecided for independent release | 2026-12-02 |
@@ -590,6 +595,7 @@ Seven public repository foundations since 3 December 2026: Probantia, the flagsh
 | [Probantia Laboratory Bridge](https://github.com/anulum/probantia-laboratory-bridge)<br><sub>Read-only bridge to partner laboratories: requests out; manifests, verdict references and receipts back; typed unavailability; the action boundary</sub> | In progress · component · Foundation · release 0.0.1 | Public | AGPL-3.0-or-later | 2026-12-03 |
 
 </details>
+
 <!-- profile-catalogue:inventory:end -->
 
 ## Sponsorship goals
@@ -637,7 +643,7 @@ time for the agent fleet, evaluation benchmarks and CI.
   on commercial terms for proprietary or closed use, for example [SYNAPSE CHANNEL](https://anulum.li/synapse/pricing.html), [SC-NeuroCore](https://anulum.li/sc-neurocore/pricing.html), [SCPN Control](https://anulum.li/scpn-control/pricing.html), [SCPN Fusion Core](https://anulum.li/scpn-fusion-core/pricing.html), [SCPN Phase Orchestrator](https://anulum.li/scpn-phase-orchestrator/pricing.html), [SCPN Quantum Control](https://anulum.li/scpn-quantum-control/pricing.html).
   Apache-2.0 projects such as Director-AI and Rigor Foundry need no commercial licence and are used on the Apache-2.0 terms;
   [Director-AI Pro](https://anulum.li/director-ai/pricing.html) is a commercial self-hosted edition, and support
-  and integration can be contracted for any project. The LICENSE file of each
+  and integration can be contracted for any project. The `LICENSE` file of each
   repository states which licence applies.
 - **Contact:** [protoscience@anulum.li](mailto:protoscience@anulum.li), with "research agreement" or "commercial licence"
   and the project name in the subject.
@@ -662,6 +668,7 @@ time for the agent fleet, evaluation benchmarks and CI.
 [PyPI](https://pypi.org/user/anulum/)
 
 <!-- profile-catalogue:packages:start -->
+
 21 named distributions checked individually against the PyPI JSON API on 2026-12-21. This is a verified list, not a claim that the entire account has been exhaustively indexed. Versions are package metadata, not scientific validation or matched historical DOI releases.
 
 <details>
@@ -692,11 +699,12 @@ time for the agent fleet, evaluation benchmarks and CI.
 | [congruentia-benchmark](https://pypi.org/project/congruentia-benchmark/) | 0.1.1 |
 
 </details>
+
 <!-- profile-catalogue:packages:end -->
 
 ## Languages and platforms
 
-**Primary implementation**
+### Primary implementation
 
 <p>
   <img alt="Python" src="assets/badges/python.svg">
@@ -709,7 +717,7 @@ time for the agent fleet, evaluation benchmarks and CI.
 <details>
 <summary><strong>Extended scientific, formal, hardware, and operations stack</strong></summary>
 
-**Scientific, native, and formal work**
+### Scientific, native, and formal work
 
 <p>
   <img alt="Julia" src="assets/badges/julia.svg">
@@ -721,7 +729,7 @@ time for the agent fleet, evaluation benchmarks and CI.
   <img alt="LaTeX" src="assets/badges/latex.svg">
 </p>
 
-**Hardware, web, and operations**
+### Hardware, web, and operations
 
 <p>
   <img alt="Verilog" src="assets/badges/verilog.en.svg">
@@ -763,9 +771,11 @@ advantage claim.
 ## Collaboration
 
 <!-- profile-catalogue:partner:start -->
+
 ### Founding and research partners
 
 Founding an independent research institute is the programme's ultimate aim. We seek pre-seed backing and partners to found it together with a company, which carries the products and the commercial work, and a non-profit research company. The programme currently belongs to one individual; these vehicles and sites are proposals, not established institutions. The initial geographic picture is Switzerland or Liechtenstein, Czechia or Slovakia, and a third site in the Middle East whose location is open. We bring the software, research programme and governed agent organisation. Partners can bring capital, independent replication, measured domain data, chip design and fabrication, laboratories, instrumentation or hardware-in-the-loop facilities. A first engagement should specify one problem, one deliverable and the evidence that will decide success. No partner commitment or funding award is implied.
+
 <!-- profile-catalogue:partner:end -->
 
 ### Licensing model

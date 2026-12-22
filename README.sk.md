@@ -257,6 +257,7 @@ Projekty sú zoradené podľa výskumnej skupiny, ktorej patria; každá skupina
 </table>
 
 <!-- profile-feeds:releases:start -->
+
 ### Najnovšie vydania, jedno na projekt
 
 | Dátum | Projekt | Vydanie | Zmena |
@@ -275,9 +276,11 @@ Projekty sú zoradené podľa výskumnej skupiny, ktorej patria; každá skupina
 | 2026‑12‑05 | SCPN Phase Orchestrator | [v1.6.0](https://github.com/anulum/scpn-phase-orchestrator/releases/tag/v1.6.0) | receive_target_compilation_receipt() (scpn_phase_orchestrator.adapters.quantum_target_receipt) reads a scpn.quantum.target-compilation-receipt.v1 receipt beside the… |
 
 <sub>Vykreslené z tagov vydaní a súborov CHANGELOG verejných repozitárov, z [anulum.li/news](https://anulum.li/news/) a [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) dňa 2026-12-21.</sub>
+
 <!-- profile-feeds:releases:end -->
 
 <!-- profile-feeds:publication:start -->
+
 ### Najnovšia publikácia
 
 | Dátum | Typ | Výstup | DOI |
@@ -285,6 +288,7 @@ Projekty sú zoradené podľa výskumnej skupiny, ktorej patria; každá skupina
 | 2026‑10‑11 | Preprint | The calibration epoch as the unit of evidence: preregistered parity-leakage and layout-transfer experiments on IQM Garnet | [10.5281/zenodo.23298119](https://doi.org/10.5281/zenodo.23298119) |
 
 <sub>Vykreslené z tagov vydaní a súborov CHANGELOG verejných repozitárov, z [anulum.li/news](https://anulum.li/news/) a [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) dňa 2026-12-21.</sub>
+
 <!-- profile-feeds:publication:end -->
 
 ## Časová os
@@ -318,7 +322,8 @@ Neznamenajú akademickú afiliáciu, externú validáciu, financovanie ani ocene
 ## Mapa ekosystému
 
 <!-- profile-catalogue:inventory:start -->
-**Dátovaný inventár: 2026-12-21**
+
+**Dátovaný inventár:** 2026-12-21
 
 169 repozitárov portfólia: 128 verejných, 6 súkromných a 35 lokálne inicializovaných, nezverejnených. Ďalších 3 položiek katalógu opisuje balíky, moduly, pracoviská alebo architektonické ciele. Na všetkých sa pracuje.
 
@@ -544,7 +549,7 @@ Trvalé pracovisko SCPN-QUANTUM-CONTROL; oscillatools a SCPN-QUANTUM-ENGINE sú 
 | QPU-RESULT-PACK<br><sub>Capture or import raw outcomes, retain provenance and derive reviewable summaries.</sub> | Prebieha · tool · In development · repository foundations and scoped development surfaces exist | Lokálny, nezverejnený | AGPL-3.0-or-later by file headers; no licence field in packaging | 2026-12-02 |
 | TRANSPILE-WITNESS<br><sub>Compare circuit semantics, layout and global phase against scoped verification engines.</sub> | Prebieha · tool · In development · source paths exercise QCEC and PyZX · the full certificate workflow is pending | Lokálny, nezverejnený | AGPL-3.0-or-later | 2026-12-02 |
 | MITIGATION-WITNESS<br><sub>Assess declared mitigation panels against independent known answers, uncertainty and a matching calibration window.</sub> | Prebieha · tool · In development · the complete witness operations and command-line release are pending | Lokálny, nezverejnený | AGPL-3.0-or-later | 2026-12-02 |
-| SCPN-QC-CONTRACTS<br><sub>Versioned parameter, result, semantic and evidence contracts.</sub> | Prebieha · component · In development · development tooling and an interface inventory exist · no domain package version | Lokálny, nezverejnený | AGPL-3.0-or-later by its LICENSE file and file headers; no licence field in packaging | 2026-12-02 |
+| SCPN-QC-CONTRACTS<br><sub>Versioned parameter, result, semantic and evidence contracts.</sub> | Prebieha · component · In development · development tooling and an interface inventory exist · no domain package version | Lokálny, nezverejnený | AGPL-3.0-or-later by its `LICENSE` file and file headers; no licence field in packaging | 2026-12-02 |
 | [SCPN-QC-CORE](https://github.com/anulum/scpn-qc-core)<br><sub>Generic Kuramoto-XY model and Hamiltonian computation, configuration and resource budgets.</sub> | Prebieha · component · Scaffold · domain implementation planned · vydanie 0.1.0 | Verejný | Undecided for independent release | 2026-12-02 |
 | [SCPN-QC-AD](https://github.com/anulum/scpn-qc-ad)<br><sub>Automatic differentiation, transform contracts, batching and optimisation.</sub> | Prebieha · component · Scaffold · domain implementation planned · vydanie 0.1.0 | Verejný | Undecided for independent release | 2026-12-02 |
 | [SCPN-QC-SIM](https://github.com/anulum/scpn-qc-sim)<br><sub>Classical and quantum dynamics, open systems, tensor networks and co-simulation.</sub> | Prebieha · component · In development · a local passive thermal-line model predicts photon occupation · standalone packaging is planned | Verejný | Undecided for independent release | 2026-12-02 |
@@ -590,6 +595,7 @@ Od 3. decembra 2026 sedem verejných repozitárových základov: Probantia, hlav
 | [Probantia Laboratory Bridge](https://github.com/anulum/probantia-laboratory-bridge)<br><sub>Read-only bridge to partner laboratories: requests out; manifests, verdict references and receipts back; typed unavailability; the action boundary</sub> | Prebieha · component · Foundation · vydanie 0.0.1 | Verejný | AGPL-3.0-or-later | 2026-12-03 |
 
 </details>
+
 <!-- profile-catalogue:inventory:end -->
 
 ## Ciele sponzorstva
@@ -661,6 +667,7 @@ evaluačné benchmarky a CI.
 [PyPI](https://pypi.org/user/anulum/)
 
 <!-- profile-catalogue:packages:start -->
+
 21 pomenovaných distribúcií bolo jednotlivo overených cez PyPI JSON API dňa 2026-12-21. Ide o overený zoznam, nie o úplný súpis celého účtu. Verzie sú metadáta balíkov, nie vedecká validácia ani zodpovedajúce historické DOI vydania.
 
 <details>
@@ -691,11 +698,12 @@ evaluačné benchmarky a CI.
 | [congruentia-benchmark](https://pypi.org/project/congruentia-benchmark/) | 0.1.1 |
 
 </details>
+
 <!-- profile-catalogue:packages:end -->
 
 ## Jazyky a platformy
 
-**Primárna implementácia**
+### Primárna implementácia
 
 <p>
   <img alt="Python" src="assets/badges/python.svg">
@@ -708,7 +716,7 @@ evaluačné benchmarky a CI.
 <details>
 <summary><strong>Rozšírený vedecký, formálny, hardvérový a prevádzkový stack</strong></summary>
 
-**Vedecká, natívna a formálna práca**
+### Vedecká, natívna a formálna práca
 
 <p>
   <img alt="Julia" src="assets/badges/julia.svg">
@@ -720,7 +728,7 @@ evaluačné benchmarky a CI.
   <img alt="LaTeX" src="assets/badges/latex.svg">
 </p>
 
-**Hardvér, web a prevádzka**
+### Hardvér, web a prevádzka
 
 <p>
   <img alt="Verilog" src="assets/badges/verilog.sk.svg">
@@ -761,9 +769,11 @@ tvrdenie o pripravenosti alebo výhode.
 ## Spolupráca
 
 <!-- profile-catalogue:partner:start -->
+
 ### Zakladajúci a výskumní partneri
 
 Založenie nezávislého výskumného inštitútu je najvyšším cieľom programu. Hľadáme pre-seed financovanie a partnerov, aby sme ho založili spolu so spoločnosťou, ktorá ponesie produkty a komerčnú prácu, a s neziskovou výskumnou spoločnosťou. Program dnes patrí jednej fyzickej osobe; tieto subjekty a pracoviská sú návrhmi, nie už založenými inštitúciami. Počiatočná geografická predstava zahŕňa Švajčiarsko alebo Lichtenštajnsko, Česko alebo Slovensko a tretie pracovisko na Blízkom východe, ktorého miesto zostáva otvorené. Prinášame softvér, výskumný program a riadenú organizáciu agentov. Partneri môžu priniesť kapitál, nezávislú replikáciu, merané doménové dáta, návrh a výrobu čipov, laboratóriá, prístroje či pracoviská hardware-in-the-loop. Prvá spolupráca má určiť jeden problém, jeden výstup a dôkazy úspechu. Nedeklarujeme záväzok partnera ani udelené financovanie.
+
 <!-- profile-catalogue:partner:end -->
 
 ### Licenčné modely

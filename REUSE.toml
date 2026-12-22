@@ -36,9 +36,7 @@ SPDX-FileCopyrightText = [
 ]
 
 [[annotations]]
-path = [
-  "cv/Miroslav-Sotek-CV.pdf",
-]
+path = ["cv/Miroslav-Sotek-CV.pdf"]
 precedence = "aggregate"
 SPDX-License-Identifier = "AGPL-3.0-or-later"
 
@@ -102,9 +100,7 @@ path = [
   "assets/fonts/noto-sans-cjk-sc-subset.otf",
 ]
 precedence = "aggregate"
-SPDX-FileCopyrightText = [
-  "2014-2021 Adobe (http://www.adobe.com/)",
-]
+SPDX-FileCopyrightText = ["2014-2021 Adobe (http://www.adobe.com/)"]
 SPDX-License-Identifier = "OFL-1.1"
 
 # Upstream font rights are retained; font ownership was read from name ID 0.
@@ -122,9 +118,7 @@ SPDX-License-Identifier = "OFL-1.1"
 # Upstream font rights are retained; font ownership was read from name ID 0.
 # The file is the unmodified upstream release; the licence reserves the font name.
 [[annotations]]
-path = [
-  "assets/fonts/audiowide-regular.ttf",
-]
+path = ["assets/fonts/audiowide-regular.ttf"]
 precedence = "aggregate"
 SPDX-FileCopyrightText = [
   "2012 Brian J. Bonislawsky DBA Astigmatic (AOETI) (astigma@astigmatic.com)",

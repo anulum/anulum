@@ -79,6 +79,7 @@ GitHub 個人プロフィール概要
 
 <a id="verified-work"></a>
 <a id="projects"></a>
+
 ## プロジェクト
 
 プロジェクトは所属する研究グループごとに並べ、各グループにはそれぞれのエンブレムと説明を付けています。各カードは要約的な主張ではなく、検証可能な成果物にリンクします。エビデンスへのリンクは検証時のコミットに固定しています。リリースと CI のバッジはパッケージ登録サービスとワークフローの状態を示す運用上のシグナルであり、科学的品質の評価ではありません。各グループの日付付きの全一覧は [ポートフォリオ・エコシステム](#portfolio-ecosystem) にあります。
@@ -240,6 +241,7 @@ GitHub 個人プロフィール概要
 | **製品** | 独自のウェブサイト、利用条件、価格のもとで一般に提供している |
 
 <a id="current-focus"></a>
+
 ## 現在の重点
 
 <sub>ポートフォリオの状況は <!-- verified-at -->2026-12-21<!-- /verified-at --> に確認しました。</sub>
@@ -255,6 +257,7 @@ GitHub 個人プロフィール概要
 </table>
 
 <!-- profile-feeds:releases:start -->
+
 ### 最新リリース（プロジェクトごとに 1 件）
 
 | 日付 | プロジェクト | リリース | 変更 |
@@ -273,9 +276,11 @@ GitHub 個人プロフィール概要
 | 2026‑12‑05 | SCPN Phase Orchestrator | [v1.6.0](https://github.com/anulum/scpn-phase-orchestrator/releases/tag/v1.6.0) | receive_target_compilation_receipt() (scpn_phase_orchestrator.adapters.quantum_target_receipt) reads a scpn.quantum.target-compilation-receipt.v1 receipt beside the… |
 
 <sub>公開リポジトリのリリースタグと CHANGELOG、[anulum.li/news](https://anulum.li/news/)、[Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) から 2026-12-21 に生成。</sub>
+
 <!-- profile-feeds:releases:end -->
 
 <!-- profile-feeds:publication:start -->
+
 ### 最新の出版物
 
 | 日付 | 種別 | 成果 | DOI |
@@ -283,6 +288,7 @@ GitHub 個人プロフィール概要
 | 2026‑10‑11 | Preprint | The calibration epoch as the unit of evidence: preregistered parity-leakage and layout-transfer experiments on IQM Garnet | [10.5281/zenodo.23298119](https://doi.org/10.5281/zenodo.23298119) |
 
 <sub>公開リポジトリのリリースタグと CHANGELOG、[anulum.li/news](https://anulum.li/news/)、[Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) から 2026-12-21 に生成。</sub>
+
 <!-- profile-feeds:publication:end -->
 
 ## タイムライン
@@ -313,10 +319,12 @@ GitHub 個人プロフィール概要
 矢印はグループの設計記録にある任意のソフトウェア接続であり、実証された科学的な全体ループではありません。Rigor Foundry はリポジトリを分析するもので、架空の実行時依存は加えていません。モデルとハードウェアに関する決定権は各領域が保持します。Studio Platform は公開パッケージですがリポジトリは非公開です。Phase Orchestrator の電力系統モード減衰ベンチマークは 2026 年 10 月 12 日に撤回されました。本ページは実際の電力系統についても量子優位性についても主張しません。
 
 <a id="portfolio-ecosystem"></a>
+
 ## ポートフォリオ・エコシステム
 
 <!-- profile-catalogue:inventory:start -->
-**日付付き一覧: 2026-12-21**
+
+**日付付き一覧:** 2026-12-21
 
 ポートフォリオのリポジトリは 169 件で、公開 128 件、非公開 6 件、ローカルで初期化済み・未公開 35 件です。別に 3 件のカタログ項目が、パッケージ、モジュール、作業領域、設計上の移行先を示します。すべての作業が進行中です。
 
@@ -542,7 +550,7 @@ ATLAS-REACTORUM を含む 56 件の所属リポジトリ。27 件が公開、29 
 | QPU-RESULT-PACK<br><sub>Capture or import raw outcomes, retain provenance and derive reviewable summaries.</sub> | 進行中 · tool · In development · repository foundations and scoped development surfaces exist | ローカル、未公開 | AGPL-3.0-or-later by file headers; no licence field in packaging | 2026-12-02 |
 | TRANSPILE-WITNESS<br><sub>Compare circuit semantics, layout and global phase against scoped verification engines.</sub> | 進行中 · tool · In development · source paths exercise QCEC and PyZX · the full certificate workflow is pending | ローカル、未公開 | AGPL-3.0-or-later | 2026-12-02 |
 | MITIGATION-WITNESS<br><sub>Assess declared mitigation panels against independent known answers, uncertainty and a matching calibration window.</sub> | 進行中 · tool · In development · the complete witness operations and command-line release are pending | ローカル、未公開 | AGPL-3.0-or-later | 2026-12-02 |
-| SCPN-QC-CONTRACTS<br><sub>Versioned parameter, result, semantic and evidence contracts.</sub> | 進行中 · component · In development · development tooling and an interface inventory exist · no domain package version | ローカル、未公開 | AGPL-3.0-or-later by its LICENSE file and file headers; no licence field in packaging | 2026-12-02 |
+| SCPN-QC-CONTRACTS<br><sub>Versioned parameter, result, semantic and evidence contracts.</sub> | 進行中 · component · In development · development tooling and an interface inventory exist · no domain package version | ローカル、未公開 | AGPL-3.0-or-later by its `LICENSE` file and file headers; no licence field in packaging | 2026-12-02 |
 | [SCPN-QC-CORE](https://github.com/anulum/scpn-qc-core)<br><sub>Generic Kuramoto-XY model and Hamiltonian computation, configuration and resource budgets.</sub> | 進行中 · component · Scaffold · domain implementation planned · リリース 0.1.0 | 公開 | Undecided for independent release | 2026-12-02 |
 | [SCPN-QC-AD](https://github.com/anulum/scpn-qc-ad)<br><sub>Automatic differentiation, transform contracts, batching and optimisation.</sub> | 進行中 · component · Scaffold · domain implementation planned · リリース 0.1.0 | 公開 | Undecided for independent release | 2026-12-02 |
 | [SCPN-QC-SIM](https://github.com/anulum/scpn-qc-sim)<br><sub>Classical and quantum dynamics, open systems, tensor networks and co-simulation.</sub> | 進行中 · component · In development · a local passive thermal-line model predicts photon occupation · standalone packaging is planned | 公開 | Undecided for independent release | 2026-12-02 |
@@ -588,6 +596,7 @@ ATLAS-REACTORUM を含む 56 件の所属リポジトリ。27 件が公開、29 
 | [Probantia Laboratory Bridge](https://github.com/anulum/probantia-laboratory-bridge)<br><sub>Read-only bridge to partner laboratories: requests out; manifests, verdict references and receipts back; typed unavailability; the action boundary</sub> | 進行中 · component · Foundation · リリース 0.0.1 | 公開 | AGPL-3.0-or-later | 2026-12-03 |
 
 </details>
+
 <!-- profile-catalogue:inventory:end -->
 
 ## スポンサーシップの目標
@@ -618,6 +627,7 @@ ATLAS-REACTORUM を含む 56 件の所属リポジトリ。27 件が公開、29 
 - **連絡先：** [protoscience@anulum.li](mailto:protoscience@anulum.li)。件名に「研究契約」または「商用ライセンス」とプロジェクト名をご記入ください。
 
 <a id="research-output"></a>
+
 ## 研究成果
 
 | 対象 | 確認済みの入口 |
@@ -638,6 +648,7 @@ ATLAS-REACTORUM を含む 56 件の所属リポジトリ。27 件が公開、29 
 [PyPI](https://pypi.org/user/anulum/)
 
 <!-- profile-catalogue:packages:start -->
+
 2026-12-21 に PyPI JSON API で 21 件の名称付き配布物を個別確認しました。確認済み一覧であり、アカウント全体の網羅的な索引ではありません。バージョンはパッケージのメタデータで、科学的検証や過去の DOI 版との一致を意味しません。
 
 <details>
@@ -668,11 +679,12 @@ ATLAS-REACTORUM を含む 56 件の所属リポジトリ。27 件が公開、29 
 | [congruentia-benchmark](https://pypi.org/project/congruentia-benchmark/) | 0.1.1 |
 
 </details>
+
 <!-- profile-catalogue:packages:end -->
 
 ## 言語とプラットフォーム
 
-**主要な実装**
+### 主要な実装
 
 <p>
   <img alt="Python" src="assets/badges/python.svg">
@@ -685,7 +697,7 @@ ATLAS-REACTORUM を含む 56 件の所属リポジトリ。27 件が公開、29 
 <details>
 <summary><strong>科学技術計算、形式手法、ハードウェア、運用を支える技術スタック</strong></summary>
 
-**科学技術計算、ネイティブ実装、形式手法**
+### 科学技術計算、ネイティブ実装、形式手法
 
 <p>
   <img alt="Julia" src="assets/badges/julia.svg">
@@ -697,7 +709,7 @@ ATLAS-REACTORUM を含む 56 件の所属リポジトリ。27 件が公開、29 
   <img alt="LaTeX" src="assets/badges/latex.svg">
 </p>
 
-**ハードウェア、Web、運用**
+### ハードウェア、Web、運用
 
 <p>
   <img alt="Verilog" src="assets/badges/verilog.ja.svg">
@@ -733,12 +745,15 @@ ATLAS-REACTORUM を含む 56 件の所属リポジトリ。27 件が公開、29 
 - 否定的な結果と失敗の記録も研究成果の一部として残す。
 
 <a id="collaboration"></a>
+
 ## 共同研究・協力
 
 <!-- profile-catalogue:partner:start -->
+
 ### 共同設立・研究パートナー
 
 独立した研究所の設立が、このプログラムの最終的な目標です。製品と商業活動を担う会社、そして非営利研究会社とともに研究所を設立するため、プレシード資金とパートナーを求めています。現在の計画は一人の個人に属しており、法人や拠点は提案段階で、設立済み機関ではありません。初期の地理的構想は、スイスまたはリヒテンシュタイン、チェコまたはスロバキア、そして場所未定の中東の第三拠点です。私たちはソフトウェア、研究計画、統制されたエージェント組織を提供します。パートナーには資金、独立再現、実測データ、半導体設計・製造、研究室、計測器、ハードウェア・イン・ザ・ループ設備などを期待します。最初の協力では、一つの課題、一つの成果、成功を判定する証拠を定めます。既存の参加確約や資金獲得は示唆しません。
+
 <!-- profile-catalogue:partner:end -->
 
 ### ライセンスモデル

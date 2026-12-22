@@ -1,0 +1,15 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Commercial license available
+# © Concepts 1996–2026 Miroslav Šotek. All rights reserved.
+# © Code 2020–2026 Miroslav Šotek. All rights reserved.
+# ORCID: 0009-0009-3560-0851
+# Contact: www.anulum.li | protoscience@anulum.li
+# ANULUM — Commit hooks and text checks
+mypy==2.4.1
+pre-commit==4.7.0
+pymarkdownlnt==0.9.42
+reuse==6.3.0
+ruff==0.17.8
+taplo==0.9.3
+typos==1.53.0
+yamllint==1.38.0

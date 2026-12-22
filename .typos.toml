@@ -1,0 +1,42 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Commercial license available
+# © Concepts 1996–2026 Miroslav Šotek. All rights reserved.
+# © Code 2020–2026 Miroslav Šotek. All rights reserved.
+# ORCID: 0009-0009-3560-0851
+# Contact: www.anulum.li | protoscience@anulum.li
+# ANULUM — Spelling of code and English text
+
+[files]
+# Translations, records copied from other projects and third-party texts keep their own spelling.
+extend-exclude = [
+  "*.pdf",
+  "*.svg",
+  "LICENSE",
+  "LICENSES/",
+  "PUBLICATIONS.md",
+  "README.*.md",
+  "assets/fonts/",
+  "cv/",
+  "docs/atlas/*.html",
+  "docs/atlas/*.json",
+  "package-lock.json",
+  "profile-data.json",
+  "tools/badges.json",
+  "tools/feeds.json",
+]
+
+[default]
+# Titles of releases and publications are quoted from their sources.
+extend-ignore-re = [
+  "(?s)<!-- profile-feeds:(?:releases|publication):start -->.*?<!-- profile-feeds:(?:releases|publication):end -->",
+]
+
+[default.extend-words]
+# AER: aerospace projects; EVN: the ending of an evaluation board part number.
+AER = "AER"
+EVN = "EVN"
+# British form, used for repositories without a catalogue row.
+uncatalogued = "uncatalogued"
+# Words of the German profile, quoted in the tools.
+alle = "alle"
+publikation = "publikation"

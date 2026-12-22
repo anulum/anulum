@@ -49,6 +49,15 @@ The atlas needs the Node version named in `package.json`:
     node_modules/.bin/tsc -p jsconfig.json
     node tools/render_atlas.mjs --check
 
+The commit hooks check form, spelling, links, types, licences and secrets. They need gitleaks, lychee, ShellCheck and Vale on the path, besides the tools installed here:
+
+    python3 -m venv .venv
+    .venv/bin/python -m pip install --require-hashes -r .github/requirements/hooks.txt
+    .venv/bin/pre-commit install
+    .venv/bin/pre-commit run --all-files
+
+A commit subject follows Conventional Commits, for example `docs(profile): correct a release date`.
+
 The complete list, with the browser tests and the coverage limits, is in [the validation workflows](.github/workflows/).
 
 By contributing you agree that your contribution is licensed under the terms of this repository's [LICENSE](LICENSE).

@@ -3803,7 +3803,7 @@
       "work_status": "in-progress",
       "stage": "In development · development tooling and an interface inventory exist · no domain package version",
       "source_date": "2026-12-02",
-      "licence": "AGPL-3.0-or-later by its LICENSE file and file headers; no licence field in packaging",
+      "licence": "AGPL-3.0-or-later by its `LICENSE` file and file headers; no licence field in packaging",
       "access": "unpublished",
       "url": null,
       "local_repository": true,

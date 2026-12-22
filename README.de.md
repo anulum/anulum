@@ -257,6 +257,7 @@ Die Projekte sind nach der Forschungsgruppe geordnet, der sie gehören; jede Gru
 </table>
 
 <!-- profile-feeds:releases:start -->
+
 ### Neueste Releases, eines je Projekt
 
 | Datum | Projekt | Release | Änderung |
@@ -275,9 +276,11 @@ Die Projekte sind nach der Forschungsgruppe geordnet, der sie gehören; jede Gru
 | 2026‑12‑05 | SCPN Phase Orchestrator | [v1.6.0](https://github.com/anulum/scpn-phase-orchestrator/releases/tag/v1.6.0) | receive_target_compilation_receipt() (scpn_phase_orchestrator.adapters.quantum_target_receipt) reads a scpn.quantum.target-compilation-receipt.v1 receipt beside the… |
 
 <sub>Gerendert aus den Release-Tags und CHANGELOG-Dateien der öffentlichen Repositories, [anulum.li/news](https://anulum.li/news/) und [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) am 2026-12-21.</sub>
+
 <!-- profile-feeds:releases:end -->
 
 <!-- profile-feeds:publication:start -->
+
 ### Neueste Publikation
 
 | Datum | Typ | Ergebnis | DOI |
@@ -285,6 +288,7 @@ Die Projekte sind nach der Forschungsgruppe geordnet, der sie gehören; jede Gru
 | 2026‑10‑11 | Preprint | The calibration epoch as the unit of evidence: preregistered parity-leakage and layout-transfer experiments on IQM Garnet | [10.5281/zenodo.23298119](https://doi.org/10.5281/zenodo.23298119) |
 
 <sub>Gerendert aus den Release-Tags und CHANGELOG-Dateien der öffentlichen Repositories, [anulum.li/news](https://anulum.li/news/) und [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) am 2026-12-21.</sub>
+
 <!-- profile-feeds:publication:end -->
 
 ## Zeitleiste
@@ -319,7 +323,8 @@ Die Pfeile zeigen deklarierte optionale Softwareschnittstellen aus den Architekt
 ## Ökosystemkarte
 
 <!-- profile-catalogue:inventory:start -->
-**Datierter Bestand: 2026-12-21**
+
+**Datierter Bestand:** 2026-12-21
 
 169 Portfolio-Repositories: 128 öffentlich, 6 privat, 35 lokal initialisiert und unveröffentlicht. Weitere 3 Katalogeinträge beschreiben Pakete, Module, Arbeitsbereiche oder Architekturziele. Sämtliche Arbeiten laufen.
 
@@ -545,7 +550,7 @@ Permanente SCPN-QUANTUM-CONTROL-Werkbank; oscillatools und SCPN-QUANTUM-ENGINE s
 | QPU-RESULT-PACK<br><sub>Capture or import raw outcomes, retain provenance and derive reviewable summaries.</sub> | In Arbeit · tool · In development · repository foundations and scoped development surfaces exist | Lokal, unveröffentlicht | AGPL-3.0-or-later by file headers; no licence field in packaging | 2026-12-02 |
 | TRANSPILE-WITNESS<br><sub>Compare circuit semantics, layout and global phase against scoped verification engines.</sub> | In Arbeit · tool · In development · source paths exercise QCEC and PyZX · the full certificate workflow is pending | Lokal, unveröffentlicht | AGPL-3.0-or-later | 2026-12-02 |
 | MITIGATION-WITNESS<br><sub>Assess declared mitigation panels against independent known answers, uncertainty and a matching calibration window.</sub> | In Arbeit · tool · In development · the complete witness operations and command-line release are pending | Lokal, unveröffentlicht | AGPL-3.0-or-later | 2026-12-02 |
-| SCPN-QC-CONTRACTS<br><sub>Versioned parameter, result, semantic and evidence contracts.</sub> | In Arbeit · component · In development · development tooling and an interface inventory exist · no domain package version | Lokal, unveröffentlicht | AGPL-3.0-or-later by its LICENSE file and file headers; no licence field in packaging | 2026-12-02 |
+| SCPN-QC-CONTRACTS<br><sub>Versioned parameter, result, semantic and evidence contracts.</sub> | In Arbeit · component · In development · development tooling and an interface inventory exist · no domain package version | Lokal, unveröffentlicht | AGPL-3.0-or-later by its `LICENSE` file and file headers; no licence field in packaging | 2026-12-02 |
 | [SCPN-QC-CORE](https://github.com/anulum/scpn-qc-core)<br><sub>Generic Kuramoto-XY model and Hamiltonian computation, configuration and resource budgets.</sub> | In Arbeit · component · Scaffold · domain implementation planned · Release 0.1.0 | Öffentlich | Undecided for independent release | 2026-12-02 |
 | [SCPN-QC-AD](https://github.com/anulum/scpn-qc-ad)<br><sub>Automatic differentiation, transform contracts, batching and optimisation.</sub> | In Arbeit · component · Scaffold · domain implementation planned · Release 0.1.0 | Öffentlich | Undecided for independent release | 2026-12-02 |
 | [SCPN-QC-SIM](https://github.com/anulum/scpn-qc-sim)<br><sub>Classical and quantum dynamics, open systems, tensor networks and co-simulation.</sub> | In Arbeit · component · In development · a local passive thermal-line model predicts photon occupation · standalone packaging is planned | Öffentlich | Undecided for independent release | 2026-12-02 |
@@ -591,6 +596,7 @@ Sieben öffentliche Repository-Grundlagen seit dem 3. Dezember 2026: Probantia, 
 | [Probantia Laboratory Bridge](https://github.com/anulum/probantia-laboratory-bridge)<br><sub>Read-only bridge to partner laboratories: requests out; manifests, verdict references and receipts back; typed unavailability; the action boundary</sub> | In Arbeit · component · Foundation · Release 0.0.1 | Öffentlich | AGPL-3.0-or-later | 2026-12-03 |
 
 </details>
+
 <!-- profile-catalogue:inventory:end -->
 
 ## Sponsoring-Ziele
@@ -666,6 +672,7 @@ Evaluations-Benchmarks und CI.
 [PyPI](https://pypi.org/user/anulum/)
 
 <!-- profile-catalogue:packages:start -->
+
 21 benannte Distributionen wurden am 2026-12-21 einzeln über die PyPI-JSON-API geprüft. Dies ist eine geprüfte Liste, kein vollständiger Kontoindex. Versionen sind Paketmetadaten, keine wissenschaftliche Validierung oder Zuordnung zu historischen DOI-Versionen.
 
 <details>
@@ -696,11 +703,12 @@ Evaluations-Benchmarks und CI.
 | [congruentia-benchmark](https://pypi.org/project/congruentia-benchmark/) | 0.1.1 |
 
 </details>
+
 <!-- profile-catalogue:packages:end -->
 
 ## Sprachen und Plattformen
 
-**Primäre Implementierung**
+### Primäre Implementierung
 
 <p>
   <img alt="Python" src="assets/badges/python.svg">
@@ -713,7 +721,7 @@ Evaluations-Benchmarks und CI.
 <details>
 <summary><strong>Erweiterter wissenschaftlicher, formaler, Hardware- und Betriebsstack</strong></summary>
 
-**Wissenschaftliche, native und formale Arbeit**
+### Wissenschaftliche, native und formale Arbeit
 
 <p>
   <img alt="Julia" src="assets/badges/julia.svg">
@@ -725,7 +733,7 @@ Evaluations-Benchmarks und CI.
   <img alt="LaTeX" src="assets/badges/latex.svg">
 </p>
 
-**Hardware, Web und Betrieb**
+### Hardware, Web und Betrieb
 
 <p>
   <img alt="Verilog" src="assets/badges/verilog.de.svg">
@@ -767,9 +775,11 @@ oder Vorteilsbehauptung umzudeuten.
 ## Zusammenarbeit
 
 <!-- profile-catalogue:partner:start -->
+
 ### Gründungs- und Forschungspartner
 
 Die Gründung eines unabhängigen Forschungsinstituts ist das eigentliche Ziel des Programms. Wir suchen Pre-Seed-Kapital und Partner, um es gemeinsam mit einem Unternehmen, das die Produkte und die kommerzielle Arbeit trägt, und einer gemeinnützigen Forschungsgesellschaft zu gründen. Das Programm gehört derzeit einer Einzelperson; Rechtsträger und Standorte sind Vorschläge, keine bereits gegründeten Institutionen. Das anfängliche geografische Bild umfasst die Schweiz oder Liechtenstein, Tschechien oder die Slowakei sowie einen noch offenen dritten Standort im Nahen Osten. Wir bringen Software, Forschungsprogramm und eine geregelte Agentenorganisation ein. Partner können Kapital, unabhängige Replikation, gemessene Domänendaten, Chipentwurf und Fertigung, Labore, Instrumente oder Hardware-in-the-Loop-Einrichtungen beitragen. Eine erste Zusammenarbeit sollte ein Problem, ein Ergebnis und die Erfolgskriterien festlegen. Weder eine Partnerzusage noch eine bewilligte Finanzierung wird behauptet.
+
 <!-- profile-catalogue:partner:end -->
 
 ### Lizenzmodelle

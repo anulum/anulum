@@ -129,6 +129,7 @@ jobs:
           "$RUNNER_TEMP/osv-scanner" scan source --lockfile package-lock.json \
             --lockfile tools/requirements-render.txt \
             --lockfile requirements.txt:.github/requirements/audit.txt \
+            --lockfile requirements.txt:.github/requirements/hooks.txt \
             --lockfile requirements.txt:.github/requirements/semgrep.txt
       - name: Record the software inventory as SPDX
         uses: anchore/sbom-action@dfcb83b97731532d72be422cbc51ee64adb6fd56 # v0.24.4

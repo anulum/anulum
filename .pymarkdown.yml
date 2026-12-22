@@ -1,0 +1,21 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Commercial license available
+# © Concepts 1996–2026 Miroslav Šotek. All rights reserved.
+# © Code 2020–2026 Miroslav Šotek. All rights reserved.
+# ORCID: 0009-0009-3560-0851
+# Contact: www.anulum.li | protoscience@anulum.li
+# ANULUM — Markdown structure
+extensions:
+  front-matter:
+    enabled: true
+plugins:
+  md013: # tables and generated rows have no line limit
+    enabled: false
+  md024:
+    siblings_only: true
+  md033: # GitHub needs HTML for theme-dependent images and columns
+    enabled: false
+  md041: # files open with their licence comment
+    enabled: false
+  md051: # misreads headings that begin with a non-ASCII capital; lychee checks the fragments
+    enabled: false

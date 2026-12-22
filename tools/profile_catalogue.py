@@ -56,7 +56,7 @@ def render_catalogue(data: dict[str, Any], language: str) -> str:
         "destinations": stats["catalogue_entries"] - stats["portfolio_repositories"],
     }
     lines = [
-        f"**{tr['snapshot']}: {data['catalogue_as_of']}**",
+        f"**{tr['snapshot']}:** {data['catalogue_as_of']}",
         "",
         tr["summary"].format(**values),
         "",
@@ -161,7 +161,7 @@ def replace_section(text: str, section: str, body: str, inline: bool = False) ->
     previous, after = rest.split(end)
     if end in before or start in after:
         raise ValueError(f"{section}: reversed or nested markers")
-    gap = "" if inline else "\n"
+    gap = "" if inline else "\n\n"
     return before + start + gap + body + gap + end + after
 
 

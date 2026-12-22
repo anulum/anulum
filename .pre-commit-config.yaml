@@ -1,0 +1,111 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Commercial license available
+# © Concepts 1996–2026 Miroslav Šotek. All rights reserved.
+# © Code 2020–2026 Miroslav Šotek. All rights reserved.
+# ORCID: 0009-0009-3560-0851
+# Contact: www.anulum.li | protoscience@anulum.li
+# ANULUM — Commit hooks; the hosted run "Commit hooks" repeats them on every file
+#
+# .venv holds the tools of .github/requirements/hooks.txt, node_modules those of
+# package-lock.json; .github/workflows/hooks.yml names the versions of gitleaks,
+# lychee and Vale.
+minimum_pre_commit_version: "4.7.0"
+default_install_hook_types: [pre-commit, commit-msg]
+default_stages: [pre-commit]
+repos:
+  - repo: local
+    hooks:
+      - id: gitleaks
+        name: No secret in the staged change
+        entry: gitleaks git --pre-commit --staged --no-banner --redact --ignore-gitleaks-allow
+        language: system
+        pass_filenames: false
+        always_run: true
+      - id: ruff
+        name: Python lint and docstrings
+        entry: .venv/bin/ruff check --force-exclude
+        language: system
+        types: [python]
+      - id: ruff-format
+        name: Python formatting
+        entry: .venv/bin/ruff format --check --force-exclude
+        language: system
+        types: [python]
+      - id: mypy
+        name: Strict types of the Python tools and tests
+        entry: .venv/bin/mypy
+        language: system
+        pass_filenames: false
+        always_run: true
+      - id: tsc
+        name: Types of the atlas scripts, data and tests
+        entry: node --max-old-space-size=768 node_modules/typescript/bin/tsc -p jsconfig.json
+        language: system
+        pass_filenames: false
+        always_run: true
+      - id: eslint
+        name: Lint and documentation of the atlas scripts
+        entry: node --max-old-space-size=768 node_modules/eslint/bin/eslint.js
+        language: system
+        files: ^(docs/atlas/[^/]+\.js|tests/[^/]+\.mjs|tools/render_atlas\.mjs|eslint\.config\.mjs)$
+      - id: render-atlas
+        name: Generated atlas entries are current
+        entry: node --max-old-space-size=768 tools/render_atlas.mjs --check
+        language: system
+        pass_filenames: false
+        always_run: true
+      - id: sync-atlas
+        name: Atlas files match their manifest
+        entry: python3 tools/sync_atlas.py --check
+        language: system
+        pass_filenames: false
+        always_run: true
+      - id: typos
+        name: Spelling
+        entry: .venv/bin/typos --force-exclude
+        language: system
+        types: [text]
+      - id: yamllint
+        name: YAML structure and style
+        entry: .venv/bin/yamllint --strict
+        language: system
+        types: [yaml]
+      - id: taplo
+        name: TOML formatting
+        entry: .venv/bin/taplo fmt --check
+        language: system
+        types: [toml]
+      - id: pymarkdown
+        name: Markdown structure
+        entry: .venv/bin/pymarkdown --config .pymarkdown.yml scan
+        language: system
+        types: [markdown]
+        exclude: ^cv/ # the source of the printed CV
+      - id: vale
+        name: Prose of the English documents
+        entry: vale --no-wrap
+        language: system
+        types: [markdown]
+        exclude: ^(cv/|PUBLICATIONS\.md$|README\.[A-Za-z-]+\.md$)
+      - id: lychee
+        name: Links between the documents
+        entry: bash -c 'git ls-files -z "*.md" | xargs -0 lychee --offline --root-dir "$PWD"'
+        language: system
+        pass_filenames: false
+        always_run: true
+      - id: shellcheck
+        name: Shell scripts
+        entry: shellcheck
+        language: system
+        types: [shell]
+      - id: reuse
+        name: Licence and origin of every file
+        entry: .venv/bin/reuse lint --quiet
+        language: system
+        pass_filenames: false
+        always_run: true
+      - id: conventional-subject
+        name: Conventional Commits subject
+        entry: python3 tools/check_commit_subject.py
+        language: system
+        stages: [commit-msg]

@@ -345,7 +345,7 @@ def replace_block(text: str, name: str, body: str, where: str) -> str:
         raise ValueError(f"{where}: expected exactly one {name} block, found {text.count(start)}/{text.count(end)}")
     head, rest = text.split(start, 1)
     _, tail = rest.split(end, 1)
-    return f"{head}{start}\n{body}\n{end}{tail}"
+    return f"{head}{start}\n\n{body}\n\n{end}{tail}"
 
 
 def render_readmes(data: dict[str, Any], cache: dict[str, Any], verified: str | None = None) -> dict[Path, str]:

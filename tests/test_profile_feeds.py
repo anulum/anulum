@@ -271,7 +271,9 @@ class BlockReplacementTests(unittest.TestCase):
     def test_replace_block_replaces_the_whole_block_once(self) -> None:
         text = "a\n<!-- profile-feeds:releases:start -->\nold\n<!-- profile-feeds:releases:end -->\nb"
         out = feeds.replace_block(text, "releases", "new", "x")
-        self.assertEqual(out, "a\n<!-- profile-feeds:releases:start -->\nnew\n<!-- profile-feeds:releases:end -->\nb")
+        self.assertEqual(
+            out, "a\n<!-- profile-feeds:releases:start -->\n\nnew\n\n<!-- profile-feeds:releases:end -->\nb"
+        )
         self.assertEqual(feeds.replace_block(out, "releases", "new", "x"), out)
 
     def test_replace_block_rejects_missing_or_duplicated_markers(self) -> None:

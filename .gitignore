@@ -10,6 +10,7 @@ docs/internal/
 docs/internal/**
 
 # Local validation dependencies and browser coverage
+.venv/
 node_modules/
 coverage/
 .nyc_output/
