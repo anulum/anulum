@@ -21,7 +21,9 @@ from collections.abc import Callable
 from pathlib import Path
 from typing import Any
 
-from tools import atlas_sources
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
+
+import atlas_sources
 
 ROOT = Path(__file__).resolve().parents[1]
 

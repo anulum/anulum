@@ -22,14 +22,10 @@ import hashlib
 import html
 import json
 import re
-import sys
 from pathlib import Path, PurePosixPath
 from typing import cast
 
-if not __package__:
-    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-
-from tools.atlas_sources import validate as validate_sources
+from atlas_sources import validate as validate_sources
 
 ROOT = Path(__file__).resolve().parents[1]
 DESTINATION = ROOT / "docs" / "atlas"

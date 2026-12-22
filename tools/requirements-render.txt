@@ -1,5 +1,7 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
-# Dependencies of tools/render_profile_assets.py only (the validators are stdlib).
+# Dependencies of the profile tools: fonttools and brotli draw the text of
+# tools/render_profile_assets.py, defusedxml reads the release feed in
+# tools/profile_feeds.py. The other tools need the standard library only.
 # Hashes: sdist, universal wheel and the cp312 manylinux x86_64 wheel that
 # ubuntu-latest resolves; verified against the PyPI JSON API on 2026-09-13.
 fonttools==4.62.1 \
@@ -9,3 +11,6 @@ fonttools==4.62.1 \
 brotli==1.1.0 \
     --hash=sha256:81de08ac11bcb85841e440c13611c00b67d3bf82698314928d0b676362546724 \
     --hash=sha256:d0c5516f0aed654134a2fc936325cc2e642f8a0e096d075209672eb321cff408
+defusedxml==0.7.1 \
+    --hash=sha256:1bb3032db185915b62d7c6209c5a8792be6a32ab2fedacc84e01b52c51aa3e69 \
+    --hash=sha256:a352e7e428770286cc899e2542b6cdaedb2b4953ff269a210103ec58f6198a61

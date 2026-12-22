@@ -20,7 +20,7 @@ jobs:
     steps:
       - name: Check out repository
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - name: Install renderer dependencies (hash-pinned)
+      - name: Install the tool dependencies (hash-pinned)
         run: python3 -m pip install --require-hashes -r tools/requirements-render.txt
       - name: Validate profile inventory and translations
         run: python3 tools/validate_profile.py

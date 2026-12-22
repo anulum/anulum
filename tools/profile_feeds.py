@@ -31,9 +31,11 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
-import xml.etree.ElementTree as ET
 from pathlib import Path
 from typing import Any
+
+from defusedxml.ElementTree import fromstring
+from web_source import open_source
 
 ROOT = Path(__file__).resolve().parents[1]
 MANIFEST = ROOT / "profile-data.json"
@@ -140,7 +142,7 @@ def fetch(url: str, accept: str, timeout: float = FETCH_TIMEOUT, pause: float = 
     attempt = 1
     while True:
         try:
-            with urllib.request.urlopen(request, timeout=timeout) as response:
+            with open_source(request, timeout) as response:
                 data: bytes = response.read()
                 return data
         except (OSError, http.client.HTTPException) as failure:
@@ -152,8 +154,12 @@ def fetch(url: str, accept: str, timeout: float = FETCH_TIMEOUT, pause: float = 
 
 
 def parse_feed(xml_bytes: bytes, limit: int) -> list[dict[str, str]]:
-    """Return the newest ``limit`` release items of the anulum.li RSS feed."""
-    root = ET.fromstring(xml_bytes)
+    """Return the newest ``limit`` release items of the anulum.li RSS feed.
+
+    A feed that declares XML entities is refused: none of its items needs one, and
+    an entity can expand without bound or name a local file.
+    """
+    root = fromstring(xml_bytes)
     items: list[dict[str, str]] = []
     for item in root.iter("item"):
         title = item.findtext("title", "")

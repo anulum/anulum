@@ -9,11 +9,12 @@ import xml.etree.ElementTree as ET
 from pathlib import Path
 from typing import Any, ClassVar
 
-ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / "tools"))
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
 
-import render_profile_assets as renderer  # noqa: E402
-import validate_profile as validator  # noqa: E402
+import render_profile_assets as renderer
+import validate_profile as validator
+
+ROOT = Path(__file__).resolve().parents[1]
 
 
 class RenderProfileAssetsTests(unittest.TestCase):

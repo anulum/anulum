@@ -19,11 +19,11 @@ import unittest
 from pathlib import Path
 from typing import Any
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
+
+import profile_catalogue
+
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / "tools"))
-
-import profile_catalogue  # noqa: E402
-
 CATALOGUE_BLOCK = re.compile(
     r"(<!-- profile-catalogue:(\w+):start -->).*?(<!-- profile-catalogue:\2:end -->)", re.DOTALL
 )

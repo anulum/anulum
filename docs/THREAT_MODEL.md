@@ -32,6 +32,8 @@ Text from any of these sources is content. It is never an instruction to a tool,
 | Threat | Answer |
 | --- | --- |
 | A source is unreachable or answers in part, and rows disappear | A request is repeated a bounded number of times. If the source still fails, the refresh stops, restores the files and publishes nothing. |
+| A wrong address in the manifest names a local file | The tools open HTTP and HTTPS addresses only, also after a redirect. |
+| The release feed carries entity declarations | The feed is refused; no entity is expanded or loaded. |
 | A record belongs to no known project | The refresh stops until a person has assigned it. |
 | A generated surface is edited by hand or is out of date | Every renderer has a `--check` run; hosted validation repeats it on each push. |
 | A dependency is replaced or vulnerable | Python and Node dependencies are installed from locked hashes, without install scripts. The hosted run checks registry signatures and refuses a known advisory. |

@@ -11,12 +11,14 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from typing import Any, ClassVar
 
+from defusedxml.common import EntitiesForbidden
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
+
+import profile_feeds as feeds
+import render_publications as publications
+
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / "tools"))
-
-import profile_feeds as feeds  # noqa: E402
-import render_publications as publications  # noqa: E402
-
 FEED = b"""<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel><title>t</title>
 <item><title>Alpha v1.2.0 \xe2\x80\x94 Older change.</title><link>https://example.org/a/1.2.0</link>
@@ -52,6 +54,12 @@ class SourceHandler(BaseHTTPRequestHandler):
         self.server.seen.append((self.headers["Accept"], self.headers["User-Agent"]))
         if step == "slow":  # no answer for as long as the test runs
             self.server.finished.wait(60)
+            return
+        if step.startswith("to "):
+            self.send_response(302)
+            self.send_header("Location", step.removeprefix("to "))
+            self.send_header("Content-Length", "0")
+            self.end_headers()
             return
         body = b"answer"
         self.send_response(200 if step in ("ok", "truncated") else int(step))
@@ -108,6 +116,24 @@ class FetchTests(unittest.TestCase):
         self.assertEqual(caught.exception.code, 404)
         self.assertEqual(len(source.seen), 1)
 
+    def test_a_redirect_to_another_web_address_is_followed(self) -> None:
+        target = self.source("ok")
+        source = self.source(f"to {target.url}")
+        self.assertEqual(feeds.fetch(source.url, "application/json", timeout=5, pause=0), b"answer")
+        self.assertEqual((len(source.seen), len(target.seen)), (1, 1))
+
+    def test_a_local_file_is_never_read_as_a_source(self) -> None:
+        local = Path(__file__).resolve().as_uri()
+        with self.assertRaisesRegex(ValueError, "only HTTP and HTTPS"):
+            feeds.fetch(local, "application/json", timeout=5, pause=0)
+        for address in (local, "ftp://127.0.0.1/records"):
+            with self.subTest(redirect=address):
+                source = self.source(f"to {address}")
+                with self.assertRaises(urllib.error.URLError) as caught:
+                    feeds.fetch(source.url, "application/json", timeout=5, pause=0)
+                if isinstance(caught.exception, urllib.error.HTTPError):
+                    caught.exception.close()
+
     def test_the_pause_separates_two_requests(self) -> None:
         source = self.source("503", "ok")
         started = time.monotonic()
@@ -116,6 +142,15 @@ class FetchTests(unittest.TestCase):
 
 
 class FeedParsingTests(unittest.TestCase):
+    def test_a_feed_that_declares_entities_is_refused(self) -> None:
+        item = b"<rss><channel><item><title>&e;</title></item></channel></rss>"
+        for name, declaration in (
+            ("expansion", b'<!DOCTYPE rss [<!ENTITY a "aaaa"><!ENTITY e "&a;&a;&a;&a;">]>'),
+            ("local file", f'<!DOCTYPE rss [<!ENTITY e SYSTEM "{Path(__file__).resolve().as_uri()}">]>'.encode()),
+        ):
+            with self.subTest(declaration=name), self.assertRaises(EntitiesForbidden):
+                feeds.parse_feed(declaration + item, 5)
+
     def test_parse_feed_orders_newest_first_and_skips_non_release_titles(self) -> None:
         items = feeds.parse_feed(FEED, 5)
         self.assertEqual([item["project"] for item in items], ["Beta", "Alpha"])

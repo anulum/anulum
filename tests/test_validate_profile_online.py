@@ -8,6 +8,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 SPEC = importlib.util.spec_from_file_location("validate_profile_online", ROOT / "tools" / "validate_profile_online.py")
 assert SPEC and SPEC.loader
+sys.path.insert(0, str(ROOT / "tools"))
 MODULE = importlib.util.module_from_spec(SPEC)
 sys.modules[SPEC.name] = MODULE
 SPEC.loader.exec_module(MODULE)
@@ -16,6 +17,11 @@ SPEC.loader.exec_module(MODULE)
 class OnlineValidationTests(unittest.TestCase):
     def test_pep503_normalization(self) -> None:
         self.assertEqual(MODULE.pep503("SCPN.Quantum_Control"), "scpn-quantum-control")
+
+    def test_a_local_file_is_not_an_online_answer(self) -> None:
+        manifest = (ROOT / "profile-data.json").as_uri()
+        with self.assertRaisesRegex(ValueError, "only HTTP and HTTPS"):
+            MODULE.request_json(manifest)
 
     def test_evidence_links_require_full_commit_sha(self) -> None:
         with self.assertRaises(ValueError):

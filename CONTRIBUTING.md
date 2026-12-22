@@ -37,7 +37,7 @@ Each of these tools has a `--check` option that fails when the committed output 
 
 ## Checks
 
-The Python tools need CPython 3.12. Only the renderer has dependencies:
+The Python tools need CPython 3.12 and three locked packages:
 
     python3 -m pip install --require-hashes -r tools/requirements-render.txt
     python3 -m unittest discover -s tests -p "test_*.py"

@@ -13,11 +13,14 @@ from __future__ import annotations
 import hashlib
 import json
 import re
+import sys
 import tempfile
 import unittest
 from pathlib import Path
 
-from tools import sync_atlas
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
+
+import sync_atlas
 
 ATLAS = Path(__file__).resolve().parents[1] / "docs" / "atlas"
 

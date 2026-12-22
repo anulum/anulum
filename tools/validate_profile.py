@@ -18,9 +18,9 @@ from typing import Any
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-import profile_catalogue  # noqa: E402
-import profile_feeds  # noqa: E402
-import render_publications  # noqa: E402
+import profile_catalogue
+import profile_feeds
+import render_publications
 
 ROOT = Path(__file__).resolve().parents[1]
 MANIFEST = ROOT / "profile-data.json"

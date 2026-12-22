@@ -15,10 +15,11 @@ import xml.etree.ElementTree as ET
 from pathlib import Path
 from typing import Any, ClassVar
 
-ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / "tools"))
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
 
-import render_badges as badges  # noqa: E402
+import render_badges as badges
+
+ROOT = Path(__file__).resolve().parents[1]
 
 
 class RenderBadgesTests(unittest.TestCase):

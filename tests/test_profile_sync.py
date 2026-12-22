@@ -18,11 +18,11 @@ from pathlib import Path
 from typing import Any
 from unittest import mock
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
+
+import profile_sync as sync
+
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / "tools"))
-
-import profile_sync as sync  # noqa: E402
-
 GIT_ENV = {
     **os.environ,
     "GIT_AUTHOR_NAME": "Test",

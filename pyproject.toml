@@ -20,6 +20,6 @@ python_version = "3.12"
 files = ["tools", "tests"]
 
 [[tool.mypy.overrides]]
-# fontTools ships no py.typed marker; the renderer keeps its objects as Any.
-module = "fontTools.*"
+# fontTools and defusedxml ship no py.typed marker; the tools keep their objects as Any.
+module = ["defusedxml.*", "fontTools.*"]
 ignore_missing_imports = true

@@ -24,6 +24,8 @@ jobs:
     steps:
       - name: Check out repository
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Install the tool dependencies (hash-pinned)
+        run: python3 -m pip install --require-hashes -r tools/requirements-render.txt
       - name: Refresh the release feed and the Zenodo inventory
         run: python3 tools/profile_feeds.py --refresh
       - name: Render the publication index

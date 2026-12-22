@@ -16,6 +16,8 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Any
 
+from web_source import open_source
+
 ROOT = Path(__file__).resolve().parents[1]
 RETRYABLE = {408, 425, 429, 500, 502, 503, 504}
 TIMEOUT = 8.0
@@ -46,7 +48,7 @@ def request_json(url: str) -> dict[str, Any]:
         headers["Authorization"] = f"Bearer {token}"
         headers["X-GitHub-Api-Version"] = "2022-11-28"
     request = urllib.request.Request(url, headers=headers)
-    with urllib.request.urlopen(request, timeout=TIMEOUT) as response:
+    with open_source(request, TIMEOUT) as response:
         body = response.read(MAX_BODY + 1)
         if len(body) > MAX_BODY:
             raise ValueError("response exceeds 1 MiB")
