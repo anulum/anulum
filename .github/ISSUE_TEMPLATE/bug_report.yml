@@ -1,0 +1,24 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+# Commercial license available
+# © Concepts 1996–2026 Miroslav Šotek. All rights reserved.
+# © Code 2020–2026 Miroslav Šotek. All rights reserved.
+# ORCID: 0009-0009-3560-0851
+# Contact: www.anulum.li | protoscience@anulum.li
+# ANULUM — Defect form
+name: Defect in a tool or an atlas page
+description: Report behaviour that differs from what the page or the tool documents.
+title: ""
+body:
+  - type: textarea
+    id: behaviour
+    attributes:
+      label: Expected and observed behaviour
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps and environment
+      description: Give the commit, the command or page, and the browser or interpreter version. Leave out private data and credentials.
+    validations:
+      required: true

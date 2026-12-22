@@ -45,12 +45,14 @@ SPDX-License-Identifier = "AGPL-3.0-or-later"
 [[annotations]]
 path = [
   ".gitignore",
+  ".zenodo.json",
   "assets/anulum-logo-footer.jpg",
   "assets/anulum-logo.jpg",
   "assets/groups/*.png",
   "assets/protoscience-logo-dark.svg",
   "assets/protoscience-logo-light.svg",
   "assets/protoscience-gateway.json",
+  "codemeta.json",
   "cv/Miroslav-Sotek-CV.md",
   "cv/resume.json",
   "docs/atlas/F1_detailed_system_in_progress_v0.3.pdf",

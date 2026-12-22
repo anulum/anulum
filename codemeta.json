@@ -1,0 +1,33 @@
+{
+  "@context": "https://w3id.org/codemeta/3.0",
+  "type": "SoftwareSourceCode",
+  "name": "Miroslav Šotek: public research and software portfolio index",
+  "description": "Public index of the research and software portfolio of Miroslav Šotek, ANULUM: project catalogue in five languages, publication index, research atlas pages and the tools that keep them current. The listed projects have their own repositories, licences and records.",
+  "author": [
+    {
+      "type": "Person",
+      "id": "https://orcid.org/0009-0009-3560-0851",
+      "givenName": "Miroslav",
+      "familyName": "Šotek",
+      "email": "protoscience@anulum.li",
+      "affiliation": {
+        "type": "Organization",
+        "name": "ANULUM"
+      }
+    }
+  ],
+  "codeRepository": "https://github.com/anulum/anulum",
+  "issueTracker": "https://github.com/anulum/anulum/issues",
+  "url": "https://anulum.li",
+  "license": "https://spdx.org/licenses/AGPL-3.0-or-later",
+  "developmentStatus": "https://www.repostatus.org/#active",
+  "programmingLanguage": ["Python", "JavaScript"],
+  "keywords": [
+    "research portfolio",
+    "evidence-governed software",
+    "multi-agent systems",
+    "neuromorphic computing",
+    "plasma physics",
+    "quantum simulation"
+  ]
+}

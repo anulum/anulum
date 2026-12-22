@@ -1,0 +1,21 @@
+{
+  "creators": [
+    {
+      "affiliation": "ANULUM",
+      "name": "Šotek, Miroslav",
+      "orcid": "0009-0009-3560-0851"
+    }
+  ],
+  "description": "Public index of the research and software portfolio of Miroslav Šotek, ANULUM: project catalogue in five languages, publication index, research atlas pages and the tools that keep them current. The listed projects have their own repositories, licences and records.",
+  "keywords": [
+    "research portfolio",
+    "evidence-governed software",
+    "multi-agent systems",
+    "neuromorphic computing",
+    "plasma physics",
+    "quantum simulation"
+  ],
+  "license": "AGPL-3.0-or-later",
+  "title": "Miroslav Šotek: public research and software portfolio index",
+  "upload_type": "dataset"
+}
