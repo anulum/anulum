@@ -7,4 +7,4 @@
 # ANULUM — Repaired versions of two packages that Semgrep 1.190.0 holds at versions
 # with published advisories; the install step uses --no-deps for this reason
 mcp==1.30.0
-wcmatch==11.2
+wcmatch==13.0.1

@@ -997,9 +997,9 @@ uvicorn==0.58.0 \
     --hash=sha256:438461e63406d4d7688c70cfe5b83ac9bbb3dae0554e653fe4d154c64665603e \
     --hash=sha256:fa388b2da85283ab6fe2d656cff2c5e067c510b10db907ef71b5903deca4c62f
     # via mcp
-wcmatch==11.2 \
-    --hash=sha256:1605bde546fbde4c063628c7d89eda486909fd4337e51d73a873987fbcb2554c \
-    --hash=sha256:952bab83c75c233836007a69550a3a8753cf06964c1eb3b84ff11ad5bff1c272
+wcmatch==13.0.1 \
+    --hash=sha256:66f772f5cc9d493c0444bd347cfae85dc4254742a45823d65e29f9c1ee201cf7 \
+    --hash=sha256:6a4c49845c29b83113e618da5e4d88e094971b2acc737d96d435512bcbbd8a2f
     # via
     #   --override semgrep-overrides.in
     #   semgrep
