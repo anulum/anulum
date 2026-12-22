@@ -8,8 +8,14 @@
 FROM node:26.10.0-trixie-slim@sha256:930557a230abacbc3f4fd9b8648abf8f4bee1e17cb72195dcdfb2f709bc85b33 AS node
 
 FROM ubuntu:24.04@sha256:541f4bc68ba6724c7bbf055e3f8e9fd1be134f690a5521a22e7904249ed82f09
+# The archive snapshot fixes the version of every package but the certificates it is read with.
+ARG SNAPSHOT=20261221T000000Z
+# hadolint ignore=DL3008
 RUN apt-get update \
-  && apt-get install --yes --no-install-recommends ca-certificates curl git libatomic1 python3 python3-venv shellcheck \
+  && apt-get install --yes --no-install-recommends ca-certificates \
+  && apt-get update --snapshot "$SNAPSHOT" \
+  && apt-get install --yes --no-install-recommends --snapshot "$SNAPSHOT" \
+    curl git libatomic1 python3 python3-venv shellcheck \
   && rm -rf /var/lib/apt/lists/*
 COPY --from=node /usr/local/ /usr/local/
-USER ubuntu
+USER 1000

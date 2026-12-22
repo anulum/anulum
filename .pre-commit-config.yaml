@@ -96,6 +96,11 @@ repos:
         entry: shellcheck
         language: system
         types: [shell]
+      - id: hadolint
+        name: Definition of the development container
+        entry: .venv/bin/hadolint
+        language: system
+        types: [dockerfile]
       - id: reuse
         name: Licence and origin of every file
         entry: .venv/bin/reuse lint --lines

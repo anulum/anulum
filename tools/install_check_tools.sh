@@ -7,8 +7,8 @@
 # Contact: www.anulum.li | protoscience@anulum.li
 # ANULUM — Installation of the tools the commit hooks run
 #
-# Fills .venv and node_modules from their locks and puts gitleaks, lychee and Vale
-# into .venv/bin, each compared with its SHA-256 sum. Git, curl, Node, Python 3.12
+# Fills .venv and node_modules from their locks and puts gitleaks, lychee, Vale and
+# hadolint into .venv/bin, each compared with its SHA-256 sum. Git, curl, Node, Python 3.12
 # and ShellCheck come from the system; .devcontainer/Dockerfile names them all.
 set -euo pipefail
 
@@ -25,11 +25,15 @@ npm ci --ignore-scripts --no-fund --no-audit
 downloads="$(mktemp -d)"
 trap 'rm -rf "$downloads"' EXIT
 
+# download FILE URL SHA256: store FILE when its sum is right.
+download() {
+  curl --fail --silent --show-error --location --proto '=https' --retry 2 --max-time 120 --output "$downloads/$1" "$2"
+  echo "$3  $downloads/$1" | sha256sum --check --strict --quiet
+}
+
 # fetch NAME URL SHA256 MEMBER: put the program NAME, stored as MEMBER in the archive, into .venv/bin.
 fetch() {
-  curl --fail --silent --show-error --location --proto '=https' --retry 2 --max-time 120 \
-    --output "$downloads/$1.tar.gz" "$2"
-  echo "$3  $downloads/$1.tar.gz" | sha256sum --check --strict --quiet
+  download "$1.tar.gz" "$2" "$3"
   tar -xzf "$downloads/$1.tar.gz" -C "$downloads" "$4"
   install -m 0755 "$downloads/$4" ".venv/bin/$1"
 }
@@ -44,4 +48,8 @@ fetch vale \
   https://github.com/errata-ai/vale/releases/download/v3.30.0/vale_3.30.0_Linux_64-bit.tar.gz \
   7405d6da97dc2484650a96fefad003f844ff968def2d7a816e6953f001ab4819 vale
 
-echo "installed: .venv, node_modules, gitleaks, lychee and Vale"
+download hadolint https://github.com/hadolint/hadolint/releases/download/v2.17.0/hadolint-linux-x86_64 \
+  f6b18723466c74b16396a3d9a7018a7822592978a7246ddb6f4e2de1357706b3
+install -m 0755 "$downloads/hadolint" .venv/bin/hadolint
+
+echo "installed: .venv, node_modules, gitleaks, lychee, Vale and hadolint"
