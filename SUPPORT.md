@@ -11,6 +11,7 @@ ANULUM — Support
 # Support
 
 - **A mistake in the profile, the publication index or the atlas:** open an issue in this repository.
+- **An open question or an idea:** start a [discussion](https://github.com/anulum/anulum/discussions).
 - **A question about one project:** use the issues of that project's repository.
 - **Licensing, research agreements or a private question:** write to Miroslav Šotek at protoscience@anulum.li or use the [contact page](https://anulum.li/contact.html).
 - **A security concern:** follow [SECURITY.md](SECURITY.md), not a public issue.
