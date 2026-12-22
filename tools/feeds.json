@@ -1,6 +1,20 @@
 {
-  "fetched_at": "2026-12-21",
+  "fetched_at": "2026-12-22",
   "releases": [
+    {
+      "date": "2026-12-22",
+      "project": "SPIKE-FORMAT-BRIDGE",
+      "version": "v0.1.0",
+      "link": "https://github.com/anulum/spike-format-bridge/releases/tag/v0.1.0",
+      "headline": "First archived source release: the repository validation tooling, the conversion wire schema and the runtime package boundary."
+    },
+    {
+      "date": "2026-12-22",
+      "project": "SPIKE-LOG",
+      "version": "v0.1.0",
+      "link": "https://github.com/anulum/spike-log/releases/tag/v0.1.0",
+      "headline": "First archived source release."
+    },
     {
       "date": "2026-12-21",
       "project": "SYNAPSE CHANNEL",
@@ -9,25 +23,18 @@
       "headline": "Synapse Channel 0.99.81 tightens participant memory recall."
     },
     {
+      "date": "2026-12-20",
+      "project": "Synapse Channel Fleet",
+      "version": "v0.15.2",
+      "link": "https://github.com/anulum/synapse-channel-fleet/releases/tag/v0.15.2",
+      "headline": "Changelog news fragments with towncrier."
+    },
+    {
       "date": "2026-12-13",
       "project": "SCPN Quantum Control",
       "version": "v1.4.1",
       "link": "https://github.com/anulum/scpn-quantum-control/releases/tag/v1.4.1",
       "headline": "A corrective release for one input-validation defect of 1.4.0."
-    },
-    {
-      "date": "2026-12-08",
-      "project": "AER-LINK-WITNESS",
-      "version": "v0.1.0",
-      "link": "https://github.com/anulum/aer-link-witness/releases/tag/v0.1.0",
-      "headline": "Release notes are in the repository's CHANGELOG."
-    },
-    {
-      "date": "2026-12-08",
-      "project": "BITSTREAM-EVIDENCE-CI",
-      "version": "v0.1.0",
-      "link": "https://github.com/anulum/bitstream-evidence-ci/releases/tag/v0.1.0",
-      "headline": "Release notes are in the repository's CHANGELOG."
     },
     {
       "date": "2026-12-08",
@@ -63,13 +70,6 @@
       "version": "v0.0.1",
       "link": "https://github.com/anulum/probantia/releases/tag/v0.0.1",
       "headline": "Repository foundation at architecture-only maturity: identity and legal texts, governance, architecture and threat model, native documentation, the seven repository…"
-    },
-    {
-      "date": "2026-12-05",
-      "project": "Director-AI",
-      "version": "v4.0.0",
-      "link": "https://github.com/anulum/director-ai/releases/tag/v4.0.0",
-      "headline": "Director-AI 4.0 binds gateway tenant identity to the authenticated API key, refuses to forward unscored output by default, and improves managed credentials and audit…"
     },
     {
       "date": "2026-12-05",
@@ -153,15 +153,37 @@
   ],
   "zenodo": [
     {
-      "id": 25445458,
-      "doi": "10.5281/zenodo.25445458",
+      "id": 25511756,
+      "doi": "10.5281/zenodo.25511756",
+      "conceptdoi": "10.5281/zenodo.25511755",
+      "title": "SC NEUROMORPHIC COMPUTING SYSTEMS Spike Format Bridge",
+      "date": "2026-12-22",
+      "type": "software/",
+      "version": "v0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/spike-format-bridge"
+    },
+    {
+      "id": 25508718,
+      "doi": "10.5281/zenodo.25508718",
       "conceptdoi": "10.5281/zenodo.20801559",
       "title": "SYNAPSE CHANNEL: Local-first multi-agent coordination bus",
-      "date": "2026-12-20",
+      "date": "2026-12-22",
       "type": "software/",
-      "version": "0.99.80",
+      "version": "0.99.81",
       "license": "agpl-3.0-or-later",
       "repository": "https://github.com/anulum/synapse-channel"
+    },
+    {
+      "id": 25508439,
+      "doi": "10.5281/zenodo.25508439",
+      "conceptdoi": "10.5281/zenodo.25508438",
+      "title": "SC NEUROMORPHIC COMPUTING SYSTEMS Spike Log",
+      "date": "2026-12-22",
+      "type": "software/",
+      "version": "v0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/spike-log"
     },
     {
       "id": 25444584,

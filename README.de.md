@@ -244,7 +244,7 @@ Die Projekte sind nach der Forschungsgruppe geordnet, der sie gehören; jede Gru
 
 ## Aktueller Fokus
 
-<sub>Portfoliostand verifiziert am <!-- verified-at -->2026-12-21<!-- /verified-at -->.</sub>
+<sub>Portfoliostand verifiziert am <!-- verified-at -->2026-12-22<!-- /verified-at -->.</sub>
 
 <table>
   <tr>
@@ -262,20 +262,20 @@ Die Projekte sind nach der Forschungsgruppe geordnet, der sie gehören; jede Gru
 
 | Datum | Projekt | Release | Änderung |
 |---|---|---|---|
+| 2026‑12‑22 | SPIKE-FORMAT-BRIDGE | [v0.1.0](https://github.com/anulum/spike-format-bridge/releases/tag/v0.1.0) | First archived source release: the repository validation tooling, the conversion wire schema and the runtime package boundary. |
+| 2026‑12‑22 | SPIKE-LOG | [v0.1.0](https://github.com/anulum/spike-log/releases/tag/v0.1.0) | First archived source release. |
 | 2026‑12‑21 | SYNAPSE CHANNEL | [v0.99.81](https://github.com/anulum/synapse-channel/releases/tag/v0.99.81) | Synapse Channel 0.99.81 tightens participant memory recall. |
+| 2026‑12‑20 | Synapse Channel Fleet | [v0.15.2](https://github.com/anulum/synapse-channel-fleet/releases/tag/v0.15.2) | Changelog news fragments with towncrier. |
 | 2026‑12‑13 | SCPN Quantum Control | [v1.4.1](https://github.com/anulum/scpn-quantum-control/releases/tag/v1.4.1) | A corrective release for one input-validation defect of 1.4.0. |
-| 2026‑12‑08 | AER-LINK-WITNESS | [v0.1.0](https://github.com/anulum/aer-link-witness/releases/tag/v0.1.0) | Release notes are in the repository's CHANGELOG. |
-| 2026‑12‑08 | BITSTREAM-EVIDENCE-CI | [v0.1.0](https://github.com/anulum/bitstream-evidence-ci/releases/tag/v0.1.0) | Release notes are in the repository's CHANGELOG. |
 | 2026‑12‑08 | CONFORMANCE-WITNESS | [v0.1.0](https://github.com/anulum/conformance-witness/releases/tag/v0.1.0) | Repository practices of the Tier 0 v2 standard: CodeMeta, Security Insights and MAINTAINERS records; harden-runner as the first step of every CI job; a dependency… |
 | 2026‑12‑08 | SCPN Fusion-Fission Hybrid Core | [v0.1.0](https://github.com/anulum/scpn-fusion-fission-hybrid-core/releases/tag/v0.1.0) | Installation and quick-start sections in the README; a test runs the example, compares its output with the README text, checks that every install command names the… |
 | 2026‑12‑08 | SCPN Lattice Fusion Core | [v0.1.0](https://github.com/anulum/scpn-lattice-fusion-core/releases/tag/v0.1.0) | tools/check_commit_trailers.py --audit-range REV_RANGE checks the messages of existing commits read-only with the commit-msg rules; exit 2 when the range cannot be read. |
 | 2026‑12‑06 | Congruentia Benchmark | [v0.1.1](https://github.com/anulum/congruentia-benchmark/releases/tag/v0.1.1) | The README shows the PyPI release with its badge and install command, and VALIDATION states the published release. |
 | 2026‑12‑06 | Probantia | [v0.0.1](https://github.com/anulum/probantia/releases/tag/v0.0.1) | Repository foundation at architecture-only maturity: identity and legal texts, governance, architecture and threat model, native documentation, the seven repository… |
-| 2026‑12‑05 | Director-AI | [v4.0.0](https://github.com/anulum/director-ai/releases/tag/v4.0.0) | Director-AI 4.0 binds gateway tenant identity to the authenticated API key, refuses to forward unscored output by default, and improves managed credentials and audit… |
 | 2026‑12‑05 | SCPN Control | [v0.25.0](https://github.com/anulum/scpn-control/releases/tag/v0.25.0) | The owner's brand kit in docs/assets/brand |
 | 2026‑12‑05 | SCPN Phase Orchestrator | [v1.6.0](https://github.com/anulum/scpn-phase-orchestrator/releases/tag/v1.6.0) | receive_target_compilation_receipt() (scpn_phase_orchestrator.adapters.quantum_target_receipt) reads a scpn.quantum.target-compilation-receipt.v1 receipt beside the… |
 
-<sub>Gerendert aus den Release-Tags und CHANGELOG-Dateien der öffentlichen Repositories, [anulum.li/news](https://anulum.li/news/) und [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) am 2026-12-21.</sub>
+<sub>Gerendert aus den Release-Tags und CHANGELOG-Dateien der öffentlichen Repositories, [anulum.li/news](https://anulum.li/news/) und [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) am 2026-12-22.</sub>
 
 <!-- profile-feeds:releases:end -->
 
@@ -287,7 +287,7 @@ Die Projekte sind nach der Forschungsgruppe geordnet, der sie gehören; jede Gru
 |---|---|---|---|
 | 2026‑10‑11 | Preprint | The calibration epoch as the unit of evidence: preregistered parity-leakage and layout-transfer experiments on IQM Garnet | [10.5281/zenodo.23298119](https://doi.org/10.5281/zenodo.23298119) |
 
-<sub>Gerendert aus den Release-Tags und CHANGELOG-Dateien der öffentlichen Repositories, [anulum.li/news](https://anulum.li/news/) und [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) am 2026-12-21.</sub>
+<sub>Gerendert aus den Release-Tags und CHANGELOG-Dateien der öffentlichen Repositories, [anulum.li/news](https://anulum.li/news/) und [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) am 2026-12-22.</sub>
 
 <!-- profile-feeds:publication:end -->
 
@@ -324,7 +324,7 @@ Die Pfeile zeigen deklarierte optionale Softwareschnittstellen aus den Architekt
 
 <!-- profile-catalogue:inventory:start -->
 
-**Datierter Bestand:** 2026-12-21
+**Datierter Bestand:** 2026-12-22
 
 169 Portfolio-Repositories: 128 öffentlich, 6 privat, 35 lokal initialisiert und unveröffentlicht. Weitere 3 Katalogeinträge beschreiben Pakete, Module, Arbeitsbereiche oder Architekturziele. Sämtliche Arbeiten laufen.
 
@@ -489,8 +489,8 @@ Die Gruppe umfasst 62 kanonische Repositorien: die SC-NeuroCore-Werkbank, 13 SC-
 | [SC-NC-RESEARCH](https://github.com/anulum/sc-nc-research)<br><sub>Named hypotheses, contextual experiments and research workloads with explicit source, purpose, uncertainty and disposition.</sub> | In Arbeit · component · Architecture documented · scaffold · extraction planned · Release 0.1.0 | Öffentlich | AGPL-3.0-or-later | 2026-12-04 |
 | [SC-NC-BENCH](https://github.com/anulum/sc-nc-bench)<br><sub>Versioned neuromorphic workloads, public-runtime comparison adapters, profiling, and energy accounting that keeps measured and estimated figures apart; shared evidence execution protocols remain separately owned.</sub> | In Arbeit · component · Architecture documented · scaffold · extraction planned · Release 0.1.0 | Öffentlich | AGPL-3.0-or-later | 2026-12-04 |
 | [MODEL-PROVENANCE-PACK](https://github.com/anulum/model-provenance-pack)<br><sub>Training, conversion and quantisation provenance tied to evidence.</sub> | In Arbeit · tool · Architecture documented · scaffold · implementation planned · Release 0.1.0 | Öffentlich | AGPL-3.0-or-later | 2026-12-04 |
-| [SPIKE-LOG](https://github.com/anulum/spike-log)<br><sub>Event-stream containers, integrity checks and replay.</sub> | In Arbeit · tool · Architecture stage · bounded payload codecs, versioned container schema, recording, slicing and linked slice verification · live capture and replay scheduling open | Öffentlich | AGPL-3.0-or-later | 2026-12-04 |
-| [SPIKE-FORMAT-BRIDGE](https://github.com/anulum/spike-format-bridge)<br><sub>Event-format conversion with round-trip and loss evidence.</sub> | In Arbeit · tool · Architecture documented · typed package foundation, conversion schema and bounded offline validator · conversion commands remain planned | Öffentlich | AGPL-3.0-or-later | 2026-12-04 |
+| [SPIKE-LOG](https://github.com/anulum/spike-log)<br><sub>Event-stream containers, integrity checks and replay.</sub> | In Arbeit · tool · Architecture stage · bounded payload codecs, versioned container schema, recording, slicing and linked slice verification · live capture and replay scheduling open · Release 0.1.0 | Öffentlich | AGPL-3.0-or-later | 2026-12-04 |
+| [SPIKE-FORMAT-BRIDGE](https://github.com/anulum/spike-format-bridge)<br><sub>Event-format conversion with round-trip and loss evidence.</sub> | In Arbeit · tool · Architecture documented · typed package foundation, conversion schema and bounded offline validator · conversion commands remain planned · Release 0.1.0 | Öffentlich | AGPL-3.0-or-later | 2026-12-04 |
 | [SPIKE-CODEC-BENCH](https://github.com/anulum/spike-codec-bench)<br><sub>Compression ratio, distortion and computational cost measurements.</sub> | In Arbeit · tool · Architecture documented · scaffold · implementation planned · Release 0.1.0 | Öffentlich | AGPL-3.0-or-later | 2026-12-04 |
 | [SPIKE-ENCODER-CHARACTERISER](https://github.com/anulum/spike-encoder-characteriser)<br><sub>Sensor-to-spike quality, rate and latency characterisation.</sub> | In Arbeit · tool · Architecture documented · scaffold · implementation planned · Release 0.1.0 | Öffentlich | AGPL-3.0-or-later | 2026-12-04 |
 | [SPIKE-QUALITY-GATE](https://github.com/anulum/spike-quality-gate)<br><sub>Versioned event-data quality policies and reports.</sub> | In Arbeit · tool · Architecture documented · scaffold · event_data_quality.report.v1 schema &amp; bounded offline validator committed; policy evaluation runtime planned · Release 0.1.0 | Öffentlich | AGPL-3.0-or-later | 2026-12-04 |
@@ -673,14 +673,14 @@ Evaluations-Benchmarks und CI.
 
 <!-- profile-catalogue:packages:start -->
 
-21 benannte Distributionen wurden am 2026-12-21 einzeln über die PyPI-JSON-API geprüft. Dies ist eine geprüfte Liste, kein vollständiger Kontoindex. Versionen sind Paketmetadaten, keine wissenschaftliche Validierung oder Zuordnung zu historischen DOI-Versionen.
+21 benannte Distributionen wurden am 2026-12-22 einzeln über die PyPI-JSON-API geprüft. Dies ist eine geprüfte Liste, kein vollständiger Kontoindex. Versionen sind Paketmetadaten, keine wissenschaftliche Validierung oder Zuordnung zu historischen DOI-Versionen.
 
 <details>
 <summary><strong>Veröffentlichte Distributionen</strong> · 21</summary>
 
 | PyPI | Version |
 |---|---|
-| [synapse-channel](https://pypi.org/project/synapse-channel/) | 0.99.80 |
+| [synapse-channel](https://pypi.org/project/synapse-channel/) | 0.99.81 |
 | [scpn-phase-orchestrator](https://pypi.org/project/scpn-phase-orchestrator/) | 1.6.0 |
 | [spo-kernel](https://pypi.org/project/spo-kernel/) | 0.5.11 |
 | [director-ai](https://pypi.org/project/director-ai/) | 4.0.0 |

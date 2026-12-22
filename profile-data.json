@@ -1,6 +1,6 @@
 {
   "schema_version": "1.3.0",
-  "verified_at": "2026-12-21",
+  "verified_at": "2026-12-22",
   "profile": {
     "name": "Miroslav Šotek",
     "github": "https://github.com/anulum",
@@ -1372,7 +1372,7 @@
     "17508894": "Preview edition",
     "17419678": "Public index edition"
   },
-  "catalogue_as_of": "2026-12-21",
+  "catalogue_as_of": "2026-12-22",
   "catalogue": [
     {
       "id": "ATLAS-REACTORUM",
@@ -2975,7 +2975,7 @@
       "url": "https://github.com/anulum/spike-log",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.0",
       "shared_with": []
     },
     {
@@ -2992,7 +2992,7 @@
       "url": "https://github.com/anulum/spike-format-bridge",
       "local_repository": true,
       "repository": true,
-      "release": null,
+      "release": "0.1.0",
       "shared_with": []
     },
     {
@@ -4308,10 +4308,10 @@
   "package_versions": [
     {
       "name": "synapse-channel",
-      "version": "0.99.80",
+      "version": "0.99.81",
       "source_url": "https://pypi.org/pypi/synapse-channel/json",
-      "source_sha256": "bb44f70a4997a936d7fc1cd4661a99f4cb6d0a612c69032a1add9ae6f74b29dc",
-      "retrieved_at_utc": "2026-12-21T00:00:00+00:00"
+      "source_sha256": "940d4090646e1fb66898ebe2e5c6a88f3922ed1ab59271935c95d7bde2bd790a",
+      "retrieved_at_utc": "2026-12-22T00:00:00+00:00"
     },
     {
       "name": "scpn-phase-orchestrator",
