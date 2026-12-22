@@ -11,7 +11,7 @@ on:
   #   - cron: "41 6 * * *"
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
   group: profile-feeds
@@ -20,6 +20,8 @@ concurrency:
 jobs:
   refresh:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     timeout-minutes: 10
     steps:
       - name: Harden the runner and record its egress

@@ -289,3 +289,36 @@ test(
     );
   },
 );
+
+test(
+  "a candidate whose source names a script is shown without a link",
+  { timeout: 120000 },
+  async () => {
+    let id = "",
+      item = "";
+    await withAtlasSourceVariant(
+      ({ resources }) => {
+        const candidate = resources.candidates.find((row) => row.source);
+        assert.ok(candidate);
+        id = candidate.id;
+        item = candidate.item;
+        candidate.source = ["javascript", "alert(1)"].join(":");
+      },
+      async (servedBase) => {
+        await withAtlasPage(
+          async (page) => {
+            await navigate(page, servedBase + "resources.html#view=candidates");
+            const card = page.locator('[data-record-id="' + id + '"]');
+            assert.equal(await card.locator("h3").textContent(), item);
+            assert.equal(await card.locator('a[target="_blank"]').count(), 0);
+            assert.equal(
+              await page.locator('a[href^="javascript:"]').count(),
+              0,
+            );
+          },
+          { servedBase },
+        );
+      },
+    );
+  },
+);

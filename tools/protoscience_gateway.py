@@ -90,7 +90,7 @@ def extract(html: str) -> dict[str, Any]:
     script = next(
         (
             m.group(1)
-            for m in re.finditer(r"<script(?![^>]*src)[^>]*>(.*?)</script>", html, re.S)
+            for m in re.finditer(r"<script(?![^>]*src)[^>]*>(.*?)</script[^>]*>", html, re.S | re.I)
             if "phrases" in m.group(1)
         ),
         None,

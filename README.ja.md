@@ -29,7 +29,7 @@ GitHub 個人プロフィール概要
 > **この GitHub アカウントについて。** GitHub は ANULUM の一部プロジェクトの公開ミラー兼リモートバックアップであり、正本ではありません。
 > 正本のリポジトリ、開発履歴、内部プロジェクトは ANULUM 自身のインフラに保管しており、公開していません。
 > 構想は 1996 年、コードは 2020 年にさかのぼります。ここでのリポジトリ作成日は、プロジェクトの開始日ではなく、初めて公開した時期を示します。
-> いくつかのプロジェクトはここにミラーしていません。商用ライセンス：protoscience@anulum.li
+> いくつかのプロジェクトはここにミラーしていません。商用ライセンス：[protoscience@anulum.li](mailto:protoscience@anulum.li)
 
 <p align="center">
   <a href="README.md"><img alt="English" src="assets/badges/lang-en.svg"></a>

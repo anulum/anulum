@@ -19,6 +19,11 @@ import {
 import { atlas } from "./atlas-data.mjs";
 import { withAtlasSourceVariant } from "./atlas-source-variant.mjs";
 
+const hostileAddress = ["javascript", "alert(1)"].join(":");
+/** Links of the detail view that open neither the web, a message nor a local page. */
+const unexpectedLinks =
+  '#detail a:not([href^="https://"]):not([href^="mailto:"]):not([href^="resources.html#"])';
+
 test(
   "the complete technical atlas retains every source detail and its native controls",
   { timeout: 600000 },
@@ -347,8 +352,9 @@ test(
         tracked.dossier.programme_tracks = [
           { name: trackLabel, scope: tracked.function },
         ];
-        // eslint-disable-next-line no-script-url -- Inert hostile source data must be refused by the real reference renderer.
-        tracked.dossier.references[0].url = "javascript:alert(1)";
+        // Inert hostile addresses: no link may carry their scheme.
+        tracked.dossier.references[0].url = hostileAddress;
+        tracked.sources = [hostileAddress];
         tracked.owning_groups.push("absent-source-owner");
         const candidate = atlas.nodes.find(
           (row) => row.resource_candidates?.length,
@@ -358,6 +364,7 @@ test(
         candidateProject = candidate.id;
         const acquisition = candidate.resource_candidates[0];
         acquisition.author = "";
+        acquisition.source = hostileAddress;
         candidateLabel = acquisition.item + " · " + acquisition.maker;
         const edge = atlas.edges.find(
           (row) =>
@@ -414,9 +421,12 @@ test(
               referenceUrl,
             );
             assert.equal(
-              await page.locator('#detail a[href^="javascript:"]').count(),
-              0,
+              await page
+                .getByRole("link", { name: "Read the group source" })
+                .count(),
+              1,
             );
+            assert.equal(await page.locator(unexpectedLinks).count(), 0);
             await navigate(
               page,
               servedBase +
@@ -453,6 +463,7 @@ test(
                 "Owning group; independent primary-page check by CEO seat",
               ),
             );
+            assert.equal(await page.locator(unexpectedLinks).count(), 0);
             await navigate(
               page,
               servedBase +

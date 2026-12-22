@@ -45,6 +45,20 @@ function el(tag, text, cls) {
   return e;
 }
 /**
+ * Link a public source in its own browsing context. The scheme is written here,
+ * so an address in the source data can never name a script or a local file.
+ * @param {string} text - Visible link text.
+ * @param {string} address - Public HTTPS address of the source.
+ * @returns {HTMLAnchorElement} A link that opens over HTTPS or not at all.
+ */
+function sourceLink(text, address) {
+  const a = el("a", text);
+  a.href = "https://" + address.replace(/^https:\/\//, "");
+  a.target = "_blank";
+  a.rel = "noopener noreferrer";
+  return a;
+}
+/**
  * Match original source fields and programme ownership without a readiness filter.
  * @param {import('../../types/atlas.js').AtlasNode} n - Original source entry.
  * @returns {boolean} Whether the current native filters include it.
@@ -267,14 +281,10 @@ function renderDossier(d) {
   if (d.references?.length) {
     detail.append(el("h3", "Selected primary references"));
     for (const reference of d.references) {
-      if (!/^https?:\/\//.test(reference.url)) continue;
+      if (!/^https:\/\//.test(reference.url)) continue;
       const block = el("div", undefined, "relation");
-      const link = el("a", reference.title);
-      link.href = reference.url;
-      link.target = "_blank";
-      link.rel = "noopener noreferrer";
       block.append(
-        link,
+        sourceLink(reference.title, reference.url),
         el("p", reference.source_revision),
         el("p", reference.scope),
       );
@@ -344,16 +354,14 @@ function renderProjectResources(n) {
         ),
       );
       if (c.source) {
-        const a = el(
-          "a",
-          c.source_read
-            ? "Primary source · independently read " + c.as_of
-            : "Source supplied by group · verification scope in the record",
+        block.append(
+          sourceLink(
+            c.source_read
+              ? "Primary source · independently read " + c.as_of
+              : "Source supplied by group · verification scope in the record",
+            c.source,
+          ),
         );
-        a.href = c.source;
-        a.target = "_blank";
-        a.rel = "noopener noreferrer";
-        block.append(a);
       } else
         block.append(
           el(
@@ -463,12 +471,8 @@ function selectNode(id, focus = true) {
   if (n.boundary) {
     detail.append(el("h3", "Current scope"), el("p", n.boundary));
   }
-  if (n.url && /^https?:\/\//.test(n.url)) {
-    const a = el("a", "Open project source");
-    a.href = n.url;
-    a.target = "_blank";
-    a.rel = "noopener noreferrer";
-    detail.append(a);
+  if (n.url && /^https:\/\//.test(n.url)) {
+    detail.append(sourceLink("Open project source", n.url));
   }
   detail.append(el("h3", "Connections"));
   const links = data.edges.filter(
@@ -526,12 +530,8 @@ function selectNode(id, focus = true) {
     );
   detail.append(el("h3", "Sources"));
   for (const source of n.sources) {
-    const a = el("a", "Read the group source");
-    a.href = source;
-    a.target = "_blank";
-    a.rel = "noopener noreferrer";
     const p = el("p", undefined, "sources");
-    p.append(a);
+    p.append(sourceLink("Read the group source", source));
     detail.append(p);
   }
   detail.append(el("p", n.source_note, "sources"));

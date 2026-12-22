@@ -29,7 +29,7 @@ GitHub 个人资料概览
 > **关于此 GitHub 账号。** GitHub 是 ANULUM 部分项目的公开镜像和远程备份，并非权威记录。
 > 权威仓库、开发历史和内部项目均保存在 ANULUM 自有的基础设施上，不对外公开。
 > 相关构想可追溯至 1996 年，代码可追溯至 2020 年；此处仓库的创建日期表示项目首次公开的时间，而非项目开始的时间。
-> 部分项目未在此镜像。商业许可：protoscience@anulum.li
+> 部分项目未在此镜像。商业许可：[protoscience@anulum.li](mailto:protoscience@anulum.li)
 
 <p align="center">
   <a href="README.md"><img alt="English" src="assets/badges/lang-en.svg"></a>

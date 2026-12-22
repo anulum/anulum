@@ -145,14 +145,15 @@ function recordCard(record) {
       ["Quantity", record.quantity],
       ["Price / estimate", record.price],
     ]);
-    if (record.source) {
+    const source = record.source || "";
+    if (/^https?:\/\//.test(source)) {
       const link = element(
         "a",
         record.source_read
           ? "Primary source; independently read " + record.as_of
           : "Group-supplied source; review scope above",
       );
-      link.href = record.source;
+      link.href = source;
       link.target = "_blank";
       link.rel = "noopener noreferrer";
       card.append(link);
