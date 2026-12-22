@@ -758,6 +758,11 @@ Example: SCPN Quantum Control publishes protocols committed before the run and h
 result packs rather than converting experimental activity into a readiness or
 advantage claim.
 
+The checks of this repository run in public:
+
+[![CI](https://github.com/anulum/anulum/actions/workflows/profile-validation.yml/badge.svg?branch=main)](https://github.com/anulum/anulum/actions/workflows/profile-validation.yml)
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/anulum/anulum/badge)](https://scorecard.dev/viewer/?uri=github.com/anulum/anulum)
+
 ## Working principles
 
 - Evidence before claims.

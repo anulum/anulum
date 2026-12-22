@@ -734,6 +734,11 @@ GitHub 个人资料概览
 示例：[SCPN Quantum Control](https://github.com/anulum/scpn-quantum-control)
 公开运行前提交的协议和哈希绑定的结果包，而不把实验活动本身当作就绪程度或量子优势的主张。
 
+本仓库的检查公开运行：
+
+[![CI](https://github.com/anulum/anulum/actions/workflows/profile-validation.yml/badge.svg?branch=main)](https://github.com/anulum/anulum/actions/workflows/profile-validation.yml)
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/anulum/anulum/badge)](https://scorecard.dev/viewer/?uri=github.com/anulum/anulum)
+
 ## 工作原则
 
 - 证据先于主张。

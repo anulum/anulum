@@ -735,6 +735,11 @@ ATLAS-REACTORUM を含む 56 件の所属リポジトリ。27 件が公開、29 
 例：[SCPN Quantum Control](https://github.com/anulum/scpn-quantum-control)
 は、実行前にコミットしたプロトコルとハッシュにひも付いた結果パックを公開し、実験を行ったこと自体を準備完了や量子優位性の主張にはしません。
 
+このリポジトリの検査は公開で実行されます。
+
+[![CI](https://github.com/anulum/anulum/actions/workflows/profile-validation.yml/badge.svg?branch=main)](https://github.com/anulum/anulum/actions/workflows/profile-validation.yml)
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/anulum/anulum/badge)](https://scorecard.dev/viewer/?uri=github.com/anulum/anulum)
+
 ## 作業原則
 
 - 主張より先にエビデンスを示す。

@@ -761,6 +761,11 @@ Beispiel: SCPN Quantum Control veröffentlicht vor dem Lauf festgeschriebene Pro
 hashgebundene Ergebnispakete, statt experimentelle Aktivität in eine Reife-
 oder Vorteilsbehauptung umzudeuten.
 
+Die Prüfungen dieses Repositorys laufen öffentlich:
+
+[![CI](https://github.com/anulum/anulum/actions/workflows/profile-validation.yml/badge.svg?branch=main)](https://github.com/anulum/anulum/actions/workflows/profile-validation.yml)
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/anulum/anulum/badge)](https://scorecard.dev/viewer/?uri=github.com/anulum/anulum)
+
 ## Arbeitsprinzipien
 
 - Evidenz vor Aussagen.
