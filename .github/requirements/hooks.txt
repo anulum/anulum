@@ -821,9 +821,9 @@ pyjson5==2.1.0 \
     --hash=sha256:fe8be75f755763dddb2e64c9044cd2add1b7f498a8da7f55fa92e6d35d994689 \
     --hash=sha256:ff11aa9a5435cf2f8376214039ae97613097499bc5c42a344e2a4ea3f769316b
     # via application-properties
-pymarkdownlnt==0.9.42 \
-    --hash=sha256:31565c3241824922c2bd56eb7cc072b21fed59f6faccb1c23fb9e24af9bd7805 \
-    --hash=sha256:6ff2569ea4196c47b5fccc72606c0bda87e6b566a03474fccef39ed0bf03b9e7
+pymarkdownlnt==0.9.43 \
+    --hash=sha256:6d3e0ca5019b607623787762bcaf131c2dd97a155f7d05753a520016bd2eca33 \
+    --hash=sha256:95c5895dd4f41cfc585e0d675c2bdfc2ab22df6da28c0d2b9371f162f1488414
     # via -r hooks.in
 python-debian==1.1.1 \
     --hash=sha256:f98ae013e8e5310e49041cc3860a7105df73af73d4ff1d8afb474770d328a6ad \
@@ -917,7 +917,7 @@ pyyaml==6.0.5 \
     #   application-properties
     #   pre-commit
     #   yamllint
-reuse==6.3.0 \
+reuse[charset-normalizer]==6.3.0 \
     --hash=sha256:5a6ca437057c07ca22a67256520e2783ab03b5524d3a4535603c3d49e3d4b001 \
     --hash=sha256:be6b598aa6d5cdf44af0da265572a72f0adcd30033857af874fd8607188259c1
     # via -r hooks.in
