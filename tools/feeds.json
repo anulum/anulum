@@ -1,19 +1,19 @@
 {
-  "fetched_at": "2026-12-22",
+  "fetched_at": "2026-12-23",
   "releases": [
+    {
+      "date": "2026-12-22",
+      "project": "EVIDENCE-MANIFEST-TOOLKIT",
+      "version": "v0.1.0",
+      "link": "https://github.com/anulum/evidence-manifest-toolkit/releases/tag/v0.1.0",
+      "headline": "First archived source release."
+    },
     {
       "date": "2026-12-22",
       "project": "SPIKE-FORMAT-BRIDGE",
       "version": "v0.1.0",
       "link": "https://github.com/anulum/spike-format-bridge/releases/tag/v0.1.0",
       "headline": "First archived source release: the repository validation tooling, the conversion wire schema and the runtime package boundary."
-    },
-    {
-      "date": "2026-12-22",
-      "project": "SPIKE-LOG",
-      "version": "v0.1.0",
-      "link": "https://github.com/anulum/spike-log/releases/tag/v0.1.0",
-      "headline": "First archived source release."
     },
     {
       "date": "2026-12-21",
@@ -153,6 +153,39 @@
   ],
   "zenodo": [
     {
+      "id": 25539422,
+      "doi": "10.5281/zenodo.25539422",
+      "conceptdoi": "10.5281/zenodo.25539421",
+      "title": "SC NEUROMORPHIC COMPUTING SYSTEMS Evidence Manifest Toolkit",
+      "date": "2026-12-22",
+      "type": "software/",
+      "version": "v0.1.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/evidence-manifest-toolkit"
+    },
+    {
+      "id": 25538769,
+      "doi": "10.5281/zenodo.25538769",
+      "conceptdoi": "10.5281/zenodo.24985458",
+      "title": "Fluctara: Rust-First SCPN Audio Engine",
+      "date": "2026-12-22",
+      "type": "software/",
+      "version": "0.4.1",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/fluctara"
+    },
+    {
+      "id": 25538766,
+      "doi": "10.5281/zenodo.25538766",
+      "conceptdoi": "10.5281/zenodo.24985464",
+      "title": "Fluctara web application",
+      "date": "2026-12-22",
+      "type": "software/",
+      "version": "0.4.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/fluctara.com"
+    },
+    {
       "id": 25511756,
       "doi": "10.5281/zenodo.25511756",
       "conceptdoi": "10.5281/zenodo.25511755",
@@ -228,28 +261,6 @@
       "version": "v0.1.0",
       "license": "agpl-3.0-or-later",
       "repository": "https://github.com/anulum/scpn-qc-apps"
-    },
-    {
-      "id": 25021613,
-      "doi": "10.5281/zenodo.25021613",
-      "conceptdoi": "10.5281/zenodo.24985464",
-      "title": "Fluctara web application",
-      "date": "2026-12-09",
-      "type": "software/",
-      "version": "0.3.3",
-      "license": "agpl-3.0-or-later",
-      "repository": "https://github.com/anulum/fluctara.com"
-    },
-    {
-      "id": 25020690,
-      "doi": "10.5281/zenodo.25020690",
-      "conceptdoi": "10.5281/zenodo.24985458",
-      "title": "Fluctara: Rust-First SCPN Audio Engine",
-      "date": "2026-12-09",
-      "type": "software/",
-      "version": "0.3.3",
-      "license": "agpl-3.0-or-later",
-      "repository": "https://github.com/anulum/fluctara"
     },
     {
       "id": 24993422,
@@ -1409,7 +1420,7 @@
     {
       "id": 24856117,
       "doi": "10.5281/zenodo.24856117",
-      "conceptdoi": "10.5281/zenodo.24500962",
+      "conceptdoi": "10.5281/zenodo.18804939",
       "title": "SCPN Control: Neuro-Symbolic Stochastic Petri Net Controllers with First-Principles Gyrokinetic Transport for Real-Time Tokamak Plasma Control",
       "date": "2026-12-04",
       "type": "software/",
@@ -1493,17 +1504,6 @@
       "version": "",
       "license": "cc-by-4.0",
       "repository": ""
-    },
-    {
-      "id": 23045316,
-      "doi": "10.5281/zenodo.23045316",
-      "conceptdoi": "10.5281/zenodo.18804939",
-      "title": "SCPN Control: Neuro-Symbolic Stochastic Petri Net Controllers with First-Principles Gyrokinetic Transport for Real-Time Tokamak Plasma Control",
-      "date": "2026-07-17",
-      "type": "software/",
-      "version": "0.23.0",
-      "license": "agpl-3.0-or-later",
-      "repository": "https://github.com/anulum/scpn-control"
     },
     {
       "id": 21146933,

@@ -244,7 +244,7 @@ Projects are grouped by the research group that owns them, each group under its 
 
 ## Current focus
 
-<sub>Portfolio state verified <!-- verified-at -->2026-12-22<!-- /verified-at -->.</sub>
+<sub>Portfolio state verified <!-- verified-at -->2026-12-23<!-- /verified-at -->.</sub>
 
 <table>
   <tr>
@@ -262,8 +262,8 @@ Projects are grouped by the research group that owns them, each group under its 
 
 | Date | Project | Release | Change |
 |---|---|---|---|
+| 2026‑12‑22 | EVIDENCE-MANIFEST-TOOLKIT | [v0.1.0](https://github.com/anulum/evidence-manifest-toolkit/releases/tag/v0.1.0) | First archived source release. |
 | 2026‑12‑22 | SPIKE-FORMAT-BRIDGE | [v0.1.0](https://github.com/anulum/spike-format-bridge/releases/tag/v0.1.0) | First archived source release: the repository validation tooling, the conversion wire schema and the runtime package boundary. |
-| 2026‑12‑22 | SPIKE-LOG | [v0.1.0](https://github.com/anulum/spike-log/releases/tag/v0.1.0) | First archived source release. |
 | 2026‑12‑21 | SYNAPSE CHANNEL | [v0.99.81](https://github.com/anulum/synapse-channel/releases/tag/v0.99.81) | Synapse Channel 0.99.81 tightens participant memory recall. |
 | 2026‑12‑20 | Synapse Channel Fleet | [v0.15.2](https://github.com/anulum/synapse-channel-fleet/releases/tag/v0.15.2) | Changelog news fragments with towncrier. |
 | 2026‑12‑13 | SCPN Quantum Control | [v1.4.1](https://github.com/anulum/scpn-quantum-control/releases/tag/v1.4.1) | A corrective release for one input-validation defect of 1.4.0. |
@@ -275,7 +275,7 @@ Projects are grouped by the research group that owns them, each group under its 
 | 2026‑12‑05 | SCPN Control | [v0.25.0](https://github.com/anulum/scpn-control/releases/tag/v0.25.0) | The owner's brand kit in docs/assets/brand |
 | 2026‑12‑05 | SCPN Phase Orchestrator | [v1.6.0](https://github.com/anulum/scpn-phase-orchestrator/releases/tag/v1.6.0) | receive_target_compilation_receipt() (scpn_phase_orchestrator.adapters.quantum_target_receipt) reads a scpn.quantum.target-compilation-receipt.v1 receipt beside the… |
 
-<sub>Rendered from the public repositories' release tags and CHANGELOG files, [anulum.li/news](https://anulum.li/news/) and [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) on 2026-12-22.</sub>
+<sub>Rendered from the public repositories' release tags and CHANGELOG files, [anulum.li/news](https://anulum.li/news/) and [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) on 2026-12-23.</sub>
 
 <!-- profile-feeds:releases:end -->
 
@@ -287,7 +287,7 @@ Projects are grouped by the research group that owns them, each group under its 
 |---|---|---|---|
 | 2026‑10‑11 | Preprint | The calibration epoch as the unit of evidence: preregistered parity-leakage and layout-transfer experiments on IQM Garnet | [10.5281/zenodo.23298119](https://doi.org/10.5281/zenodo.23298119) |
 
-<sub>Rendered from the public repositories' release tags and CHANGELOG files, [anulum.li/news](https://anulum.li/news/) and [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) on 2026-12-22.</sub>
+<sub>Rendered from the public repositories' release tags and CHANGELOG files, [anulum.li/news](https://anulum.li/news/) and [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) on 2026-12-23.</sub>
 
 <!-- profile-feeds:publication:end -->
 
@@ -323,7 +323,7 @@ These arrows are declared optional software interfaces from the group architectu
 
 <!-- profile-catalogue:inventory:start -->
 
-**Dated inventory:** 2026-12-22
+**Dated inventory:** 2026-12-23
 
 169 portfolio repositories: 128 public, 6 private, 35 locally initialised and unpublished. A further 3 catalogue entries describe packages, modules, workspaces or architecture destinations. All work is in progress.
 
@@ -471,7 +471,7 @@ The group has 62 canonical repositories: the SC-NeuroCore workbench, 13 SC-NC co
 |---|---|---|---|---|
 | [SC-NeuroCore](https://github.com/anulum/sc-neurocore)<br><sub>Permanent public development, composition and integration workbench for stochastic and spiking neural modelling, encoding, learning, simulation, selected hardware compilation and evidence inspection.</sub> | In progress · workbench · Released · main carries fixed-point quantisation hardening, dense-matrix RTL induction, a long-stream 32-bit AXI counter, and scoped ECP5 and Zynq routed evidence · release 4.3.0 | Public | AGPL-3.0-or-later | 2026-12-04 |
 | [Loop Timing Witness](https://github.com/anulum/loop-timing-witness)<br><sub>Timing instrument for loop and accelerator latency, jitter, deadlines, fault response and energy measurements.</sub> | In progress · tool · Implemented and tested in simulation · board qualification needs hardware · release 0.4.0 | Public | AGPL-3.0-or-later | 2026-12-04 |
-| [EVIDENCE-MANIFEST-TOOLKIT](https://github.com/anulum/evidence-manifest-toolkit)<br><sub>Shared evidence schemas, canonical bytes, hashing, sealing, signatures and validation.</sub> | In progress · shared · Architecture stage · offline runtime, canonical evidence-core v2 and exact-number conformance vectors · operational qualification open | Public | AGPL-3.0-or-later | 2026-12-04 |
+| [EVIDENCE-MANIFEST-TOOLKIT](https://github.com/anulum/evidence-manifest-toolkit)<br><sub>Shared evidence schemas, canonical bytes, hashing, sealing, signatures and validation.</sub> | In progress · shared · Architecture stage · offline runtime, canonical evidence-core v2 and exact-number conformance vectors · operational qualification open · release 0.1.0 | Public | AGPL-3.0-or-later | 2026-12-04 |
 | [RANDOMNESS-WITNESS](https://github.com/anulum/randomness-witness)<br><sub>Random and low-discrepancy source qualification for a declared use.</sub> | In progress · shared · Architecture documented · scaffold · implementation planned · release 0.1.0 | Public | AGPL-3.0-or-later | 2026-12-04 |
 | [EXPERIMENT-LEDGER](https://github.com/anulum/experiment-ledger)<br><sub>Queryable experiment configurations and evidence lineage.</sub> | In progress · shared · Architecture documented · scaffold · implementation planned · release 0.1.0 | Public | AGPL-3.0-or-later | 2026-12-04 |
 | [SC-NC-CORE](https://github.com/anulum/sc-nc-core)<br><sub>Neutral population, graph, state, event, seed and numerical protocols, and the protocol by which a computational backend is dispatched. Concrete model selection stays with the catalogue or compatibility facade.</sub> | In progress · component · Architecture documented · scaffold · extraction planned · release 0.1.0 | Public | AGPL-3.0-or-later | 2026-12-04 |
@@ -669,7 +669,7 @@ time for the agent fleet, evaluation benchmarks and CI.
 
 <!-- profile-catalogue:packages:start -->
 
-21 named distributions checked individually against the PyPI JSON API on 2026-12-22. This is a verified list, not a claim that the entire account has been exhaustively indexed. Versions are package metadata, not scientific validation or matched historical DOI releases.
+21 named distributions checked individually against the PyPI JSON API on 2026-12-23. This is a verified list, not a claim that the entire account has been exhaustively indexed. Versions are package metadata, not scientific validation or matched historical DOI releases.
 
 <details>
 <summary><strong>Published distributions</strong> · 21</summary>

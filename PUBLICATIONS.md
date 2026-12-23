@@ -7,7 +7,7 @@
 [Publications hub on anulum.li](https://anulum.li/papers/) ·
 [Releases and publications feed](https://anulum.li/news/)
 
-Zenodo inventory read on 2026-12-22: 142 records whose creator carries the ORCID
+Zenodo inventory read on 2026-12-23: 142 records whose creator carries the ORCID
 above, 18 of publication type and 124 software archives. "Published"
 on this page means publicly deposited with a resolvable record. It does not imply
 journal acceptance or peer review. Titles are the records' own.
@@ -42,6 +42,9 @@ GitHub releases; the version in this table is the one the cited record represent
 
 | Date | Software | Archived version | DOI |
 |---|---|---:|---|
+| 2026-12-22 | EVIDENCE-MANIFEST-TOOLKIT | v0.1.0 | [10.5281/zenodo.25539422](https://doi.org/10.5281/zenodo.25539422) |
+| 2026-12-22 | FLUCTARA | 0.4.1 | [10.5281/zenodo.25538769](https://doi.org/10.5281/zenodo.25538769) |
+| 2026-12-22 | FLUCTARA | 0.4.0 | [10.5281/zenodo.25538766](https://doi.org/10.5281/zenodo.25538766) |
 | 2026-12-22 | SPIKE-FORMAT-BRIDGE | v0.1.0 | [10.5281/zenodo.25511756](https://doi.org/10.5281/zenodo.25511756) |
 | 2026-12-22 | Synapse Channel | 0.99.81 | [10.5281/zenodo.25508718](https://doi.org/10.5281/zenodo.25508718) |
 | 2026-12-22 | SPIKE-LOG | v0.1.0 | [10.5281/zenodo.25508439](https://doi.org/10.5281/zenodo.25508439) |
@@ -49,8 +52,6 @@ GitHub releases; the version in this table is the one the cited record represent
 | 2026-12-13 | SCPN Quantum Control | 1.4.1 | [10.5281/zenodo.25168071](https://doi.org/10.5281/zenodo.25168071) |
 | 2026-12-10 | SCPN-QC-COMPILER | v0.1.0 | [10.5281/zenodo.25049877](https://doi.org/10.5281/zenodo.25049877) |
 | 2026-12-10 | SCPN-QC-APPS | v0.1.0 | [10.5281/zenodo.25049871](https://doi.org/10.5281/zenodo.25049871) |
-| 2026-12-09 | FLUCTARA | 0.3.3 | [10.5281/zenodo.25021613](https://doi.org/10.5281/zenodo.25021613) |
-| 2026-12-09 | FLUCTARA | 0.3.3 | [10.5281/zenodo.25020690](https://doi.org/10.5281/zenodo.25020690) |
 | 2026-12-09 | DEPLOY-PACK | v0.1.0 | [10.5281/zenodo.24993422](https://doi.org/10.5281/zenodo.24993422) |
 | 2026-12-09 | SPIKE-GROUNDTRUTH | v0.1.0 | [10.5281/zenodo.24993235](https://doi.org/10.5281/zenodo.24993235) |
 | 2026-12-09 | SPIKE-CALIBRATOR | v0.1.0 | [10.5281/zenodo.24993106](https://doi.org/10.5281/zenodo.24993106) |
@@ -161,7 +162,6 @@ GitHub releases; the version in this table is the one the cited record represent
 | 2026-11-12 | SCPN Fusion Core | 4.1.0 | [10.5281/zenodo.24166616](https://doi.org/10.5281/zenodo.24166616) |
 | 2026-10-19 | Fusion Equilibrium Challenge | 1.0.0 | [10.5281/zenodo.23480093](https://doi.org/10.5281/zenodo.23480093) |
 | 2026-09-29 | SCPN Quantum Control | 1.2.0 | [10.5281/zenodo.23041094](https://doi.org/10.5281/zenodo.23041094) |
-| 2026-07-17 | SCPN Control | 0.23.0 | [10.5281/zenodo.23045316](https://doi.org/10.5281/zenodo.23045316) |
 | 2026-07-03 | SCPN MIF Core | 0.1.1 | [10.5281/zenodo.21146933](https://doi.org/10.5281/zenodo.21146933) |
 | 2026-06-20 | HushLine | v0.1.7 | [10.5281/zenodo.20776102](https://doi.org/10.5281/zenodo.20776102) |
 | 2026-03-01 | Director Class AI | 1.4.1 | [10.5281/zenodo.18822167](https://doi.org/10.5281/zenodo.18822167) |
