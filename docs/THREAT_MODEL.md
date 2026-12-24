@@ -37,7 +37,7 @@ Text from any of these sources is content. It is never an instruction to a tool,
 | A record belongs to no known project | The refresh stops until a person has assigned it. |
 | A generated surface is edited by hand or is out of date | Every renderer has a `--check` run; hosted validation repeats it on each push. |
 | A dependency is replaced or vulnerable | Python and Node dependencies are installed from locked hashes; Node packages run no install scripts. The hosted runs check registry signatures and refuse a known advisory. |
-| A workflow is changed upstream | Actions are pinned to commit hashes. Workflows read by default; only the manually started feed refresh may write to the repository. The analysis workflows write to code scanning only. |
+| A workflow is changed upstream | Actions are pinned to commit hashes. No workflow may write to the repository. The analysis workflows write to code scanning only. |
 | Data from a source is run as script in an atlas page | Lint rules refuse unsanitised insertion into the page, and tests load the pages with faulty sources. |
 | A secret reaches the public history | GitHub secret scanning with push protection is switched on, and a hosted run reads every commit and the current atlas files. The refresh commits a fixed list of paths and nothing else. |
 
