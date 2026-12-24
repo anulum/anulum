@@ -29,6 +29,4 @@ This repository is the public profile of ANULUM. It has no documentation site an
 
 The exceptions end as soon as the repository gets a documentation site or a release.
 
-Decision record for the first three: sha256:defacf714aa4a72d051839206639489aae80f16e85817c5d95a95c36cc40f6ab
-
-Decision record for the archival: sha256:64719ebe1f08675e4313914f82b0a6c3905f77e03a71463e882106cc2f1b7bfc
+Decision record: sha256:5c7ee1470b2274f2ba1b82fb1ac67054a6a9a52cdc9a1428f8dc8bb4337e4c0f
