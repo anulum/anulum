@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-23",
+  "fetched_at": "2026-12-24",
   "releases": [
     {
       "date": "2026-12-22",
@@ -153,6 +153,28 @@
   ],
   "zenodo": [
     {
+      "id": 25568281,
+      "doi": "10.5281/zenodo.25568281",
+      "conceptdoi": "10.5281/zenodo.24985458",
+      "title": "Fluctara: Rust-First SCPN Audio Engine",
+      "date": "2026-12-23",
+      "type": "software/",
+      "version": "0.4.2",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/fluctara"
+    },
+    {
+      "id": 25568270,
+      "doi": "10.5281/zenodo.25568270",
+      "conceptdoi": "10.5281/zenodo.24985464",
+      "title": "Fluctara web application",
+      "date": "2026-12-23",
+      "type": "software/",
+      "version": "0.4.1",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/fluctara.com"
+    },
+    {
       "id": 25539422,
       "doi": "10.5281/zenodo.25539422",
       "conceptdoi": "10.5281/zenodo.25539421",
@@ -162,28 +184,6 @@
       "version": "v0.1.0",
       "license": "agpl-3.0-or-later",
       "repository": "https://github.com/anulum/evidence-manifest-toolkit"
-    },
-    {
-      "id": 25538769,
-      "doi": "10.5281/zenodo.25538769",
-      "conceptdoi": "10.5281/zenodo.24985458",
-      "title": "Fluctara: Rust-First SCPN Audio Engine",
-      "date": "2026-12-22",
-      "type": "software/",
-      "version": "0.4.1",
-      "license": "agpl-3.0-or-later",
-      "repository": "https://github.com/anulum/fluctara"
-    },
-    {
-      "id": 25538766,
-      "doi": "10.5281/zenodo.25538766",
-      "conceptdoi": "10.5281/zenodo.24985464",
-      "title": "Fluctara web application",
-      "date": "2026-12-22",
-      "type": "software/",
-      "version": "0.4.0",
-      "license": "agpl-3.0-or-later",
-      "repository": "https://github.com/anulum/fluctara.com"
     },
     {
       "id": 25511756,

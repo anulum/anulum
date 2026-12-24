@@ -244,7 +244,7 @@ Projects are grouped by the research group that owns them, each group under its 
 
 ## Current focus
 
-<sub>Portfolio state verified <!-- verified-at -->2026-12-23<!-- /verified-at -->.</sub>
+<sub>Portfolio state verified <!-- verified-at -->2026-12-24<!-- /verified-at -->.</sub>
 
 <table>
   <tr>
@@ -275,7 +275,7 @@ Projects are grouped by the research group that owns them, each group under its 
 | 2026‑12‑05 | SCPN Control | [v0.25.0](https://github.com/anulum/scpn-control/releases/tag/v0.25.0) | The owner's brand kit in docs/assets/brand |
 | 2026‑12‑05 | SCPN Phase Orchestrator | [v1.6.0](https://github.com/anulum/scpn-phase-orchestrator/releases/tag/v1.6.0) | receive_target_compilation_receipt() (scpn_phase_orchestrator.adapters.quantum_target_receipt) reads a scpn.quantum.target-compilation-receipt.v1 receipt beside the… |
 
-<sub>Rendered from the public repositories' release tags and CHANGELOG files, [anulum.li/news](https://anulum.li/news/) and [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) on 2026-12-23.</sub>
+<sub>Rendered from the public repositories' release tags and CHANGELOG files, [anulum.li/news](https://anulum.li/news/) and [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) on 2026-12-24.</sub>
 
 <!-- profile-feeds:releases:end -->
 
@@ -287,7 +287,7 @@ Projects are grouped by the research group that owns them, each group under its 
 |---|---|---|---|
 | 2026‑10‑11 | Preprint | The calibration epoch as the unit of evidence: preregistered parity-leakage and layout-transfer experiments on IQM Garnet | [10.5281/zenodo.23298119](https://doi.org/10.5281/zenodo.23298119) |
 
-<sub>Rendered from the public repositories' release tags and CHANGELOG files, [anulum.li/news](https://anulum.li/news/) and [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) on 2026-12-23.</sub>
+<sub>Rendered from the public repositories' release tags and CHANGELOG files, [anulum.li/news](https://anulum.li/news/) and [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) on 2026-12-24.</sub>
 
 <!-- profile-feeds:publication:end -->
 
