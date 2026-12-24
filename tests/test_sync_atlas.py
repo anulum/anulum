@@ -332,6 +332,24 @@ class AtlasSyncTests(unittest.TestCase):
                 sync_atlas.sync(ATLAS, selected, hashlib.sha256(selected.read_bytes()).hexdigest(), destination)
             self.assertFalse(destination.exists())
 
+    def test_new_ownership_records_take_the_year_of_the_import_and_keep_it(self) -> None:
+        """Date a new record by its import; a later import alone does not change it."""
+        metadata = json.loads((ATLAS / "atlas-manifest.json").read_text())
+        metadata["files"] = {name: pin for name, pin in metadata["files"].items() if not name.endswith(".license")}
+        with tempfile.TemporaryDirectory(prefix="atlas-year-") as directory:
+            manifest = Path(directory) / "export.json"
+            manifest.write_text(json.dumps(metadata))
+            pin = hashlib.sha256(manifest.read_bytes()).hexdigest()
+            destination = Path(directory) / "atlas"
+            for year in (2027, 2028):
+                sync_atlas.sync(ATLAS, manifest, pin, destination, year)
+                records = [name for name in sync_atlas.check(destination) if name.endswith(".license")]
+                self.assertTrue(records)
+                for name in records:
+                    text = (destination / name).read_text(encoding="utf-8")
+                    self.assertIn("1996-2027 Miroslav Šotek", text, name)
+                    self.assertIn("© Code 2020–2027 Miroslav Šotek", text, name)
+
     def test_ownership_projection_preserves_the_original_drawing(self) -> None:
         """Ship JSON ownership records and add SVG notices without changing geometry."""
         manifest = ATLAS / "atlas-manifest.json"
@@ -358,7 +376,13 @@ class AtlasSyncTests(unittest.TestCase):
             }
             selected.write_text(json.dumps(metadata))
             destination = Path(directory) / "atlas"
-            sync_atlas.sync(source, selected, hashlib.sha256(selected.read_bytes()).hexdigest(), destination)
+            pin = hashlib.sha256(selected.read_bytes()).hexdigest()
+            sync_atlas.sync(source, selected, pin, destination, 2026)
+            first = {name: (destination / name).read_bytes() for name in sync_atlas.check(destination)}
+            sync_atlas.sync(source, selected, pin, destination, 2027)
+            self.assertEqual(first, {name: (destination / name).read_bytes() for name in first})
+            with self.assertRaisesRegex(ValueError, "not publishable"):  # a new notice is a new drawing to approve
+                sync_atlas.sync(source, selected, pin, Path(directory) / "later", 2027)
             rendered = (destination / drawing).read_bytes()
             self.assertTrue(rendered.endswith(geometry))
             self.assertIn(b"SPDX-License-Identifier: AGPL-3.0-or-later", rendered[:1000])

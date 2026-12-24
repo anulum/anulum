@@ -21,6 +21,7 @@ from typing import Any
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
 
+import header_year
 import profile_catalogue
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -92,7 +93,9 @@ class ProfileCatalogueTests(unittest.TestCase):
                 start, end = f"<!-- profile-feeds:{block}:start -->", f"<!-- profile-feeds:{block}:end -->"
                 self.assertEqual(original.split(start)[1].split(end)[0], actual.split(start)[1].split(end)[0])
             self.assertIn("&amp; &lt;review-fixture&gt; &#124; source text", actual)
-            self.assertEqual(_unmanaged(original), _unmanaged(actual))
+            year = header_year.current_year()
+            self.assertIn(f" 1996–{year} Miroslav Šotek", actual)
+            self.assertEqual(header_year.with_year(_unmanaged(original), year), _unmanaged(actual))
 
     def test_private_repository_url_is_refused(self) -> None:
         private = next(row for row in self.data["catalogue"] if row["access"] == "private")

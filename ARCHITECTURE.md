@@ -47,6 +47,7 @@ anulum.li feed, Zenodo ─────────> profile_feeds.py ─> tools/
 - **People and tools do not share a line.** Written text lies outside the marked blocks. A tool changes only what is between its markers.
 - **A new project is a person's decision.** The tools report a repository that the manifest does not list. They do not add it, because its scope has to be written.
 - **A release needs a tag that is public.** The release tables show versions whose tag also exists in the public repository, not work in progress.
+- **The year in a header follows the content.** A generated file that is new or whose content changes takes the current year, in UTC, as the end year of its ownership lines. An unchanged file keeps its year, so a new year alone rewrites nothing. `tools/header_year.py` holds this rule for all generators.
 - **The atlas is imported whole.** Only files listed in its manifest cross the boundary, each compared by SHA-256. A local change, a removed file or an unexpected one needs a person's decision.
 - **The atlas has no server part.** Its pages are static files with their scripts and data beside them.
 

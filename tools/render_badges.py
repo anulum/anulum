@@ -28,6 +28,7 @@ import sys
 from pathlib import Path
 from typing import Any
 
+from header_year import FIRST_END_YEAR, current_year, ownership_lines, settle_files
 from render_profile_assets import FONT_FILES, ROOT, Typesetter
 
 SPEC = ROOT / "tools" / "badges.json"
@@ -39,9 +40,8 @@ MANIFEST = ROOT / "profile-data.json"
 OUT_DIR = ROOT / "assets" / "badges"
 LICENCE = (
     "<!--\nSPDX-License-Identifier: AGPL-3.0-or-later\nCommercial license available\n"
-    "© Concepts 1996–2026 Miroslav Šotek. All rights reserved.\n"
-    "© Code 2020–2026 Miroslav Šotek. All rights reserved.\n"
-    "ORCID: 0009-0009-3560-0851\nContact: www.anulum.li | protoscience@anulum.li\n"
+    + ownership_lines(FIRST_END_YEAR)
+    + "ORCID: 0009-0009-3560-0851\nContact: www.anulum.li | protoscience@anulum.li\n"
     "ANULUM badges generated from tools/badges.json; do not edit by hand\n-->\n"
 )
 
@@ -152,14 +152,14 @@ def render_all(data: dict[str, Any], spec: list[dict[str, Any]]) -> dict[Path, s
     return rendered
 
 
-def main(argv: list[str] | None = None) -> int:
+def main(argv: list[str] | None = None, year: int | None = None) -> int:
     """Write the badges, or with ``--check`` verify the committed files are current."""
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     parser.add_argument("--check", action="store_true", help="fail if any committed badge differs from a fresh render")
     args = parser.parse_args(argv)
     data = json.loads(MANIFEST.read_text(encoding="utf-8"))
     spec = json.loads(SPEC.read_text(encoding="utf-8"))
-    rendered = render_all(data, spec)
+    rendered = settle_files(render_all(data, spec), year or current_year())
     if args.check:
         stale = [p for p, text in rendered.items() if not p.is_file() or p.read_text(encoding="utf-8") != text]
         extra = sorted(set(OUT_DIR.glob("*.svg")) - set(rendered))

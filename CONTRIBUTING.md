@@ -33,7 +33,7 @@ Each of these tools has a `--check` option that fails when the committed output 
 - The five languages say the same. A change to hand-written text covers all of them.
 - Code comes with complete types, documentation and tests that run the real behaviour. The atlas scripts are held at 100 % statement, branch and line coverage per file.
 - Do not add a suppression or lower a threshold to pass a check.
-- Every file carries its licence and origin, in its header or in `REUSE.toml`.
+- Every file carries its licence and origin, in its header or in `REUSE.toml`. A file you add or change carries the current year as the end year of its ownership lines; the generators do this themselves.
 
 ## Checks
 

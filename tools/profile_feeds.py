@@ -35,6 +35,7 @@ from pathlib import Path
 from typing import Any
 
 from defusedxml.ElementTree import fromstring
+from header_year import current_year, settle
 from web_source import open_source
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -393,8 +394,9 @@ def main(argv: list[str] | None = None) -> int:
         print(f"Live blocks are current ({len(rendered)} files, cache {cache['fetched_at']}).")
         return 0
     for path, text in rendered.items():
-        if path.read_text(encoding="utf-8") != text:
-            path.write_text(text, encoding="utf-8")
+        existing = path.read_text(encoding="utf-8")
+        if existing != text:
+            path.write_text(settle(text, existing, current_year()), encoding="utf-8")
             print(f"updated {path.relative_to(ROOT)}")
     if args.verified:
         text = MANIFEST.read_text(encoding="utf-8")

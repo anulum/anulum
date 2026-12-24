@@ -26,6 +26,7 @@ from pathlib import Path, PurePosixPath
 from typing import cast
 
 from atlas_sources import validate as validate_sources
+from header_year import current_year, ownership_lines, settle
 
 ROOT = Path(__file__).resolve().parents[1]
 DESTINATION = ROOT / "docs" / "atlas"
@@ -200,24 +201,27 @@ def _content(members: dict[str, bytes]) -> None:
     validate_sources(json.loads(members["technical_explanations_candidate.json"]))
 
 
-def _ownership(label: str) -> str:
+def _ownership(label: str, year: int) -> str:
     return (
         "SPDX-License-Identifier: AGPL-3.0-or-later\n"
-        "Commercial license available\n"
-        "© Concepts 1996–2026 Miroslav Šotek. All rights reserved.\n"
-        "© Code 2020–2026 Miroslav Šotek. All rights reserved.\n"
-        "ORCID: 0009-0009-3560-0851\n"
+        "Commercial license available\n" + ownership_lines(year) + "ORCID: 0009-0009-3560-0851\n"
         "Contact: www.anulum.li | protoscience@anulum.li\n"
         "ANULUM — " + label + "\n"
     )
 
 
-def _project(members: dict[str, bytes]) -> dict[str, dict[str, str]]:
+def _settled(text: str, present: Path, delivered: bytes | None, year: int) -> bytes:
+    """Keep the end year of the integrated file, or of the delivered one when none is integrated yet."""
+    existing = present.read_bytes() if present.is_file() else delivered
+    return settle(text, None if existing is None else existing.decode(), year).encode()
+
+
+def _project(members: dict[str, bytes], destination: Path, year: int) -> dict[str, dict[str, str]]:
     changes: dict[str, dict[str, str]] = {}
     for name, original in list(members.items()):
         if name.endswith(".svg") and b"SPDX-License-Identifier:" not in original[:1000]:
-            header = "<!--\n" + _ownership("Architecture illustration") + "-->\n"
-            members[name] = header.encode() + original
+            header = "<!--\n" + _ownership("Architecture illustration", year) + "-->\n"
+            members[name] = _settled(header + original.decode(), destination / name, None, year)
             changes[name] = {
                 "source_sha256": hashlib.sha256(original).hexdigest(),
                 "projection_sha256": hashlib.sha256(members[name]).hexdigest(),
@@ -240,11 +244,13 @@ def _project(members: dict[str, bytes]) -> dict[str, dict[str, str]]:
     )
     for name in [*members, MANIFEST]:
         if name.endswith(".json"):
-            members[name + ".license"] = (
-                _ownership(PurePosixPath(name).name + " ownership")
-                + "SPDX-FileCopyrightText: 1996-2026 Miroslav Šotek <protoscience@anulum.li> (concepts)\n"
-                + "SPDX-FileCopyrightText: 2020-2026 Miroslav Šotek <protoscience@anulum.li> (code)\n"
-            ).encode()
+            sidecar = (
+                _ownership(PurePosixPath(name).name + " ownership", year)
+                + f"SPDX-FileCopyrightText: 1996-{year} Miroslav Šotek <protoscience@anulum.li> (concepts)\n"
+                + f"SPDX-FileCopyrightText: 2020-{year} Miroslav Šotek <protoscience@anulum.li> (code)\n"
+            )
+            notice = name + ".license"
+            members[notice] = _settled(sidecar, destination / notice, members.get(notice), year)
     return changes
 
 
@@ -274,7 +280,13 @@ def check(destination: Path = DESTINATION) -> dict[str, str]:
     return files
 
 
-def sync(source: Path, manifest: Path, expected_sha256: str, destination: Path = DESTINATION) -> None:
+def sync(
+    source: Path,
+    manifest: Path,
+    expected_sha256: str,
+    destination: Path = DESTINATION,
+    year: int | None = None,
+) -> None:
     """Import a pinned export after checking source and existing local ownership.
 
     Parameters
@@ -287,6 +299,8 @@ def sync(source: Path, manifest: Path, expected_sha256: str, destination: Path =
         Separately selected SHA-256 of the complete export manifest.
     destination : Path
         Integrated atlas directory.
+    year : int | None
+        End year for new or changed ownership notices; the current UTC year when omitted.
 
     Raises
     ------
@@ -302,7 +316,7 @@ def sync(source: Path, manifest: Path, expected_sha256: str, destination: Path =
         raise ValueError("Export version missing")
     files = _files(metadata)
     members = _read_members(source, files)
-    projections = _project(members)
+    projections = _project(members, destination, year or current_year())
     files = {name: hashlib.sha256(raw).hexdigest() for name, raw in members.items()}
     _content(members)
     if destination.is_symlink():

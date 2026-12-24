@@ -17,6 +17,8 @@ import re
 from pathlib import Path
 from typing import Any
 
+from header_year import current_year, settle
+
 ROOT = Path(__file__).resolve().parents[1]
 LANGUAGES = {
     "README.md": "en",
@@ -285,7 +287,7 @@ def main() -> int:
     errors = validate_inventory(data, args.root)
     if not errors and not args.check:
         for path, text in render_readmes(data, args.root).items():
-            path.write_text(text, encoding="utf-8")
+            path.write_text(settle(text, path.read_text(encoding="utf-8"), current_year()), encoding="utf-8")
     elif not errors:
         errors = check(data, args.root)
     for error in errors:
