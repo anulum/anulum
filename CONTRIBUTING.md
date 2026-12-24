@@ -25,7 +25,7 @@ Much of the text is written by tools from a manifest. A change made by hand in a
 | Header and ecosystem map | `profile-data.json` | `tools/render_profile_assets.py` |
 | Atlas entry pages and manifest | the sources in `docs/atlas/` | `tools/render_atlas.mjs` |
 
-Each of these tools has a `--check` option that fails when the committed output is not current.
+Each of these tools has a `--check` option that fails when the committed output is not current. [ARCHITECTURE.md](ARCHITECTURE.md) shows how the parts work together.
 
 ## Rules for a change
 
