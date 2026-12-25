@@ -1,4 +1,10 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
+# Commercial license available
+# © Concepts 1996–2026 Miroslav Šotek. All rights reserved.
+# © Code 2020–2026 Miroslav Šotek. All rights reserved.
+# ORCID: 0009-0009-3560-0851
+# Contact: www.anulum.li | protoscience@anulum.li
+# ANULUM — Packages of the profile tools
 # Dependencies of the profile tools: fonttools and brotli draw the text of
 # tools/render_profile_assets.py, defusedxml reads the release feed in
 # tools/profile_feeds.py. The other tools need the standard library only.

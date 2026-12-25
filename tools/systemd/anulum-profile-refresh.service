@@ -1,4 +1,10 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
+# Commercial license available
+# © Concepts 1996–2026 Miroslav Šotek. All rights reserved.
+# © Code 2020–2026 Miroslav Šotek. All rights reserved.
+# ORCID: 0009-0009-3560-0851
+# Contact: www.anulum.li | protoscience@anulum.li
+# ANULUM — Service of the daily refresh
 # Local canonical refresh of github.com/anulum/anulum (README live blocks,
 # PUBLICATIONS.md, verified_at). It commits locally and pushes only its own commits.
 # Install (user unit), from the clone that is to be refreshed:
