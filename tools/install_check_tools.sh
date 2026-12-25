@@ -45,8 +45,8 @@ fetch lychee \
   https://github.com/lycheeverse/lychee/releases/download/lychee-v0.24.2/lychee-x86_64-unknown-linux-gnu.tar.gz \
   1f4e0ef7f6554a6ed33dd7ac144fb2e1bbed98598e7af973042fc5cd43951c9a lychee-x86_64-unknown-linux-gnu/lychee
 fetch vale \
-  https://github.com/errata-ai/vale/releases/download/v3.30.0/vale_3.30.0_Linux_64-bit.tar.gz \
-  7405d6da97dc2484650a96fefad003f844ff968def2d7a816e6953f001ab4819 vale
+  https://github.com/vale-cli/vale/releases/download/v3.33.1/vale_3.33.1_Linux_64-bit.tar.gz \
+  72ea3b5b3fd73a06c036e30327feba0d0f90b76bb0921164be389f3feeea6bf1 vale
 
 download hadolint https://github.com/hadolint/hadolint/releases/download/v2.17.0/hadolint-linux-x86_64 \
   f6b18723466c74b16396a3d9a7018a7822592978a7246ddb6f4e2de1357706b3

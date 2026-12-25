@@ -81,7 +81,7 @@ repos:
         exclude: ^cv/ # the source of the printed CV
       - id: vale
         name: Prose of the English documents
-        entry: .venv/bin/vale --no-wrap
+        entry: .venv/bin/vale --no-wrap --no-skip
         language: system
         types: [markdown]
         exclude: ^(cv/|PUBLICATIONS\.md$|README\.[A-Za-z-]+\.md$)

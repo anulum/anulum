@@ -30,7 +30,7 @@ jobs:
       NODE_OPTIONS: --max-old-space-size=2048
     steps:
       - name: Harden the runner and record its egress
-        uses: step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab # v2.24.0
+        uses: step-security/harden-runner@2729a7c62761011636927c1fdd6ae297c79cf96c # v2.24.1
         with:
           egress-policy: audit
       - name: Check out the exact candidate
@@ -40,7 +40,7 @@ jobs:
       - name: Select the supported Node runtime
         uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
-          node-version: 26.15.0
+          node-version: 26.15.1
       - name: Install the integrity-locked development toolchain
         run: npm ci --ignore-scripts --no-fund
       - name: Verify the full dependency graph and registry provenance
@@ -51,7 +51,7 @@ jobs:
       - name: Check every source and asset licence
         run: >-
           docker run --rm --network none --volume "$GITHUB_WORKSPACE:/data:ro" --workdir /data
-          fsfe/reuse:6.2.0@sha256:85462a75c0f8efda09ddd190b92816b70e7662577c8427429e11e1b9f25a992e lint
+          fsfe/reuse:6.3.0@sha256:2748d04c2adeb747c9a44831bc99a9cbfd7bf7ff6fc371a4b63204944e3e47b6 lint
       - name: Check complete source and data types
         run: node_modules/.bin/tsc -p tsconfig.json
       - name: Lint and document every maintained module and test
