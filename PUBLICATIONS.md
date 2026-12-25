@@ -7,7 +7,7 @@
 [Publications hub on anulum.li](https://anulum.li/papers/) ·
 [Releases and publications feed](https://anulum.li/news/)
 
-Zenodo inventory read on 2026-12-24: 142 records whose creator carries the ORCID
+Zenodo inventory read on 2026-12-25: 142 records whose creator carries the ORCID
 above, 18 of publication type and 124 software archives. "Published"
 on this page means publicly deposited with a resolvable record. It does not imply
 journal acceptance or peer review. Titles are the records' own.
@@ -42,6 +42,7 @@ GitHub releases; the version in this table is the one the cited record represent
 
 | Date | Software | Archived version | DOI |
 |---|---|---:|---|
+| 2026-12-25 | SCPN Phase Orchestrator | v1.7.0 | [10.5281/zenodo.25617715](https://doi.org/10.5281/zenodo.25617715) |
 | 2026-12-23 | FLUCTARA | 0.4.2 | [10.5281/zenodo.25568281](https://doi.org/10.5281/zenodo.25568281) |
 | 2026-12-23 | FLUCTARA | 0.4.1 | [10.5281/zenodo.25568270](https://doi.org/10.5281/zenodo.25568270) |
 | 2026-12-22 | EVIDENCE-MANIFEST-TOOLKIT | v0.1.0 | [10.5281/zenodo.25539422](https://doi.org/10.5281/zenodo.25539422) |
@@ -154,7 +155,6 @@ GitHub releases; the version in this table is the one the cited record represent
 | 2026-12-06 | Probantia Agent Calibration | 0.0.1 | [10.5281/zenodo.24905892](https://doi.org/10.5281/zenodo.24905892) |
 | 2026-12-06 | Probantia | 0.0.1 | [10.5281/zenodo.24905878](https://doi.org/10.5281/zenodo.24905878) |
 | 2026-12-06 | Probantia Admission | 0.0.1 | [10.5281/zenodo.24905849](https://doi.org/10.5281/zenodo.24905849) |
-| 2026-12-06 | SCPN Phase Orchestrator | v1.6.0 | [10.5281/zenodo.24893859](https://doi.org/10.5281/zenodo.24893859) |
 | 2026-12-05 | Director-AI | 4.0.0 | [10.5281/zenodo.24877649](https://doi.org/10.5281/zenodo.24877649) |
 | 2026-12-05 | Remanentia | 0.6.0 | [10.5281/zenodo.24852439](https://doi.org/10.5281/zenodo.24852439) |
 | 2026-12-04 | SCPN Control | 0.25.0 | [10.5281/zenodo.24856117](https://doi.org/10.5281/zenodo.24856117) |

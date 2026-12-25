@@ -244,7 +244,7 @@ GitHub 個人プロフィール概要
 
 ## 現在の重点
 
-<sub>ポートフォリオの状況は <!-- verified-at -->2026-12-24<!-- /verified-at --> に確認しました。</sub>
+<sub>ポートフォリオの状況は <!-- verified-at -->2026-12-25<!-- /verified-at --> に確認しました。</sub>
 
 <table>
   <tr>
@@ -262,6 +262,7 @@ GitHub 個人プロフィール概要
 
 | 日付 | プロジェクト | リリース | 変更 |
 |---|---|---|---|
+| 2026‑12‑24 | SCPN Phase Orchestrator | [v1.7.0](https://github.com/anulum/scpn-phase-orchestrator/releases/tag/v1.7.0) | tools/complexity_ratchet.py measures cyclomatic complexity with ruff. |
 | 2026‑12‑22 | EVIDENCE-MANIFEST-TOOLKIT | [v0.1.0](https://github.com/anulum/evidence-manifest-toolkit/releases/tag/v0.1.0) | First archived source release. |
 | 2026‑12‑22 | SPIKE-FORMAT-BRIDGE | [v0.1.0](https://github.com/anulum/spike-format-bridge/releases/tag/v0.1.0) | First archived source release: the repository validation tooling, the conversion wire schema and the runtime package boundary. |
 | 2026‑12‑21 | SYNAPSE CHANNEL | [v0.99.81](https://github.com/anulum/synapse-channel/releases/tag/v0.99.81) | Synapse Channel 0.99.81 tightens participant memory recall. |
@@ -273,9 +274,8 @@ GitHub 個人プロフィール概要
 | 2026‑12‑06 | Congruentia Benchmark | [v0.1.1](https://github.com/anulum/congruentia-benchmark/releases/tag/v0.1.1) | The README shows the PyPI release with its badge and install command, and VALIDATION states the published release. |
 | 2026‑12‑06 | Probantia | [v0.0.1](https://github.com/anulum/probantia/releases/tag/v0.0.1) | Repository foundation at architecture-only maturity: identity and legal texts, governance, architecture and threat model, native documentation, the seven repository… |
 | 2026‑12‑05 | SCPN Control | [v0.25.0](https://github.com/anulum/scpn-control/releases/tag/v0.25.0) | The owner's brand kit in docs/assets/brand |
-| 2026‑12‑05 | SCPN Phase Orchestrator | [v1.6.0](https://github.com/anulum/scpn-phase-orchestrator/releases/tag/v1.6.0) | receive_target_compilation_receipt() (scpn_phase_orchestrator.adapters.quantum_target_receipt) reads a scpn.quantum.target-compilation-receipt.v1 receipt beside the… |
 
-<sub>公開リポジトリのリリースタグと CHANGELOG、[anulum.li/news](https://anulum.li/news/)、[Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) から 2026-12-24 に生成。</sub>
+<sub>公開リポジトリのリリースタグと CHANGELOG、[anulum.li/news](https://anulum.li/news/)、[Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) から 2026-12-25 に生成。</sub>
 
 <!-- profile-feeds:releases:end -->
 
@@ -287,7 +287,7 @@ GitHub 個人プロフィール概要
 |---|---|---|---|
 | 2026‑10‑11 | Preprint | The calibration epoch as the unit of evidence: preregistered parity-leakage and layout-transfer experiments on IQM Garnet | [10.5281/zenodo.23298119](https://doi.org/10.5281/zenodo.23298119) |
 
-<sub>公開リポジトリのリリースタグと CHANGELOG、[anulum.li/news](https://anulum.li/news/)、[Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) から 2026-12-24 に生成。</sub>
+<sub>公開リポジトリのリリースタグと CHANGELOG、[anulum.li/news](https://anulum.li/news/)、[Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) から 2026-12-25 に生成。</sub>
 
 <!-- profile-feeds:publication:end -->
 
@@ -324,7 +324,7 @@ GitHub 個人プロフィール概要
 
 <!-- profile-catalogue:inventory:start -->
 
-**日付付き一覧:** 2026-12-23
+**日付付き一覧:** 2026-12-25
 
 ポートフォリオのリポジトリは 169 件で、公開 128 件、非公開 6 件、ローカルで初期化済み・未公開 35 件です。別に 3 件のカタログ項目が、パッケージ、モジュール、作業領域、設計上の移行先を示します。すべての作業が進行中です。
 
@@ -428,7 +428,7 @@ ATLAS-REACTORUM を含む 56 件の所属リポジトリ。27 件が公開、29 
 
 | プロジェクト / コンポーネント | 役割と開発段階 | リポジトリ / 公開状況 | 申告ライセンス | 資料日付 |
 |---|---|---|---|---|
-| [SCPN Phase Orchestrator](https://github.com/anulum/scpn-phase-orchestrator)<br><sub>Python library and CLI that maps waveforms, event streams and state changes to phase, measures synchrony and drift, and seals the results as replayable evidence with false-alarm-controlled claim boundaries. Rust kernel (spo-kernel) with optional Go, Julia and Mojo backends.</sub> | 進行中 · package · Released on PyPI; the native kernel spo-kernel ships binary wheels for Linux, macOS and Windows · public repository · リリース 1.6.0 | 公開 | AGPL-3.0-or-later | 2026-11-28 |
+| [SCPN Phase Orchestrator](https://github.com/anulum/scpn-phase-orchestrator)<br><sub>Python library and CLI that maps waveforms, event streams and state changes to phase, measures synchrony and drift, and seals the results as replayable evidence with false-alarm-controlled claim boundaries. Rust kernel (spo-kernel) with optional Go, Julia and Mojo backends.</sub> | 進行中 · package · Released on PyPI; the native kernel spo-kernel ships binary wheels for Linux, macOS and Windows · public repository · リリース 1.7.0 | 公開 | AGPL-3.0-or-later | 2026-11-28 |
 | [SCPN Control](https://github.com/anulum/scpn-control)<br><sub>Research-grade control and validation for fusion plasma control loops: stochastic Petri-net controllers with runtime contracts, connected to equilibrium, transport, disruption, digital-twin and hardware-in-the-loop evidence gates.</sub> | 進行中 · package · Released on PyPI, alpha · public repository · リリース 0.25.0 | 公開 | AGPL-3.0-or-later | 2026-11-28 |
 | SCPN Studio Platform<br><sub>Domain-neutral SDK for standalone scientific studios: evidence bundles, capability manifests, claim boundaries, verification paths and the federation gate.</sub> | 進行中 · package · Released on PyPI, source not public · リリース 0.11.4 | 非公開 | AGPL-3.0-or-later | 2026-11-28 |
 | SCPN Studio<br><sub>Federating Hub for the studios: catalogue, cross-studio evidence audit, honesty-preserving rendering and execution gating, with a web shell that hosts studio panels.</sub> | 進行中 · service · In development (alpha) · not publicly released | 非公開 | AGPL-3.0-or-later | 2026-11-28 |
@@ -649,7 +649,7 @@ ATLAS-REACTORUM を含む 56 件の所属リポジトリ。27 件が公開、29 
 
 <!-- profile-catalogue:packages:start -->
 
-2026-12-23 に PyPI JSON API で 21 件の名称付き配布物を個別確認しました。確認済み一覧であり、アカウント全体の網羅的な索引ではありません。バージョンはパッケージのメタデータで、科学的検証や過去の DOI 版との一致を意味しません。
+2026-12-25 に PyPI JSON API で 21 件の名称付き配布物を個別確認しました。確認済み一覧であり、アカウント全体の網羅的な索引ではありません。バージョンはパッケージのメタデータで、科学的検証や過去の DOI 版との一致を意味しません。
 
 <details>
 <summary><strong>公開配布物</strong> · 21</summary>
@@ -657,7 +657,7 @@ ATLAS-REACTORUM を含む 56 件の所属リポジトリ。27 件が公開、29 
 | PyPI | バージョン |
 |---|---|
 | [synapse-channel](https://pypi.org/project/synapse-channel/) | 0.99.81 |
-| [scpn-phase-orchestrator](https://pypi.org/project/scpn-phase-orchestrator/) | 1.6.0 |
+| [scpn-phase-orchestrator](https://pypi.org/project/scpn-phase-orchestrator/) | 1.7.0 |
 | [spo-kernel](https://pypi.org/project/spo-kernel/) | 0.5.11 |
 | [director-ai](https://pypi.org/project/director-ai/) | 4.0.0 |
 | [director-ai-lite](https://pypi.org/project/director-ai-lite/) | 4.0.0 |

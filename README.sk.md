@@ -244,7 +244,7 @@ Projekty sú zoradené podľa výskumnej skupiny, ktorej patria; každá skupina
 
 ## Aktuálne zameranie
 
-<sub>Stav portfólia overený <!-- verified-at -->2026-12-24<!-- /verified-at -->.</sub>
+<sub>Stav portfólia overený <!-- verified-at -->2026-12-25<!-- /verified-at -->.</sub>
 
 <table>
   <tr>
@@ -262,6 +262,7 @@ Projekty sú zoradené podľa výskumnej skupiny, ktorej patria; každá skupina
 
 | Dátum | Projekt | Vydanie | Zmena |
 |---|---|---|---|
+| 2026‑12‑24 | SCPN Phase Orchestrator | [v1.7.0](https://github.com/anulum/scpn-phase-orchestrator/releases/tag/v1.7.0) | tools/complexity_ratchet.py measures cyclomatic complexity with ruff. |
 | 2026‑12‑22 | EVIDENCE-MANIFEST-TOOLKIT | [v0.1.0](https://github.com/anulum/evidence-manifest-toolkit/releases/tag/v0.1.0) | First archived source release. |
 | 2026‑12‑22 | SPIKE-FORMAT-BRIDGE | [v0.1.0](https://github.com/anulum/spike-format-bridge/releases/tag/v0.1.0) | First archived source release: the repository validation tooling, the conversion wire schema and the runtime package boundary. |
 | 2026‑12‑21 | SYNAPSE CHANNEL | [v0.99.81](https://github.com/anulum/synapse-channel/releases/tag/v0.99.81) | Synapse Channel 0.99.81 tightens participant memory recall. |
@@ -273,9 +274,8 @@ Projekty sú zoradené podľa výskumnej skupiny, ktorej patria; každá skupina
 | 2026‑12‑06 | Congruentia Benchmark | [v0.1.1](https://github.com/anulum/congruentia-benchmark/releases/tag/v0.1.1) | The README shows the PyPI release with its badge and install command, and VALIDATION states the published release. |
 | 2026‑12‑06 | Probantia | [v0.0.1](https://github.com/anulum/probantia/releases/tag/v0.0.1) | Repository foundation at architecture-only maturity: identity and legal texts, governance, architecture and threat model, native documentation, the seven repository… |
 | 2026‑12‑05 | SCPN Control | [v0.25.0](https://github.com/anulum/scpn-control/releases/tag/v0.25.0) | The owner's brand kit in docs/assets/brand |
-| 2026‑12‑05 | SCPN Phase Orchestrator | [v1.6.0](https://github.com/anulum/scpn-phase-orchestrator/releases/tag/v1.6.0) | receive_target_compilation_receipt() (scpn_phase_orchestrator.adapters.quantum_target_receipt) reads a scpn.quantum.target-compilation-receipt.v1 receipt beside the… |
 
-<sub>Vykreslené z tagov vydaní a súborov CHANGELOG verejných repozitárov, z [anulum.li/news](https://anulum.li/news/) a [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) dňa 2026-12-24.</sub>
+<sub>Vykreslené z tagov vydaní a súborov CHANGELOG verejných repozitárov, z [anulum.li/news](https://anulum.li/news/) a [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) dňa 2026-12-25.</sub>
 
 <!-- profile-feeds:releases:end -->
 
@@ -287,7 +287,7 @@ Projekty sú zoradené podľa výskumnej skupiny, ktorej patria; každá skupina
 |---|---|---|---|
 | 2026‑10‑11 | Preprint | The calibration epoch as the unit of evidence: preregistered parity-leakage and layout-transfer experiments on IQM Garnet | [10.5281/zenodo.23298119](https://doi.org/10.5281/zenodo.23298119) |
 
-<sub>Vykreslené z tagov vydaní a súborov CHANGELOG verejných repozitárov, z [anulum.li/news](https://anulum.li/news/) a [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) dňa 2026-12-24.</sub>
+<sub>Vykreslené z tagov vydaní a súborov CHANGELOG verejných repozitárov, z [anulum.li/news](https://anulum.li/news/) a [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) dňa 2026-12-25.</sub>
 
 <!-- profile-feeds:publication:end -->
 
@@ -323,7 +323,7 @@ Neznamenajú akademickú afiliáciu, externú validáciu, financovanie ani ocene
 
 <!-- profile-catalogue:inventory:start -->
 
-**Dátovaný inventár:** 2026-12-23
+**Dátovaný inventár:** 2026-12-25
 
 169 repozitárov portfólia: 128 verejných, 6 súkromných a 35 lokálne inicializovaných, nezverejnených. Ďalších 3 položiek katalógu opisuje balíky, moduly, pracoviská alebo architektonické ciele. Na všetkých sa pracuje.
 
@@ -427,7 +427,7 @@ Technické opisy nižšie citujú anglické zdrojové záznamy. Pomenovaný cie�
 
 | Projekt / komponent | Úloha a fáza vývoja | Repozitár / dostupnosť | Deklarovaná licencia | Dátum zdroja |
 |---|---|---|---|---|
-| [SCPN Phase Orchestrator](https://github.com/anulum/scpn-phase-orchestrator)<br><sub>Python library and CLI that maps waveforms, event streams and state changes to phase, measures synchrony and drift, and seals the results as replayable evidence with false-alarm-controlled claim boundaries. Rust kernel (spo-kernel) with optional Go, Julia and Mojo backends.</sub> | Prebieha · package · Released on PyPI; the native kernel spo-kernel ships binary wheels for Linux, macOS and Windows · public repository · vydanie 1.6.0 | Verejný | AGPL-3.0-or-later | 2026-11-28 |
+| [SCPN Phase Orchestrator](https://github.com/anulum/scpn-phase-orchestrator)<br><sub>Python library and CLI that maps waveforms, event streams and state changes to phase, measures synchrony and drift, and seals the results as replayable evidence with false-alarm-controlled claim boundaries. Rust kernel (spo-kernel) with optional Go, Julia and Mojo backends.</sub> | Prebieha · package · Released on PyPI; the native kernel spo-kernel ships binary wheels for Linux, macOS and Windows · public repository · vydanie 1.7.0 | Verejný | AGPL-3.0-or-later | 2026-11-28 |
 | [SCPN Control](https://github.com/anulum/scpn-control)<br><sub>Research-grade control and validation for fusion plasma control loops: stochastic Petri-net controllers with runtime contracts, connected to equilibrium, transport, disruption, digital-twin and hardware-in-the-loop evidence gates.</sub> | Prebieha · package · Released on PyPI, alpha · public repository · vydanie 0.25.0 | Verejný | AGPL-3.0-or-later | 2026-11-28 |
 | SCPN Studio Platform<br><sub>Domain-neutral SDK for standalone scientific studios: evidence bundles, capability manifests, claim boundaries, verification paths and the federation gate.</sub> | Prebieha · package · Released on PyPI, source not public · vydanie 0.11.4 | Súkromný | AGPL-3.0-or-later | 2026-11-28 |
 | SCPN Studio<br><sub>Federating Hub for the studios: catalogue, cross-studio evidence audit, honesty-preserving rendering and execution gating, with a web shell that hosts studio panels.</sub> | Prebieha · service · In development (alpha) · not publicly released | Súkromný | AGPL-3.0-or-later | 2026-11-28 |
@@ -668,7 +668,7 @@ evaluačné benchmarky a CI.
 
 <!-- profile-catalogue:packages:start -->
 
-21 pomenovaných distribúcií bolo jednotlivo overených cez PyPI JSON API dňa 2026-12-23. Ide o overený zoznam, nie o úplný súpis celého účtu. Verzie sú metadáta balíkov, nie vedecká validácia ani zodpovedajúce historické DOI vydania.
+21 pomenovaných distribúcií bolo jednotlivo overených cez PyPI JSON API dňa 2026-12-25. Ide o overený zoznam, nie o úplný súpis celého účtu. Verzie sú metadáta balíkov, nie vedecká validácia ani zodpovedajúce historické DOI vydania.
 
 <details>
 <summary><strong>Publikované distribúcie</strong> · 21</summary>
@@ -676,7 +676,7 @@ evaluačné benchmarky a CI.
 | PyPI | Verzia |
 |---|---|
 | [synapse-channel](https://pypi.org/project/synapse-channel/) | 0.99.81 |
-| [scpn-phase-orchestrator](https://pypi.org/project/scpn-phase-orchestrator/) | 1.6.0 |
+| [scpn-phase-orchestrator](https://pypi.org/project/scpn-phase-orchestrator/) | 1.7.0 |
 | [spo-kernel](https://pypi.org/project/spo-kernel/) | 0.5.11 |
 | [director-ai](https://pypi.org/project/director-ai/) | 4.0.0 |
 | [director-ai-lite](https://pypi.org/project/director-ai-lite/) | 4.0.0 |

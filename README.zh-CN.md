@@ -244,7 +244,7 @@ GitHub 个人资料概览
 
 ## 当前重点
 
-<sub>项目组合状态于 <!-- verified-at -->2026-12-24<!-- /verified-at --> 验证。</sub>
+<sub>项目组合状态于 <!-- verified-at -->2026-12-25<!-- /verified-at --> 验证。</sub>
 
 <table>
   <tr>
@@ -262,6 +262,7 @@ GitHub 个人资料概览
 
 | 日期 | 项目 | 版本 | 变更 |
 |---|---|---|---|
+| 2026‑12‑24 | SCPN Phase Orchestrator | [v1.7.0](https://github.com/anulum/scpn-phase-orchestrator/releases/tag/v1.7.0) | tools/complexity_ratchet.py measures cyclomatic complexity with ruff. |
 | 2026‑12‑22 | EVIDENCE-MANIFEST-TOOLKIT | [v0.1.0](https://github.com/anulum/evidence-manifest-toolkit/releases/tag/v0.1.0) | First archived source release. |
 | 2026‑12‑22 | SPIKE-FORMAT-BRIDGE | [v0.1.0](https://github.com/anulum/spike-format-bridge/releases/tag/v0.1.0) | First archived source release: the repository validation tooling, the conversion wire schema and the runtime package boundary. |
 | 2026‑12‑21 | SYNAPSE CHANNEL | [v0.99.81](https://github.com/anulum/synapse-channel/releases/tag/v0.99.81) | Synapse Channel 0.99.81 tightens participant memory recall. |
@@ -273,9 +274,8 @@ GitHub 个人资料概览
 | 2026‑12‑06 | Congruentia Benchmark | [v0.1.1](https://github.com/anulum/congruentia-benchmark/releases/tag/v0.1.1) | The README shows the PyPI release with its badge and install command, and VALIDATION states the published release. |
 | 2026‑12‑06 | Probantia | [v0.0.1](https://github.com/anulum/probantia/releases/tag/v0.0.1) | Repository foundation at architecture-only maturity: identity and legal texts, governance, architecture and threat model, native documentation, the seven repository… |
 | 2026‑12‑05 | SCPN Control | [v0.25.0](https://github.com/anulum/scpn-control/releases/tag/v0.25.0) | The owner's brand kit in docs/assets/brand |
-| 2026‑12‑05 | SCPN Phase Orchestrator | [v1.6.0](https://github.com/anulum/scpn-phase-orchestrator/releases/tag/v1.6.0) | receive_target_compilation_receipt() (scpn_phase_orchestrator.adapters.quantum_target_receipt) reads a scpn.quantum.target-compilation-receipt.v1 receipt beside the… |
 
-<sub>根据公开仓库的发布标签和 CHANGELOG 文件、[anulum.li/news](https://anulum.li/news/) 以及 [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) 于 2026-12-24 生成。</sub>
+<sub>根据公开仓库的发布标签和 CHANGELOG 文件、[anulum.li/news](https://anulum.li/news/) 以及 [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) 于 2026-12-25 生成。</sub>
 
 <!-- profile-feeds:releases:end -->
 
@@ -287,7 +287,7 @@ GitHub 个人资料概览
 |---|---|---|---|
 | 2026‑10‑11 | Preprint | The calibration epoch as the unit of evidence: preregistered parity-leakage and layout-transfer experiments on IQM Garnet | [10.5281/zenodo.23298119](https://doi.org/10.5281/zenodo.23298119) |
 
-<sub>根据公开仓库的发布标签和 CHANGELOG 文件、[anulum.li/news](https://anulum.li/news/) 以及 [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) 于 2026-12-24 生成。</sub>
+<sub>根据公开仓库的发布标签和 CHANGELOG 文件、[anulum.li/news](https://anulum.li/news/) 以及 [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) 于 2026-12-25 生成。</sub>
 
 <!-- profile-feeds:publication:end -->
 
@@ -324,7 +324,7 @@ GitHub 个人资料概览
 
 <!-- profile-catalogue:inventory:start -->
 
-**带日期的清单:** 2026-12-23
+**带日期的清单:** 2026-12-25
 
 项目组合共有 169 个仓库：128 个公开、6 个私有、35 个已在本地初始化但尚未公开。另有 3 个目录条目说明软件包、模块、工作区或架构目标。所有工作均在进行中。
 
@@ -428,7 +428,7 @@ GitHub 个人资料概览
 
 | 项目 / 组件 | 职责与开发阶段 | 仓库 / 可用性 | 声明许可证 | 来源日期 |
 |---|---|---|---|---|
-| [SCPN Phase Orchestrator](https://github.com/anulum/scpn-phase-orchestrator)<br><sub>Python library and CLI that maps waveforms, event streams and state changes to phase, measures synchrony and drift, and seals the results as replayable evidence with false-alarm-controlled claim boundaries. Rust kernel (spo-kernel) with optional Go, Julia and Mojo backends.</sub> | 进行中 · package · Released on PyPI; the native kernel spo-kernel ships binary wheels for Linux, macOS and Windows · public repository · 发布 1.6.0 | 公开 | AGPL-3.0-or-later | 2026-11-28 |
+| [SCPN Phase Orchestrator](https://github.com/anulum/scpn-phase-orchestrator)<br><sub>Python library and CLI that maps waveforms, event streams and state changes to phase, measures synchrony and drift, and seals the results as replayable evidence with false-alarm-controlled claim boundaries. Rust kernel (spo-kernel) with optional Go, Julia and Mojo backends.</sub> | 进行中 · package · Released on PyPI; the native kernel spo-kernel ships binary wheels for Linux, macOS and Windows · public repository · 发布 1.7.0 | 公开 | AGPL-3.0-or-later | 2026-11-28 |
 | [SCPN Control](https://github.com/anulum/scpn-control)<br><sub>Research-grade control and validation for fusion plasma control loops: stochastic Petri-net controllers with runtime contracts, connected to equilibrium, transport, disruption, digital-twin and hardware-in-the-loop evidence gates.</sub> | 进行中 · package · Released on PyPI, alpha · public repository · 发布 0.25.0 | 公开 | AGPL-3.0-or-later | 2026-11-28 |
 | SCPN Studio Platform<br><sub>Domain-neutral SDK for standalone scientific studios: evidence bundles, capability manifests, claim boundaries, verification paths and the federation gate.</sub> | 进行中 · package · Released on PyPI, source not public · 发布 0.11.4 | 私有 | AGPL-3.0-or-later | 2026-11-28 |
 | SCPN Studio<br><sub>Federating Hub for the studios: catalogue, cross-studio evidence audit, honesty-preserving rendering and execution gating, with a web shell that hosts studio panels.</sub> | 进行中 · service · In development (alpha) · not publicly released | 私有 | AGPL-3.0-or-later | 2026-11-28 |
@@ -649,7 +649,7 @@ GitHub 个人资料概览
 
 <!-- profile-catalogue:packages:start -->
 
-于 2026-12-23 通过 PyPI JSON API 分别检查了 21 个具名发行包。这是经过核验的列表，并非整个账户的完整索引。版本属于软件包元数据，不代表科学验证，也不等于历史 DOI 发布版本。
+于 2026-12-25 通过 PyPI JSON API 分别检查了 21 个具名发行包。这是经过核验的列表，并非整个账户的完整索引。版本属于软件包元数据，不代表科学验证，也不等于历史 DOI 发布版本。
 
 <details>
 <summary><strong>已发布发行包</strong> · 21</summary>
@@ -657,7 +657,7 @@ GitHub 个人资料概览
 | PyPI | 版本 |
 |---|---|
 | [synapse-channel](https://pypi.org/project/synapse-channel/) | 0.99.81 |
-| [scpn-phase-orchestrator](https://pypi.org/project/scpn-phase-orchestrator/) | 1.6.0 |
+| [scpn-phase-orchestrator](https://pypi.org/project/scpn-phase-orchestrator/) | 1.7.0 |
 | [spo-kernel](https://pypi.org/project/spo-kernel/) | 0.5.11 |
 | [director-ai](https://pypi.org/project/director-ai/) | 4.0.0 |
 | [director-ai-lite](https://pypi.org/project/director-ai-lite/) | 4.0.0 |

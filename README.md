@@ -244,7 +244,7 @@ Projects are grouped by the research group that owns them, each group under its 
 
 ## Current focus
 
-<sub>Portfolio state verified <!-- verified-at -->2026-12-24<!-- /verified-at -->.</sub>
+<sub>Portfolio state verified <!-- verified-at -->2026-12-25<!-- /verified-at -->.</sub>
 
 <table>
   <tr>
@@ -262,6 +262,7 @@ Projects are grouped by the research group that owns them, each group under its 
 
 | Date | Project | Release | Change |
 |---|---|---|---|
+| 2026‑12‑24 | SCPN Phase Orchestrator | [v1.7.0](https://github.com/anulum/scpn-phase-orchestrator/releases/tag/v1.7.0) | tools/complexity_ratchet.py measures cyclomatic complexity with ruff. |
 | 2026‑12‑22 | EVIDENCE-MANIFEST-TOOLKIT | [v0.1.0](https://github.com/anulum/evidence-manifest-toolkit/releases/tag/v0.1.0) | First archived source release. |
 | 2026‑12‑22 | SPIKE-FORMAT-BRIDGE | [v0.1.0](https://github.com/anulum/spike-format-bridge/releases/tag/v0.1.0) | First archived source release: the repository validation tooling, the conversion wire schema and the runtime package boundary. |
 | 2026‑12‑21 | SYNAPSE CHANNEL | [v0.99.81](https://github.com/anulum/synapse-channel/releases/tag/v0.99.81) | Synapse Channel 0.99.81 tightens participant memory recall. |
@@ -273,9 +274,8 @@ Projects are grouped by the research group that owns them, each group under its 
 | 2026‑12‑06 | Congruentia Benchmark | [v0.1.1](https://github.com/anulum/congruentia-benchmark/releases/tag/v0.1.1) | The README shows the PyPI release with its badge and install command, and VALIDATION states the published release. |
 | 2026‑12‑06 | Probantia | [v0.0.1](https://github.com/anulum/probantia/releases/tag/v0.0.1) | Repository foundation at architecture-only maturity: identity and legal texts, governance, architecture and threat model, native documentation, the seven repository… |
 | 2026‑12‑05 | SCPN Control | [v0.25.0](https://github.com/anulum/scpn-control/releases/tag/v0.25.0) | The owner's brand kit in docs/assets/brand |
-| 2026‑12‑05 | SCPN Phase Orchestrator | [v1.6.0](https://github.com/anulum/scpn-phase-orchestrator/releases/tag/v1.6.0) | receive_target_compilation_receipt() (scpn_phase_orchestrator.adapters.quantum_target_receipt) reads a scpn.quantum.target-compilation-receipt.v1 receipt beside the… |
 
-<sub>Rendered from the public repositories' release tags and CHANGELOG files, [anulum.li/news](https://anulum.li/news/) and [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) on 2026-12-24.</sub>
+<sub>Rendered from the public repositories' release tags and CHANGELOG files, [anulum.li/news](https://anulum.li/news/) and [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) on 2026-12-25.</sub>
 
 <!-- profile-feeds:releases:end -->
 
@@ -287,7 +287,7 @@ Projects are grouped by the research group that owns them, each group under its 
 |---|---|---|---|
 | 2026‑10‑11 | Preprint | The calibration epoch as the unit of evidence: preregistered parity-leakage and layout-transfer experiments on IQM Garnet | [10.5281/zenodo.23298119](https://doi.org/10.5281/zenodo.23298119) |
 
-<sub>Rendered from the public repositories' release tags and CHANGELOG files, [anulum.li/news](https://anulum.li/news/) and [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) on 2026-12-24.</sub>
+<sub>Rendered from the public repositories' release tags and CHANGELOG files, [anulum.li/news](https://anulum.li/news/) and [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) on 2026-12-25.</sub>
 
 <!-- profile-feeds:publication:end -->
 
@@ -323,7 +323,7 @@ These arrows are declared optional software interfaces from the group architectu
 
 <!-- profile-catalogue:inventory:start -->
 
-**Dated inventory:** 2026-12-23
+**Dated inventory:** 2026-12-25
 
 169 portfolio repositories: 128 public, 6 private, 35 locally initialised and unpublished. A further 3 catalogue entries describe packages, modules, workspaces or architecture destinations. All work is in progress.
 
@@ -427,7 +427,7 @@ Four products of equal standing. Control and Phase Orchestrator are public; Stud
 
 | Project / component | Role and development stage | Repository / availability | Declared licence | Source date |
 |---|---|---|---|---|
-| [SCPN Phase Orchestrator](https://github.com/anulum/scpn-phase-orchestrator)<br><sub>Python library and CLI that maps waveforms, event streams and state changes to phase, measures synchrony and drift, and seals the results as replayable evidence with false-alarm-controlled claim boundaries. Rust kernel (spo-kernel) with optional Go, Julia and Mojo backends.</sub> | In progress · package · Released on PyPI; the native kernel spo-kernel ships binary wheels for Linux, macOS and Windows · public repository · release 1.6.0 | Public | AGPL-3.0-or-later | 2026-11-28 |
+| [SCPN Phase Orchestrator](https://github.com/anulum/scpn-phase-orchestrator)<br><sub>Python library and CLI that maps waveforms, event streams and state changes to phase, measures synchrony and drift, and seals the results as replayable evidence with false-alarm-controlled claim boundaries. Rust kernel (spo-kernel) with optional Go, Julia and Mojo backends.</sub> | In progress · package · Released on PyPI; the native kernel spo-kernel ships binary wheels for Linux, macOS and Windows · public repository · release 1.7.0 | Public | AGPL-3.0-or-later | 2026-11-28 |
 | [SCPN Control](https://github.com/anulum/scpn-control)<br><sub>Research-grade control and validation for fusion plasma control loops: stochastic Petri-net controllers with runtime contracts, connected to equilibrium, transport, disruption, digital-twin and hardware-in-the-loop evidence gates.</sub> | In progress · package · Released on PyPI, alpha · public repository · release 0.25.0 | Public | AGPL-3.0-or-later | 2026-11-28 |
 | SCPN Studio Platform<br><sub>Domain-neutral SDK for standalone scientific studios: evidence bundles, capability manifests, claim boundaries, verification paths and the federation gate.</sub> | In progress · package · Released on PyPI, source not public · release 0.11.4 | Private | AGPL-3.0-or-later | 2026-11-28 |
 | SCPN Studio<br><sub>Federating Hub for the studios: catalogue, cross-studio evidence audit, honesty-preserving rendering and execution gating, with a web shell that hosts studio panels.</sub> | In progress · service · In development (alpha) · not publicly released | Private | AGPL-3.0-or-later | 2026-11-28 |
@@ -669,7 +669,7 @@ time for the agent fleet, evaluation benchmarks and CI.
 
 <!-- profile-catalogue:packages:start -->
 
-21 named distributions checked individually against the PyPI JSON API on 2026-12-23. This is a verified list, not a claim that the entire account has been exhaustively indexed. Versions are package metadata, not scientific validation or matched historical DOI releases.
+21 named distributions checked individually against the PyPI JSON API on 2026-12-25. This is a verified list, not a claim that the entire account has been exhaustively indexed. Versions are package metadata, not scientific validation or matched historical DOI releases.
 
 <details>
 <summary><strong>Published distributions</strong> · 21</summary>
@@ -677,7 +677,7 @@ time for the agent fleet, evaluation benchmarks and CI.
 | PyPI | Version |
 |---|---|
 | [synapse-channel](https://pypi.org/project/synapse-channel/) | 0.99.81 |
-| [scpn-phase-orchestrator](https://pypi.org/project/scpn-phase-orchestrator/) | 1.6.0 |
+| [scpn-phase-orchestrator](https://pypi.org/project/scpn-phase-orchestrator/) | 1.7.0 |
 | [spo-kernel](https://pypi.org/project/spo-kernel/) | 0.5.11 |
 | [director-ai](https://pypi.org/project/director-ai/) | 4.0.0 |
 | [director-ai-lite](https://pypi.org/project/director-ai-lite/) | 4.0.0 |

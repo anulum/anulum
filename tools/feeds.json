@@ -1,6 +1,13 @@
 {
-  "fetched_at": "2026-12-24",
+  "fetched_at": "2026-12-25",
   "releases": [
+    {
+      "date": "2026-12-24",
+      "project": "SCPN Phase Orchestrator",
+      "version": "v1.7.0",
+      "link": "https://github.com/anulum/scpn-phase-orchestrator/releases/tag/v1.7.0",
+      "headline": "tools/complexity_ratchet.py measures cyclomatic complexity with ruff."
+    },
     {
       "date": "2026-12-22",
       "project": "EVIDENCE-MANIFEST-TOOLKIT",
@@ -77,13 +84,6 @@
       "version": "v0.25.0",
       "link": "https://github.com/anulum/scpn-control/releases/tag/v0.25.0",
       "headline": "The owner's brand kit in docs/assets/brand"
-    },
-    {
-      "date": "2026-12-05",
-      "project": "SCPN Phase Orchestrator",
-      "version": "v1.6.0",
-      "link": "https://github.com/anulum/scpn-phase-orchestrator/releases/tag/v1.6.0",
-      "headline": "receive_target_compilation_receipt() (scpn_phase_orchestrator.adapters.quantum_target_receipt) reads a scpn.quantum.target-compilation-receipt.v1 receipt beside the…"
     }
   ],
   "news": [
@@ -152,6 +152,17 @@
     }
   ],
   "zenodo": [
+    {
+      "id": 25617715,
+      "doi": "10.5281/zenodo.25617715",
+      "conceptdoi": "10.5281/zenodo.18820849",
+      "title": "SCPN Phase Orchestrator: Domain-Agnostic Coherence Control Compiler",
+      "date": "2026-12-25",
+      "type": "software/",
+      "version": "v1.7.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/scpn-phase-orchestrator"
+    },
     {
       "id": 25568281,
       "doi": "10.5281/zenodo.25568281",
@@ -1383,17 +1394,6 @@
       "version": "0.0.1",
       "license": "agpl-3.0-or-later",
       "repository": "https://github.com/anulum/probantia-admission"
-    },
-    {
-      "id": 24893859,
-      "doi": "10.5281/zenodo.24893859",
-      "conceptdoi": "10.5281/zenodo.18820849",
-      "title": "SCPN Phase Orchestrator: Domain-Agnostic Coherence Control Compiler",
-      "date": "2026-12-06",
-      "type": "software/",
-      "version": "v1.6.0",
-      "license": "agpl-3.0-or-later",
-      "repository": "https://github.com/anulum/scpn-fusion-core"
     },
     {
       "id": 24877649,
