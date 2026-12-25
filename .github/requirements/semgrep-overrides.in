@@ -6,5 +6,9 @@
 # Contact: www.anulum.li | protoscience@anulum.li
 # ANULUM — Repaired versions of two packages that Semgrep 1.190.0 holds at versions
 # with published advisories; the install step uses --no-deps for this reason
+#
+# Open advisory: anyio 4.16.0, GHSA-g36m-r6gw-cj73 (high), without a repaired version on 2026-12-25.
+# It concerns a command given as a single path. In this lock only mcp starts programs through
+# anyio, and it passes every command as a list. Read again by 2027-01-25.
 mcp==1.30.0
 wcmatch==13.0.2
