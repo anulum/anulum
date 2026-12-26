@@ -244,7 +244,7 @@ GitHub 个人资料概览
 
 ## 当前重点
 
-<sub>项目组合状态于 <!-- verified-at -->2026-12-25<!-- /verified-at --> 验证。</sub>
+<sub>项目组合状态于 <!-- verified-at -->2026-12-26<!-- /verified-at --> 验证。</sub>
 
 <table>
   <tr>
@@ -262,9 +262,9 @@ GitHub 个人资料概览
 
 | 日期 | 项目 | 版本 | 变更 |
 |---|---|---|---|
+| 2026‑12‑25 | SPIKE-LOG | [v0.1.1](https://github.com/anulum/spike-log/releases/tag/v0.1.1) | The README shows the DOI of the archived 0.1.0 release, 10.5281/zenodo.25508438 for all versions. |
 | 2026‑12‑24 | SCPN Phase Orchestrator | [v1.7.0](https://github.com/anulum/scpn-phase-orchestrator/releases/tag/v1.7.0) | tools/complexity_ratchet.py measures cyclomatic complexity with ruff. |
 | 2026‑12‑22 | EVIDENCE-MANIFEST-TOOLKIT | [v0.1.0](https://github.com/anulum/evidence-manifest-toolkit/releases/tag/v0.1.0) | First archived source release. |
-| 2026‑12‑22 | SPIKE-FORMAT-BRIDGE | [v0.1.0](https://github.com/anulum/spike-format-bridge/releases/tag/v0.1.0) | First archived source release: the repository validation tooling, the conversion wire schema and the runtime package boundary. |
 | 2026‑12‑21 | SYNAPSE CHANNEL | [v0.99.81](https://github.com/anulum/synapse-channel/releases/tag/v0.99.81) | Synapse Channel 0.99.81 tightens participant memory recall. |
 | 2026‑12‑20 | Synapse Channel Fleet | [v0.15.2](https://github.com/anulum/synapse-channel-fleet/releases/tag/v0.15.2) | Changelog news fragments with towncrier. |
 | 2026‑12‑13 | SCPN Quantum Control | [v1.4.1](https://github.com/anulum/scpn-quantum-control/releases/tag/v1.4.1) | A corrective release for one input-validation defect of 1.4.0. |
@@ -275,7 +275,7 @@ GitHub 个人资料概览
 | 2026‑12‑06 | Probantia | [v0.0.1](https://github.com/anulum/probantia/releases/tag/v0.0.1) | Repository foundation at architecture-only maturity: identity and legal texts, governance, architecture and threat model, native documentation, the seven repository… |
 | 2026‑12‑05 | SCPN Control | [v0.25.0](https://github.com/anulum/scpn-control/releases/tag/v0.25.0) | The owner's brand kit in docs/assets/brand |
 
-<sub>根据公开仓库的发布标签和 CHANGELOG 文件、[anulum.li/news](https://anulum.li/news/) 以及 [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) 于 2026-12-25 生成。</sub>
+<sub>根据公开仓库的发布标签和 CHANGELOG 文件、[anulum.li/news](https://anulum.li/news/) 以及 [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) 于 2026-12-26 生成。</sub>
 
 <!-- profile-feeds:releases:end -->
 
@@ -287,7 +287,7 @@ GitHub 个人资料概览
 |---|---|---|---|
 | 2026‑10‑11 | Preprint | The calibration epoch as the unit of evidence: preregistered parity-leakage and layout-transfer experiments on IQM Garnet | [10.5281/zenodo.23298119](https://doi.org/10.5281/zenodo.23298119) |
 
-<sub>根据公开仓库的发布标签和 CHANGELOG 文件、[anulum.li/news](https://anulum.li/news/) 以及 [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) 于 2026-12-25 生成。</sub>
+<sub>根据公开仓库的发布标签和 CHANGELOG 文件、[anulum.li/news](https://anulum.li/news/) 以及 [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) 于 2026-12-26 生成。</sub>
 
 <!-- profile-feeds:publication:end -->
 
@@ -324,7 +324,7 @@ GitHub 个人资料概览
 
 <!-- profile-catalogue:inventory:start -->
 
-**带日期的清单:** 2026-12-25
+**带日期的清单:** 2026-12-26
 
 项目组合共有 169 个仓库：128 个公开、6 个私有、35 个已在本地初始化但尚未公开。另有 3 个目录条目说明软件包、模块、工作区或架构目标。所有工作均在进行中。
 
@@ -489,7 +489,7 @@ GitHub 个人资料概览
 | [SC-NC-RESEARCH](https://github.com/anulum/sc-nc-research)<br><sub>Named hypotheses, contextual experiments and research workloads with explicit source, purpose, uncertainty and disposition.</sub> | 进行中 · component · Architecture documented · scaffold · extraction planned · 发布 0.1.0 | 公开 | AGPL-3.0-or-later | 2026-12-04 |
 | [SC-NC-BENCH](https://github.com/anulum/sc-nc-bench)<br><sub>Versioned neuromorphic workloads, public-runtime comparison adapters, profiling, and energy accounting that keeps measured and estimated figures apart; shared evidence execution protocols remain separately owned.</sub> | 进行中 · component · Architecture documented · scaffold · extraction planned · 发布 0.1.0 | 公开 | AGPL-3.0-or-later | 2026-12-04 |
 | [MODEL-PROVENANCE-PACK](https://github.com/anulum/model-provenance-pack)<br><sub>Training, conversion and quantisation provenance tied to evidence.</sub> | 进行中 · tool · Architecture documented · scaffold · implementation planned · 发布 0.1.0 | 公开 | AGPL-3.0-or-later | 2026-12-04 |
-| [SPIKE-LOG](https://github.com/anulum/spike-log)<br><sub>Event-stream containers, integrity checks and replay.</sub> | 进行中 · tool · Architecture stage · bounded payload codecs, versioned container schema, recording, slicing and linked slice verification · live capture and replay scheduling open · 发布 0.1.0 | 公开 | AGPL-3.0-or-later | 2026-12-04 |
+| [SPIKE-LOG](https://github.com/anulum/spike-log)<br><sub>Event-stream containers, integrity checks and replay.</sub> | 进行中 · tool · Architecture stage · bounded payload codecs, versioned container schema, recording, slicing and linked slice verification · live capture and replay scheduling open · 发布 0.1.1 | 公开 | AGPL-3.0-or-later | 2026-12-04 |
 | [SPIKE-FORMAT-BRIDGE](https://github.com/anulum/spike-format-bridge)<br><sub>Event-format conversion with round-trip and loss evidence.</sub> | 进行中 · tool · Architecture documented · typed package foundation, conversion schema and bounded offline validator · conversion commands remain planned · 发布 0.1.0 | 公开 | AGPL-3.0-or-later | 2026-12-04 |
 | [SPIKE-CODEC-BENCH](https://github.com/anulum/spike-codec-bench)<br><sub>Compression ratio, distortion and computational cost measurements.</sub> | 进行中 · tool · Architecture documented · scaffold · implementation planned · 发布 0.1.0 | 公开 | AGPL-3.0-or-later | 2026-12-04 |
 | [SPIKE-ENCODER-CHARACTERISER](https://github.com/anulum/spike-encoder-characteriser)<br><sub>Sensor-to-spike quality, rate and latency characterisation.</sub> | 进行中 · tool · Architecture documented · scaffold · implementation planned · 发布 0.1.0 | 公开 | AGPL-3.0-or-later | 2026-12-04 |
@@ -649,7 +649,7 @@ GitHub 个人资料概览
 
 <!-- profile-catalogue:packages:start -->
 
-于 2026-12-25 通过 PyPI JSON API 分别检查了 21 个具名发行包。这是经过核验的列表，并非整个账户的完整索引。版本属于软件包元数据，不代表科学验证，也不等于历史 DOI 发布版本。
+于 2026-12-26 通过 PyPI JSON API 分别检查了 21 个具名发行包。这是经过核验的列表，并非整个账户的完整索引。版本属于软件包元数据，不代表科学验证，也不等于历史 DOI 发布版本。
 
 <details>
 <summary><strong>已发布发行包</strong> · 21</summary>

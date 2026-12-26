@@ -1,6 +1,13 @@
 {
-  "fetched_at": "2026-12-25",
+  "fetched_at": "2026-12-26",
   "releases": [
+    {
+      "date": "2026-12-25",
+      "project": "SPIKE-LOG",
+      "version": "v0.1.1",
+      "link": "https://github.com/anulum/spike-log/releases/tag/v0.1.1",
+      "headline": "The README shows the DOI of the archived 0.1.0 release, 10.5281/zenodo.25508438 for all versions."
+    },
     {
       "date": "2026-12-24",
       "project": "SCPN Phase Orchestrator",
@@ -14,13 +21,6 @@
       "version": "v0.1.0",
       "link": "https://github.com/anulum/evidence-manifest-toolkit/releases/tag/v0.1.0",
       "headline": "First archived source release."
-    },
-    {
-      "date": "2026-12-22",
-      "project": "SPIKE-FORMAT-BRIDGE",
-      "version": "v0.1.0",
-      "link": "https://github.com/anulum/spike-format-bridge/releases/tag/v0.1.0",
-      "headline": "First archived source release: the repository validation tooling, the conversion wire schema and the runtime package boundary."
     },
     {
       "date": "2026-12-21",
@@ -153,6 +153,17 @@
   ],
   "zenodo": [
     {
+      "id": 25630772,
+      "doi": "10.5281/zenodo.25630772",
+      "conceptdoi": "10.5281/zenodo.25508438",
+      "title": "SC NEUROMORPHIC COMPUTING SYSTEMS Spike Log",
+      "date": "2026-12-25",
+      "type": "software/",
+      "version": "v0.1.1",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/spike-log"
+    },
+    {
       "id": 25617715,
       "doi": "10.5281/zenodo.25617715",
       "conceptdoi": "10.5281/zenodo.18820849",
@@ -217,17 +228,6 @@
       "version": "0.99.81",
       "license": "agpl-3.0-or-later",
       "repository": "https://github.com/anulum/synapse-channel"
-    },
-    {
-      "id": 25508439,
-      "doi": "10.5281/zenodo.25508439",
-      "conceptdoi": "10.5281/zenodo.25508438",
-      "title": "SC NEUROMORPHIC COMPUTING SYSTEMS Spike Log",
-      "date": "2026-12-22",
-      "type": "software/",
-      "version": "v0.1.0",
-      "license": "agpl-3.0-or-later",
-      "repository": "https://github.com/anulum/spike-log"
     },
     {
       "id": 25444584,

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.3.0",
-  "verified_at": "2026-12-25",
+  "verified_at": "2026-12-26",
   "profile": {
     "name": "Miroslav Šotek",
     "github": "https://github.com/anulum",
@@ -1372,7 +1372,7 @@
     "17508894": "Preview edition",
     "17419678": "Public index edition"
   },
-  "catalogue_as_of": "2026-12-25",
+  "catalogue_as_of": "2026-12-26",
   "catalogue": [
     {
       "id": "ATLAS-REACTORUM",
@@ -2975,7 +2975,7 @@
       "url": "https://github.com/anulum/spike-log",
       "local_repository": true,
       "repository": true,
-      "release": "0.1.0",
+      "release": "0.1.1",
       "shared_with": []
     },
     {

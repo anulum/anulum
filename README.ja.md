@@ -244,7 +244,7 @@ GitHub 個人プロフィール概要
 
 ## 現在の重点
 
-<sub>ポートフォリオの状況は <!-- verified-at -->2026-12-25<!-- /verified-at --> に確認しました。</sub>
+<sub>ポートフォリオの状況は <!-- verified-at -->2026-12-26<!-- /verified-at --> に確認しました。</sub>
 
 <table>
   <tr>
@@ -262,9 +262,9 @@ GitHub 個人プロフィール概要
 
 | 日付 | プロジェクト | リリース | 変更 |
 |---|---|---|---|
+| 2026‑12‑25 | SPIKE-LOG | [v0.1.1](https://github.com/anulum/spike-log/releases/tag/v0.1.1) | The README shows the DOI of the archived 0.1.0 release, 10.5281/zenodo.25508438 for all versions. |
 | 2026‑12‑24 | SCPN Phase Orchestrator | [v1.7.0](https://github.com/anulum/scpn-phase-orchestrator/releases/tag/v1.7.0) | tools/complexity_ratchet.py measures cyclomatic complexity with ruff. |
 | 2026‑12‑22 | EVIDENCE-MANIFEST-TOOLKIT | [v0.1.0](https://github.com/anulum/evidence-manifest-toolkit/releases/tag/v0.1.0) | First archived source release. |
-| 2026‑12‑22 | SPIKE-FORMAT-BRIDGE | [v0.1.0](https://github.com/anulum/spike-format-bridge/releases/tag/v0.1.0) | First archived source release: the repository validation tooling, the conversion wire schema and the runtime package boundary. |
 | 2026‑12‑21 | SYNAPSE CHANNEL | [v0.99.81](https://github.com/anulum/synapse-channel/releases/tag/v0.99.81) | Synapse Channel 0.99.81 tightens participant memory recall. |
 | 2026‑12‑20 | Synapse Channel Fleet | [v0.15.2](https://github.com/anulum/synapse-channel-fleet/releases/tag/v0.15.2) | Changelog news fragments with towncrier. |
 | 2026‑12‑13 | SCPN Quantum Control | [v1.4.1](https://github.com/anulum/scpn-quantum-control/releases/tag/v1.4.1) | A corrective release for one input-validation defect of 1.4.0. |
@@ -275,7 +275,7 @@ GitHub 個人プロフィール概要
 | 2026‑12‑06 | Probantia | [v0.0.1](https://github.com/anulum/probantia/releases/tag/v0.0.1) | Repository foundation at architecture-only maturity: identity and legal texts, governance, architecture and threat model, native documentation, the seven repository… |
 | 2026‑12‑05 | SCPN Control | [v0.25.0](https://github.com/anulum/scpn-control/releases/tag/v0.25.0) | The owner's brand kit in docs/assets/brand |
 
-<sub>公開リポジトリのリリースタグと CHANGELOG、[anulum.li/news](https://anulum.li/news/)、[Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) から 2026-12-25 に生成。</sub>
+<sub>公開リポジトリのリリースタグと CHANGELOG、[anulum.li/news](https://anulum.li/news/)、[Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) から 2026-12-26 に生成。</sub>
 
 <!-- profile-feeds:releases:end -->
 
@@ -287,7 +287,7 @@ GitHub 個人プロフィール概要
 |---|---|---|---|
 | 2026‑10‑11 | Preprint | The calibration epoch as the unit of evidence: preregistered parity-leakage and layout-transfer experiments on IQM Garnet | [10.5281/zenodo.23298119](https://doi.org/10.5281/zenodo.23298119) |
 
-<sub>公開リポジトリのリリースタグと CHANGELOG、[anulum.li/news](https://anulum.li/news/)、[Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) から 2026-12-25 に生成。</sub>
+<sub>公開リポジトリのリリースタグと CHANGELOG、[anulum.li/news](https://anulum.li/news/)、[Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) から 2026-12-26 に生成。</sub>
 
 <!-- profile-feeds:publication:end -->
 
@@ -324,7 +324,7 @@ GitHub 個人プロフィール概要
 
 <!-- profile-catalogue:inventory:start -->
 
-**日付付き一覧:** 2026-12-25
+**日付付き一覧:** 2026-12-26
 
 ポートフォリオのリポジトリは 169 件で、公開 128 件、非公開 6 件、ローカルで初期化済み・未公開 35 件です。別に 3 件のカタログ項目が、パッケージ、モジュール、作業領域、設計上の移行先を示します。すべての作業が進行中です。
 
@@ -489,7 +489,7 @@ ATLAS-REACTORUM を含む 56 件の所属リポジトリ。27 件が公開、29 
 | [SC-NC-RESEARCH](https://github.com/anulum/sc-nc-research)<br><sub>Named hypotheses, contextual experiments and research workloads with explicit source, purpose, uncertainty and disposition.</sub> | 進行中 · component · Architecture documented · scaffold · extraction planned · リリース 0.1.0 | 公開 | AGPL-3.0-or-later | 2026-12-04 |
 | [SC-NC-BENCH](https://github.com/anulum/sc-nc-bench)<br><sub>Versioned neuromorphic workloads, public-runtime comparison adapters, profiling, and energy accounting that keeps measured and estimated figures apart; shared evidence execution protocols remain separately owned.</sub> | 進行中 · component · Architecture documented · scaffold · extraction planned · リリース 0.1.0 | 公開 | AGPL-3.0-or-later | 2026-12-04 |
 | [MODEL-PROVENANCE-PACK](https://github.com/anulum/model-provenance-pack)<br><sub>Training, conversion and quantisation provenance tied to evidence.</sub> | 進行中 · tool · Architecture documented · scaffold · implementation planned · リリース 0.1.0 | 公開 | AGPL-3.0-or-later | 2026-12-04 |
-| [SPIKE-LOG](https://github.com/anulum/spike-log)<br><sub>Event-stream containers, integrity checks and replay.</sub> | 進行中 · tool · Architecture stage · bounded payload codecs, versioned container schema, recording, slicing and linked slice verification · live capture and replay scheduling open · リリース 0.1.0 | 公開 | AGPL-3.0-or-later | 2026-12-04 |
+| [SPIKE-LOG](https://github.com/anulum/spike-log)<br><sub>Event-stream containers, integrity checks and replay.</sub> | 進行中 · tool · Architecture stage · bounded payload codecs, versioned container schema, recording, slicing and linked slice verification · live capture and replay scheduling open · リリース 0.1.1 | 公開 | AGPL-3.0-or-later | 2026-12-04 |
 | [SPIKE-FORMAT-BRIDGE](https://github.com/anulum/spike-format-bridge)<br><sub>Event-format conversion with round-trip and loss evidence.</sub> | 進行中 · tool · Architecture documented · typed package foundation, conversion schema and bounded offline validator · conversion commands remain planned · リリース 0.1.0 | 公開 | AGPL-3.0-or-later | 2026-12-04 |
 | [SPIKE-CODEC-BENCH](https://github.com/anulum/spike-codec-bench)<br><sub>Compression ratio, distortion and computational cost measurements.</sub> | 進行中 · tool · Architecture documented · scaffold · implementation planned · リリース 0.1.0 | 公開 | AGPL-3.0-or-later | 2026-12-04 |
 | [SPIKE-ENCODER-CHARACTERISER](https://github.com/anulum/spike-encoder-characteriser)<br><sub>Sensor-to-spike quality, rate and latency characterisation.</sub> | 進行中 · tool · Architecture documented · scaffold · implementation planned · リリース 0.1.0 | 公開 | AGPL-3.0-or-later | 2026-12-04 |
@@ -649,7 +649,7 @@ ATLAS-REACTORUM を含む 56 件の所属リポジトリ。27 件が公開、29 
 
 <!-- profile-catalogue:packages:start -->
 
-2026-12-25 に PyPI JSON API で 21 件の名称付き配布物を個別確認しました。確認済み一覧であり、アカウント全体の網羅的な索引ではありません。バージョンはパッケージのメタデータで、科学的検証や過去の DOI 版との一致を意味しません。
+2026-12-26 に PyPI JSON API で 21 件の名称付き配布物を個別確認しました。確認済み一覧であり、アカウント全体の網羅的な索引ではありません。バージョンはパッケージのメタデータで、科学的検証や過去の DOI 版との一致を意味しません。
 
 <details>
 <summary><strong>公開配布物</strong> · 21</summary>
