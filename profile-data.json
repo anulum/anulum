@@ -1,6 +1,6 @@
 {
   "schema_version": "1.3.0",
-  "verified_at": "2026-12-26",
+  "verified_at": "2026-12-27",
   "profile": {
     "name": "Miroslav Šotek",
     "github": "https://github.com/anulum",
@@ -1372,7 +1372,7 @@
     "17508894": "Preview edition",
     "17419678": "Public index edition"
   },
-  "catalogue_as_of": "2026-12-26",
+  "catalogue_as_of": "2026-12-27",
   "catalogue": [
     {
       "id": "ATLAS-REACTORUM",
@@ -2340,7 +2340,7 @@
       "url": "https://github.com/anulum/scpn-phase-orchestrator",
       "local_repository": true,
       "repository": true,
-      "release": "1.7.0",
+      "release": "1.7.1",
       "shared_with": []
     },
     {
@@ -4233,7 +4233,7 @@
       "url": "https://github.com/anulum/congruentia-benchmark",
       "local_repository": true,
       "repository": true,
-      "release": "0.1.1",
+      "release": "0.1.2",
       "shared_with": []
     },
     {
@@ -4315,17 +4315,17 @@
     },
     {
       "name": "scpn-phase-orchestrator",
-      "version": "1.7.0",
+      "version": "1.7.1",
       "source_url": "https://pypi.org/pypi/scpn-phase-orchestrator/json",
-      "source_sha256": "9cf595193777cdb38370ac08ed2a67f4090a13606c8bef97b95ed24e18a7dbf1",
-      "retrieved_at_utc": "2026-12-25T00:00:00+00:00"
+      "source_sha256": "80993afd499d14219cdefa9a4b37b80447ca0ddd8210f8b59297ac1f97889e8e",
+      "retrieved_at_utc": "2026-12-27T00:00:00+00:00"
     },
     {
       "name": "spo-kernel",
-      "version": "0.5.11",
+      "version": "0.5.12",
       "source_url": "https://pypi.org/pypi/spo-kernel/json",
-      "source_sha256": "d6f209e05b49542fa90228dfd15f0af782af344f8a3d33a0986e0ad34bf01fc1",
-      "retrieved_at_utc": "2026-12-04T18:53:16.668058+00:00"
+      "source_sha256": "ed8f73fe953e6dd2df8c455e119ecb4125d75e27af94c3eeae7754e1c3c58bed",
+      "retrieved_at_utc": "2026-12-27T00:00:00+00:00"
     },
     {
       "name": "director-ai",
@@ -4448,10 +4448,10 @@
     },
     {
       "name": "congruentia-benchmark",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "source_url": "https://pypi.org/pypi/congruentia-benchmark/json",
-      "source_sha256": "86780a3f089962851333d41cf1cb675a4a2e7ff0de240979d42f34ea480b76b3",
-      "retrieved_at_utc": "2026-12-08T00:00:00+00:00"
+      "source_sha256": "a6af23095404c19a67e54c877d9041c58477738dcd72c50a1ec302e41798f5eb",
+      "retrieved_at_utc": "2026-12-27T00:00:00+00:00"
     }
   ],
   "inventory_sources": [

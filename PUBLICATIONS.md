@@ -7,7 +7,7 @@
 [Publications hub on anulum.li](https://anulum.li/papers/) ·
 [Releases and publications feed](https://anulum.li/news/)
 
-Zenodo inventory read on 2026-12-26: 142 records whose creator carries the ORCID
+Zenodo inventory read on 2026-12-27: 142 records whose creator carries the ORCID
 above, 18 of publication type and 124 software archives. "Published"
 on this page means publicly deposited with a resolvable record. It does not imply
 journal acceptance or peer review. Titles are the records' own.
@@ -42,8 +42,9 @@ GitHub releases; the version in this table is the one the cited record represent
 
 | Date | Software | Archived version | DOI |
 |---|---|---:|---|
+| 2026-12-27 | SCPN Phase Orchestrator | v1.7.1 | [10.5281/zenodo.25673191](https://doi.org/10.5281/zenodo.25673191) |
+| 2026-12-26 | Congruentia Benchmark | 0.1.2 | [10.5281/zenodo.25655590](https://doi.org/10.5281/zenodo.25655590) |
 | 2026-12-25 | SPIKE-LOG | v0.1.1 | [10.5281/zenodo.25630772](https://doi.org/10.5281/zenodo.25630772) |
-| 2026-12-25 | SCPN Phase Orchestrator | v1.7.0 | [10.5281/zenodo.25617715](https://doi.org/10.5281/zenodo.25617715) |
 | 2026-12-23 | FLUCTARA | 0.4.2 | [10.5281/zenodo.25568281](https://doi.org/10.5281/zenodo.25568281) |
 | 2026-12-23 | FLUCTARA | 0.4.1 | [10.5281/zenodo.25568270](https://doi.org/10.5281/zenodo.25568270) |
 | 2026-12-22 | EVIDENCE-MANIFEST-TOOLKIT | v0.1.0 | [10.5281/zenodo.25539422](https://doi.org/10.5281/zenodo.25539422) |
@@ -148,7 +149,6 @@ GitHub releases; the version in this table is the one the cited record represent
 | 2026-12-06 | SCPN FRC Core | 0.1.0 | [10.5281/zenodo.24908781](https://doi.org/10.5281/zenodo.24908781) |
 | 2026-12-06 | SCPN Beam Target Core | 0.1.0 | [10.5281/zenodo.24908765](https://doi.org/10.5281/zenodo.24908765) |
 | 2026-12-06 | SCPN Tokamak Core | 0.1.0 | [10.5281/zenodo.24907176](https://doi.org/10.5281/zenodo.24907176) |
-| 2026-12-06 | Congruentia Benchmark | 0.1.1 | [10.5281/zenodo.24906554](https://doi.org/10.5281/zenodo.24906554) |
 | 2026-12-06 | Probantia Registry | 0.0.1 | [10.5281/zenodo.24906280](https://doi.org/10.5281/zenodo.24906280) |
 | 2026-12-06 | Probantia Laboratory Bridge | 0.0.1 | [10.5281/zenodo.24905913](https://doi.org/10.5281/zenodo.24905913) |
 | 2026-12-06 | Probantia Experiments | 0.0.1 | [10.5281/zenodo.24905899](https://doi.org/10.5281/zenodo.24905899) |

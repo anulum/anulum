@@ -244,7 +244,7 @@ Projekty sú zoradené podľa výskumnej skupiny, ktorej patria; každá skupina
 
 ## Aktuálne zameranie
 
-<sub>Stav portfólia overený <!-- verified-at -->2026-12-26<!-- /verified-at -->.</sub>
+<sub>Stav portfólia overený <!-- verified-at -->2026-12-27<!-- /verified-at -->.</sub>
 
 <table>
   <tr>
@@ -262,8 +262,9 @@ Projekty sú zoradené podľa výskumnej skupiny, ktorej patria; každá skupina
 
 | Dátum | Projekt | Vydanie | Zmena |
 |---|---|---|---|
+| 2026‑12‑26 | Congruentia Benchmark | [v0.1.2](https://github.com/anulum/congruentia-benchmark/releases/tag/v0.1.2) | The package supports CPython 3.14 and 3.15 beside 3.13. |
+| 2026‑12‑26 | SCPN Phase Orchestrator | [v1.7.1](https://github.com/anulum/scpn-phase-orchestrator/releases/tag/v1.7.1) | Rust 1.100.1 → 1.101.0 in Dockerfile, maturin 1.17.0 → 1.17.1, action-gh-release 3.1.0 → 3.1.1, and a newer digest of the fuzzing base image. |
 | 2026‑12‑25 | SPIKE-LOG | [v0.1.1](https://github.com/anulum/spike-log/releases/tag/v0.1.1) | The README shows the DOI of the archived 0.1.0 release, 10.5281/zenodo.25508438 for all versions. |
-| 2026‑12‑24 | SCPN Phase Orchestrator | [v1.7.0](https://github.com/anulum/scpn-phase-orchestrator/releases/tag/v1.7.0) | tools/complexity_ratchet.py measures cyclomatic complexity with ruff. |
 | 2026‑12‑22 | EVIDENCE-MANIFEST-TOOLKIT | [v0.1.0](https://github.com/anulum/evidence-manifest-toolkit/releases/tag/v0.1.0) | First archived source release. |
 | 2026‑12‑21 | SYNAPSE CHANNEL | [v0.99.81](https://github.com/anulum/synapse-channel/releases/tag/v0.99.81) | Synapse Channel 0.99.81 tightens participant memory recall. |
 | 2026‑12‑20 | Synapse Channel Fleet | [v0.15.2](https://github.com/anulum/synapse-channel-fleet/releases/tag/v0.15.2) | Changelog news fragments with towncrier. |
@@ -271,11 +272,10 @@ Projekty sú zoradené podľa výskumnej skupiny, ktorej patria; každá skupina
 | 2026‑12‑08 | CONFORMANCE-WITNESS | [v0.1.0](https://github.com/anulum/conformance-witness/releases/tag/v0.1.0) | Repository practices of the Tier 0 v2 standard: CodeMeta, Security Insights and MAINTAINERS records; harden-runner as the first step of every CI job; a dependency… |
 | 2026‑12‑08 | SCPN Fusion-Fission Hybrid Core | [v0.1.0](https://github.com/anulum/scpn-fusion-fission-hybrid-core/releases/tag/v0.1.0) | Installation and quick-start sections in the README; a test runs the example, compares its output with the README text, checks that every install command names the… |
 | 2026‑12‑08 | SCPN Lattice Fusion Core | [v0.1.0](https://github.com/anulum/scpn-lattice-fusion-core/releases/tag/v0.1.0) | tools/check_commit_trailers.py --audit-range REV_RANGE checks the messages of existing commits read-only with the commit-msg rules; exit 2 when the range cannot be read. |
-| 2026‑12‑06 | Congruentia Benchmark | [v0.1.1](https://github.com/anulum/congruentia-benchmark/releases/tag/v0.1.1) | The README shows the PyPI release with its badge and install command, and VALIDATION states the published release. |
 | 2026‑12‑06 | Probantia | [v0.0.1](https://github.com/anulum/probantia/releases/tag/v0.0.1) | Repository foundation at architecture-only maturity: identity and legal texts, governance, architecture and threat model, native documentation, the seven repository… |
 | 2026‑12‑05 | SCPN Control | [v0.25.0](https://github.com/anulum/scpn-control/releases/tag/v0.25.0) | The owner's brand kit in docs/assets/brand |
 
-<sub>Vykreslené z tagov vydaní a súborov CHANGELOG verejných repozitárov, z [anulum.li/news](https://anulum.li/news/) a [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) dňa 2026-12-26.</sub>
+<sub>Vykreslené z tagov vydaní a súborov CHANGELOG verejných repozitárov, z [anulum.li/news](https://anulum.li/news/) a [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) dňa 2026-12-27.</sub>
 
 <!-- profile-feeds:releases:end -->
 
@@ -287,7 +287,7 @@ Projekty sú zoradené podľa výskumnej skupiny, ktorej patria; každá skupina
 |---|---|---|---|
 | 2026‑10‑11 | Preprint | The calibration epoch as the unit of evidence: preregistered parity-leakage and layout-transfer experiments on IQM Garnet | [10.5281/zenodo.23298119](https://doi.org/10.5281/zenodo.23298119) |
 
-<sub>Vykreslené z tagov vydaní a súborov CHANGELOG verejných repozitárov, z [anulum.li/news](https://anulum.li/news/) a [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) dňa 2026-12-26.</sub>
+<sub>Vykreslené z tagov vydaní a súborov CHANGELOG verejných repozitárov, z [anulum.li/news](https://anulum.li/news/) a [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) dňa 2026-12-27.</sub>
 
 <!-- profile-feeds:publication:end -->
 
@@ -323,7 +323,7 @@ Neznamenajú akademickú afiliáciu, externú validáciu, financovanie ani ocene
 
 <!-- profile-catalogue:inventory:start -->
 
-**Dátovaný inventár:** 2026-12-26
+**Dátovaný inventár:** 2026-12-27
 
 169 repozitárov portfólia: 128 verejných, 6 súkromných a 35 lokálne inicializovaných, nezverejnených. Ďalších 3 položiek katalógu opisuje balíky, moduly, pracoviská alebo architektonické ciele. Na všetkých sa pracuje.
 
@@ -427,7 +427,7 @@ Technické opisy nižšie citujú anglické zdrojové záznamy. Pomenovaný cie�
 
 | Projekt / komponent | Úloha a fáza vývoja | Repozitár / dostupnosť | Deklarovaná licencia | Dátum zdroja |
 |---|---|---|---|---|
-| [SCPN Phase Orchestrator](https://github.com/anulum/scpn-phase-orchestrator)<br><sub>Python library and CLI that maps waveforms, event streams and state changes to phase, measures synchrony and drift, and seals the results as replayable evidence with false-alarm-controlled claim boundaries. Rust kernel (spo-kernel) with optional Go, Julia and Mojo backends.</sub> | Prebieha · package · Released on PyPI; the native kernel spo-kernel ships binary wheels for Linux, macOS and Windows · public repository · vydanie 1.7.0 | Verejný | AGPL-3.0-or-later | 2026-11-28 |
+| [SCPN Phase Orchestrator](https://github.com/anulum/scpn-phase-orchestrator)<br><sub>Python library and CLI that maps waveforms, event streams and state changes to phase, measures synchrony and drift, and seals the results as replayable evidence with false-alarm-controlled claim boundaries. Rust kernel (spo-kernel) with optional Go, Julia and Mojo backends.</sub> | Prebieha · package · Released on PyPI; the native kernel spo-kernel ships binary wheels for Linux, macOS and Windows · public repository · vydanie 1.7.1 | Verejný | AGPL-3.0-or-later | 2026-11-28 |
 | [SCPN Control](https://github.com/anulum/scpn-control)<br><sub>Research-grade control and validation for fusion plasma control loops: stochastic Petri-net controllers with runtime contracts, connected to equilibrium, transport, disruption, digital-twin and hardware-in-the-loop evidence gates.</sub> | Prebieha · package · Released on PyPI, alpha · public repository · vydanie 0.25.0 | Verejný | AGPL-3.0-or-later | 2026-11-28 |
 | SCPN Studio Platform<br><sub>Domain-neutral SDK for standalone scientific studios: evidence bundles, capability manifests, claim boundaries, verification paths and the federation gate.</sub> | Prebieha · package · Released on PyPI, source not public · vydanie 0.11.4 | Súkromný | AGPL-3.0-or-later | 2026-11-28 |
 | SCPN Studio<br><sub>Federating Hub for the studios: catalogue, cross-studio evidence audit, honesty-preserving rendering and execution gating, with a web shell that hosts studio panels.</sub> | Prebieha · service · In development (alpha) · not publicly released | Súkromný | AGPL-3.0-or-later | 2026-11-28 |
@@ -588,7 +588,7 @@ Od 3. decembra 2026 sedem verejných repozitárových základov: Probantia, hlav
 |---|---|---|---|---|
 | [Probantia](https://github.com/anulum/probantia)<br><sub>The discovery cycle: state machine under the autonomy ladder, experiment requests, routed blockers, run-journal client, stage launcher, spend accounting, replication bundles, replay capsules</sub> | Prebieha · component · Foundation; autonomy ladder reviewed cross-vendor · vydanie 0.0.1 | Verejný | AGPL-3.0-or-later | 2026-12-03 |
 | [Probantia Admission](https://github.com/anulum/probantia-admission)<br><sub>Record identity and canonical form; ordered admission gates; computed claim ceilings; receipts; the experiment adapter protocol; golden vectors</sub> | Prebieha · component · Foundation; build plan reviewed · vydanie 0.0.1 | Verejný | AGPL-3.0-or-later | 2026-12-03 |
-| [Congruentia Benchmark](https://github.com/anulum/congruentia-benchmark)<br><sub>Cross-domain benchmark case and report format; reference validator; loss fixtures; units-and-windows catalogue; claim-synthesis reducer</sub> | Prebieha · tool · Foundation; format and synthesis rule reviewed by four domains · vydanie 0.1.1 | Verejný | AGPL-3.0-or-later | 2026-12-03 |
+| [Congruentia Benchmark](https://github.com/anulum/congruentia-benchmark)<br><sub>Cross-domain benchmark case and report format; reference validator; loss fixtures; units-and-windows catalogue; claim-synthesis reducer</sub> | Prebieha · tool · Foundation; format and synthesis rule reviewed by four domains · vydanie 0.1.2 | Verejný | AGPL-3.0-or-later | 2026-12-03 |
 | [Probantia Experiments](https://github.com/anulum/probantia-experiments)<br><sub>Discovery-side experiment adapters: inspectors that never recompute domain decisions, planted challenges, intake validators, independent scorers</sub> | Prebieha · component · Foundation · vydanie 0.0.1 | Verejný | AGPL-3.0-or-later | 2026-12-03 |
 | [Probantia Registry](https://github.com/anulum/probantia-registry)<br><sub>The append-only, content-addressed record graph; signed dispositions; intake provenance; rosters; the generated public projection</sub> | Prebieha · data repository · Foundation · vydanie 0.0.1 | Verejný | AGPL-3.0-or-later | 2026-12-03 |
 | [Probantia Agent Calibration](https://github.com/anulum/probantia-agent-calibration)<br><sub>The agent fleet measured as a scientific instrument: forecast bindings, cohorts, calibration reports, playbooks, reviewer independence</sub> | Prebieha · tool · Foundation · vydanie 0.0.1 | Verejný | AGPL-3.0-or-later | 2026-12-03 |
@@ -668,7 +668,7 @@ evaluačné benchmarky a CI.
 
 <!-- profile-catalogue:packages:start -->
 
-21 pomenovaných distribúcií bolo jednotlivo overených cez PyPI JSON API dňa 2026-12-26. Ide o overený zoznam, nie o úplný súpis celého účtu. Verzie sú metadáta balíkov, nie vedecká validácia ani zodpovedajúce historické DOI vydania.
+21 pomenovaných distribúcií bolo jednotlivo overených cez PyPI JSON API dňa 2026-12-27. Ide o overený zoznam, nie o úplný súpis celého účtu. Verzie sú metadáta balíkov, nie vedecká validácia ani zodpovedajúce historické DOI vydania.
 
 <details>
 <summary><strong>Publikované distribúcie</strong> · 21</summary>
@@ -676,8 +676,8 @@ evaluačné benchmarky a CI.
 | PyPI | Verzia |
 |---|---|
 | [synapse-channel](https://pypi.org/project/synapse-channel/) | 0.99.81 |
-| [scpn-phase-orchestrator](https://pypi.org/project/scpn-phase-orchestrator/) | 1.7.0 |
-| [spo-kernel](https://pypi.org/project/spo-kernel/) | 0.5.11 |
+| [scpn-phase-orchestrator](https://pypi.org/project/scpn-phase-orchestrator/) | 1.7.1 |
+| [spo-kernel](https://pypi.org/project/spo-kernel/) | 0.5.12 |
 | [director-ai](https://pypi.org/project/director-ai/) | 4.0.0 |
 | [director-ai-lite](https://pypi.org/project/director-ai-lite/) | 4.0.0 |
 | [scpn-quantum-control](https://pypi.org/project/scpn-quantum-control/) | 1.4.1 |
@@ -695,7 +695,7 @@ evaluačné benchmarky a CI.
 | [backfire-kernel](https://pypi.org/project/backfire-kernel/) | 0.1.3 |
 | [hushline](https://pypi.org/project/hushline/) | 0.1.5 |
 | [loop-timing-witness](https://pypi.org/project/loop-timing-witness/) | 0.4.0 |
-| [congruentia-benchmark](https://pypi.org/project/congruentia-benchmark/) | 0.1.1 |
+| [congruentia-benchmark](https://pypi.org/project/congruentia-benchmark/) | 0.1.2 |
 
 </details>
 
