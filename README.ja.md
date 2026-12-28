@@ -269,13 +269,13 @@ GitHub 個人プロフィール概要
 | 2026‑12‑21 | SYNAPSE CHANNEL | [v0.99.81](https://github.com/anulum/synapse-channel/releases/tag/v0.99.81) | Synapse Channel 0.99.81 tightens participant memory recall. |
 | 2026‑12‑20 | Synapse Channel Fleet | [v0.15.2](https://github.com/anulum/synapse-channel-fleet/releases/tag/v0.15.2) | Changelog news fragments with towncrier. |
 | 2026‑12‑13 | SCPN Quantum Control | [v1.4.1](https://github.com/anulum/scpn-quantum-control/releases/tag/v1.4.1) | A corrective release for one input-validation defect of 1.4.0. |
-| 2026‑12‑08 | CONFORMANCE-WITNESS | [v0.1.0](https://github.com/anulum/conformance-witness/releases/tag/v0.1.0) | Repository practices of the Tier 0 v2 standard: CodeMeta, Security Insights and MAINTAINERS records; harden-runner as the first step of every CI job; a dependency… |
+| 2026‑12‑08 | CONFORMANCE-WITNESS | [v0.1.0](https://github.com/anulum/conformance-witness/releases/tag/v0.1.0) | Repository practices: CodeMeta, Security Insights and MAINTAINERS records; harden-runner as the first step of every CI job; a dependency review on pull requests;… |
 | 2026‑12‑08 | SCPN Fusion-Fission Hybrid Core | [v0.1.0](https://github.com/anulum/scpn-fusion-fission-hybrid-core/releases/tag/v0.1.0) | Installation and quick-start sections in the README; a test runs the example, compares its output with the README text, checks that every install command names the… |
 | 2026‑12‑08 | SCPN Lattice Fusion Core | [v0.1.0](https://github.com/anulum/scpn-lattice-fusion-core/releases/tag/v0.1.0) | tools/check_commit_trailers.py --audit-range REV_RANGE checks the messages of existing commits read-only with the commit-msg rules; exit 2 when the range cannot be read. |
 | 2026‑12‑06 | Probantia | [v0.0.1](https://github.com/anulum/probantia/releases/tag/v0.0.1) | Repository foundation at architecture-only maturity: identity and legal texts, governance, architecture and threat model, native documentation, the seven repository… |
 | 2026‑12‑05 | SCPN Control | [v0.25.0](https://github.com/anulum/scpn-control/releases/tag/v0.25.0) | The owner's brand kit in docs/assets/brand |
 
-<sub>公開リポジトリのリリースタグと CHANGELOG、[anulum.li/news](https://anulum.li/news/)、[Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) から 2026-12-27 に生成。</sub>
+<sub>公開リポジトリのリリースタグと CHANGELOG、[anulum.li/news](https://anulum.li/news/)、[Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) から 2026-12-28 に生成。</sub>
 
 <!-- profile-feeds:releases:end -->
 
@@ -287,7 +287,7 @@ GitHub 個人プロフィール概要
 |---|---|---|---|
 | 2026‑10‑11 | Preprint | The calibration epoch as the unit of evidence: preregistered parity-leakage and layout-transfer experiments on IQM Garnet | [10.5281/zenodo.23298119](https://doi.org/10.5281/zenodo.23298119) |
 
-<sub>公開リポジトリのリリースタグと CHANGELOG、[anulum.li/news](https://anulum.li/news/)、[Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) から 2026-12-27 に生成。</sub>
+<sub>公開リポジトリのリリースタグと CHANGELOG、[anulum.li/news](https://anulum.li/news/)、[Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) から 2026-12-28 に生成。</sub>
 
 <!-- profile-feeds:publication:end -->
 

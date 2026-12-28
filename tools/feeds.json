@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-27",
+  "fetched_at": "2026-12-28",
   "releases": [
     {
       "date": "2026-12-26",
@@ -55,7 +55,7 @@
       "project": "CONFORMANCE-WITNESS",
       "version": "v0.1.0",
       "link": "https://github.com/anulum/conformance-witness/releases/tag/v0.1.0",
-      "headline": "Repository practices of the Tier 0 v2 standard: CodeMeta, Security Insights and MAINTAINERS records; harden-runner as the first step of every CI job; a dependency…"
+      "headline": "Repository practices: CodeMeta, Security Insights and MAINTAINERS records; harden-runner as the first step of every CI job; a dependency review on pull requests;…"
     },
     {
       "date": "2026-12-08",
