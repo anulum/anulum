@@ -244,7 +244,7 @@ GitHub 个人资料概览
 
 ## 当前重点
 
-<sub>项目组合状态于 <!-- verified-at -->2026-12-27<!-- /verified-at --> 验证。</sub>
+<sub>项目组合状态于 <!-- verified-at -->2026-12-29<!-- /verified-at --> 验证。</sub>
 
 <table>
   <tr>
@@ -262,11 +262,11 @@ GitHub 个人资料概览
 
 | 日期 | 项目 | 版本 | 变更 |
 |---|---|---|---|
+| 2026‑12‑29 | SYNAPSE CHANNEL | [v0.99.82](https://github.com/anulum/synapse-channel/releases/tag/v0.99.82) | Synapse Channel 0.99.82 repairs the approval gate and keeps a hub with a long log quick and small. |
 | 2026‑12‑26 | Congruentia Benchmark | [v0.1.2](https://github.com/anulum/congruentia-benchmark/releases/tag/v0.1.2) | The package supports CPython 3.14 and 3.15 beside 3.13. |
 | 2026‑12‑26 | SCPN Phase Orchestrator | [v1.7.1](https://github.com/anulum/scpn-phase-orchestrator/releases/tag/v1.7.1) | Rust 1.100.1 → 1.101.0 in Dockerfile, maturin 1.17.0 → 1.17.1, action-gh-release 3.1.0 → 3.1.1, and a newer digest of the fuzzing base image. |
 | 2026‑12‑25 | SPIKE-LOG | [v0.1.1](https://github.com/anulum/spike-log/releases/tag/v0.1.1) | The README shows the DOI of the archived 0.1.0 release, 10.5281/zenodo.25508438 for all versions. |
 | 2026‑12‑22 | EVIDENCE-MANIFEST-TOOLKIT | [v0.1.0](https://github.com/anulum/evidence-manifest-toolkit/releases/tag/v0.1.0) | First archived source release. |
-| 2026‑12‑21 | SYNAPSE CHANNEL | [v0.99.81](https://github.com/anulum/synapse-channel/releases/tag/v0.99.81) | Synapse Channel 0.99.81 tightens participant memory recall. |
 | 2026‑12‑20 | Synapse Channel Fleet | [v0.15.2](https://github.com/anulum/synapse-channel-fleet/releases/tag/v0.15.2) | Changelog news fragments with towncrier. |
 | 2026‑12‑13 | SCPN Quantum Control | [v1.4.1](https://github.com/anulum/scpn-quantum-control/releases/tag/v1.4.1) | A corrective release for one input-validation defect of 1.4.0. |
 | 2026‑12‑08 | CONFORMANCE-WITNESS | [v0.1.0](https://github.com/anulum/conformance-witness/releases/tag/v0.1.0) | Repository practices: CodeMeta, Security Insights and MAINTAINERS records; harden-runner as the first step of every CI job; a dependency review on pull requests;… |
@@ -275,7 +275,7 @@ GitHub 个人资料概览
 | 2026‑12‑06 | Probantia | [v0.0.1](https://github.com/anulum/probantia/releases/tag/v0.0.1) | Repository foundation at architecture-only maturity: identity and legal texts, governance, architecture and threat model, native documentation, the seven repository… |
 | 2026‑12‑05 | SCPN Control | [v0.25.0](https://github.com/anulum/scpn-control/releases/tag/v0.25.0) | The owner's brand kit in docs/assets/brand |
 
-<sub>根据公开仓库的发布标签和 CHANGELOG 文件、[anulum.li/news](https://anulum.li/news/) 以及 [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) 于 2026-12-28 生成。</sub>
+<sub>根据公开仓库的发布标签和 CHANGELOG 文件、[anulum.li/news](https://anulum.li/news/) 以及 [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) 于 2026-12-29 生成。</sub>
 
 <!-- profile-feeds:releases:end -->
 
@@ -287,7 +287,7 @@ GitHub 个人资料概览
 |---|---|---|---|
 | 2026‑10‑11 | Preprint | The calibration epoch as the unit of evidence: preregistered parity-leakage and layout-transfer experiments on IQM Garnet | [10.5281/zenodo.23298119](https://doi.org/10.5281/zenodo.23298119) |
 
-<sub>根据公开仓库的发布标签和 CHANGELOG 文件、[anulum.li/news](https://anulum.li/news/) 以及 [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) 于 2026-12-28 生成。</sub>
+<sub>根据公开仓库的发布标签和 CHANGELOG 文件、[anulum.li/news](https://anulum.li/news/) 以及 [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) 于 2026-12-29 生成。</sub>
 
 <!-- profile-feeds:publication:end -->
 
@@ -324,7 +324,7 @@ GitHub 个人资料概览
 
 <!-- profile-catalogue:inventory:start -->
 
-**带日期的清单:** 2026-12-27
+**带日期的清单:** 2026-12-29
 
 项目组合共有 169 个仓库：128 个公开、6 个私有、35 个已在本地初始化但尚未公开。另有 3 个目录条目说明软件包、模块、工作区或架构目标。所有工作均在进行中。
 
@@ -444,7 +444,7 @@ GitHub 个人资料概览
 
 | 项目 / 组件 | 职责与开发阶段 | 仓库 / 可用性 | 声明许可证 | 来源日期 |
 |---|---|---|---|---|
-| [Synapse Channel](https://github.com/anulum/synapse-channel)<br><sub>Local-first coordination bus for AI agents: presence, file-scope work claims, messages, task status, receipts and an audit journal on one hub.</sub> | 进行中 · package · Released on PyPI and GitHub · AGPL-3.0-or-later with a commercial licence · beta, before 1.0 · Per-capability stages are in the guarantee register · 发布 0.99.81 | 公开 | AGPL-3.0-or-later | 2026-12-02 |
+| [Synapse Channel](https://github.com/anulum/synapse-channel)<br><sub>Local-first coordination bus for AI agents: presence, file-scope work claims, messages, task status, receipts and an audit journal on one hub.</sub> | 进行中 · package · Released on PyPI and GitHub · AGPL-3.0-or-later with a commercial licence · beta, before 1.0 · Per-capability stages are in the guarantee register · 发布 0.99.82 | 公开 | AGPL-3.0-or-later | 2026-12-02 |
 | [Synapse Channel Fleet](https://github.com/anulum/synapse-channel-fleet)<br><sub>Multi-machine operation of the bus: durable follower daemon, per-peer trust and configuration, claim forwarding and diagnostics.</sub> | 进行中 · package · Proprietary licence, source visible · signed wheels for licensees on GitHub releases · alpha · 发布 0.15.2 | 公开 | LicenseRef-SYNAPSE-Enterprise | 2026-12-20 |
 | [SYNAPSE-POLICY-CHECK-ACTION](https://github.com/anulum/synapse-policy-check-action)<br><sub>GitHub Action that checks a SYNAPSE CHANNEL release receipt against a policy file in CI.</sub> | 进行中 · tool · Public, AGPL-3.0-or-later · no tagged release; used by commit pin | 公开 | AGPL-3.0-or-later | 2026-12-02 |
 | [Director-AI](https://github.com/anulum/director-ai)<br><sub>Response-level guardrail for LLM output: NLI and retrieval grounding, sealed evidence packets and an optional streaming contradiction halt.</sub> | 进行中 · package · Released on PyPI and GitHub · Apache-2.0 open core; advanced tiers are source-available under BUSL-1.1 with a text-and-data-mining reservation, from a private index · beta · 发布 4.0.0 | 公开 | Apache-2.0 AND LicenseRef-BUSL-1.1-ANULUM-TDM | 2026-12-02 |
@@ -649,14 +649,14 @@ GitHub 个人资料概览
 
 <!-- profile-catalogue:packages:start -->
 
-于 2026-12-27 通过 PyPI JSON API 分别检查了 21 个具名发行包。这是经过核验的列表，并非整个账户的完整索引。版本属于软件包元数据，不代表科学验证，也不等于历史 DOI 发布版本。
+于 2026-12-29 通过 PyPI JSON API 分别检查了 21 个具名发行包。这是经过核验的列表，并非整个账户的完整索引。版本属于软件包元数据，不代表科学验证，也不等于历史 DOI 发布版本。
 
 <details>
 <summary><strong>已发布发行包</strong> · 21</summary>
 
 | PyPI | 版本 |
 |---|---|
-| [synapse-channel](https://pypi.org/project/synapse-channel/) | 0.99.81 |
+| [synapse-channel](https://pypi.org/project/synapse-channel/) | 0.99.82 |
 | [scpn-phase-orchestrator](https://pypi.org/project/scpn-phase-orchestrator/) | 1.7.1 |
 | [spo-kernel](https://pypi.org/project/spo-kernel/) | 0.5.12 |
 | [director-ai](https://pypi.org/project/director-ai/) | 4.0.0 |

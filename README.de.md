@@ -244,7 +244,7 @@ Die Projekte sind nach der Forschungsgruppe geordnet, der sie gehören; jede Gru
 
 ## Aktueller Fokus
 
-<sub>Portfoliostand verifiziert am <!-- verified-at -->2026-12-27<!-- /verified-at -->.</sub>
+<sub>Portfoliostand verifiziert am <!-- verified-at -->2026-12-29<!-- /verified-at -->.</sub>
 
 <table>
   <tr>
@@ -262,11 +262,11 @@ Die Projekte sind nach der Forschungsgruppe geordnet, der sie gehören; jede Gru
 
 | Datum | Projekt | Release | Änderung |
 |---|---|---|---|
+| 2026‑12‑29 | SYNAPSE CHANNEL | [v0.99.82](https://github.com/anulum/synapse-channel/releases/tag/v0.99.82) | Synapse Channel 0.99.82 repairs the approval gate and keeps a hub with a long log quick and small. |
 | 2026‑12‑26 | Congruentia Benchmark | [v0.1.2](https://github.com/anulum/congruentia-benchmark/releases/tag/v0.1.2) | The package supports CPython 3.14 and 3.15 beside 3.13. |
 | 2026‑12‑26 | SCPN Phase Orchestrator | [v1.7.1](https://github.com/anulum/scpn-phase-orchestrator/releases/tag/v1.7.1) | Rust 1.100.1 → 1.101.0 in Dockerfile, maturin 1.17.0 → 1.17.1, action-gh-release 3.1.0 → 3.1.1, and a newer digest of the fuzzing base image. |
 | 2026‑12‑25 | SPIKE-LOG | [v0.1.1](https://github.com/anulum/spike-log/releases/tag/v0.1.1) | The README shows the DOI of the archived 0.1.0 release, 10.5281/zenodo.25508438 for all versions. |
 | 2026‑12‑22 | EVIDENCE-MANIFEST-TOOLKIT | [v0.1.0](https://github.com/anulum/evidence-manifest-toolkit/releases/tag/v0.1.0) | First archived source release. |
-| 2026‑12‑21 | SYNAPSE CHANNEL | [v0.99.81](https://github.com/anulum/synapse-channel/releases/tag/v0.99.81) | Synapse Channel 0.99.81 tightens participant memory recall. |
 | 2026‑12‑20 | Synapse Channel Fleet | [v0.15.2](https://github.com/anulum/synapse-channel-fleet/releases/tag/v0.15.2) | Changelog news fragments with towncrier. |
 | 2026‑12‑13 | SCPN Quantum Control | [v1.4.1](https://github.com/anulum/scpn-quantum-control/releases/tag/v1.4.1) | A corrective release for one input-validation defect of 1.4.0. |
 | 2026‑12‑08 | CONFORMANCE-WITNESS | [v0.1.0](https://github.com/anulum/conformance-witness/releases/tag/v0.1.0) | Repository practices: CodeMeta, Security Insights and MAINTAINERS records; harden-runner as the first step of every CI job; a dependency review on pull requests;… |
@@ -275,7 +275,7 @@ Die Projekte sind nach der Forschungsgruppe geordnet, der sie gehören; jede Gru
 | 2026‑12‑06 | Probantia | [v0.0.1](https://github.com/anulum/probantia/releases/tag/v0.0.1) | Repository foundation at architecture-only maturity: identity and legal texts, governance, architecture and threat model, native documentation, the seven repository… |
 | 2026‑12‑05 | SCPN Control | [v0.25.0](https://github.com/anulum/scpn-control/releases/tag/v0.25.0) | The owner's brand kit in docs/assets/brand |
 
-<sub>Gerendert aus den Release-Tags und CHANGELOG-Dateien der öffentlichen Repositories, [anulum.li/news](https://anulum.li/news/) und [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) am 2026-12-28.</sub>
+<sub>Gerendert aus den Release-Tags und CHANGELOG-Dateien der öffentlichen Repositories, [anulum.li/news](https://anulum.li/news/) und [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) am 2026-12-29.</sub>
 
 <!-- profile-feeds:releases:end -->
 
@@ -287,7 +287,7 @@ Die Projekte sind nach der Forschungsgruppe geordnet, der sie gehören; jede Gru
 |---|---|---|---|
 | 2026‑10‑11 | Preprint | The calibration epoch as the unit of evidence: preregistered parity-leakage and layout-transfer experiments on IQM Garnet | [10.5281/zenodo.23298119](https://doi.org/10.5281/zenodo.23298119) |
 
-<sub>Gerendert aus den Release-Tags und CHANGELOG-Dateien der öffentlichen Repositories, [anulum.li/news](https://anulum.li/news/) und [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) am 2026-12-28.</sub>
+<sub>Gerendert aus den Release-Tags und CHANGELOG-Dateien der öffentlichen Repositories, [anulum.li/news](https://anulum.li/news/) und [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) am 2026-12-29.</sub>
 
 <!-- profile-feeds:publication:end -->
 
@@ -324,7 +324,7 @@ Die Pfeile zeigen deklarierte optionale Softwareschnittstellen aus den Architekt
 
 <!-- profile-catalogue:inventory:start -->
 
-**Datierter Bestand:** 2026-12-27
+**Datierter Bestand:** 2026-12-29
 
 169 Portfolio-Repositories: 128 öffentlich, 6 privat, 35 lokal initialisiert und unveröffentlicht. Weitere 3 Katalogeinträge beschreiben Pakete, Module, Arbeitsbereiche oder Architekturziele. Sämtliche Arbeiten laufen.
 
@@ -444,7 +444,7 @@ Vierzehn Repositories für Koordination, Absicherung, Gedächtnis und geregelte 
 
 | Projekt / Komponente | Aufgabe und Entwicklungsstand | Repository / Verfügbarkeit | Deklarierte Lizenz | Quelldatum |
 |---|---|---|---|---|
-| [Synapse Channel](https://github.com/anulum/synapse-channel)<br><sub>Local-first coordination bus for AI agents: presence, file-scope work claims, messages, task status, receipts and an audit journal on one hub.</sub> | In Arbeit · package · Released on PyPI and GitHub · AGPL-3.0-or-later with a commercial licence · beta, before 1.0 · Per-capability stages are in the guarantee register · Release 0.99.81 | Öffentlich | AGPL-3.0-or-later | 2026-12-02 |
+| [Synapse Channel](https://github.com/anulum/synapse-channel)<br><sub>Local-first coordination bus for AI agents: presence, file-scope work claims, messages, task status, receipts and an audit journal on one hub.</sub> | In Arbeit · package · Released on PyPI and GitHub · AGPL-3.0-or-later with a commercial licence · beta, before 1.0 · Per-capability stages are in the guarantee register · Release 0.99.82 | Öffentlich | AGPL-3.0-or-later | 2026-12-02 |
 | [Synapse Channel Fleet](https://github.com/anulum/synapse-channel-fleet)<br><sub>Multi-machine operation of the bus: durable follower daemon, per-peer trust and configuration, claim forwarding and diagnostics.</sub> | In Arbeit · package · Proprietary licence, source visible · signed wheels for licensees on GitHub releases · alpha · Release 0.15.2 | Öffentlich | LicenseRef-SYNAPSE-Enterprise | 2026-12-20 |
 | [SYNAPSE-POLICY-CHECK-ACTION](https://github.com/anulum/synapse-policy-check-action)<br><sub>GitHub Action that checks a SYNAPSE CHANNEL release receipt against a policy file in CI.</sub> | In Arbeit · tool · Public, AGPL-3.0-or-later · no tagged release; used by commit pin | Öffentlich | AGPL-3.0-or-later | 2026-12-02 |
 | [Director-AI](https://github.com/anulum/director-ai)<br><sub>Response-level guardrail for LLM output: NLI and retrieval grounding, sealed evidence packets and an optional streaming contradiction halt.</sub> | In Arbeit · package · Released on PyPI and GitHub · Apache-2.0 open core; advanced tiers are source-available under BUSL-1.1 with a text-and-data-mining reservation, from a private index · beta · Release 4.0.0 | Öffentlich | Apache-2.0 AND LicenseRef-BUSL-1.1-ANULUM-TDM | 2026-12-02 |
@@ -673,14 +673,14 @@ Evaluations-Benchmarks und CI.
 
 <!-- profile-catalogue:packages:start -->
 
-21 benannte Distributionen wurden am 2026-12-27 einzeln über die PyPI-JSON-API geprüft. Dies ist eine geprüfte Liste, kein vollständiger Kontoindex. Versionen sind Paketmetadaten, keine wissenschaftliche Validierung oder Zuordnung zu historischen DOI-Versionen.
+21 benannte Distributionen wurden am 2026-12-29 einzeln über die PyPI-JSON-API geprüft. Dies ist eine geprüfte Liste, kein vollständiger Kontoindex. Versionen sind Paketmetadaten, keine wissenschaftliche Validierung oder Zuordnung zu historischen DOI-Versionen.
 
 <details>
 <summary><strong>Veröffentlichte Distributionen</strong> · 21</summary>
 
 | PyPI | Version |
 |---|---|
-| [synapse-channel](https://pypi.org/project/synapse-channel/) | 0.99.81 |
+| [synapse-channel](https://pypi.org/project/synapse-channel/) | 0.99.82 |
 | [scpn-phase-orchestrator](https://pypi.org/project/scpn-phase-orchestrator/) | 1.7.1 |
 | [spo-kernel](https://pypi.org/project/spo-kernel/) | 0.5.12 |
 | [director-ai](https://pypi.org/project/director-ai/) | 4.0.0 |

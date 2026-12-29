@@ -7,7 +7,7 @@
 [Publications hub on anulum.li](https://anulum.li/papers/) ·
 [Releases and publications feed](https://anulum.li/news/)
 
-Zenodo inventory read on 2026-12-28: 142 records whose creator carries the ORCID
+Zenodo inventory read on 2026-12-29: 142 records whose creator carries the ORCID
 above, 18 of publication type and 124 software archives. "Published"
 on this page means publicly deposited with a resolvable record. It does not imply
 journal acceptance or peer review. Titles are the records' own.
@@ -42,14 +42,14 @@ GitHub releases; the version in this table is the one the cited record represent
 
 | Date | Software | Archived version | DOI |
 |---|---|---:|---|
+| 2026-12-29 | Synapse Channel | 0.99.82 | [10.5281/zenodo.25738016](https://doi.org/10.5281/zenodo.25738016) |
+| 2026-12-28 | FLUCTARA | 0.5.0 | [10.5281/zenodo.25723938](https://doi.org/10.5281/zenodo.25723938) |
+| 2026-12-28 | FLUCTARA | 0.5.0 | [10.5281/zenodo.25723937](https://doi.org/10.5281/zenodo.25723937) |
 | 2026-12-27 | SCPN Phase Orchestrator | v1.7.1 | [10.5281/zenodo.25673191](https://doi.org/10.5281/zenodo.25673191) |
 | 2026-12-26 | Congruentia Benchmark | 0.1.2 | [10.5281/zenodo.25655590](https://doi.org/10.5281/zenodo.25655590) |
 | 2026-12-25 | SPIKE-LOG | v0.1.1 | [10.5281/zenodo.25630772](https://doi.org/10.5281/zenodo.25630772) |
-| 2026-12-23 | FLUCTARA | 0.4.2 | [10.5281/zenodo.25568281](https://doi.org/10.5281/zenodo.25568281) |
-| 2026-12-23 | FLUCTARA | 0.4.1 | [10.5281/zenodo.25568270](https://doi.org/10.5281/zenodo.25568270) |
 | 2026-12-22 | EVIDENCE-MANIFEST-TOOLKIT | v0.1.0 | [10.5281/zenodo.25539422](https://doi.org/10.5281/zenodo.25539422) |
 | 2026-12-22 | SPIKE-FORMAT-BRIDGE | v0.1.0 | [10.5281/zenodo.25511756](https://doi.org/10.5281/zenodo.25511756) |
-| 2026-12-22 | Synapse Channel | 0.99.81 | [10.5281/zenodo.25508718](https://doi.org/10.5281/zenodo.25508718) |
 | 2026-12-20 | Synapse Channel Fleet | 0.15.2 | [10.5281/zenodo.25444584](https://doi.org/10.5281/zenodo.25444584) |
 | 2026-12-13 | SCPN Quantum Control | 1.4.1 | [10.5281/zenodo.25168071](https://doi.org/10.5281/zenodo.25168071) |
 | 2026-12-10 | SCPN-QC-COMPILER | v0.1.0 | [10.5281/zenodo.25049877](https://doi.org/10.5281/zenodo.25049877) |

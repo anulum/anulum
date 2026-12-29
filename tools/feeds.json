@@ -1,6 +1,13 @@
 {
-  "fetched_at": "2026-12-28",
+  "fetched_at": "2026-12-29",
   "releases": [
+    {
+      "date": "2026-12-29",
+      "project": "SYNAPSE CHANNEL",
+      "version": "v0.99.82",
+      "link": "https://github.com/anulum/synapse-channel/releases/tag/v0.99.82",
+      "headline": "Synapse Channel 0.99.82 repairs the approval gate and keeps a hub with a long log quick and small."
+    },
     {
       "date": "2026-12-26",
       "project": "Congruentia Benchmark",
@@ -28,13 +35,6 @@
       "version": "v0.1.0",
       "link": "https://github.com/anulum/evidence-manifest-toolkit/releases/tag/v0.1.0",
       "headline": "First archived source release."
-    },
-    {
-      "date": "2026-12-21",
-      "project": "SYNAPSE CHANNEL",
-      "version": "v0.99.81",
-      "link": "https://github.com/anulum/synapse-channel/releases/tag/v0.99.81",
-      "headline": "Synapse Channel 0.99.81 tightens participant memory recall."
     },
     {
       "date": "2026-12-20",
@@ -153,6 +153,39 @@
   ],
   "zenodo": [
     {
+      "id": 25738016,
+      "doi": "10.5281/zenodo.25738016",
+      "conceptdoi": "10.5281/zenodo.20801559",
+      "title": "SYNAPSE CHANNEL: Local-first multi-agent coordination bus",
+      "date": "2026-12-29",
+      "type": "software/",
+      "version": "0.99.82",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/synapse-channel"
+    },
+    {
+      "id": 25723938,
+      "doi": "10.5281/zenodo.25723938",
+      "conceptdoi": "10.5281/zenodo.24985464",
+      "title": "Fluctara web application",
+      "date": "2026-12-28",
+      "type": "software/",
+      "version": "0.5.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/fluctara.com"
+    },
+    {
+      "id": 25723937,
+      "doi": "10.5281/zenodo.25723937",
+      "conceptdoi": "10.5281/zenodo.24985458",
+      "title": "Fluctara: Rust-First SCPN Audio Engine",
+      "date": "2026-12-28",
+      "type": "software/",
+      "version": "0.5.0",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/fluctara"
+    },
+    {
       "id": 25673191,
       "doi": "10.5281/zenodo.25673191",
       "conceptdoi": "10.5281/zenodo.18820849",
@@ -186,28 +219,6 @@
       "repository": "https://github.com/anulum/spike-log"
     },
     {
-      "id": 25568281,
-      "doi": "10.5281/zenodo.25568281",
-      "conceptdoi": "10.5281/zenodo.24985458",
-      "title": "Fluctara: Rust-First SCPN Audio Engine",
-      "date": "2026-12-23",
-      "type": "software/",
-      "version": "0.4.2",
-      "license": "agpl-3.0-or-later",
-      "repository": "https://github.com/anulum/fluctara"
-    },
-    {
-      "id": 25568270,
-      "doi": "10.5281/zenodo.25568270",
-      "conceptdoi": "10.5281/zenodo.24985464",
-      "title": "Fluctara web application",
-      "date": "2026-12-23",
-      "type": "software/",
-      "version": "0.4.1",
-      "license": "agpl-3.0-or-later",
-      "repository": "https://github.com/anulum/fluctara.com"
-    },
-    {
       "id": 25539422,
       "doi": "10.5281/zenodo.25539422",
       "conceptdoi": "10.5281/zenodo.25539421",
@@ -228,17 +239,6 @@
       "version": "v0.1.0",
       "license": "agpl-3.0-or-later",
       "repository": "https://github.com/anulum/spike-format-bridge"
-    },
-    {
-      "id": 25508718,
-      "doi": "10.5281/zenodo.25508718",
-      "conceptdoi": "10.5281/zenodo.20801559",
-      "title": "SYNAPSE CHANNEL: Local-first multi-agent coordination bus",
-      "date": "2026-12-22",
-      "type": "software/",
-      "version": "0.99.81",
-      "license": "agpl-3.0-or-later",
-      "repository": "https://github.com/anulum/synapse-channel"
     },
     {
       "id": 25444584,
