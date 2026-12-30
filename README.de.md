@@ -275,7 +275,7 @@ Die Projekte sind nach der Forschungsgruppe geordnet, der sie gehören; jede Gru
 | 2026‑12‑06 | Probantia | [v0.0.1](https://github.com/anulum/probantia/releases/tag/v0.0.1) | Repository foundation at architecture-only maturity: identity and legal texts, governance, architecture and threat model, native documentation, the seven repository… |
 | 2026‑12‑05 | SCPN Control | [v0.25.0](https://github.com/anulum/scpn-control/releases/tag/v0.25.0) | The owner's brand kit in docs/assets/brand |
 
-<sub>Gerendert aus den Release-Tags und CHANGELOG-Dateien der öffentlichen Repositories, [anulum.li/news](https://anulum.li/news/) und [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) am 2026-12-29.</sub>
+<sub>Gerendert aus den Release-Tags und CHANGELOG-Dateien der öffentlichen Repositories, [anulum.li/news](https://anulum.li/news/) und [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) am 2026-12-30.</sub>
 
 <!-- profile-feeds:releases:end -->
 
@@ -287,7 +287,7 @@ Die Projekte sind nach der Forschungsgruppe geordnet, der sie gehören; jede Gru
 |---|---|---|---|
 | 2026‑10‑11 | Preprint | The calibration epoch as the unit of evidence: preregistered parity-leakage and layout-transfer experiments on IQM Garnet | [10.5281/zenodo.23298119](https://doi.org/10.5281/zenodo.23298119) |
 
-<sub>Gerendert aus den Release-Tags und CHANGELOG-Dateien der öffentlichen Repositories, [anulum.li/news](https://anulum.li/news/) und [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) am 2026-12-29.</sub>
+<sub>Gerendert aus den Release-Tags und CHANGELOG-Dateien der öffentlichen Repositories, [anulum.li/news](https://anulum.li/news/) und [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) am 2026-12-30.</sub>
 
 <!-- profile-feeds:publication:end -->
 
