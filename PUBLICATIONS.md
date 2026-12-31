@@ -7,8 +7,8 @@
 [Publications hub on anulum.li](https://anulum.li/papers/) ·
 [Releases and publications feed](https://anulum.li/news/)
 
-Zenodo inventory read on 2026-12-30: 142 records whose creator carries the ORCID
-above, 18 of publication type and 124 software archives. "Published"
+Zenodo inventory read on 2026-12-31: 143 records whose creator carries the ORCID
+above, 18 of publication type and 125 software archives. "Published"
 on this page means publicly deposited with a resolvable record. It does not imply
 journal acceptance or peer review. Titles are the records' own.
 
@@ -42,10 +42,13 @@ GitHub releases; the version in this table is the one the cited record represent
 
 | Date | Software | Archived version | DOI |
 |---|---|---:|---|
-| 2026-12-29 | Synapse Channel | 0.99.82 | [10.5281/zenodo.25738016](https://doi.org/10.5281/zenodo.25738016) |
-| 2026-12-28 | FLUCTARA | 0.5.0 | [10.5281/zenodo.25723938](https://doi.org/10.5281/zenodo.25723938) |
-| 2026-12-28 | FLUCTARA | 0.5.0 | [10.5281/zenodo.25723937](https://doi.org/10.5281/zenodo.25723937) |
-| 2026-12-27 | SCPN Phase Orchestrator | v1.7.1 | [10.5281/zenodo.25673191](https://doi.org/10.5281/zenodo.25673191) |
+| 2026-12-31 | SCPN Phase Orchestrator | v2.0.0 | [10.5281/zenodo.25816616](https://doi.org/10.5281/zenodo.25816616) |
+| 2026-12-31 | SCPN Control | 0.26.0 | [10.5281/zenodo.25816553](https://doi.org/10.5281/zenodo.25816553) |
+| 2026-12-30 | Rigor Foundry | 1.1.0 | [10.5281/zenodo.25813170](https://doi.org/10.5281/zenodo.25813170) |
+| 2026-12-30 | FLUCTARA | 0.5.1 | [10.5281/zenodo.25804126](https://doi.org/10.5281/zenodo.25804126) |
+| 2026-12-30 | FLUCTARA | 0.5.1 | [10.5281/zenodo.25803983](https://doi.org/10.5281/zenodo.25803983) |
+| 2026-12-30 | Synapse Channel | 0.99.83 | [10.5281/zenodo.25803512](https://doi.org/10.5281/zenodo.25803512) |
+| 2026-12-30 | Probantia Admission | 0.1.0 | [10.5281/zenodo.25794877](https://doi.org/10.5281/zenodo.25794877) |
 | 2026-12-26 | Congruentia Benchmark | 0.1.2 | [10.5281/zenodo.25655590](https://doi.org/10.5281/zenodo.25655590) |
 | 2026-12-25 | SPIKE-LOG | v0.1.1 | [10.5281/zenodo.25630772](https://doi.org/10.5281/zenodo.25630772) |
 | 2026-12-22 | EVIDENCE-MANIFEST-TOOLKIT | v0.1.0 | [10.5281/zenodo.25539422](https://doi.org/10.5281/zenodo.25539422) |
@@ -154,10 +157,8 @@ GitHub releases; the version in this table is the one the cited record represent
 | 2026-12-06 | Probantia Experiments | 0.0.1 | [10.5281/zenodo.24905899](https://doi.org/10.5281/zenodo.24905899) |
 | 2026-12-06 | Probantia Agent Calibration | 0.0.1 | [10.5281/zenodo.24905892](https://doi.org/10.5281/zenodo.24905892) |
 | 2026-12-06 | Probantia | 0.0.1 | [10.5281/zenodo.24905878](https://doi.org/10.5281/zenodo.24905878) |
-| 2026-12-06 | Probantia Admission | 0.0.1 | [10.5281/zenodo.24905849](https://doi.org/10.5281/zenodo.24905849) |
 | 2026-12-05 | Director-AI | 4.0.0 | [10.5281/zenodo.24877649](https://doi.org/10.5281/zenodo.24877649) |
 | 2026-12-05 | Remanentia | 0.6.0 | [10.5281/zenodo.24852439](https://doi.org/10.5281/zenodo.24852439) |
-| 2026-12-04 | SCPN Control | 0.25.0 | [10.5281/zenodo.24856117](https://doi.org/10.5281/zenodo.24856117) |
 | 2026-11-21 | Loop Timing Witness | 0.4.0 | [10.5281/zenodo.24405489](https://doi.org/10.5281/zenodo.24405489) |
 | 2026-11-12 | SCPN Fusion Core | 4.1.0 | [10.5281/zenodo.24166616](https://doi.org/10.5281/zenodo.24166616) |
 | 2026-10-19 | Fusion Equilibrium Challenge | 1.0.0 | [10.5281/zenodo.23480093](https://doi.org/10.5281/zenodo.23480093) |
