@@ -1,8 +1,8 @@
 <!--
 SPDX-License-Identifier: AGPL-3.0-or-later
 可提供商业许可
-© 概念 1996–2026 Miroslav Šotek。保留所有权利。
-© 代码 2020–2026 Miroslav Šotek。保留所有权利。
+© 概念 1996–2027 Miroslav Šotek。保留所有权利。
+© 代码 2020–2027 Miroslav Šotek。保留所有权利。
 ORCID: 0009-0009-3560-0851
 联系方式：www.anulum.li | protoscience@anulum.li
 GitHub 个人资料概览
@@ -244,7 +244,7 @@ GitHub 个人资料概览
 
 ## 当前重点
 
-<sub>项目组合状态于 <!-- verified-at -->2026-12-31<!-- /verified-at --> 验证。</sub>
+<sub>项目组合状态于 <!-- verified-at -->2027-01-01<!-- /verified-at --> 验证。</sub>
 
 <table>
   <tr>
@@ -262,20 +262,20 @@ GitHub 个人资料概览
 
 | 日期 | 项目 | 版本 | 变更 |
 |---|---|---|---|
+| 2026‑12‑31 | SCPN Quantum Control | [v1.5.0](https://github.com/anulum/scpn-quantum-control/releases/tag/v1.5.0) | This minor release packages everything recorded since 1.4.1. |
+| 2026‑12‑31 | SYNAPSE CHANNEL | [v0.99.84](https://github.com/anulum/synapse-channel/releases/tag/v0.99.84) | Synapse Channel 0.99.84 repairs what a journal says about leases and brings lost mail to its seat. |
 | 2026‑12‑30 | Probantia Admission | [v0.1.0](https://github.com/anulum/probantia-admission/releases/tag/v0.1.0) | The record model. |
 | 2026‑12‑30 | Rigor Foundry | [v1.1.0](https://github.com/anulum/rigor-foundry/releases/tag/v1.1.0) | A page sets RigorFoundry beside the 17 FAIR principles for research software (FAIR4RS, version 1.0). |
 | 2026‑12‑30 | SCPN Control | [v0.26.0](https://github.com/anulum/scpn-control/releases/tag/v0.26.0) | tools/complexity_ratchet.py measures cyclomatic complexity with ruff. |
 | 2026‑12‑30 | SCPN Phase Orchestrator | [v2.0.0](https://github.com/anulum/scpn-phase-orchestrator/releases/tag/v2.0.0) | The package installs on Python 3.14, and the hosted test matrix has a lane for it with its own lock, requirements/dev-lock-py314.txt. |
-| 2026‑12‑30 | SYNAPSE CHANNEL | [v0.99.83](https://github.com/anulum/synapse-channel/releases/tag/v0.99.83) | Synapse Channel 0.99.83 closes gaps around approvals, credentials and Git. |
 | 2026‑12‑26 | Congruentia Benchmark | [v0.1.2](https://github.com/anulum/congruentia-benchmark/releases/tag/v0.1.2) | The package supports CPython 3.14 and 3.15 beside 3.13. |
 | 2026‑12‑25 | SPIKE-LOG | [v0.1.1](https://github.com/anulum/spike-log/releases/tag/v0.1.1) | The README shows the DOI of the archived 0.1.0 release, 10.5281/zenodo.25508438 for all versions. |
 | 2026‑12‑22 | EVIDENCE-MANIFEST-TOOLKIT | [v0.1.0](https://github.com/anulum/evidence-manifest-toolkit/releases/tag/v0.1.0) | First archived source release. |
-| 2026‑12‑13 | SCPN Quantum Control | [v1.4.1](https://github.com/anulum/scpn-quantum-control/releases/tag/v1.4.1) | A corrective release for one input-validation defect of 1.4.0. |
 | 2026‑12‑08 | CONFORMANCE-WITNESS | [v0.1.0](https://github.com/anulum/conformance-witness/releases/tag/v0.1.0) | Repository practices: CodeMeta, Security Insights and MAINTAINERS records; harden-runner as the first step of every CI job; a dependency review on pull requests;… |
 | 2026‑12‑08 | SCPN Fusion-Fission Hybrid Core | [v0.1.0](https://github.com/anulum/scpn-fusion-fission-hybrid-core/releases/tag/v0.1.0) | Installation and quick-start sections in the README; a test runs the example, compares its output with the README text, checks that every install command names the… |
 | 2026‑12‑08 | SCPN Lattice Fusion Core | [v0.1.0](https://github.com/anulum/scpn-lattice-fusion-core/releases/tag/v0.1.0) | tools/check_commit_trailers.py --audit-range REV_RANGE checks the messages of existing commits read-only with the commit-msg rules; exit 2 when the range cannot be read. |
 
-<sub>根据公开仓库的发布标签和 CHANGELOG 文件、[anulum.li/news](https://anulum.li/news/) 以及 [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) 于 2026-12-31 生成。</sub>
+<sub>根据公开仓库的发布标签和 CHANGELOG 文件、[anulum.li/news](https://anulum.li/news/) 以及 [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) 于 2027-01-01 生成。</sub>
 
 <!-- profile-feeds:releases:end -->
 
@@ -287,7 +287,7 @@ GitHub 个人资料概览
 |---|---|---|---|
 | 2026‑10‑11 | Preprint | The calibration epoch as the unit of evidence: preregistered parity-leakage and layout-transfer experiments on IQM Garnet | [10.5281/zenodo.23298119](https://doi.org/10.5281/zenodo.23298119) |
 
-<sub>根据公开仓库的发布标签和 CHANGELOG 文件、[anulum.li/news](https://anulum.li/news/) 以及 [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) 于 2026-12-31 生成。</sub>
+<sub>根据公开仓库的发布标签和 CHANGELOG 文件、[anulum.li/news](https://anulum.li/news/) 以及 [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) 于 2027-01-01 生成。</sub>
 
 <!-- profile-feeds:publication:end -->
 
@@ -324,7 +324,7 @@ GitHub 个人资料概览
 
 <!-- profile-catalogue:inventory:start -->
 
-**带日期的清单:** 2026-12-31
+**带日期的清单:** 2027-01-01
 
 项目组合共有 169 个仓库：128 个公开、6 个私有、35 个已在本地初始化但尚未公开。另有 3 个目录条目说明软件包、模块、工作区或架构目标。所有工作均在进行中。
 
@@ -430,7 +430,7 @@ GitHub 个人资料概览
 |---|---|---|---|---|
 | [SCPN Phase Orchestrator](https://github.com/anulum/scpn-phase-orchestrator)<br><sub>Python library and CLI that maps waveforms, event streams and state changes to phase, measures synchrony and drift, and seals the results as replayable evidence with false-alarm-controlled claim boundaries. Rust kernel (spo-kernel) with optional Go, Julia and Mojo backends.</sub> | 进行中 · package · Released on PyPI; the native kernel spo-kernel ships binary wheels for Linux, macOS and Windows · public repository · 发布 2.0.0 | 公开 | AGPL-3.0-or-later | 2026-11-28 |
 | [SCPN Control](https://github.com/anulum/scpn-control)<br><sub>Research-grade control and validation for fusion plasma control loops: stochastic Petri-net controllers with runtime contracts, connected to equilibrium, transport, disruption, digital-twin and hardware-in-the-loop evidence gates.</sub> | 进行中 · package · Released on PyPI, alpha · public repository · 发布 0.26.0 | 公开 | AGPL-3.0-or-later | 2026-11-28 |
-| SCPN Studio Platform<br><sub>Domain-neutral SDK for standalone scientific studios: evidence bundles, capability manifests, claim boundaries, verification paths and the federation gate.</sub> | 进行中 · package · Released on PyPI, source not public · 发布 0.11.4 | 私有 | AGPL-3.0-or-later | 2026-11-28 |
+| SCPN Studio Platform<br><sub>Domain-neutral SDK for standalone scientific studios: evidence bundles, capability manifests, claim boundaries, verification paths and the federation gate.</sub> | 进行中 · package · Released on PyPI, source not public · 发布 0.12.0 | 私有 | AGPL-3.0-or-later | 2026-11-28 |
 | SCPN Studio<br><sub>Federating Hub for the studios: catalogue, cross-studio evidence audit, honesty-preserving rendering and execution gating, with a web shell that hosts studio panels.</sub> | 进行中 · service · In development (alpha) · not publicly released | 私有 | AGPL-3.0-or-later | 2026-11-28 |
 
 </details>
@@ -444,7 +444,7 @@ GitHub 个人资料概览
 
 | 项目 / 组件 | 职责与开发阶段 | 仓库 / 可用性 | 声明许可证 | 来源日期 |
 |---|---|---|---|---|
-| [Synapse Channel](https://github.com/anulum/synapse-channel)<br><sub>Local-first coordination bus for AI agents: presence, file-scope work claims, messages, task status, receipts and an audit journal on one hub.</sub> | 进行中 · package · Released on PyPI and GitHub · AGPL-3.0-or-later with a commercial licence · beta, before 1.0 · Per-capability stages are in the guarantee register · 发布 0.99.83 | 公开 | AGPL-3.0-or-later | 2026-12-02 |
+| [Synapse Channel](https://github.com/anulum/synapse-channel)<br><sub>Local-first coordination bus for AI agents: presence, file-scope work claims, messages, task status, receipts and an audit journal on one hub.</sub> | 进行中 · package · Released on PyPI and GitHub · AGPL-3.0-or-later with a commercial licence · beta, before 1.0 · Per-capability stages are in the guarantee register · 发布 0.99.84 | 公开 | AGPL-3.0-or-later | 2026-12-02 |
 | [Synapse Channel Fleet](https://github.com/anulum/synapse-channel-fleet)<br><sub>Multi-machine operation of the bus: durable follower daemon, per-peer trust and configuration, claim forwarding and diagnostics.</sub> | 进行中 · package · Proprietary licence, source visible · signed wheels for licensees on GitHub releases · alpha · 发布 0.15.2 | 公开 | LicenseRef-SYNAPSE-Enterprise | 2026-12-20 |
 | [SYNAPSE-POLICY-CHECK-ACTION](https://github.com/anulum/synapse-policy-check-action)<br><sub>GitHub Action that checks a SYNAPSE CHANNEL release receipt against a policy file in CI.</sub> | 进行中 · tool · Public, AGPL-3.0-or-later · no tagged release; used by commit pin | 公开 | AGPL-3.0-or-later | 2026-12-02 |
 | [Director-AI](https://github.com/anulum/director-ai)<br><sub>Response-level guardrail for LLM output: NLI and retrieval grounding, sealed evidence packets and an optional streaming contradiction halt.</sub> | 进行中 · package · Released on PyPI and GitHub · Apache-2.0 open core; advanced tiers are source-available under BUSL-1.1 with a text-and-data-mining reservation, from a private index · beta · 发布 4.0.0 | 公开 | Apache-2.0 AND LicenseRef-BUSL-1.1-ANULUM-TDM | 2026-12-02 |
@@ -544,7 +544,7 @@ GitHub 个人资料概览
 
 | 项目 / 组件 | 职责与开发阶段 | 仓库 / 可用性 | 声明许可证 | 来源日期 |
 |---|---|---|---|---|
-| [SCPN Quantum Control](https://github.com/anulum/scpn-quantum-control)<br><sub>Integrated modelling, classical and quantum simulation, compilation, gradients, provider workflows, analysis and Quantum Studio.</sub> | 进行中 · workbench · Released · active development continues after the latest release · 发布 1.4.1 | 公开 | AGPL-3.0-or-later | 2026-12-02 |
+| [SCPN Quantum Control](https://github.com/anulum/scpn-quantum-control)<br><sub>Integrated modelling, classical and quantum simulation, compilation, gradients, provider workflows, analysis and Quantum Studio.</sub> | 进行中 · workbench · Released · active development continues after the latest release · 发布 1.5.0 | 公开 | AGPL-3.0-or-later | 2026-12-02 |
 | oscillatools<br><sub>Classical oscillator dynamics, integrators, observables, sensitivities and control-oriented numerics.</sub> | 进行中 · package · Released · independent distribution maintained alongside the workbench · 发布 0.1.1 | 目标 / 模块 / 软件包 | AGPL-3.0-or-later | 2026-12-02 |
 | scpn-quantum-engine<br><sub>Optional Rust implementation of numerical kernels, with Python reference paths in the supported workbench profiles.</sub> | 进行中 · package · Released · independent distribution maintained alongside the workbench · 发布 0.3.0 | 目标 / 模块 / 软件包 | AGPL-3.0-or-later | 2026-12-02 |
 | QPU-RESULT-PACK<br><sub>Capture or import raw outcomes, retain provenance and derive reviewable summaries.</sub> | 进行中 · tool · In development · repository foundations and scoped development surfaces exist | 本地，尚未公开 | AGPL-3.0-or-later by file headers; no licence field in packaging | 2026-12-02 |
@@ -649,26 +649,26 @@ GitHub 个人资料概览
 
 <!-- profile-catalogue:packages:start -->
 
-于 2026-12-31 通过 PyPI JSON API 分别检查了 22 个具名发行包。这是经过核验的列表，并非整个账户的完整索引。版本属于软件包元数据，不代表科学验证，也不等于历史 DOI 发布版本。
+于 2027-01-01 通过 PyPI JSON API 分别检查了 22 个具名发行包。这是经过核验的列表，并非整个账户的完整索引。版本属于软件包元数据，不代表科学验证，也不等于历史 DOI 发布版本。
 
 <details>
 <summary><strong>已发布发行包</strong> · 22</summary>
 
 | PyPI | 版本 |
 |---|---|
-| [synapse-channel](https://pypi.org/project/synapse-channel/) | 0.99.83 |
+| [synapse-channel](https://pypi.org/project/synapse-channel/) | 0.99.84 |
 | [scpn-phase-orchestrator](https://pypi.org/project/scpn-phase-orchestrator/) | 2.0.0 |
 | [spo-kernel](https://pypi.org/project/spo-kernel/) | 0.5.13 |
 | [director-ai](https://pypi.org/project/director-ai/) | 4.0.0 |
 | [director-ai-lite](https://pypi.org/project/director-ai-lite/) | 4.0.0 |
-| [scpn-quantum-control](https://pypi.org/project/scpn-quantum-control/) | 1.4.1 |
+| [scpn-quantum-control](https://pypi.org/project/scpn-quantum-control/) | 1.5.0 |
 | [scpn-fusion-rs](https://pypi.org/project/scpn-fusion-rs/) | 4.1.0 |
 | [scpn-fusion](https://pypi.org/project/scpn-fusion/) | 4.1.0 |
 | [rigor-foundry](https://pypi.org/project/rigor-foundry/) | 1.1.0 |
 | [scpn-control](https://pypi.org/project/scpn-control/) | 0.26.0 |
 | [oscillatools](https://pypi.org/project/oscillatools/) | 0.2.0 |
 | [scpn-quantum-engine](https://pypi.org/project/scpn-quantum-engine/) | 0.3.0 |
-| [scpn-studio-platform](https://pypi.org/project/scpn-studio-platform/) | 0.11.4 |
+| [scpn-studio-platform](https://pypi.org/project/scpn-studio-platform/) | 0.12.0 |
 | [sc-neurocore-engine](https://pypi.org/project/sc-neurocore-engine/) | 4.3.0 |
 | [sc-neurocore](https://pypi.org/project/sc-neurocore/) | 4.3.0 |
 | [scpn-mif-core](https://pypi.org/project/scpn-mif-core/) | 0.1.1 |

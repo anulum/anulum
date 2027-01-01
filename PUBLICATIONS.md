@@ -7,7 +7,7 @@
 [Publications hub on anulum.li](https://anulum.li/papers/) ·
 [Releases and publications feed](https://anulum.li/news/)
 
-Zenodo inventory read on 2026-12-31: 143 records whose creator carries the ORCID
+Zenodo inventory read on 2027-01-01: 143 records whose creator carries the ORCID
 above, 18 of publication type and 125 software archives. "Published"
 on this page means publicly deposited with a resolvable record. It does not imply
 journal acceptance or peer review. Titles are the records' own.
@@ -42,19 +42,19 @@ GitHub releases; the version in this table is the one the cited record represent
 
 | Date | Software | Archived version | DOI |
 |---|---|---:|---|
+| 2026-12-31 | FLUCTARA | 0.5.3 | [10.5281/zenodo.25849890](https://doi.org/10.5281/zenodo.25849890) |
+| 2026-12-31 | FLUCTARA | 0.5.3 | [10.5281/zenodo.25849889](https://doi.org/10.5281/zenodo.25849889) |
+| 2026-12-31 | Synapse Channel | 0.99.84 | [10.5281/zenodo.25839214](https://doi.org/10.5281/zenodo.25839214) |
+| 2026-12-31 | SPIKE-LOG | v0.2.0 | [10.5281/zenodo.25836108](https://doi.org/10.5281/zenodo.25836108) |
+| 2026-12-31 | EVIDENCE-MANIFEST-TOOLKIT | v0.2.0 | [10.5281/zenodo.25833417](https://doi.org/10.5281/zenodo.25833417) |
+| 2026-12-31 | SCPN Quantum Control | 1.5.0 | [10.5281/zenodo.25833387](https://doi.org/10.5281/zenodo.25833387) |
 | 2026-12-31 | SCPN Phase Orchestrator | v2.0.0 | [10.5281/zenodo.25816616](https://doi.org/10.5281/zenodo.25816616) |
 | 2026-12-31 | SCPN Control | 0.26.0 | [10.5281/zenodo.25816553](https://doi.org/10.5281/zenodo.25816553) |
 | 2026-12-30 | Rigor Foundry | 1.1.0 | [10.5281/zenodo.25813170](https://doi.org/10.5281/zenodo.25813170) |
-| 2026-12-30 | FLUCTARA | 0.5.1 | [10.5281/zenodo.25804126](https://doi.org/10.5281/zenodo.25804126) |
-| 2026-12-30 | FLUCTARA | 0.5.1 | [10.5281/zenodo.25803983](https://doi.org/10.5281/zenodo.25803983) |
-| 2026-12-30 | Synapse Channel | 0.99.83 | [10.5281/zenodo.25803512](https://doi.org/10.5281/zenodo.25803512) |
 | 2026-12-30 | Probantia Admission | 0.1.0 | [10.5281/zenodo.25794877](https://doi.org/10.5281/zenodo.25794877) |
 | 2026-12-26 | Congruentia Benchmark | 0.1.2 | [10.5281/zenodo.25655590](https://doi.org/10.5281/zenodo.25655590) |
-| 2026-12-25 | SPIKE-LOG | v0.1.1 | [10.5281/zenodo.25630772](https://doi.org/10.5281/zenodo.25630772) |
-| 2026-12-22 | EVIDENCE-MANIFEST-TOOLKIT | v0.1.0 | [10.5281/zenodo.25539422](https://doi.org/10.5281/zenodo.25539422) |
 | 2026-12-22 | SPIKE-FORMAT-BRIDGE | v0.1.0 | [10.5281/zenodo.25511756](https://doi.org/10.5281/zenodo.25511756) |
 | 2026-12-20 | Synapse Channel Fleet | 0.15.2 | [10.5281/zenodo.25444584](https://doi.org/10.5281/zenodo.25444584) |
-| 2026-12-13 | SCPN Quantum Control | 1.4.1 | [10.5281/zenodo.25168071](https://doi.org/10.5281/zenodo.25168071) |
 | 2026-12-10 | SCPN-QC-COMPILER | v0.1.0 | [10.5281/zenodo.25049877](https://doi.org/10.5281/zenodo.25049877) |
 | 2026-12-10 | SCPN-QC-APPS | v0.1.0 | [10.5281/zenodo.25049871](https://doi.org/10.5281/zenodo.25049871) |
 | 2026-12-09 | DEPLOY-PACK | v0.1.0 | [10.5281/zenodo.24993422](https://doi.org/10.5281/zenodo.24993422) |

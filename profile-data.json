@@ -1,6 +1,6 @@
 {
   "schema_version": "1.3.0",
-  "verified_at": "2026-12-31",
+  "verified_at": "2027-01-01",
   "profile": {
     "name": "Miroslav Šotek",
     "github": "https://github.com/anulum",
@@ -1373,7 +1373,7 @@
     "17508894": "Preview edition",
     "17419678": "Public index edition"
   },
-  "catalogue_as_of": "2026-12-31",
+  "catalogue_as_of": "2027-01-01",
   "catalogue": [
     {
       "id": "ATLAS-REACTORUM",
@@ -2375,7 +2375,7 @@
       "url": null,
       "local_repository": true,
       "repository": true,
-      "release": "0.11.4",
+      "release": "0.12.0",
       "shared_with": []
     },
     {
@@ -2409,7 +2409,7 @@
       "url": "https://github.com/anulum/synapse-channel",
       "local_repository": true,
       "repository": true,
-      "release": "0.99.83",
+      "release": "0.99.84",
       "shared_with": []
     },
     {
@@ -3707,7 +3707,7 @@
       "url": "https://github.com/anulum/scpn-quantum-control",
       "local_repository": true,
       "repository": true,
-      "release": "1.4.1",
+      "release": "1.5.0",
       "shared_with": []
     },
     {
@@ -4309,10 +4309,10 @@
   "package_versions": [
     {
       "name": "synapse-channel",
-      "version": "0.99.83",
+      "version": "0.99.84",
       "source_url": "https://pypi.org/pypi/synapse-channel/json",
-      "source_sha256": "d748967d2026416ef3fc5c5e677818acb459e3daba8d9c230deeb7761f42555e",
-      "retrieved_at_utc": "2026-12-31T00:00:00+00:00"
+      "source_sha256": "b472e86c2fb5b9bc4a3dcb533f9e1967a70f1ed2a3e2be99d7f325182f20778a",
+      "retrieved_at_utc": "2027-01-01T00:00:00+00:00"
     },
     {
       "name": "scpn-phase-orchestrator",
@@ -4344,10 +4344,10 @@
     },
     {
       "name": "scpn-quantum-control",
-      "version": "1.4.1",
+      "version": "1.5.0",
       "source_url": "https://pypi.org/pypi/scpn-quantum-control/json",
-      "source_sha256": "a17f95fcc4339192fcc5e8d354eb156621d5e12bc7496179f47ae098d2eb00dd",
-      "retrieved_at_utc": "2026-12-21T00:00:00+00:00"
+      "source_sha256": "447b6c5e9476d280cc1fec52b1c03d4122134865de4b643848e625d00538a518",
+      "retrieved_at_utc": "2027-01-01T00:00:00+00:00"
     },
     {
       "name": "scpn-fusion-rs",
@@ -4393,10 +4393,10 @@
     },
     {
       "name": "scpn-studio-platform",
-      "version": "0.11.4",
+      "version": "0.12.0",
       "source_url": "https://pypi.org/pypi/scpn-studio-platform/json",
-      "source_sha256": "70f5631c2b4e7e8134b7b16e3c6524ec53ff49f0dbacb99604919358ae1fac2a",
-      "retrieved_at_utc": "2026-12-08T00:00:00+00:00"
+      "source_sha256": "618159d48f90e5c4a39e160daf4ef44bf4c0ba23115b7c011cc883b5e1c66211",
+      "retrieved_at_utc": "2027-01-01T00:00:00+00:00"
     },
     {
       "name": "sc-neurocore-engine",
