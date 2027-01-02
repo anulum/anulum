@@ -7,7 +7,7 @@
 [Publications hub on anulum.li](https://anulum.li/papers/) ·
 [Releases and publications feed](https://anulum.li/news/)
 
-Zenodo inventory read on 2027-01-01: 143 records whose creator carries the ORCID
+Zenodo inventory read on 2027-01-02: 143 records whose creator carries the ORCID
 above, 18 of publication type and 125 software archives. "Published"
 on this page means publicly deposited with a resolvable record. It does not imply
 journal acceptance or peer review. Titles are the records' own.
@@ -42,8 +42,9 @@ GitHub releases; the version in this table is the one the cited record represent
 
 | Date | Software | Archived version | DOI |
 |---|---|---:|---|
-| 2026-12-31 | FLUCTARA | 0.5.3 | [10.5281/zenodo.25849890](https://doi.org/10.5281/zenodo.25849890) |
-| 2026-12-31 | FLUCTARA | 0.5.3 | [10.5281/zenodo.25849889](https://doi.org/10.5281/zenodo.25849889) |
+| 2027-01-01 | FLUCTARA | 0.5.4 | [10.5281/zenodo.25870531](https://doi.org/10.5281/zenodo.25870531) |
+| 2027-01-01 | FLUCTARA | 0.5.4 | [10.5281/zenodo.25870530](https://doi.org/10.5281/zenodo.25870530) |
+| 2027-01-01 | Probantia Admission | 0.1.1 | [10.5281/zenodo.25859771](https://doi.org/10.5281/zenodo.25859771) |
 | 2026-12-31 | Synapse Channel | 0.99.84 | [10.5281/zenodo.25839214](https://doi.org/10.5281/zenodo.25839214) |
 | 2026-12-31 | SPIKE-LOG | v0.2.0 | [10.5281/zenodo.25836108](https://doi.org/10.5281/zenodo.25836108) |
 | 2026-12-31 | EVIDENCE-MANIFEST-TOOLKIT | v0.2.0 | [10.5281/zenodo.25833417](https://doi.org/10.5281/zenodo.25833417) |
@@ -51,7 +52,6 @@ GitHub releases; the version in this table is the one the cited record represent
 | 2026-12-31 | SCPN Phase Orchestrator | v2.0.0 | [10.5281/zenodo.25816616](https://doi.org/10.5281/zenodo.25816616) |
 | 2026-12-31 | SCPN Control | 0.26.0 | [10.5281/zenodo.25816553](https://doi.org/10.5281/zenodo.25816553) |
 | 2026-12-30 | Rigor Foundry | 1.1.0 | [10.5281/zenodo.25813170](https://doi.org/10.5281/zenodo.25813170) |
-| 2026-12-30 | Probantia Admission | 0.1.0 | [10.5281/zenodo.25794877](https://doi.org/10.5281/zenodo.25794877) |
 | 2026-12-26 | Congruentia Benchmark | 0.1.2 | [10.5281/zenodo.25655590](https://doi.org/10.5281/zenodo.25655590) |
 | 2026-12-22 | SPIKE-FORMAT-BRIDGE | v0.1.0 | [10.5281/zenodo.25511756](https://doi.org/10.5281/zenodo.25511756) |
 | 2026-12-20 | Synapse Channel Fleet | 0.15.2 | [10.5281/zenodo.25444584](https://doi.org/10.5281/zenodo.25444584) |

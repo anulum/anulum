@@ -1,6 +1,13 @@
 {
-  "fetched_at": "2027-01-01",
+  "fetched_at": "2027-01-02",
   "releases": [
+    {
+      "date": "2027-01-01",
+      "project": "Probantia Admission",
+      "version": "v0.1.1",
+      "link": "https://github.com/anulum/probantia-admission/releases/tag/v0.1.1",
+      "headline": "A file of a planted challenge is no evidence."
+    },
     {
       "date": "2026-12-31",
       "project": "SCPN Quantum Control",
@@ -14,13 +21,6 @@
       "version": "v0.99.84",
       "link": "https://github.com/anulum/synapse-channel/releases/tag/v0.99.84",
       "headline": "Synapse Channel 0.99.84 repairs what a journal says about leases and brings lost mail to its seat."
-    },
-    {
-      "date": "2026-12-30",
-      "project": "Probantia Admission",
-      "version": "v0.1.0",
-      "link": "https://github.com/anulum/probantia-admission/releases/tag/v0.1.0",
-      "headline": "The record model."
     },
     {
       "date": "2026-12-30",
@@ -153,26 +153,37 @@
   ],
   "zenodo": [
     {
-      "id": 25849890,
-      "doi": "10.5281/zenodo.25849890",
+      "id": 25870531,
+      "doi": "10.5281/zenodo.25870531",
       "conceptdoi": "10.5281/zenodo.24985464",
       "title": "Fluctara web application",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "type": "software/",
-      "version": "0.5.3",
+      "version": "0.5.4",
       "license": "agpl-3.0-or-later",
       "repository": "https://github.com/anulum/fluctara.com"
     },
     {
-      "id": 25849889,
-      "doi": "10.5281/zenodo.25849889",
+      "id": 25870530,
+      "doi": "10.5281/zenodo.25870530",
       "conceptdoi": "10.5281/zenodo.24985458",
       "title": "Fluctara: Rust-First SCPN Audio Engine",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "type": "software/",
-      "version": "0.5.3",
+      "version": "0.5.4",
       "license": "agpl-3.0-or-later",
       "repository": "https://github.com/anulum/fluctara"
+    },
+    {
+      "id": 25859771,
+      "doi": "10.5281/zenodo.25859771",
+      "conceptdoi": "10.5281/zenodo.24905848",
+      "title": "Probantia Admission",
+      "date": "2027-01-01",
+      "type": "software/",
+      "version": "0.1.1",
+      "license": "agpl-3.0-or-later",
+      "repository": "https://github.com/anulum/probantia-admission"
     },
     {
       "id": 25839214,
@@ -250,17 +261,6 @@
       "version": "1.1.0",
       "license": "apache2.0",
       "repository": "https://github.com/anulum/rigor-foundry"
-    },
-    {
-      "id": 25794877,
-      "doi": "10.5281/zenodo.25794877",
-      "conceptdoi": "10.5281/zenodo.24905848",
-      "title": "Probantia Admission",
-      "date": "2026-12-30",
-      "type": "software/",
-      "version": "0.1.0",
-      "license": "agpl-3.0-or-later",
-      "repository": "https://github.com/anulum/probantia-admission"
     },
     {
       "id": 25655590,

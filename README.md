@@ -244,7 +244,7 @@ Projects are grouped by the research group that owns them, each group under its 
 
 ## Current focus
 
-<sub>Portfolio state verified <!-- verified-at -->2027-01-01<!-- /verified-at -->.</sub>
+<sub>Portfolio state verified <!-- verified-at -->2027-01-02<!-- /verified-at -->.</sub>
 
 <table>
   <tr>
@@ -262,9 +262,9 @@ Projects are grouped by the research group that owns them, each group under its 
 
 | Date | Project | Release | Change |
 |---|---|---|---|
+| 2027‑01‑01 | Probantia Admission | [v0.1.1](https://github.com/anulum/probantia-admission/releases/tag/v0.1.1) | A file of a planted challenge is no evidence. |
 | 2026‑12‑31 | SCPN Quantum Control | [v1.5.0](https://github.com/anulum/scpn-quantum-control/releases/tag/v1.5.0) | This minor release packages everything recorded since 1.4.1. |
 | 2026‑12‑31 | SYNAPSE CHANNEL | [v0.99.84](https://github.com/anulum/synapse-channel/releases/tag/v0.99.84) | Synapse Channel 0.99.84 repairs what a journal says about leases and brings lost mail to its seat. |
-| 2026‑12‑30 | Probantia Admission | [v0.1.0](https://github.com/anulum/probantia-admission/releases/tag/v0.1.0) | The record model. |
 | 2026‑12‑30 | Rigor Foundry | [v1.1.0](https://github.com/anulum/rigor-foundry/releases/tag/v1.1.0) | A page sets RigorFoundry beside the 17 FAIR principles for research software (FAIR4RS, version 1.0). |
 | 2026‑12‑30 | SCPN Control | [v0.26.0](https://github.com/anulum/scpn-control/releases/tag/v0.26.0) | tools/complexity_ratchet.py measures cyclomatic complexity with ruff. |
 | 2026‑12‑30 | SCPN Phase Orchestrator | [v2.0.0](https://github.com/anulum/scpn-phase-orchestrator/releases/tag/v2.0.0) | The package installs on Python 3.14, and the hosted test matrix has a lane for it with its own lock, requirements/dev-lock-py314.txt. |
@@ -275,7 +275,7 @@ Projects are grouped by the research group that owns them, each group under its 
 | 2026‑12‑08 | SCPN Fusion-Fission Hybrid Core | [v0.1.0](https://github.com/anulum/scpn-fusion-fission-hybrid-core/releases/tag/v0.1.0) | Installation and quick-start sections in the README; a test runs the example, compares its output with the README text, checks that every install command names the… |
 | 2026‑12‑08 | SCPN Lattice Fusion Core | [v0.1.0](https://github.com/anulum/scpn-lattice-fusion-core/releases/tag/v0.1.0) | tools/check_commit_trailers.py --audit-range REV_RANGE checks the messages of existing commits read-only with the commit-msg rules; exit 2 when the range cannot be read. |
 
-<sub>Rendered from the public repositories' release tags and CHANGELOG files, [anulum.li/news](https://anulum.li/news/) and [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) on 2027-01-01.</sub>
+<sub>Rendered from the public repositories' release tags and CHANGELOG files, [anulum.li/news](https://anulum.li/news/) and [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) on 2027-01-02.</sub>
 
 <!-- profile-feeds:releases:end -->
 
@@ -287,7 +287,7 @@ Projects are grouped by the research group that owns them, each group under its 
 |---|---|---|---|
 | 2026‑10‑11 | Preprint | The calibration epoch as the unit of evidence: preregistered parity-leakage and layout-transfer experiments on IQM Garnet | [10.5281/zenodo.23298119](https://doi.org/10.5281/zenodo.23298119) |
 
-<sub>Rendered from the public repositories' release tags and CHANGELOG files, [anulum.li/news](https://anulum.li/news/) and [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) on 2027-01-01.</sub>
+<sub>Rendered from the public repositories' release tags and CHANGELOG files, [anulum.li/news](https://anulum.li/news/) and [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220009-0009-3560-0851%22) on 2027-01-02.</sub>
 
 <!-- profile-feeds:publication:end -->
 
@@ -323,7 +323,7 @@ These arrows are declared optional software interfaces from the group architectu
 
 <!-- profile-catalogue:inventory:start -->
 
-**Dated inventory:** 2027-01-01
+**Dated inventory:** 2027-01-02
 
 169 portfolio repositories: 128 public, 6 private, 35 locally initialised and unpublished. A further 3 catalogue entries describe packages, modules, workspaces or architecture destinations. All work is in progress.
 
@@ -587,7 +587,7 @@ Seven public repository foundations since 3 December 2026: Probantia, the flagsh
 | Project / component | Role and development stage | Repository / availability | Declared licence | Source date |
 |---|---|---|---|---|
 | [Probantia](https://github.com/anulum/probantia)<br><sub>The discovery cycle: state machine under the autonomy ladder, experiment requests, routed blockers, run-journal client, stage launcher, spend accounting, replication bundles, replay capsules</sub> | In progress · component · Foundation; autonomy ladder reviewed cross-vendor · release 0.0.1 | Public | AGPL-3.0-or-later | 2026-12-03 |
-| [Probantia Admission](https://github.com/anulum/probantia-admission)<br><sub>Record identity and canonical form; ordered admission gates; computed claim ceilings; receipts; the experiment adapter protocol; golden vectors</sub> | In progress · component · Foundation; build plan reviewed · release 0.1.0 | Public | AGPL-3.0-or-later | 2026-12-03 |
+| [Probantia Admission](https://github.com/anulum/probantia-admission)<br><sub>Record identity and canonical form; ordered admission gates; computed claim ceilings; receipts; the experiment adapter protocol; golden vectors</sub> | In progress · component · Foundation; build plan reviewed · release 0.1.1 | Public | AGPL-3.0-or-later | 2026-12-03 |
 | [Congruentia Benchmark](https://github.com/anulum/congruentia-benchmark)<br><sub>Cross-domain benchmark case and report format; reference validator; loss fixtures; units-and-windows catalogue; claim-synthesis reducer</sub> | In progress · tool · Foundation; format and synthesis rule reviewed by four domains · release 0.1.2 | Public | AGPL-3.0-or-later | 2026-12-03 |
 | [Probantia Experiments](https://github.com/anulum/probantia-experiments)<br><sub>Discovery-side experiment adapters: inspectors that never recompute domain decisions, planted challenges, intake validators, independent scorers</sub> | In progress · component · Foundation · release 0.0.1 | Public | AGPL-3.0-or-later | 2026-12-03 |
 | [Probantia Registry](https://github.com/anulum/probantia-registry)<br><sub>The append-only, content-addressed record graph; signed dispositions; intake provenance; rosters; the generated public projection</sub> | In progress · data repository · Foundation · release 0.0.1 | Public | AGPL-3.0-or-later | 2026-12-03 |
@@ -669,7 +669,7 @@ time for the agent fleet, evaluation benchmarks and CI.
 
 <!-- profile-catalogue:packages:start -->
 
-22 named distributions checked individually against the PyPI JSON API on 2027-01-01. This is a verified list, not a claim that the entire account has been exhaustively indexed. Versions are package metadata, not scientific validation or matched historical DOI releases.
+22 named distributions checked individually against the PyPI JSON API on 2027-01-02. This is a verified list, not a claim that the entire account has been exhaustively indexed. Versions are package metadata, not scientific validation or matched historical DOI releases.
 
 <details>
 <summary><strong>Published distributions</strong> · 22</summary>
@@ -697,7 +697,7 @@ time for the agent fleet, evaluation benchmarks and CI.
 | [hushline](https://pypi.org/project/hushline/) | 0.1.5 |
 | [loop-timing-witness](https://pypi.org/project/loop-timing-witness/) | 0.4.0 |
 | [congruentia-benchmark](https://pypi.org/project/congruentia-benchmark/) | 0.1.2 |
-| [probantia-admission](https://pypi.org/project/probantia-admission/) | 0.1.0 |
+| [probantia-admission](https://pypi.org/project/probantia-admission/) | 0.1.1 |
 
 </details>
 
